@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LANEIGE Lip Sleeping Mask, Overnight Care for Dry, Flaky Lips, 0.7 oz/20 g",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0B9HPYZJH",img:"img/B0B9HPYZJH.jpg"},
 {t:"AHASTYLE iPhone 17 Pro Max Camera Lens Protectors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H7X752YS",img:"img/B0H7X752YS.jpg"},
 {t:"Miracle-Gro Tree & Shrub Plant Food Spikes, 12 Spikes",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B077XMQ6D9",img:"img/B077XMQ6D9.jpg"},
 {t:"VIRERAYZE Dried Flower Table Lamps (White)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GGGTFBV4",img:"img/B0GGGTFBV4.jpg"},
