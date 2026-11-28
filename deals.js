@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sol de Janeiro Travel Shower Kits AND LOTION",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0B4HKNDLQ"},
 {t:"CeraVe Moisturizing Cream, Face & Body Moisturizer for Dry Skin, 19oz",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B00TTD9BRC",img:"img/B00TTD9BRC.jpg"},
 {t:"4 Piece Luggage Set, 20/24 inch Hard Shell Suitcase",c:"Home",e:"🏠",n:"Use code OH2GAP6K",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H1X36WY5",img:"img/B0H1X36WY5.jpg"},
 {t:"Fuzzy Slippers for Women Memory Foam",c:"Fashion",e:"👗",n:"Use code D5N6AZ38",dt:"Nov 28",l:"https://www.amazon.com/dp/B09JVQ84VG",img:"img/B09JVQ84VG.jpg"},
