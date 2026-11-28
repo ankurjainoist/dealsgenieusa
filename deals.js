@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Mini LED Projectors",c:"Electronics",e:"🔌",n:"Use code FGJGYGZT",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HM699BQM",img:"img/B0HM699BQM.jpg"},
 {t:"3-Axis Gimbal Stabilizer for iPhone, Smartphone Gimbal w/7.8 in Extension Rod, OLED Display, Phone Stabilizer",c:"Home",e:"🏠",n:"45% off with code UTVP3BGC",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FCF61KC2",img:"img/B0FCF61KC2.jpg"},
 {t:"Universal Motorcycle Covers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B07S8ZDVDT",img:"img/B07S8ZDVDT.jpg"},
 {t:"Womens Loafers, Comfort Penny Loafers Slip-on Leather Loafers for Women",c:"Fashion",e:"👗",n:"50% off with code FWQQ0W6P",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HHS2CPL6",img:"img/B0HHS2CPL6.jpg"},
