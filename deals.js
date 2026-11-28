@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Red Light Therapy Mask for Face, 850nm NIR Treats Acne & Wrinkles",c:"Beauty",e:"💄",n:"68% off with code 3XMTYVDA",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H4L65XG4",img:"img/B0H4L65XG4.jpg"},
 {t:"5 Tiers Over Door Organizer with 10 Mesh Side Pockets, 44 lbs Weight Capacity",c:"Home",e:"🏠",n:"32% off with code OU5ZPJCJ",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FWYH5P1B",img:"img/B0FWYH5P1B.jpg"},
 {t:"Electric Leaf Blower Cordless With Battery & Charger for Lawn Care, Red",c:"Electronics",e:"🔌",n:"37% off with code 552L7VU8",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GYDSMFDB",img:"img/B0GYDSMFDB.jpg"},
 {t:"Manual Blood Pressure Cuff with Standardult Cuff (Fits 9–17 Inch Arms), Carrying Case and Calibration Tool",c:"Tools",e:"🔧",n:"68% off with code UFPGDW5W",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GTLD4L75",img:"img/B0GTLD4L75.jpg"},
