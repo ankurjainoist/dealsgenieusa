@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum - Peptide & Vitamin InfUsed Formula",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B082WZTJV5",img:"img/B082WZTJV5.jpg"},
 {t:"Comforter Sets",c:"Home",e:"🏠",n:"20% off with code 5LK9WUSJ",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GYF4RFHQ",img:"img/B0GYF4RFHQ.jpg"},
 {t:"Bedazzling kit 38000Pcs",c:"Home",e:"🏠",n:"50% off with code UJMK3PXZ",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H2S2T4J9",img:"img/B0H2S2T4J9.jpg"},
 {t:"Smart Christmas Window Lights",c:"Electronics",e:"🎄",n:"50% off with code YXLSSPQQ",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FL66MNWS",img:"img/B0FL66MNWS.jpg"},
