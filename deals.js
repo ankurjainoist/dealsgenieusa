@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Boy Smells Essential Candle - 8.5 oz - Soy, Coconut Wax Candle Blend - Up to 50-Hour Burn - Cotton Wick",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DSX6VJMW",img:"img/B0DSX6VJMW.jpg"},
 {t:"Red Light Therapy Face Masks",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GH1P7GR5",img:"img/B0GH1P7GR5.jpg"},
 {t:"Michael Kors Lauryn Womens Watch, Stainless Steel Bracelet Watch for Women",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CJNBQM1M",img:"img/B0CJNBQM1M.jpg"},
 {t:"Ninja Foodi Smart XL 6-in-1 Indoor Grill & Air Fryer, Black/Silver",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0B3S5GWX7",img:"img/B0B3S5GWX7.jpg"},
