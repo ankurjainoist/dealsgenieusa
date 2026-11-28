@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Play-Doh 22 Pack Ultimate Color Variety, Bulk Assorted Colors, 2 & 4 Ounce Modeling Compound Cans",c:"Toys",e:"🧸",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CP43PDCW",img:"img/B0CP43PDCW.jpg"},
 {t:"Cooling Pillows Set of 2",c:"Home",e:"🏠",n:"50% off with code FGU22APF",dt:"Nov 28",l:"https://www.amazon.com/dp/B0G4QGWG85",img:"img/B0G4QGWG85.jpg"},
 {t:"Original Loose Powder Foundation SPF 15",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0080G8Q2U",img:"img/B0080G8Q2U.jpg"},
 {t:"Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum - Peptide & Vitamin InfUsed Formula",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B082WZTJV5",img:"img/B082WZTJV5.jpg"},
