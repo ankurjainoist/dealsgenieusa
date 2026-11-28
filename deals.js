@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VIRERAYZE Dried Flower Table Lamps (White)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GGGTFBV4",img:"img/B0GGGTFBV4.jpg"},
 {t:"Miracle-Gro Succulent Potting Mix, 4 qt.",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B08GY7MZMC",img:"img/B08GY7MZMC.jpg"},
 {t:"Miracle-Gro for Christmas Trees, 8 fl. oz. (2-Pack)",c:"Home",e:"🎄",dt:"Nov 28",l:"https://www.amazon.com/dp/B07Z4FT42S",img:"img/B07Z4FT42S.jpg"},
 {t:"iPhone 16 Pro Max Wallet Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FF4QJXFH",img:"img/B0FF4QJXFH.jpg"},
