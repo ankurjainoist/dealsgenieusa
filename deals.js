@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"4 Piece Luggage Set, 20/24 inch Hard Shell Suitcase",c:"Home",e:"🏠",n:"Use code OH2GAP6K",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H1X36WY5",img:"img/B0H1X36WY5.jpg"},
 {t:"Fuzzy Slippers for Women Memory Foam",c:"Fashion",e:"👗",n:"Use code D5N6AZ38",dt:"Nov 28",l:"https://www.amazon.com/dp/B09JVQ84VG",img:"img/B09JVQ84VG.jpg"},
 {t:"Fleece Lined Tights for Women, Thermal Warm Black",c:"Fashion",e:"👗",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FH6SL6SM",img:"img/B0FH6SL6SM.jpg"},
 {t:"XIEERDUO 2 Piece Sets for Women",c:"Fashion",e:"👗",n:"Use code M4C4XBVW",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FGJC82ZC",img:"img/B0FGJC82ZC.jpg"},
