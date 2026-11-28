@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Deep Brown",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0C8PT7DF5",img:"img/B0C8PT7DF5.jpg"},
 {t:"3-Tier Corner Bathroom Organizers",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HGFDN6K6",img:"img/B0HGFDN6K6.jpg"},
 {t:"Dog Splash Pads",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GFYN3TK6",img:"img/B0GFYN3TK6.jpg"},
 {t:"KELIDEN Wireless Picture Lights",c:"Home",e:"🏠",n:"Use code HFHXVWWL",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FHJSCK2X",img:"img/B0FHJSCK2X.jpg"},
