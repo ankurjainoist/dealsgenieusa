@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mascara for Older Women, Tubing Mascara Black",c:"Fashion",e:"👗",n:"53% off with code TUDU2ZVL",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HNNV7T92",img:"img/B0HNNV7T92.jpg"},
 {t:"addlon FarmhoUse Caged Low Profile Ceiling Fans with Lights, Remote Control",c:"Home",e:"🏠",n:"56% off with code CNH4XETL",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GF15XSB6",img:"img/B0GF15XSB6.jpg"},
 {t:"The Childrens Place Baby-Girls and Toddler School,Learning Short Sleeve Graphic T-Shirts,3 Pack",c:"Baby",e:"👶",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GVPV5BCG",img:"img/B0GVPV5BCG.jpg"},
 {t:"Lalo Silicone Placemat, Non-Slip Placemat, Dishwasher Safe",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DDQLHKD9",img:"img/B0DDQLHKD9.jpg"},
