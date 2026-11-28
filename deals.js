@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Canon Ivy 2 Mini Photo Printer, Print from Compatible iOS & Android Devices, Sticky-Back Prints, Pure White",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BGM5WRQ1",img:"img/B0BGM5WRQ1.jpg"},
 {t:"Lexibook Paw Patrol Drawing Boards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0C1BGHPC4",img:"img/B0C1BGHPC4.jpg"},
 {t:"Cute Bow Laptop Cases",c:"Electronics",e:"🔌",n:"Use code 6209I2TF",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FH4W7Z7W",img:"img/B0FH4W7Z7W.jpg"},
 {t:"Razer DeathAdder Gaming MoUses",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B094PS5RZQ",img:"img/B094PS5RZQ.jpg"},
