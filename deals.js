@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Crocs Unisexult Via Clogs",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FPSPJ1LX",img:"img/B0FPSPJ1LX.jpg"},
 {t:"OATSBASF iPhone 17 Pro Max Cases (Orange)",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GGQLR6NH",img:"img/B0GGQLR6NH.jpg"},
 {t:"Portable Mini LED Projectors",c:"Electronics",e:"🔌",n:"Use code FGJGYGZT",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HM699BQM",img:"img/B0HM699BQM.jpg"},
 {t:"3-Axis Gimbal Stabilizer for iPhone, Smartphone Gimbal w/7.8 in Extension Rod, OLED Display, Phone Stabilizer",c:"Home",e:"🏠",n:"45% off with code UTVP3BGC",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FCF61KC2",img:"img/B0FCF61KC2.jpg"},
