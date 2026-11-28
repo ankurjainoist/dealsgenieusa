@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MagicMakers Shiatsu Neck Massager with Heat",c:"Health",e:"💊",dt:"Nov 28",l:"https://www.amazon.com/dp/B0F83ZM1SV",img:"img/B0F83ZM1SV.jpg"},
 {t:"Nugxica 12V Portable Car Heaters",c:"Auto",e:"🚗",n:"Clip the 50% coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HC6Y1RXK",img:"img/B0HC6Y1RXK.jpg"},
 {t:"Sol de Janeiro Travel Shower Kits AND LOTION",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0B4HKNDLQ"},
 {t:"CeraVe Moisturizing Cream, Face & Body Moisturizer for Dry Skin, 19oz",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B00TTD9BRC",img:"img/B00TTD9BRC.jpg"},
