@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Command Cord Bundlers (Gray)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0797LMJF5",img:"img/B0797LMJF5.jpg"},
 {t:"Gain Flings Laundry Detergent Pods",c:"Grocery",e:"🛒",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HBZGRPDD",img:"img/B0HBZGRPDD.jpg"},
 {t:"LANEIGE Lip Sleeping Masks",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0G4XXCP1D",img:"img/B0G4XXCP1D.jpg"},
 {t:"X-Sense 6-Pack Interconnected Smoke and CO Detector",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B09FXXV4KY",img:"img/B09FXXV4KY.jpg"},
