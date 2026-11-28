@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Music Boxing Machine, Wall Mounted, Boxing Game with Smart Bluetooth, 11 Modes & 9 Speeds, Workout Equipment",c:"Electronics",e:"🔌",n:"40% off with code UVSYJ44H",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HQ3Y26NQ",img:"img/B0HQ3Y26NQ.jpg"},
 {t:"Idyllic Grace Spanish Bible Tabs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CR8QTBCV"},
 {t:"Smart Watch (Answer/Make Call) for Men Women, 2.02 in HD Screen Smartwatch",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0F6CLD4ZT",img:"img/B0F6CLD4ZT.jpg"},
 {t:"Red Light Therapy Mask for Face, 850nm NIR Treats Acne & Wrinkles",c:"Beauty",e:"💄",n:"68% off with code 3XMTYVDA",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H4L65XG4",img:"img/B0H4L65XG4.jpg"},
