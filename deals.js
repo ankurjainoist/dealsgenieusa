@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GENIMO Christmas Runner Rugs",c:"Home",e:"🎄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H86YC2VS",img:"img/B0H86YC2VS.jpg"},
 {t:"Foot Massager with Heat for Neuropathy and Plantar Fasciitis Relief",c:"Health",e:"💊",n:"Use code CLRORV9Y",dt:"Nov 28",l:"https://www.amazon.com/dp/B0G4H1CWHN",img:"img/B0G4H1CWHN.jpg"},
 {t:"MagicMakers Shiatsu Neck Massager with Heat",c:"Health",e:"💊",dt:"Nov 28",l:"https://www.amazon.com/dp/B0F83ZM1SV",img:"img/B0F83ZM1SV.jpg"},
 {t:"Nugxica 12V Portable Car Heaters",c:"Auto",e:"🚗",n:"Clip the 50% coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HC6Y1RXK",img:"img/B0HC6Y1RXK.jpg"},
