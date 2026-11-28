@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Gain Flings Laundry Detergent Pods",c:"Grocery",e:"🛒",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HBZGRPDD",img:"img/B0HBZGRPDD.jpg"},
 {t:"LANEIGE Lip Sleeping Masks",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0G4XXCP1D",img:"img/B0G4XXCP1D.jpg"},
 {t:"X-Sense 6-Pack Interconnected Smoke and CO Detector",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B09FXXV4KY",img:"img/B09FXXV4KY.jpg"},
 {t:"Mini UV Gel Nail Kit",c:"Beauty",e:"💄",n:"Use code Y2B1CNEQ",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DF761PGH",img:"img/B0DF761PGH.jpg"},
