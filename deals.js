@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"X-Sense 6-Pack Interconnected Smoke and CO Detector",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B09FXXV4KY",img:"img/B09FXXV4KY.jpg"},
 {t:"Mini UV Gel Nail Kit",c:"Beauty",e:"💄",n:"Use code Y2B1CNEQ",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DF761PGH",img:"img/B0DF761PGH.jpg"},
 {t:"National Geographic Science Magic Kit with 100+ Experiments for Kids 8-12",c:"Kids",e:"🎨",dt:"Nov 28",l:"https://www.amazon.com/dp/B0876F6STP",img:"img/B0876F6STP.jpg"},
 {t:"Play-Doh 22 Pack Ultimate Color Variety, Bulk Assorted Colors, 2 & 4 Ounce Modeling Compound Cans",c:"Toys",e:"🧸",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CP43PDCW",img:"img/B0CP43PDCW.jpg"},
