@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bluetooth Speaker with Phone Stand",c:"Electronics",e:"🔌",n:"Use code 0I9WQAHD",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BZMLDV5G",img:"img/B0BZMLDV5G.jpg"},
 {t:"Vital Proteins Salted Caramel Collagen Peptides, 10oz",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CW2798QC",img:"img/B0CW2798QC.jpg"},
 {t:"Crocs Unisexult Via Clogs",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FPSPJ1LX",img:"img/B0FPSPJ1LX.jpg"},
 {t:"OATSBASF iPhone 17 Pro Max Cases (Orange)",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GGQLR6NH",img:"img/B0GGQLR6NH.jpg"},
