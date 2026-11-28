@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fleece Lined Tights for Women, Thermal Warm Black",c:"Fashion",e:"👗",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FH6SL6SM",img:"img/B0FH6SL6SM.jpg"},
 {t:"XIEERDUO 2 Piece Sets for Women",c:"Fashion",e:"👗",n:"Use code M4C4XBVW",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FGJC82ZC",img:"img/B0FGJC82ZC.jpg"},
 {t:"Ninja DualZone Air Fryer, 8 Qt, 6-in-1, Grey, DZ801",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H12TP6SQ",img:"img/B0H12TP6SQ.jpg"},
 {t:"Wakoli EDIB Pro Grill Knives",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B09N44J12G",img:"img/B09N44J12G.jpg"},
