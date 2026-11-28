@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Childrens Place Baby-Girls and Toddler School,Learning Short Sleeve Graphic T-Shirts,3 Pack",c:"Baby",e:"👶",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GVPV5BCG",img:"img/B0GVPV5BCG.jpg"},
 {t:"Lalo Silicone Placemat, Non-Slip Placemat, Dishwasher Safe",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DDQLHKD9",img:"img/B0DDQLHKD9.jpg"},
 {t:"MAM Original Start Baby Pacifiers 0-3 Mths Skin Soft Silicone, 4 Pack",c:"Baby",e:"👶",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CZPBC7DD",img:"img/B0CZPBC7DD.jpg"},
 {t:"Pearhead 4-Pack Clean Touch Ink Pad Kit, Baby and Pet Paw Print Keepsake",c:"Pets",e:"🐾",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CKD2CKDN",img:"img/B0CKD2CKDN.jpg"},
