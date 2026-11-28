@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Loafers, Comfort Penny Loafers Slip-on Leather Loafers for Women",c:"Fashion",e:"👗",n:"50% off with code FWQQ0W6P",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HHS2CPL6",img:"img/B0HHS2CPL6.jpg"},
 {t:"Boys Snow Waterproof Winter Boots Warm Faux Fur Lining",c:"Home",e:"🏠",n:"50% off with code 3HOVRPGI",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HBWPGX47",img:"img/B0HBWPGX47.jpg"},
 {t:"Cat Desk Bed - 360° Rotating & Heightjustable Cat Hammock Perch, Sturdy Cats Bed for Desk with Removable",c:"Pets",e:"🐾",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DT138B9J",img:"img/B0DT138B9J.jpg"},
 {t:"Initial Jute Tote Bag & Makeup Bag",c:"Beauty",e:"💄",n:"63% off with code Q6NR28NO",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BXSY9VF5",img:"img/B0BXSY9VF5.jpg"},
