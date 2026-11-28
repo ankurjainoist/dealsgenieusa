@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vintage Screenless Digital Camera, DIY Filters for Photography",c:"Electronics",e:"🔌",n:"44% off with code YATAOCAMERA (works on Orange and Black)",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H798TJDG",img:"img/B0H798TJDG.jpg"},
 {t:"Trucker Bluetooth Wireless Headset with Microphone, Single-Ear Headphone",c:"Electronics",e:"🔌",n:"60% off with code 9A4ZCCTK",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H4YJ5N2C",img:"img/B0H4YJ5N2C.jpg"},
 {t:"Monster Truck Toy Sets",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HG9XMRG5",img:"img/B0HG9XMRG5.jpg"},
 {t:"Electric Bike forults, 1000/1500W Peak Motor 26 in tire Ebike",c:"Auto",e:"🚗",n:"56% off with code Z6778N82",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HMRVBX14",img:"img/B0HMRVBX14.jpg"},
