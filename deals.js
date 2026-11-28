@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dream On Me Synergy Classic Convertible Full Size Baby Crib, Espresso",c:"Baby",e:"👶",dt:"Nov 28",l:"https://www.amazon.com/dp/B00EANJYMS",img:"img/B00EANJYMS.jpg"},
 {t:"Diaper Caddy Organizers",c:"Baby",e:"👶",n:"Use code V8TE2LTT",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HFJ9RF99",img:"img/B0HFJ9RF99.jpg"},
 {t:"Dream On Me Portable Bassinets (Pink)",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B00AWMP876",img:"img/B00AWMP876.jpg"},
 {t:"Airpot Thermal Coffee Dispensers",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DHYXPH3D",img:"img/B0DHYXPH3D.jpg"},
