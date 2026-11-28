@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MAM Original Start Baby Pacifiers 0-3 Mths Skin Soft Silicone, 4 Pack",c:"Baby",e:"👶",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CZPBC7DD",img:"img/B0CZPBC7DD.jpg"},
 {t:"Pearhead 4-Pack Clean Touch Ink Pad Kit, Baby and Pet Paw Print Keepsake",c:"Pets",e:"🐾",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CKD2CKDN",img:"img/B0CKD2CKDN.jpg"},
 {t:"Muslin Reversible Throw Blankets",c:"Home",e:"🏠",n:"40% off with code ZIIPT0QP",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GS9B11HG",img:"img/B0GS9B11HG.jpg"},
 {t:"Grownsy 8-In-1 OG Fast Bottle Warmer with Timer, Purple",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CS33LQHV",img:"img/B0CS33LQHV.jpg"},
