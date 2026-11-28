@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Miracle-Gro for Christmas Trees, 8 fl. oz. (2-Pack)",c:"Home",e:"🎄",dt:"Nov 28",l:"https://www.amazon.com/dp/B07Z4FT42S",img:"img/B07Z4FT42S.jpg"},
 {t:"iPhone 16 Pro Max Wallet Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FF4QJXFH",img:"img/B0FF4QJXFH.jpg"},
 {t:"Paris Hilton 6-Quart Air Fryer, Nonstick Basket Made Without PFAS, Touchscreen, 8-in-1",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CJ3D9HS4",img:"img/B0CJ3D9HS4.jpg"},
 {t:"Skylight Calendar Max – 27 in Digital Calendar & Chore Chart, Classic White",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0F1WYX8J6",img:"img/B0F1WYX8J6.jpg"},
