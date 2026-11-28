@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ninja DualZone Air Fryer, 8 Qt, 6-in-1, Grey, DZ801",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H12TP6SQ",img:"img/B0H12TP6SQ.jpg"},
 {t:"Wakoli EDIB Pro Grill Knives",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B09N44J12G",img:"img/B09N44J12G.jpg"},
 {t:"X Series 20 Inch Corded Electric Snow Blower, LED Lights, 15 Amp",c:"Home",e:"🏠",n:"45% off with code 9KU24BS4",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H4FN4GH4",img:"img/B0H4FN4GH4.jpg"},
 {t:"Mascara for Older Women, Tubing Mascara Black",c:"Fashion",e:"👗",n:"53% off with code TUDU2ZVL",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HNNV7T92",img:"img/B0HNNV7T92.jpg"},
