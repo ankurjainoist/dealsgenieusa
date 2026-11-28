@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Red Light Therapy Face Masks",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GH1P7GR5",img:"img/B0GH1P7GR5.jpg"},
 {t:"Michael Kors Lauryn Womens Watch, Stainless Steel Bracelet Watch for Women",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CJNBQM1M",img:"img/B0CJNBQM1M.jpg"},
 {t:"Ninja Foodi Smart XL 6-in-1 Indoor Grill & Air Fryer, Black/Silver",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0B3S5GWX7",img:"img/B0B3S5GWX7.jpg"},
 {t:"SodaStream ART Sparkling Water Maker, Value Bundle, Soda Maker, Includes 2 Quick Connect 60L CO2 Cylinders, 2",c:"Kids",e:"🎨",dt:"Nov 28",l:"https://www.amazon.com/dp/B09SNH91YJ",img:"img/B09SNH91YJ.jpg"},
