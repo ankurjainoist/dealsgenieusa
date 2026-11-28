@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Manual Blood Pressure Cuff with Standardult Cuff (Fits 9–17 Inch Arms), Carrying Case and Calibration Tool",c:"Tools",e:"🔧",n:"68% off with code UFPGDW5W",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GTLD4L75",img:"img/B0GTLD4L75.jpg"},
 {t:"Lymphatic Drainage Massager & Anti-Cellulite Massage Tool",c:"Tools",e:"🔧",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HF3959ZW",img:"img/B0HF3959ZW.jpg"},
 {t:"Touchland x Peanuts Body & Hair Hydrating Fragrance Mist Travel Size",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GV63HGDH",img:"img/B0GV63HGDH.jpg"},
 {t:"Aveeno Baby Eczema Therapy Moisturizing Cream, 7.3 oz",c:"Baby",e:"👶",dt:"Nov 28",l:"https://www.amazon.com/dp/B0080I51NK",img:"img/B0080I51NK.jpg"},
