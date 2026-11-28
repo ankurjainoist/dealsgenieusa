@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Bike forults, 1000/1500W Peak Motor 26 in tire Ebike",c:"Auto",e:"🚗",n:"56% off with code Z6778N82",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HMRVBX14",img:"img/B0HMRVBX14.jpg"},
 {t:"Montessori Wooden Push Toy withjustable Height, Silent Rubber Wheels & Storage Space",c:"Toys",e:"🧸",n:"50% off with code 6CKGMBMY",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HR1X4TNS",img:"img/B0HR1X4TNS.jpg"},
 {t:"Music Boxing Machine, Wall Mounted, Boxing Game with Smart Bluetooth, 11 Modes & 9 Speeds, Workout Equipment",c:"Electronics",e:"🔌",n:"40% off with code UVSYJ44H",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HQ3Y26NQ",img:"img/B0HQ3Y26NQ.jpg"},
 {t:"Idyllic Grace Spanish Bible Tabs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CR8QTBCV"},
