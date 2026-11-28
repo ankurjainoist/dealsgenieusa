@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SodaStream ART Sparkling Water Maker, Value Bundle, Soda Maker, Includes 2 Quick Connect 60L CO2 Cylinders, 2",c:"Kids",e:"🎨",dt:"Nov 28",l:"https://www.amazon.com/dp/B09SNH91YJ",img:"img/B09SNH91YJ.jpg"},
 {t:"Shark CryoGlow LED Face Mask, Red Light Therapy, Under-Eye Cooling",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DYG4Q6PL",img:"img/B0DYG4Q6PL.jpg"},
 {t:"Canon Ivy 2 Mini Photo Printer, Print from Compatible iOS & Android Devices, Sticky-Back Prints, Pure White",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BGM5WRQ1",img:"img/B0BGM5WRQ1.jpg"},
 {t:"Lexibook Paw Patrol Drawing Boards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0C1BGHPC4",img:"img/B0C1BGHPC4.jpg"},
