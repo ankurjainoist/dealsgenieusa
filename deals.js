@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KELIDEN Wireless Picture Lights",c:"Home",e:"🏠",n:"Use code HFHXVWWL",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FHJSCK2X",img:"img/B0FHJSCK2X.jpg"},
 {t:"Nespresso Vertuo Up Coffee & Espresso Maker by Breville",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GLRDC22F",img:"img/B0GLRDC22F.jpg"},
 {t:"Boy Smells Essential Candle - 8.5 oz - Soy, Coconut Wax Candle Blend - Up to 50-Hour Burn - Cotton Wick",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DSX6VJMW",img:"img/B0DSX6VJMW.jpg"},
 {t:"Red Light Therapy Face Masks",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GH1P7GR5",img:"img/B0GH1P7GR5.jpg"},
