@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Muslin Reversible Throw Blankets",c:"Home",e:"🏠",n:"40% off with code ZIIPT0QP",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GS9B11HG",img:"img/B0GS9B11HG.jpg"},
 {t:"Grownsy 8-In-1 OG Fast Bottle Warmer with Timer, Purple",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CS33LQHV",img:"img/B0CS33LQHV.jpg"},
 {t:"Dream On Me Synergy Classic Convertible Full Size Baby Crib, Espresso",c:"Baby",e:"👶",dt:"Nov 28",l:"https://www.amazon.com/dp/B00EANJYMS",img:"img/B00EANJYMS.jpg"},
 {t:"Diaper Caddy Organizers",c:"Baby",e:"👶",n:"Use code V8TE2LTT",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HFJ9RF99",img:"img/B0HFJ9RF99.jpg"},
