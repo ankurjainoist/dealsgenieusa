@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Happy Nuts Self Care Gift Boxes",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DRZ7V63R",img:"img/B0DRZ7V63R.jpg"},
 {t:"Newbridge Thanksgiving Pumpkin Tablecloths",c:"Home",e:"🎃",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B08GVGVHSK",img:"img/B08GVGVHSK.jpg"},
 {t:"Happy Nuts Holiday Gift Sets",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FJ8Z3KJV",img:"img/B0FJ8Z3KJV.jpg"},
 {t:"Applebees eGift Cards",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FMYGTH3X",img:"img/B0FMYGTH3X.jpg"},
