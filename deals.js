@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JLab JBuds Mini Tones True Wireless Earbuds, Bluetooth Multipoint, Cedar",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DPNJKVW4",img:"img/B0DPNJKVW4.jpg"},
 {t:"Beauty of Joseon Glow Deep Serum Rice Alpha-Arbutin Niacinamide",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DZFWBTQB",img:"img/B0DZFWBTQB.jpg"},
 {t:"ZORUMOI Acrylic Sign Holders (4x6)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GYHR2QTW",img:"img/B0GYHR2QTW.jpg"},
 {t:"Kendra Scott Ari Heart Huggie Earrings for Women, Fashion Jewelry",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F8K852M6",img:"img/B0F8K852M6.jpg"},
