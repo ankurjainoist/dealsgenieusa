@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kendra Scott Ari Heart Huggie Earrings for Women, Fashion Jewelry",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F8K852M6",img:"img/B0F8K852M6.jpg"},
 {t:"Bridgerton x Kitsch Satin Pillowcase W/ Zipper - Size 19x26, Garden Toile",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GFGDZVKL",img:"img/B0GFGDZVKL.jpg"},
 {t:"/mo. Mint Mobile Phone Plan with 23GB of 5G-4G LTE Data + Unlimited Talk & Text for 3 Months (3-in-1 SIM Card)",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0741FC1L4",img:"img/B0741FC1L4.jpg"},
 {t:"Zenagen Revolve Womens Thickening Shampoo, 5 Minute Hair Treatment",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B01LXV5SWY",img:"img/B01LXV5SWY.jpg"},
