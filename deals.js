@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Porch Goose Christmas Outfits",c:"Home",e:"🎄",n:"50% off with code 9CBI9V8O",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HJ56L5JF",img:"img/B0HJ56L5JF.jpg"},
 {t:"DRAGON BALL: Sparking! ZERO XSX",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CPTBQGRQ",img:"img/B0CPTBQGRQ.jpg"},
 {t:"Resistance Bands for Exercise",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FFN8BXC5",img:"img/B0FFN8BXC5.jpg"},
 {t:"Hot Air Styler, Blow Dryer Brush with Negative Ionic, Auto Hair Wrap Curling Irons Airflow Hair Curlers",c:"Beauty",e:"💄",n:"59% off with code 4E636I3R (works on Black II and Black+gold)",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GSR7F282",img:"img/B0GSR7F282.jpg"},
