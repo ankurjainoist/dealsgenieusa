@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MOONTOY Animal Building Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H65JFVL2",img:"img/B0H65JFVL2.jpg"},
 {t:"Moldable Silicone Dentures",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HRTKWQM6",img:"img/B0HRTKWQM6.jpg"},
 {t:"Christmas Tree Lights (Warm White)",c:"Home",e:"🎄",n:"50% off with code 596C0M86",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HG9ZRLB5",img:"img/B0HG9ZRLB5.jpg"},
 {t:"MegaGear Camera Cases",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B07C4RZ42S",img:"img/B07C4RZ42S.jpg"},
