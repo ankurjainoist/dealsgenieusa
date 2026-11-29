@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Chuckit! Ultra Fetch Stick Interactive Dog Toy, 12in, 2 Pack",c:"Pets",e:"🐾",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F9ZTHHJC",img:"img/B0F9ZTHHJC.jpg"},
 {t:"Tesla Center Console Organizers",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HCC3L2ZP",img:"img/B0HCC3L2ZP.jpg"},
 {t:"Robot Vacuum and Mop Combo",c:"Home",e:"🏠",n:"Use code GRZ88IXA",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GDXV2KJ4",img:"img/B0GDXV2KJ4.jpg"},
 {t:"Christmas Tree Lights",c:"Home",e:"🎄",n:"50% off with code 596C0M86",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FLZP263G",img:"img/B0FLZP263G.jpg"},
