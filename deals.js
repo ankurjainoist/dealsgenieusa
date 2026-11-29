@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hydro Flask Coffee Tumblers (20oz)",c:"Kitchen",e:"🍳",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FJZPFHN5",img:"img/B0FJZPFHN5.jpg"},
 {t:"HydroJug Traveler Water Bottles (32oz)",c:"Kitchen",e:"🍳",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D9R2PTP8",img:"img/B0D9R2PTP8.jpg"},
 {t:"Glass Spice Jars with Grinder",c:"Home",e:"🏠",n:"Use code S8FOMS90",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HDPY6PGD",img:"img/B0HDPY6PGD.jpg"},
 {t:"KNN Chef Kitchen Knives (8 in)",c:"Kitchen",e:"🍳",n:"Clip the 50% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H2JCYPGN",img:"img/B0H2JCYPGN.jpg"},
