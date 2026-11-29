@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"COSULAN Telephoto Phone Lenses",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FQ5119WX",img:"img/B0FQ5119WX.jpg"},
 {t:"Morofme Spider Cake Toppers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D31CHGG5",img:"img/B0D31CHGG5.jpg"},
 {t:"LEGO Disney Frozen Olaf and Bruni’s Picnic Fun 43287",c:"Toys",e:"🧸",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FMS6NP4Q",img:"img/B0FMS6NP4Q.jpg"},
 {t:"Bumble Bee Snackers Tuna Salad with Chunk Light Tuna, 3 oz (Pack of 16)",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FBXB66DT",img:"img/B0FBXB66DT.jpg"},
