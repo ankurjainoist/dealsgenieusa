@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ear Wax Removal Tool Camera",c:"Tools",e:"🔧",n:"Use code XJE33GVV",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GHDJKB11",img:"img/B0GHDJKB11.jpg"},
 {t:"Vacuum Storage Bags with Portable Electric Pump (9 Pack)",c:"Home",e:"🏠",n:"Use code HTTX7FDV",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FQNJ7Q7R",img:"img/B0FQNJ7Q7R.jpg"},
 {t:"Red Light Therapy for Face & Neck",c:"Health",e:"💊",n:"Use code IRRAF5I6",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HP9LSWVY",img:"img/B0HP9LSWVY.jpg"},
 {t:"3-in-1 Water Blaster RC Car, Amphibious Remote Control",c:"Auto",e:"🚗",n:"Use code G5FGND4G",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FWBYG9G7",img:"img/B0FWBYG9G7.jpg"},
