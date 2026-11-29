@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Z3 Open-Ear Bone Conduction Headphones with Mic, Sports Headset",c:"Electronics",e:"🔌",n:"37% off with code K0OH6CA4 (works on Dark Gray)",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FNMN9VHF",img:"img/B0FNMN9VHF.jpg"},
 {t:"Puzzlevent Calendar 2026 forults, 1008 Pcs Floral Jigsaw",c:"Home",e:"🏠",n:"73% off with code 9ZT407DO",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H9QQFFXB",img:"img/B0H9QQFFXB.jpg"},
 {t:"Porch Goose Christmas Outfits",c:"Home",e:"🎄",n:"50% off with code 9CBI9V8O",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HJ56L5JF",img:"img/B0HJ56L5JF.jpg"},
 {t:"DRAGON BALL: Sparking! ZERO XSX",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CPTBQGRQ",img:"img/B0CPTBQGRQ.jpg"},
