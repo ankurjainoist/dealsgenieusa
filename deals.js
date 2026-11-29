@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"36pcs Velvet Christmas Ball Ornaments, Flocked Shatterproof Christmas Ornaments, Xmas Tree Decorations Set",c:"Home",e:"🎄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GY5J83RV",img:"img/B0GY5J83RV.jpg"},
 {t:"AJAZIKO Blue Wall Art",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CLKXLFKN",img:"img/B0CLKXLFKN.jpg"},
 {t:"Bold Beautiful Dead Sea Bath Salts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0BS768MM1",img:"img/B0BS768MM1.jpg"},
 {t:"Chuckit! Ultra Fetch Stick Interactive Dog Toy, 12in, 2 Pack",c:"Pets",e:"🐾",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F9ZTHHJC",img:"img/B0F9ZTHHJC.jpg"},
