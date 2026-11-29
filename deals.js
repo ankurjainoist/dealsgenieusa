@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"African Sponge Exfoliating Scrubs",c:"Home",e:"🏠",n:"Use code XD52S0T9",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GYSJLT7M",img:"img/B0GYSJLT7M.jpg"},
 {t:"BOSCH PRO GLL50-20 Self-Leveling Cross-Line Laser",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CKJXX4XR",img:"img/B0CKJXX4XR.jpg"},
 {t:"Video Walkie Talkies for Kids",c:"Kids",e:"🎨",n:"Use code EOYWU6GI",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HFMB2NYV",img:"img/B0HFMB2NYV.jpg"},
 {t:"McCook Kitchen Knife Set 15PC Knife Block Set w Built-in Sharpener",c:"Kitchen",e:"🍳",dt:"Nov 29",l:"https://www.amazon.com/dp/B07RTH8LM7",img:"img/B07RTH8LM7.jpg"},
