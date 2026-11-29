@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"6FT Christmas Candy Inflatables",c:"Grocery",e:"🎄",dt:"Nov 29",l:"https://www.amazon.com/dp/B09T63N8XX",img:"img/B09T63N8XX.jpg"},
 {t:"tarte maracuja juicy lip plump – Hydrating & Volumizing Lip Plumper Gloss Balm",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0B13856FM",img:"img/B0B13856FM.jpg"},
 {t:"Bissell CrossWave Reach Plus Wet Dry Vacuum and Mop",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GSWSYTVH",img:"img/B0GSWSYTVH.jpg"},
 {t:"Turtle Beach PlayTrek Hard Shell Case Animal Crossing Nintendo Switch 2",c:"Games",e:"🎮",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HF15GCM1",img:"img/B0HF15GCM1.jpg"},
