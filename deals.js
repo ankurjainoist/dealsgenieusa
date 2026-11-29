@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Emergency Candles (Black)",c:"Home",e:"🏠",n:"50% off with code ITH5IMQD",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HR619RBY",img:"img/B0HR619RBY.jpg"},
 {t:"Cordless Blackout Roller Shades",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GVH2DXRF",img:"img/B0GVH2DXRF.jpg"},
 {t:"Neck Massagers with Heat",c:"Health",e:"💊",n:"Use code AX19H003",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HFMSVC6Y",img:"img/B0HFMSVC6Y.jpg"},
 {t:"kmglds Magnetic iPhone Cases (Blue)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H245FBYR",img:"img/B0H245FBYR.jpg"},
