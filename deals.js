@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Touched by Nature Organic Bodysuits",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B07T4JNNVV",img:"img/B07T4JNNVV.jpg"},
 {t:"The North Face Vault Everyday Laptop Backpack, Khaki Stone/Blk, One Size",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CN9S4BD6",img:"img/B0CN9S4BD6.jpg"},
 {t:"6FT Christmas Candy Inflatables",c:"Grocery",e:"🎄",dt:"Nov 29",l:"https://www.amazon.com/dp/B09T63N8XX",img:"img/B09T63N8XX.jpg"},
 {t:"tarte maracuja juicy lip plump – Hydrating & Volumizing Lip Plumper Gloss Balm",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0B13856FM",img:"img/B0B13856FM.jpg"},
