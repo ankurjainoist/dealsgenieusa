@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Facial Steamers with Rotating Sprayer",c:"Home",e:"🏠",n:"40% off with code N69S7P0V",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GTWCFNFQ",img:"img/B0GTWCFNFQ.jpg"},
 {t:"RV Trailer Wiring Cables",c:"Electronics",e:"🔌",n:"Clip the 40% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HL432ZH4",img:"img/B0HL432ZH4.jpg"},
 {t:"In The Slightest Journal Stencils",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F8PVG98P",img:"img/B0F8PVG98P.jpg"},
 {t:"Portable Sewing Machines",c:"Home",e:"🏠",n:"50% off with code NN8NCHJS",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HSTX2PKS",img:"img/B0HSTX2PKS.jpg"},
