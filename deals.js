@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stevia In The Raw, Stevia Sweetener Packets, 200 Ct Box, 2 Pack",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B01BHXS98I",img:"img/B01BHXS98I.jpg"},
 {t:"Big Country Toys Dairy Barnventure - 38pc Farm Playset with Animals",c:"Toys",e:"🧸",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FXBFXR2J",img:"img/B0FXBFXR2J.jpg"},
 {t:"Lindt TEDDY & FRIENDS Assorted Milk Chocolate Christmas Candy, 12.6 oz, 7Pk",c:"Grocery",e:"🎄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GXC8F8XW",img:"img/B0GXC8F8XW.jpg"},
 {t:"LANZA Healing Colorcare Sulfate Free Conditioner for Women",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B000GI3U58",img:"img/B000GI3U58.jpg"},
