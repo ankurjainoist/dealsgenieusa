@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"medicube Hydrogel Eye & Face Patches with Kojic Acid Turmeric (60 Counts)",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H2941NG1",img:"img/B0H2941NG1.jpg"},
 {t:"Apple 2026 MacBook Air 13-inch Laptop with M5 chip: Built for AI, 13.6-inch Liquid Retina Display, 16GB",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GR19X8DC",img:"img/B0GR19X8DC.jpg"},
 {t:"Itceuze Activated Charcoal Pet Supplements",c:"Pets",e:"🐾",n:"Clip the 50% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HCBQYSN3",img:"img/B0HCBQYSN3.jpg"},
 {t:"Brother TN229XL Toner Cartridges",c:"Home",e:"🏠",n:"40% off with code 4985JZIF",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HHJ5X5JG",img:"img/B0HHJ5X5JG.jpg"},
