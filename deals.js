@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Honest Company Multi-Use Baby Wipes, Pattern Play, 576 Count",c:"Baby",e:"👶",dt:"Nov 29",l:"https://www.amazon.com/dp/B07SH6HN2X",img:"img/B07SH6HN2X.jpg"},
 {t:"Nioxin System 4 Kit, For Colored Hair with Progressed Thinning",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0794F14V6",img:"img/B0794F14V6.jpg"},
 {t:"PicassoTiles 120pcs Mini Size Magnetic Tiles Magnet Toys Diamond Series Sensory Construction Building Blocks",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B09SFXCFTD",img:"img/B09SFXCFTD.jpg"},
 {t:"Stevia In The Raw, Stevia Sweetener Packets, 200 Ct Box, 2 Pack",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B01BHXS98I",img:"img/B01BHXS98I.jpg"},
