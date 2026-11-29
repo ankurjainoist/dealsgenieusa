@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cap Gun Bottle Openers",c:"Kitchen",e:"🍳",n:"50% off with code V0IC5AKF",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DJQWZQYC",img:"img/B0DJQWZQYC.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FNFNP3GQ",img:"img/B0FNFNP3GQ.jpg"},
 {t:"Versace Dylan Blue Colognes",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B01JG5UT64",img:"img/B01JG5UT64.jpg"},
 {t:"Sol de Janeiro Limited Edition Cheirosa Candle",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H7T53FTV"},
