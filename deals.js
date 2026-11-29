@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"DAE Cactus Fruit Styling Creams",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BLWTQ7JC",img:"img/B0BLWTQ7JC.jpg"},
 {t:"Boka Nano Hydroxyapatite Toothpastes",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BSRFKKZJ",img:"img/B0BSRFKKZJ.jpg"},
 {t:"HydroJug Everyday Tumbler 14 oz, Ceramic-Lined Straw Cup, Brown Leopard",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FXYGCYK6",img:"img/B0FXYGCYK6.jpg"},
 {t:"LOFOV 360 Dash Cams",c:"Home",e:"🏠",n:"50% off with code JCCP85Q5",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FXFVP1SG",img:"img/B0FXFVP1SG.jpg"},
