@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"amika the kure intense strength repair mask",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B09B8YQ6RF",img:"img/B09B8YQ6RF.jpg"},
 {t:"Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B08TPXXCPL",img:"img/B08TPXXCPL.jpg"},
 {t:"Christmas Candle Pathway Lights",c:"Home",e:"🎄",n:"50% off with code 7ZQSERD0",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HC6SJJ81",img:"img/B0HC6SJJ81.jpg"},
 {t:"African Sponge Exfoliating Scrubs",c:"Home",e:"🏠",n:"Use code XD52S0T9",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GYSJLT7M",img:"img/B0GYSJLT7M.jpg"},
