@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Manscaped Handyman Face Shavers",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F1ZRJTY9",img:"img/B0F1ZRJTY9.jpg"},
 {t:"Buxom Full-On Plumping Lip Glosses",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B08BK3MJX5",img:"img/B08BK3MJX5.jpg"},
 {t:"Disney Rapunzel Princess Dolls",c:"Toys",e:"🧸",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FKJ792VV",img:"img/B0FKJ792VV.jpg"},
 {t:"Elensilia Escargot Snail Repair Creams",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B01ND1317N",img:"img/B01ND1317N.jpg"},
