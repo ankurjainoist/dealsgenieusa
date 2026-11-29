@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"7.9FT Santa Dinosaur Inflatables",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H2HR6NBC",img:"img/B0H2HR6NBC.jpg"},
 {t:"Shark FlexStyle Hair Dryers",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0B89P16MC",img:"img/B0B89P16MC.jpg"},
 {t:"Beats Solo 4 Headphones (Pink)",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CZPGX972",img:"img/B0CZPGX972.jpg"},
 {t:"BIC Soleil 3-Blade Razors",c:"Tools",e:"🔧",dt:"Nov 29",l:"https://www.amazon.com/dp/B0787JNN97",img:"img/B0787JNN97.jpg"},
