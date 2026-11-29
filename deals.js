@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hydro Flask Micro Bottle - Leak Proof Purse or Pocket Flask - Insulated Mini Water Bottle 6.7 Oz Glimmer Pink",c:"Kitchen",e:"🍳",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FVNTHFVH",img:"img/B0FVNTHFVH.jpg"},
 {t:"Mothers Day Birthday Gifts for Mom from Son, Mom Gifts from Son - Happy Birthday, Christmas, Valentines Day",c:"Home",e:"🎄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DXKVSCR9",img:"img/B0DXKVSCR9.jpg"},
 {t:"Pointseek Weight Lifting Gloves",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GZ4YG4VT",img:"img/B0GZ4YG4VT.jpg"},
 {t:"Jif Creamy Peanut Butter, 16-Ounce Jar, 6 Count",c:"Kitchen",e:"🍳",n:"Subscribe & Save available",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FZDWGDST",img:"img/B0FZDWGDST.jpg"},
