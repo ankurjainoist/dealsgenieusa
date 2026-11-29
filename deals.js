@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Building Block Sets for Kids",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GXW6XQYH",img:"img/B0GXW6XQYH.jpg"},
 {t:"JollyNet 3D Galaxy Projectors",c:"Electronics",e:"🔌",n:"Use code WRAR8HVE",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HDTQL5C5",img:"img/B0HDTQL5C5.jpg"},
 {t:"Wood Phone Docking Stations",c:"Home",e:"🏠",n:"Use code 84ZQCULV",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H4M4R7ND",img:"img/B0H4M4R7ND.jpg"},
 {t:"Portable Emergency Candles (Black)",c:"Home",e:"🏠",n:"50% off with code ITH5IMQD",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HR619RBY",img:"img/B0HR619RBY.jpg"},
