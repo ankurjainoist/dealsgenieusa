@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Disney Rapunzel Princess Dolls",c:"Toys",e:"🧸",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FKJ792VV",img:"img/B0FKJ792VV.jpg"},
 {t:"Elensilia Escargot Snail Repair Creams",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B01ND1317N",img:"img/B01ND1317N.jpg"},
 {t:"Der Rose 2Pcs Fake Plants for Home office and Modern FarmhoUse Decor(25-27)",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FXLLVXG7",img:"img/B0FXLLVXG7.jpg"},
 {t:"Happy Nuts Self Care Gift Boxes",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DRZ7V63R",img:"img/B0DRZ7V63R.jpg"},
