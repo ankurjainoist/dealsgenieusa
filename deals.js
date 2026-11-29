@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ribbed Glass Iced Coffee Cups",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H6JL89G9",img:"img/B0H6JL89G9.jpg"},
 {t:"JanSport 34L Big Backpack - 15 Inch Laptop Sleeve, Flutter By Purple",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FLF2SMZK",img:"img/B0FLF2SMZK.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 28",l:"https://www.amazon.com/dp/B019XDR3UY",img:"img/B019XDR3UY.jpg"},
 {t:"PopSockets Phone Grip for MagSafe, Magnetic Holder- Rainbow Glass",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CZS3H9H3",img:"img/B0CZS3H9H3.jpg"},
