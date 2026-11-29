@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bella 4-Slice Toasters",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DQ6KH6VR",img:"img/B0DQ6KH6VR.jpg"},
 {t:"Wooden Cooking Utensil Sets",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0G2L49YHD",img:"img/B0G2L49YHD.jpg"},
 {t:"DAE Cactus Fruit Styling Creams",c:"Beauty",e:"💄",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BLWTQ7JC",img:"img/B0BLWTQ7JC.jpg"},
 {t:"Boka Nano Hydroxyapatite Toothpastes",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BSRFKKZJ",img:"img/B0BSRFKKZJ.jpg"},
