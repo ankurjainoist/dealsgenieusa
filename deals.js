@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Columbia Kids Zing III Fleece (Little Kid/Big Kid)",c:"Kids",e:"🎨",dt:"Nov 28",l:"https://www.amazon.com/dp/B00LEXQGAA",img:"img/B00LEXQGAA.jpg"},
 {t:"Nike Fitness Backpacks (25L)",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FCLWF5DM",img:"img/B0FCLWF5DM.jpg"},
 {t:"Foldable 1080P Camera Drone for aerial photography andventures",c:"Electronics",e:"🔌",n:"Use code OFI5YL06",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GJRP8DV5",img:"img/B0GJRP8DV5.jpg"},
 {t:"Fanttik X9 Ace Mini Electric Bike Pump, 150PSI, 32s Inflate, Auto Stop",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CLTTB86X",img:"img/B0CLTTB86X.jpg"},
