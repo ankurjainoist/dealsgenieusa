@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Brands Fill The Fridge Playset w/UV Light by ZURU, Collectibles, DIY, Resin Play, Exclusive Recipe, NOT",c:"Toys",e:"🧸",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DR3VG3YH",img:"img/B0DR3VG3YH.jpg"},
 {t:"Heavy Handed Cream RX Hand Recovery",c:"Beauty",e:"💄",n:"Clip the 50% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0G854QNZH",img:"img/B0G854QNZH.jpg"},
 {t:"renal Support Supplements",c:"Health",e:"💊",n:"Use code 1BODY35OFF",dt:"Nov 29",l:"https://www.amazon.com/dp/B0131EDZKS",img:"img/B0131EDZKS.jpg"},
 {t:"HP OfficeJet 200 Inkjet Mobile Printer, Wireless, Battery Included",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B01HGD8T9M",img:"img/B01HGD8T9M.jpg"},
