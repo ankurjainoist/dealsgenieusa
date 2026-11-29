@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"5PCS Diaper Bag Organizer Pouch Set, TSA Approved Clear Toiletry Bag",c:"Baby",e:"👶",n:"50% off with code 5ATUUUQI",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HN4R84D6",img:"img/B0HN4R84D6.jpg"},
 {t:"Velvet Travel Jewelry Organizer Case",c:"Fashion",e:"👗",n:"50% off with code 7SKST23J",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HCCFKPFT",img:"img/B0HCCFKPFT.jpg"},
 {t:"LED Magnifying Lamps with Stand",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FJFJ59NJ",img:"img/B0FJFJ59NJ.jpg"},
 {t:"Magnetic Tiles Toddler Toys Magnetic Building Blocks for Kids",c:"Baby",e:"👶",n:"60% off with code W534VXIA",dt:"Nov 29",l:"https://www.amazon.com/dp/B09LY1LNGJ",img:"img/B09LY1LNGJ.jpg"},
