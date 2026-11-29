@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KNN Chef Kitchen Knives (8 in)",c:"Kitchen",e:"🍳",n:"Clip the 50% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H2JCYPGN",img:"img/B0H2JCYPGN.jpg"},
 {t:"Quip Sonic Toothbrush Heads",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CC3Q2XWZ",img:"img/B0CC3Q2XWZ.jpg"},
 {t:"StadiumSpot NCAA Dog Beds (Notre Dame)",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B097F5MRPF",img:"img/B097F5MRPF.jpg"},
 {t:"Joico Body Shake Texturizing Finishers",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B08V4P39KR",img:"img/B08V4P39KR.jpg"},
