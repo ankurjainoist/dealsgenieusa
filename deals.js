@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pointseek Weight Lifting Gloves",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GZ4YG4VT",img:"img/B0GZ4YG4VT.jpg"},
 {t:"Jif Creamy Peanut Butter, 16-Ounce Jar, 6 Count",c:"Kitchen",e:"🍳",n:"Subscribe & Save available",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FZDWGDST",img:"img/B0FZDWGDST.jpg"},
 {t:"36pcs Velvet Christmas Ball Ornaments, Flocked Shatterproof Christmas Ornaments, Xmas Tree Decorations Set",c:"Home",e:"🎄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GY5J83RV",img:"img/B0GY5J83RV.jpg"},
 {t:"AJAZIKO Blue Wall Art",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CLKXLFKN",img:"img/B0CLKXLFKN.jpg"},
