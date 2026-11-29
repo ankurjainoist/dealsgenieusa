@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PopSockets Phone Grip for MagSafe, Magnetic Holder- Rainbow Glass",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CZS3H9H3",img:"img/B0CZS3H9H3.jpg"},
 {t:"TSOGIA Apple Watch Ultra Privacy Screen Protectors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0C6LZD3LQ",img:"img/B0C6LZD3LQ.jpg"},
 {t:"Columbia Kids Zing III Fleece (Little Kid/Big Kid)",c:"Kids",e:"🎨",dt:"Nov 28",l:"https://www.amazon.com/dp/B00LEXQGAA",img:"img/B00LEXQGAA.jpg"},
 {t:"Nike Fitness Backpacks (25L)",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FCLWF5DM",img:"img/B0FCLWF5DM.jpg"},
