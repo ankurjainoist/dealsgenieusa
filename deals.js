@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Yeich SSD Storage Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H4STNJR4",img:"img/B0H4STNJR4.jpg"},
 {t:"Dehumidifier for Home up to 1000 Sq.Ft, 98oz Small Quiet Dehumidifier with Drain Hose, 3 Timer Modes, Auto",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HJR1PZNX",img:"img/B0HJR1PZNX.jpg"},
 {t:"Sol de Janeiro Glowmotions Body Oil Glow Anywhere Set",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H3QBDYRK",img:"img/B0H3QBDYRK.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 29",l:"https://www.amazon.com/dp/B008CC3SMK",img:"img/B008CC3SMK.jpg"},
