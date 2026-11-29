@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fanttik X9 Ace Mini Electric Bike Pump, 150PSI, 32s Inflate, Auto Stop",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0CLTTB86X",img:"img/B0CLTTB86X.jpg"},
 {t:"CAROTE 5QT Enameled Floral Cast Iron Dutch Oven Pot with Lid",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FMNS5YCB",img:"img/B0FMNS5YCB.jpg"},
 {t:"JLab JBuds Talk USB-C Microphone with Cardioid, Omni, Stereo, bi-Directional Modes, gain and Mute Controls",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BFL1S9FP",img:"img/B0BFL1S9FP.jpg"},
 {t:"Off The Shoulder Dress",c:"Fashion",e:"👗",n:"50% off with code 50YEEVE9",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HCTHRHHL",img:"img/B0HCTHRHHL.jpg"},
