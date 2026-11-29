@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"StadiumSpot NCAA Dog Beds (Notre Dame)",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B097F5MRPF",img:"img/B097F5MRPF.jpg"},
 {t:"Joico Body Shake Texturizing Finishers",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B08V4P39KR",img:"img/B08V4P39KR.jpg"},
 {t:"Conair Facial Trimmers for Women",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CJZ2N1PC",img:"img/B0CJZ2N1PC.jpg"},
 {t:"GOPURE Tighten & Smooth Belly Creams",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FCSKDNN7",img:"img/B0FCSKDNN7.jpg"},
