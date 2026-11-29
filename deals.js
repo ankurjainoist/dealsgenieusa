@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"In The Slightest Journal Stencils",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F8PVG98P",img:"img/B0F8PVG98P.jpg"},
 {t:"Portable Sewing Machines",c:"Home",e:"🏠",n:"50% off with code NN8NCHJS",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HSTX2PKS",img:"img/B0HSTX2PKS.jpg"},
 {t:"Komphrayvanced Wellness Patches Bundle",c:"Home",e:"🏠",n:"Use code KPYIXIA1125",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HDZLR6VZ",img:"img/B0HDZLR6VZ.jpg"},
 {t:"M&MS Motion Activated Automatic Candy Dispenser, White",c:"Grocery",e:"🛒",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FBG1VVBJ",img:"img/B0FBG1VVBJ.jpg"},
