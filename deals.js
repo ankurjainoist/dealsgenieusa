@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Meat Masher, Ground Beef Masher",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GD71NSS8",img:"img/B0GD71NSS8.jpg"},
 {t:"Bloom Pop Prebiotic Sodas",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FJKDR5SB",img:"img/B0FJKDR5SB.jpg"},
 {t:"Miracle Baby Sleep Sacks with Feet",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DPKL6YPG",img:"img/B0DPKL6YPG.jpg"},
 {t:"Ribbed Glass Iced Coffee Cups",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H6JL89G9",img:"img/B0H6JL89G9.jpg"},
