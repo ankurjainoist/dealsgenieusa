@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bissell CrossWave Reach Plus Wet Dry Vacuum and Mop",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GSWSYTVH",img:"img/B0GSWSYTVH.jpg"},
 {t:"Turtle Beach PlayTrek Hard Shell Case Animal Crossing Nintendo Switch 2",c:"Games",e:"🎮",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HF15GCM1",img:"img/B0HF15GCM1.jpg"},
 {t:"JLab JBuds Mini Tones True Wireless Earbuds, Bluetooth Multipoint, Cedar",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DPNJKVW4",img:"img/B0DPNJKVW4.jpg"},
 {t:"Beauty of Joseon Glow Deep Serum Rice Alpha-Arbutin Niacinamide",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DZFWBTQB",img:"img/B0DZFWBTQB.jpg"},
