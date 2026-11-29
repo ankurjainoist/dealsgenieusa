@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Women 3/4 Sleeve Midi Dress With Pockets",c:"Fashion",e:"👗",n:"68% off with code LLGJPKDB",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HKW5BL9K",img:"img/B0HKW5BL9K.jpg"},
 {t:"Christmas Chair Leg Socks",c:"Home",e:"🎄",n:"Use code IAMZAY25",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HJ312RQF",img:"img/B0HJ312RQF.jpg"},
 {t:"Z3 Open-Ear Bone Conduction Headphones with Mic, Sports Headset",c:"Electronics",e:"🔌",n:"37% off with code K0OH6CA4 (works on Dark Gray)",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FNMN9VHF",img:"img/B0FNMN9VHF.jpg"},
 {t:"Puzzlevent Calendar 2026 forults, 1008 Pcs Floral Jigsaw",c:"Home",e:"🏠",n:"73% off with code 9ZT407DO",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H9QQFFXB",img:"img/B0H9QQFFXB.jpg"},
