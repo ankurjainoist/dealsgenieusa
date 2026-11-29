@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Neck Pet Hair Dryers",c:"Pets",e:"🐾",n:"45% off with code 7LHYS5MC",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GGBDTPXL",img:"img/B0GGBDTPXL.jpg"},
 {t:"A-Premium Strut Mounts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B09VDHXPQT",img:"img/B09VDHXPQT.jpg"},
 {t:"McCormick Holiday Essentials Spices & Herbs Variety Pack, 10 count",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HMDJX9HT",img:"img/B0HMDJX9HT.jpg"},
 {t:"STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Rose Quartz 2.0",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DQY7LP4H",img:"img/B0DQY7LP4H.jpg"},
