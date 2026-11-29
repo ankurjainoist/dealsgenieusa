@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pretend Hair Salon Toys",c:"Beauty",e:"💄",n:"Use code ZKY8RIV5",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HDYZG75D",img:"img/B0HDYZG75D.jpg"},
 {t:"Dessert Stand Set of 12",c:"Home",e:"🏠",n:"50% off with code IDYS3LWH",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H6STY9MZ",img:"img/B0H6STY9MZ.jpg"},
 {t:"IBESTOPIA Cotton Muslin Baby Blankets",c:"Baby",e:"👶",n:"Clip the 50% coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GFNC8F4C",img:"img/B0GFNC8F4C.jpg"},
 {t:"Sharpie My First All-in-One School Supplies Variety Pack, 31 Count",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0D19HR16H",img:"img/B0D19HR16H.jpg"},
