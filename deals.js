@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"S.Pellegrino Sparkling Natural Mineral Water, 33.8 fl oz. Plastic Bottles (Pack of 12)",c:"Kitchen",e:"🍳",dt:"Nov 29",l:"https://www.amazon.com/dp/B003Q4TVKW",img:"img/B003Q4TVKW.jpg"},
 {t:"FanHwaDaiMung Kids Electric Toothbrushes (Pink)",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DS6FHDDF",img:"img/B0DS6FHDDF.jpg"},
 {t:"Burberry Touch Eau de Toilette – Fresh Aromatic Cologne – With Notes of Mandarin Tree, Musk, Cedarwood &",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B00DUVMGL2",img:"img/B00DUVMGL2.jpg"},
 {t:"Carnation Breakfast Essentials Ready-to-Drink, Strawberry, 8 FL OZ, 24 pk",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B09GJQJW1P",img:"img/B09GJQJW1P.jpg"},
