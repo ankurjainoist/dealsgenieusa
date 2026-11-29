@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"tarte CC tinted serum — Color-Correcting Tinted Serum, Lightweight Coverage, No-Makeup Makeup, Waterproof",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GY1GCVGT",img:"img/B0GY1GCVGT.jpg"},
 {t:"The Honest Company Bathtime Gift Set, Hypoallergenic, Lavender",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F2JL6ZG1",img:"img/B0F2JL6ZG1.jpg"},
 {t:"The Honest Company Multi-Use Baby Wipes, Pattern Play, 576 Count",c:"Baby",e:"👶",dt:"Nov 29",l:"https://www.amazon.com/dp/B07SH6HN2X",img:"img/B07SH6HN2X.jpg"},
 {t:"Nioxin System 4 Kit, For Colored Hair with Progressed Thinning",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0794F14V6",img:"img/B0794F14V6.jpg"},
