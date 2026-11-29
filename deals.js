@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"St.Tropez Self Tan Bronzing Mousses",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B003D8VO1U",img:"img/B003D8VO1U.jpg"},
 {t:"Elvie Stride 2 Silicone Inserts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DYP8GPK6",img:"img/B0DYP8GPK6.jpg"},
 {t:"Kendra Scott Ari Heart Huggie Earrings for Women, Fashion Jewelry",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F8K82D2K",img:"img/B0F8K82D2K.jpg"},
 {t:"Isle of Paradise Tinted Self Tanning Mousses",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FLH95HVJ",img:"img/B0FLH95HVJ.jpg"},
