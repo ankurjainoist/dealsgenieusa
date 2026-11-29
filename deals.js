@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bolle Safety Goggles",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DFNWFV5G",img:"img/B0DFNWFV5G.jpg"},
 {t:"Marc Jacobs Daisy Ever So Fresh Eau de Parfum – Fresh Floral Womens Perfume – With Notes of Mango, Rosewater",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0B8LSKQCP",img:"img/B0B8LSKQCP.jpg"},
 {t:"AI Smart Glasses with Camera",c:"Electronics",e:"🔌",n:"Clip the 43% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HHHG6KQY",img:"img/B0HHHG6KQY.jpg"},
 {t:"Vintage Postcard Wall Art Frames",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HD834SGX",img:"img/B0HD834SGX.jpg"},
