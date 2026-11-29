@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hot Air Styler, Blow Dryer Brush with Negative Ionic, Auto Hair Wrap Curling Irons Airflow Hair Curlers",c:"Beauty",e:"💄",n:"59% off with code 4E636I3R (works on Black II and Black+gold)",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GSR7F282",img:"img/B0GSR7F282.jpg"},
 {t:"QISUKUS Smart Watches",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HPF7VVR9",img:"img/B0HPF7VVR9.jpg"},
 {t:"PZSUNLY Rechargeable Night Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HHNJDT6N",img:"img/B0HHNJDT6N.jpg"},
 {t:"2pc Weekender Overnight Bag for Women, Carry on Shoulder Travel Duffel with Shoes Compartment",c:"Fashion",e:"👗",n:"50% off with code TS0VAL90",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F53MM3F5",img:"img/B0F53MM3F5.jpg"},
