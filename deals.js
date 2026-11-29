@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stainless Steel Cutting Boards",c:"Home",e:"🏠",n:"Use code MW2AAEX9",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H21HLCV9",img:"img/B0H21HLCV9.jpg"},
 {t:"Arrtcy Kitchen Knife Sets with Block",c:"Kitchen",e:"🍳",n:"50% off with code CUT50DEAL",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D4MMGCDQ",img:"img/B0D4MMGCDQ.jpg"},
 {t:"S.Pellegrino Sparkling Natural Mineral Water, 33.8 fl oz. Plastic Bottles (Pack of 12)",c:"Kitchen",e:"🍳",dt:"Nov 29",l:"https://www.amazon.com/dp/B003Q4TVKW",img:"img/B003Q4TVKW.jpg"},
 {t:"FanHwaDaiMung Kids Electric Toothbrushes (Pink)",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DS6FHDDF",img:"img/B0DS6FHDDF.jpg"},
