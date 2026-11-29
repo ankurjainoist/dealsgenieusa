@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sirtamma Compression Fitness Belts",c:"Health",e:"💊",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H7M3GCDR",img:"img/B0H7M3GCDR.jpg"},
 {t:"Red Star Active Dry Yeast 16 oz (1 pound) size (Pack of 2)",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0C8TYZ91X",img:"img/B0C8TYZ91X.jpg"},
 {t:"Anua Retinol Berry Eye Patches, 60 Count",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GXJSNT3K",img:"img/B0GXJSNT3K.jpg"},
 {t:"Ear Wax Removal Tool Camera",c:"Tools",e:"🔧",n:"Use code XJE33GVV",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GHDJKB11",img:"img/B0GHDJKB11.jpg"},
