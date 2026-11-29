@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Shark DePuffi Instant Contrast Therapy Tool, Pink, FH220PK",c:"Tools",e:"🔧",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FN1861NG",img:"img/B0FN1861NG.jpg"},
 {t:"Meta Oakley, HSTN AI Glasses",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B081HXVPDZ",img:"img/B081HXVPDZ.jpg"},
 {t:"Aluminum RV Floor Vent Covers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GM9X6NXY",img:"img/B0GM9X6NXY.jpg"},
 {t:"Cap Gun Bottle Openers",c:"Kitchen",e:"🍳",n:"50% off with code V0IC5AKF",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DJQWZQYC",img:"img/B0DJQWZQYC.jpg"},
