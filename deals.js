@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Carnation Breakfast Essentials Ready-to-Drink, Strawberry, 8 FL OZ, 24 pk",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B09GJQJW1P",img:"img/B09GJQJW1P.jpg"},
 {t:"Free Battery Doorbell 2K+ with Blink Outdoor 4 Camera (newest model) — Two-year battery 1080p cameras and 2K",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H1J6DW1K",img:"img/B0H1J6DW1K.jpg"},
 {t:"NINKI Apple Watch Series 12 Cases (Gold)",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HNWF8HN1",img:"img/B0HNWF8HN1.jpg"},
 {t:"Neck Pet Hair Dryers",c:"Pets",e:"🐾",n:"45% off with code 7LHYS5MC",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GGBDTPXL",img:"img/B0GGBDTPXL.jpg"},
