@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vintage Postcard Wall Art Frames",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HD834SGX",img:"img/B0HD834SGX.jpg"},
 {t:"Roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F3337BV7",img:"img/B0F3337BV7.jpg"},
 {t:"Dr. Squatch x Jukebox Natural Bar Soap and Deodorant Gift Set (6-Pack)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FXHRRSDF",img:"img/B0FXHRRSDF.jpg"},
 {t:"Facial Steamers with Rotating Sprayer",c:"Home",e:"🏠",n:"40% off with code N69S7P0V",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GTWCFNFQ",img:"img/B0GTWCFNFQ.jpg"},
