@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Zenagen Revolve Womens Thickening Shampoo, 5 Minute Hair Treatment",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B01LXV5SWY",img:"img/B01LXV5SWY.jpg"},
 {t:"Colavita Roasted Garlic Extra Virgin Olive Oil",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B005WF768C",img:"img/B005WF768C.jpg"},
 {t:"Purina Pro Plan Vet Supplements FortiFlora Cat Probiotic Powder, 30 ct",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B001650OE0",img:"img/B001650OE0.jpg"},
 {t:"Change sellers",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F8QYXTXH",img:"img/B0F8QYXTXH.jpg"},
