@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"DAIFAC Smoke Detector WiFi Cameras",c:"Electronics",e:"🔌",n:"50% off with code KQSXPT6E",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HKWCV4LC",img:"img/B0HKWCV4LC.jpg"},
 {t:"Amazon Echo Show 8 (newest model), Vibrant HD 8.7 in display with spatial audio, Designed for Alexa+, Glacier",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DC93K4NW",img:"img/B0DC93K4NW.jpg"},
 {t:"Fabletics Women’s Oasis Pureluxe High-Waisted Kick Flare, Light Compression, Buttery Soft",c:"Health",e:"💊",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FNM5ZBZL",img:"img/B0FNM5ZBZL.jpg"},
 {t:"Mens Golf Club Sets",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0GK385MZH",img:"img/B0GK385MZH.jpg"},
