@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Itceuze Activated Charcoal Pet Supplements",c:"Pets",e:"🐾",n:"Clip the 50% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HCBQYSN3",img:"img/B0HCBQYSN3.jpg"},
 {t:"Brother TN229XL Toner Cartridges",c:"Home",e:"🏠",n:"40% off with code 4985JZIF",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HHJ5X5JG",img:"img/B0HHJ5X5JG.jpg"},
 {t:"tarte tartelette tubing mascara – Lash Extensions in a Tube, Easy-to-Remove Eye Makeup, Clinically Proven to",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H6Y156TR",img:"img/B0H6Y156TR.jpg"},
 {t:"amika the kure intense strength repair mask",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B09RNSFPXW",img:"img/B09RNSFPXW.jpg"},
