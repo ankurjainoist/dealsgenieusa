@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Magnetic Tiles Toddler Toys Magnetic Building Blocks for Kids",c:"Baby",e:"👶",n:"60% off with code W534VXIA",dt:"Nov 29",l:"https://www.amazon.com/dp/B09LY1LNGJ",img:"img/B09LY1LNGJ.jpg"},
 {t:"LEGO Disney Moana 2 Heihei Sets",c:"Toys",e:"🧸",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DJ1BM6YR",img:"img/B0DJ1BM6YR.jpg"},
 {t:"Touched by Nature Organic Bodysuits",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B07T4JNNVV",img:"img/B07T4JNNVV.jpg"},
 {t:"The North Face Vault Everyday Laptop Backpack, Khaki Stone/Blk, One Size",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CN9S4BD6",img:"img/B0CN9S4BD6.jpg"},
