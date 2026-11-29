@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bumble Bee Snackers Tuna Salad with Chunk Light Tuna, 3 oz (Pack of 16)",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FBXB66DT",img:"img/B0FBXB66DT.jpg"},
 {t:"25PCS Light Up Fidget Spinner Rings, Kids Party Favors",c:"Fashion",e:"👗",n:"65% off with code PCPN99PG",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H8RVMLT2",img:"img/B0H8RVMLT2.jpg"},
 {t:"NOVICA Handmade African Masks",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B06XKBVCM4",img:"img/B06XKBVCM4.jpg"},
 {t:"Girls Swimsuit 3 Piece Set",c:"Home",e:"🏠",n:"50% off with code ZXSOOPMJ",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HMWBQB2B",img:"img/B0HMWBQB2B.jpg"},
