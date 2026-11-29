@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GUND Hello Kitty Plushes",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CSYPTF4B",img:"img/B0CSYPTF4B.jpg"},
 {t:"Inflatable Bounce HoUses",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DRP8XDQF",img:"img/B0DRP8XDQF.jpg"},
 {t:"Funko POP Disney Cruella De Vil Figures",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F4485HWM",img:"img/B0F4485HWM.jpg"},
 {t:"PS5 Cooling Stations",c:"Games",e:"🎮",n:"Use code 5MF7IED9",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F23KY83Z",img:"img/B0F23KY83Z.jpg"},
