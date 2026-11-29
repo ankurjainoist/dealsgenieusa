@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Sewing Machines",c:"Home",e:"🏠",n:"50% off with code NN8NCHJS",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HSTX2PKS",img:"img/B0HSTX2PKS.jpg"},
 {t:"Komphrayvanced Wellness Patches Bundle",c:"Home",e:"🏠",n:"Use code KPYIXIA1125",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HDZLR6VZ",img:"img/B0HDZLR6VZ.jpg"},
 {t:"M&MS Motion Activated Automatic Candy Dispenser, White",c:"Grocery",e:"🛒",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FBG1VVBJ",img:"img/B0FBG1VVBJ.jpg"},
 {t:"Reebok Mens Radar Fleece Jogger, Standard Fit, 30” Inseam, Midweight Cotton-Poly Fleece Fabric",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FMZW6LJJ",img:"img/B0FMZW6LJJ.jpg"},
