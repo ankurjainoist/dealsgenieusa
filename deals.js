@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bloom Pop Prebiotic Sodas",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FJKDR5SB",img:"img/B0FJKDR5SB.jpg"},
 {t:"Miracle Baby Sleep Sacks with Feet",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0DPKL6YPG",img:"img/B0DPKL6YPG.jpg"},
 {t:"Ribbed Glass Iced Coffee Cups",c:"Kitchen",e:"🍳",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H6JL89G9",img:"img/B0H6JL89G9.jpg"},
 {t:"JanSport 34L Big Backpack - 15 Inch Laptop Sleeve, Flutter By Purple",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FLF2SMZK",img:"img/B0FLF2SMZK.jpg"},
