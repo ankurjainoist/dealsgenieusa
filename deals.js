@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"25PCS Light Up Fidget Spinner Rings, Kids Party Favors",c:"Fashion",e:"👗",n:"65% off with code PCPN99PG",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H8RVMLT2",img:"img/B0H8RVMLT2.jpg"},
 {t:"NOVICA Handmade African Masks",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B06XKBVCM4",img:"img/B06XKBVCM4.jpg"},
 {t:"Girls Swimsuit 3 Piece Set",c:"Home",e:"🏠",n:"50% off with code ZXSOOPMJ",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HMWBQB2B",img:"img/B0HMWBQB2B.jpg"},
 {t:"Womens Fleece Lined Joggers High Waisted Thermal Winter Pants",c:"Fashion",e:"👗",n:"50% off with code WH1M5L12",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CFFKW6YN",img:"img/B0CFFKW6YN.jpg"},
