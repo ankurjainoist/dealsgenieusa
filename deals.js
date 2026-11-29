@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LANZA Healing Colorcare Sulfate Free Conditioner for Women",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B000GI3U58",img:"img/B000GI3U58.jpg"},
 {t:"Gydom Fitness Activity Trackers",c:"Home",e:"🏠",n:"12% off with code CUTHAI57",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HKHY53LZ",img:"img/B0HKHY53LZ.jpg"},
 {t:"medicube Hydrogel Eye & Face Patches with Kojic Acid Turmeric (60 Counts)",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H2941NG1",img:"img/B0H2941NG1.jpg"},
 {t:"Apple 2026 MacBook Air 13-inch Laptop with M5 chip: Built for AI, 13.6-inch Liquid Retina Display, 16GB",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GR19X8DC",img:"img/B0GR19X8DC.jpg"},
