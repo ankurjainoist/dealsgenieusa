@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Workout Sets for Women 2 Piece Outfits Seamless High Waist Leggings Yoga Long Sleeve Crop Tops Athletic Gym",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F7LN4VQM",img:"img/B0F7LN4VQM.jpg"},
 {t:"COSULAN Telephoto Phone Lenses",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FQ5119WX",img:"img/B0FQ5119WX.jpg"},
 {t:"Morofme Spider Cake Toppers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D31CHGG5",img:"img/B0D31CHGG5.jpg"},
 {t:"LEGO Disney Frozen Olaf and Bruni’s Picnic Fun 43287",c:"Toys",e:"🧸",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FMS6NP4Q",img:"img/B0FMS6NP4Q.jpg"},
