@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Carter’s Baby Boys’ 4-pack Short Sleeve Bodysuits",c:"Baby",e:"👶",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H5DGZF1W",img:"img/B0H5DGZF1W.jpg"},
 {t:"Knee High Boots Women Pointed Toe Boots Chunky Heels Side Zipper",c:"Fashion",e:"👗",dt:"Nov 28",l:"https://www.amazon.com/dp/B0H6BH8BWV",img:"img/B0H6BH8BWV.jpg"},
 {t:"Hionfion Toniebox Starter Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FSL6JW4Y",img:"img/B0FSL6JW4Y.jpg"},
 {t:"DAIFAC Smoke Detector WiFi Cameras",c:"Electronics",e:"🔌",n:"50% off with code KQSXPT6E",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HKWCV4LC",img:"img/B0HKWCV4LC.jpg"},
