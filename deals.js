@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Neck Massagers with Heat",c:"Health",e:"💊",n:"Use code AX19H003",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HFMSVC6Y",img:"img/B0HFMSVC6Y.jpg"},
 {t:"kmglds Magnetic iPhone Cases (Blue)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H245FBYR",img:"img/B0H245FBYR.jpg"},
 {t:"amika the kure intense strength repair mask",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B09B8YQ6RF",img:"img/B09B8YQ6RF.jpg"},
 {t:"Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B08TPXXCPL",img:"img/B08TPXXCPL.jpg"},
