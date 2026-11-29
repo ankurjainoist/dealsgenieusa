@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JLab JBuds Talk USB-C Microphone with Cardioid, Omni, Stereo, bi-Directional Modes, gain and Mute Controls",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0BFL1S9FP",img:"img/B0BFL1S9FP.jpg"},
 {t:"Off The Shoulder Dress",c:"Fashion",e:"👗",n:"50% off with code 50YEEVE9",dt:"Nov 28",l:"https://www.amazon.com/dp/B0HCTHRHHL",img:"img/B0HCTHRHHL.jpg"},
 {t:"Arlo Essential Wireless Security Cameras",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FJTW1G4T",img:"img/B0FJTW1G4T.jpg"},
 {t:"Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Deep Brown",c:"Electronics",e:"🔌",dt:"Nov 28",l:"https://www.amazon.com/dp/B0C8PT7DF5",img:"img/B0C8PT7DF5.jpg"},
