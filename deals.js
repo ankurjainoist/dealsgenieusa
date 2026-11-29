@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sol de Janeiro Glowmotions Body Oil Glow Anywhere Set",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H3QBDYRK",img:"img/B0H3QBDYRK.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 29",l:"https://www.amazon.com/dp/B008CC3SMK",img:"img/B008CC3SMK.jpg"},
 {t:"Precision Electric Screwdriver Sets",c:"Tools",e:"🔧",n:"50% off with code D6VB5NGT",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F26FD6FW",img:"img/B0F26FD6FW.jpg"},
 {t:"Hydro Flask Micro Bottle - Leak Proof Purse or Pocket Flask - Insulated Mini Water Bottle 6.7 Oz Glimmer Pink",c:"Kitchen",e:"🍳",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FVNTHFVH",img:"img/B0FVNTHFVH.jpg"},
