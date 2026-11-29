@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sharpie My First All-in-One School Supplies Variety Pack, 31 Count",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B0D19HR16H",img:"img/B0D19HR16H.jpg"},
 {t:"Natures Path Organic Gluten Free Oatmeal Variety Pack, 11.3 oz (Pack of 6)",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B00BN4K5KW",img:"img/B00BN4K5KW.jpg"},
 {t:"Shark DePuffi Instant Contrast Therapy Tool, Pink, FH220PK",c:"Tools",e:"🔧",dt:"Nov 28",l:"https://www.amazon.com/dp/B0FN1861NG",img:"img/B0FN1861NG.jpg"},
 {t:"Meta Oakley, HSTN AI Glasses",c:"Home",e:"🏠",dt:"Nov 28",l:"https://www.amazon.com/dp/B081HXVPDZ",img:"img/B081HXVPDZ.jpg"},
