@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"tarte tartelette tubing mascara – Lash Extensions in a Tube, Easy-to-Remove Eye Makeup, Clinically Proven to",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H6Y156TR",img:"img/B0H6Y156TR.jpg"},
 {t:"amika the kure intense strength repair mask",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B09RNSFPXW",img:"img/B09RNSFPXW.jpg"},
 {t:"adidas Mens Designed For Training Workout Shorts",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0C2HTYC99",img:"img/B0C2HTYC99.jpg"},
 {t:"Bolle Safety Goggles",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DFNWFV5G",img:"img/B0DFNWFV5G.jpg"},
