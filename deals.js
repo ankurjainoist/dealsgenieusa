@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"McCormick Holiday Essentials Spices & Herbs Variety Pack, 10 count",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HMDJX9HT",img:"img/B0HMDJX9HT.jpg"},
 {t:"STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Rose Quartz 2.0",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DQY7LP4H",img:"img/B0DQY7LP4H.jpg"},
 {t:"Idyllic Grace Mini Bible Tabs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0918R58XF",img:"img/B0918R58XF.jpg"},
 {t:"Ollny Net Christmas Lights",c:"Home",e:"🎄",n:"Use code QM8NR93A",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F6Y3SW54",img:"img/B0F6Y3SW54.jpg"},
