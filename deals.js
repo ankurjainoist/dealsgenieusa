@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"2 PK Dish Drying Mat SET",c:"Home",e:"🏠",n:"50% off with code 57II64ZD",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HMZSJPWC",img:"img/B0HMZSJPWC.jpg"},
 {t:"Heated Mattress Pad",c:"Home",e:"🏠",n:"Use code 6JVWPWO9",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H4M37RNV",img:"img/B0H4M37RNV.jpg"},
 {t:"Heated Blanket Throw",c:"Home",e:"🏠",n:"Use code P6WQ8YW0 (works on ALL OPTIONS EXCEPT RAINBOW))",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H4ML7MDC",img:"img/B0H4ML7MDC.jpg"},
 {t:"MOONTOY Animal Building Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H65JFVL2",img:"img/B0H65JFVL2.jpg"},
