@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3-in-1 Water Blaster RC Car, Amphibious Remote Control",c:"Auto",e:"🚗",n:"Use code G5FGND4G",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FWBYG9G7",img:"img/B0FWBYG9G7.jpg"},
 {t:"Kids Basketball Hoop Basketball Goal with LED Scoreboard",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HGXFK6F6",img:"img/B0HGXFK6F6.jpg"},
 {t:"GUND Hello Kitty Plushes",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0CSYPTF4B",img:"img/B0CSYPTF4B.jpg"},
 {t:"Inflatable Bounce HoUses",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DRP8XDQF",img:"img/B0DRP8XDQF.jpg"},
