@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Disposable Toilet Brushes with Replaceable Heads",c:"Home",e:"🏠",n:"Use code W24ZBS8V",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GDTSBZ8H",img:"img/B0GDTSBZ8H.jpg"},
 {t:"Acrylic 865pc Beaded Keychain Making Kit,DIY Bag Charm Kit",c:"Home",e:"🏠",n:"50% off with code SP6Q6235",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FXWYM7ZJ",img:"img/B0FXWYM7ZJ.jpg"},
 {t:"Wurosi 32 Sets Keychain Making Kit for Bag Charm with Package,Gold",c:"Home",e:"🏠",n:"50% off with code 355CGD6S",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H6Q3275L",img:"img/B0H6Q3275L.jpg"},
 {t:"Emergency Blankets Mylar Thermal Blankets Silver Survival Space Blankets",c:"Home",e:"🏠",n:"50% off with code HB3T0AEA",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HT2TM39M",img:"img/B0HT2TM39M.jpg"},
