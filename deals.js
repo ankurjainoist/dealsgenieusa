@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Milk Makeup Cooling Water Jelly Tint – Long-Lasting Sheer Lip + Cheek Stain",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CQ2XNQ79",img:"img/B0CQ2XNQ79.jpg"},
 {t:"Anker soundcore 2 Portable Bluetooth Speaker, 24-Hour Playtime",c:"Electronics",e:"🔌",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HD6NZY14",img:"img/B0HD6NZY14.jpg"},
 {t:"LEGO Harry Potter Luna Lovegood’s HoUse 76467",c:"Toys",e:"🧸",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FMS6562Z",img:"img/B0FMS6562Z.jpg"},
 {t:"Winter Snow Shovels (34 in)",c:"Home",e:"🏠",n:"50% off with code M2R49KS6",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HNKGY4VB",img:"img/B0HNKGY4VB.jpg"},
