@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MOOB FUse Beads Kits",c:"Home",e:"🏠",n:"50% off with code LNHOA7KH",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GX56FNCT",img:"img/B0GX56FNCT.jpg"},
 {t:"justable Basketball Hoops",c:"Home",e:"🏠",n:"Use code DLTGHD5D",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FHC7BY4F",img:"img/B0FHC7BY4F.jpg"},
 {t:"Fuzzy Open Toe Slippers",c:"Fashion",e:"👗",n:"Use code WNE6V4YC",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DZ27FQXX",img:"img/B0DZ27FQXX.jpg"},
 {t:"Transformers Scooby Doo Mysterious Prime & Automutt Converting Action Figure Set",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0G2P7VN8F",img:"img/B0G2P7VN8F.jpg"},
