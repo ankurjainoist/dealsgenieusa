@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Heated Electric Blankets",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FFZDWLCL",img:"img/B0FFZDWLCL.jpg"},
 {t:"Smart Rings for Women & Men",c:"Electronics",e:"🔌",n:"Use code WIMBPVMC",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H28QJQPV",img:"img/B0H28QJQPV.jpg"},
 {t:"Touchland Hello Kitty Hand Sanitizers Deal",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GV5QZKQW"},
 {t:"add 1x to cart",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DWBRB25K"},
