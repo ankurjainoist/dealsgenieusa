@@ -22,6 +22,8 @@ button.on{outline:2px solid var(--gold)}
 .card img{width:100%;max-height:420px;object-fit:contain;border-radius:12px;background:#fff;margin:8px 0}
 .t{font-weight:800;line-height:1.35}
 .n{margin:4px 0;font-size:.95rem}
+.lk{margin:4px 0;font-size:.8rem;word-break:break-all}
+.lk a{color:var(--gold)}
 .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 </style>
 </head>
@@ -61,7 +63,7 @@ function fbText(d){var p=parts(d),l='🔥 '+d.t+'\n';
  return l+'🛒 '+link(d)}
 function rdText(d){var p=parts(d),l='**'+d.t+'**\n\n';
  if(d.n)l+='🎟 '+(p.code?p.pre+'**'+p.code+'**'+p.post:'**'+d.n+'**')+'\n\n';
- return l+'[Get it on Amazon]('+link(d)+')'}
+ return l+'🛒 '+link(d)}
 function visible(){var t=today();return D.filter(function(d){return asin(d)&&(mode==='all'||d.dt===t)&&(showDone||!done[asin(d)])})}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function flash(b,t){var o=b.textContent;b.textContent=t;setTimeout(function(){b.textContent=o},1400)}
@@ -76,16 +78,17 @@ async function copyImg(src,b){try{
  catch(e){flash(b,'Use Save image')}}
 function render(){var L=visible(),h='';cur=L;
  if(!L.length)h='<p class="muted">No deals for this filter yet. New deals appear after the next cron run.</p>';
- L.forEach(function(d,i){var p=parts(d),n='',k=asin(d);
+ L.forEach(function(d,i){var p=parts(d),n='',k=asin(d),u=link(d);
   if(d.n)n=p.code?esc(p.pre)+'<b>'+esc(p.code)+'</b>'+esc(p.post):'<b>'+esc(d.n)+'</b>';
   h+='<div class="card'+(done[k]?' done':'')+'"><div class="t">'+esc(d.e||'🛒')+' '+esc(d.t)+'</div>'+(n?'<div class="n">🎟 '+n+'</div>':'')+
+  '<div class="lk">🛒 <a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(u)+'</a></div>'+
   (d.img?'<img src="'+esc(d.img)+'" alt="" loading="lazy">':'')+
-  '<div class="acts"><button data-a="fb" data-i="'+i+'">Facebook text</button><button data-a="rd" data-i="'+i+'">Reddit text</button>'+
+  '<div class="acts"><button data-a="fb" data-i="'+i+'">Facebook text</button><button data-a="rd" data-i="'+i+'">Reddit text</button><button data-a="lnk" data-i="'+i+'">Copy link</button>'+
   (d.img?'<button data-a="img" data-i="'+i+'">Copy image</button><a class="btn" href="'+esc(d.img)+'" download="'+k+'.jpg">Save image</a>':'')+
   '<button data-a="done" data-i="'+i+'">'+(done[k]?'Undo done':'Done ✓')+'</button></div></div>'});
  list.innerHTML=h}
 list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!b.dataset.a)return;var d=cur[+b.dataset.i],a=b.dataset.a;
- if(a==='fb')copy(fbText(d),b);else if(a==='rd')copy(rdText(d),b);else if(a==='img')copyImg(d.img,b);
+ if(a==='fb')copy(fbText(d),b);else if(a==='rd')copy(rdText(d),b);else if(a==='lnk')copy(link(d),b);else if(a==='img')copyImg(d.img,b);
  else if(a==='done'){var k=asin(d);if(done[k])delete done[k];else done[k]=1;saveDone();render()}});
 function setMode(m,sd){mode=m;showDone=sd;
  document.getElementById('fToday').className=m==='today'?'on':'';document.getElementById('fAll').className=m==='all'?'on':'';
