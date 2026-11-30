@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Emergency Blankets Mylar Thermal Blankets Silver Survival Space Blankets",c:"Home",e:"🏠",n:"50% off with code HB3T0AEA",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HT2TM39M",img:"img/B0HT2TM39M.jpg"},
 {t:"Led Lights for Bedroom 100 ft (2 Rolls of 50ft) Music Sync Color Changing RGB Led Strip Lights with Remote",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0C2MHG632",img:"img/B0C2MHG632.jpg"},
 {t:"Ultra Washing Machine Cleaning Tablets, 12 Month Supply, 24 Pack",c:"Home",e:"🏠",n:"50% off with code V9XQ95UC",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HKCKRLTV",img:"img/B0HKCKRLTV.jpg"},
 {t:"Mini Sticker Printer, PM290 Sticker Maker Machine with 3 Roll Paper",c:"Home",e:"🏠",n:"45% off with code WUIX388M",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FLXQ8D69",img:"img/B0FLXQ8D69.jpg"},
