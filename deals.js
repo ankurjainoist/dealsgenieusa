@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GAP Womens Mid Rise Baggy Denim",c:"Fashion",e:"👗",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DP3MCVCV",img:"img/B0DP3MCVCV.jpg"},
 {t:"Melissa & Doug Take-Along Play Mats",c:"Toys",e:"🧸",dt:"Nov 30",l:"https://www.amazon.com/dp/B017OW269Y",img:"img/B017OW269Y.jpg"},
 {t:"tarte maracuja juicy plumping lip oil",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DHGKPGWM",img:"img/B0DHGKPGWM.jpg"},
 {t:"Large FarmhoUse Gear Wall Clocks",c:"Home",e:"🏠",n:"Use code O2G0MBFM",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H49GNX62",img:"img/B0H49GNX62.jpg"},
