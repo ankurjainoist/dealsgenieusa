@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"YESPER Jump Starters with Air Compressor",c:"Home",e:"🏠",n:"Use code O0WL7VJV",dt:"Nov 30",l:"https://www.amazon.com/dp/B0D31MZ36B",img:"img/B0D31MZ36B.jpg"},
 {t:"Wide Leg Jeans",c:"Fashion",e:"👗",n:"41% off with code 3YHI2GP2",dt:"Nov 30",l:"https://www.amazon.com/dp/B0G5YH422G",img:"img/B0G5YH422G.jpg"},
 {t:"Wireless Noise-Cancelling Earbuds",c:"Electronics",e:"🔌",n:"50% off with code WMD69X3F",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HQGYQJ9Y",img:"img/B0HQGYQJ9Y.jpg"},
 {t:"Pet Sling Carriers (Olive Green)",c:"Pets",e:"🐾",n:"40% off with code MU6UI2IM",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GVHQH813",img:"img/B0GVHQH813.jpg"},
