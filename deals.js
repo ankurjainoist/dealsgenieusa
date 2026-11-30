@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LAURA GELLER Spackle Makeup Primer 2 Fl Oz - Hydrate",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B08SXRSYSL",img:"img/B08SXRSYSL.jpg"},
 {t:"Hiwhy Bamboo Mail Organizers",c:"Home",e:"🏠",n:"40% off with code S7FKWRXI",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H8DDZ3Y3",img:"img/B0H8DDZ3Y3.jpg"},
 {t:"ClimbHope Bamboo Laundry Hampers",c:"Home",e:"🏠",n:"Use code JQEUBVIO",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HRTBL1F4",img:"img/B0HRTBL1F4.jpg"},
 {t:"Tata Harper Nourishing Oil Cleanser, 2-in-1 Cleanser & Makeup Remover",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B00TGBT460",img:"img/B00TGBT460.jpg"},
