@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Smart 4K Projectors with Google TV",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HRFSYX8C",img:"img/B0HRFSYX8C.jpg"},
 {t:"HydroJug Kids Water Bottles (Football)",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GV1TJ3S2",img:"img/B0GV1TJ3S2.jpg"},
 {t:"Christmas Tree Ribbons (Gold)",c:"Home",e:"🎄",n:"50% off with code N7FUQ67A",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HNZRWF19",img:"img/B0HNZRWF19.jpg"},
 {t:"Fluffy Fleece Wearable Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0G4QY4DRH",img:"img/B0G4QY4DRH.jpg"},
