@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Style Edit Texture Boost Sprays",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GZX16XVK",img:"img/B0GZX16XVK.jpg"},
 {t:"Gyn&Joy Maple Leaf Brooches",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B09C8LPTZZ",img:"img/B09C8LPTZZ.jpg"},
 {t:"Swarovski Gema Drop Earrings (Pink)",c:"Fashion",e:"👗",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GM2YS2T7",img:"img/B0GM2YS2T7.jpg"},
 {t:"CLIF Protein Energy Bars",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CXQ6QP2B",img:"img/B0CXQ6QP2B.jpg"},
