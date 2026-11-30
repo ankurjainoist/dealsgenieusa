@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nine West Crystal Accented Bracelet Watch",c:"Electronics",e:"🔌",dt:"Nov 30",l:"https://www.amazon.com/dp/B08TB2XS6V",img:"img/B08TB2XS6V.jpg"},
 {t:"Waddle Crayola School Bus Ride-On Toy for Toddlers, 2-in-1 Ride & Play Activity Bus with Storage Seat, Lights",c:"Baby",e:"👶",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H5STRWB3",img:"img/B0H5STRWB3.jpg"},
 {t:"Persil Ultra Laundry Detergent Pacs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CFZH3TS2",img:"img/B0CFZH3TS2.jpg"},
 {t:"LEGO Pokémon Venusaur, Charizard and Blastoise 72153",c:"Toys",e:"🧸",dt:"Nov 30",l:"https://www.amazon.com/dp/B0G2SYW75X",img:"img/B0G2SYW75X.jpg"},
