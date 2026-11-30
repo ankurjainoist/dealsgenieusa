@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Evereden Kids Detangling Shampoo & Conditioner, Dermatologist-Tested, Vegan",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CHLK84TF",img:"img/B0CHLK84TF.jpg"},
 {t:"Magnetic Portable Phone Chargers",c:"Electronics",e:"🔌",n:"50% off with code C8LEP841",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FKY7YL23",img:"img/B0FKY7YL23.jpg"},
 {t:"3Pcs Christmas Crunchy Butter Squishy Pack,Slow Rising Sensory Fidget Toy",c:"Kitchen",e:"🎄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HNJJJ3RP",img:"img/B0HNJJJ3RP.jpg"},
 {t:"Whirlpool Kenmore Dishwasher Gaskets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H9YCYQ9H",img:"img/B0H9YCYQ9H.jpg"},
