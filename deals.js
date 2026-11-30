@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Beetles Gel Nail Polish Kit with U V Light - 80Pcs 55 Colors Gel Nail Kit",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CL4RWBYR",img:"img/B0CL4RWBYR.jpg"},
 {t:"MechLands Aula F108 Wireless Gaming Keyboards",c:"Home",e:"🏠",n:"Use code 79IIIVLE",dt:"Nov 30",l:"https://www.amazon.com/dp/B0F7X7JK3Q",img:"img/B0F7X7JK3Q.jpg"},
 {t:"Charlotte Tilbury Lip Cheat Liners",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DL3JFSG8",img:"img/B0DL3JFSG8.jpg"},
 {t:"Hasbro Candy Land Bluey Board Games",c:"Grocery",e:"🛒",dt:"Nov 30",l:"https://www.amazon.com/dp/B0D19HPGY5",img:"img/B0D19HPGY5.jpg"},
