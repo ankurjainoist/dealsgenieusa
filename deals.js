@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"kate spade new york Womens Puffed Pull on Bootie",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D7CT6DWM",img:"img/B0D7CT6DWM.jpg"},
 {t:"Tipsy Elves Ugly Christmas Sweaters for Men",c:"Fashion",e:"🎄",dt:"Nov 29",l:"https://www.amazon.com/dp/B081TP14C2",img:"img/B081TP14C2.jpg"},
 {t:"WKX Indoor Security Cameras",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FNCCN4WD",img:"img/B0FNCCN4WD.jpg"},
 {t:"6pk MRS. MEYERS CLEAN DAY Dish Soap, Geranium, 16-Ounce + 15%",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 29",l:"https://www.amazon.com/dp/B000E77HGO",img:"img/B000E77HGO.jpg"},
