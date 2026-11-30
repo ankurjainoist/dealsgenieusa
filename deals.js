@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Torani Sugar Free Drink Syrup Soda Flavors Variety Pack, 25.4 fl oz, 4 Pack",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 30",l:"https://www.amazon.com/dp/B00VZ3NMAG",img:"img/B00VZ3NMAG.jpg"},
 {t:"907 Pcs Lipgloss Keychain Making Kit,Bag Charm Kit with Crystal Stone",c:"Home",e:"🏠",n:"50% off with code 20261127",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FKGXNZ59",img:"img/B0FKGXNZ59.jpg"},
 {t:"Disposable Toilet Brushes with Replaceable Heads",c:"Home",e:"🏠",n:"Use code W24ZBS8V",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GDTSBZ8H",img:"img/B0GDTSBZ8H.jpg"},
 {t:"Acrylic 865pc Beaded Keychain Making Kit,DIY Bag Charm Kit",c:"Home",e:"🏠",n:"50% off with code SP6Q6235",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FXWYM7ZJ",img:"img/B0FXWYM7ZJ.jpg"},
