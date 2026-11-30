@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rossetta Astronaut Galaxy Projectors",c:"Electronics",e:"🔌",n:"40% off with code 99MND16Z",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CC5LZFBR",img:"img/B0CC5LZFBR.jpg"},
 {t:"Heated Rechargeable Coffee Mugs",c:"Kitchen",e:"🍳",n:"Use code CH0HSEF4",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H6X193CX",img:"img/B0H6X193CX.jpg"},
 {t:"Red Bull Energy Drink, Variety Pack 12PK",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FYQRP5QL",img:"img/B0FYQRP5QL.jpg"},
 {t:"WOLFBOX Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code QAINL2LF",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DS5XTK7X",img:"img/B0DS5XTK7X.jpg"},
