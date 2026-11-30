@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Childrens Place Family Matching Holiday Pajamas",c:"Kids",e:"🎨",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GVQ1CL2M",img:"img/B0GVQ1CL2M.jpg"},
 {t:"Ninja Luxe Caf Pro Coffee Machines",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0F5JFTR1Q",img:"img/B0F5JFTR1Q.jpg"},
 {t:"Shiseido Benefiance Dark Spot and Wrinkle Smoothing Face Serum",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GHSWGTW8",img:"img/B0GHSWGTW8.jpg"},
 {t:"TOSHIBA 50” Class M450 Series QLED 4K UHD Smart Fire TV, Voice Remote with Alexa, Stream Live TV Without Cable",c:"Electronics",e:"🔌",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GTWS2JNF",img:"img/B0GTWS2JNF.jpg"},
