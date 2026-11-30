@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WOLFBOX Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code QAINL2LF",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DS5XTK7X",img:"img/B0DS5XTK7X.jpg"},
 {t:"Portable Retro Boombox Bluetooth Speaker with Deep Bass, Handle, 24H Play",c:"Electronics",e:"🔌",n:"70% off with code TNI9O7HJ",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H36PYSV5",img:"img/B0H36PYSV5.jpg"},
 {t:"Torani Sugar Free Drink Syrup Soda Flavors Variety Pack, 25.4 fl oz, 4 Pack",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 30",l:"https://www.amazon.com/dp/B00VZ3NMAG",img:"img/B00VZ3NMAG.jpg"},
 {t:"907 Pcs Lipgloss Keychain Making Kit,Bag Charm Kit with Crystal Stone",c:"Home",e:"🏠",n:"50% off with code 20261127",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FKGXNZ59",img:"img/B0FKGXNZ59.jpg"},
