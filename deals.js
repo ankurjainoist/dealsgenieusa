@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"DOUXO Skin & Coat SPA - Skin Health+ Soft Chews for Dogs, Omega 3 Skin & Coat Supplement, 60 Chews",c:"Pets",e:"🐾",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GRWKVQ36",img:"img/B0GRWKVQ36.jpg"},
 {t:"Sussurro Maternity Sashes (Blue)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0B561MGB5",img:"img/B0B561MGB5.jpg"},
 {t:"Washable Pee Pads for Dogs, 2 Pack Non-Slip & Waterproof Pack Whelping Pad",c:"Pets",e:"🐾",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CKSBCRT7",img:"img/B0CKSBCRT7.jpg"},
 {t:"INABA Churu Sprinkles Dog Meal Topper, Chicken Beef, 18ct",c:"Pets",e:"🐾",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FNBDJ2PX",img:"img/B0FNBDJ2PX.jpg"},
