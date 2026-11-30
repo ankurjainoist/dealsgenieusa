@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Resin Fruit Bowl for Kitchen Counter, Large Decorative Bowl, White",c:"Kitchen",e:"🍳",n:"45% off with code EOS1AIR6",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HGFB9XXH",img:"img/B0HGFB9XXH.jpg"},
 {t:"Iron Gummies for Women",c:"Fashion",e:"👗",n:"50% off with code PO8AMTR8",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GHVKDHTH",img:"img/B0GHVKDHTH.jpg"},
 {t:"MP3 Player with Bluetooth 5.3, 1.8 in Screen, Color-Block Music Player",c:"Electronics",e:"🔌",n:"50% off with code QU3BYNPQ (works on Pink-32GB)",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HHX8SFVB",img:"img/B0HHX8SFVB.jpg"},
 {t:"Heated Electric Blankets",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FFZDWLCL",img:"img/B0FFZDWLCL.jpg"},
