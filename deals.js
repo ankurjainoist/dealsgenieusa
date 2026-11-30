@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Under Armour Mens Ignite Pro Slide Sandal",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D15NMRNT",img:"img/B0D15NMRNT.jpg"},
 {t:"Armani Beauty Acqua di Gioia Eau de Parfum - Fresh Aquatic Womens Perfume",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B003MUTDUI",img:"img/B003MUTDUI.jpg"},
 {t:"adidas Mens Purechill Slide Sandal",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FKNG1ZWF",img:"img/B0FKNG1ZWF.jpg"},
 {t:"TriggerPoint Grid 1.0 Foam Roller - 13 in Multi-Density Massage Roller for Deep Tissue & Muscle Recovery -",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0040EGNIU",img:"img/B0040EGNIU.jpg"},
