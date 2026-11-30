@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hot Cold Facial Cleansing Brush, 3-Speed Silicone Face Brush",c:"Home",e:"🏠",n:"77% off with code FKN9P5V1",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HK47B56Z",img:"img/B0HK47B56Z.jpg"},
 {t:"Hot Cold Silicone Facial Cleansing Brush, 3-Speed, USB Rechargeable",c:"Home",e:"🏠",n:"77% off with code 832VQLCM",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HK4KW516",img:"img/B0HK4KW516.jpg"},
 {t:"Resin Fruit Bowl for Kitchen Counter, Large Decorative Bowl, White",c:"Kitchen",e:"🍳",n:"45% off with code EOS1AIR6",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HGFB9XXH",img:"img/B0HGFB9XXH.jpg"},
 {t:"Iron Gummies for Women",c:"Fashion",e:"👗",n:"50% off with code PO8AMTR8",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GHVKDHTH",img:"img/B0GHVKDHTH.jpg"},
