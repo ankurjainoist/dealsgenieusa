@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fuzzy Open Toe Slippers",c:"Fashion",e:"👗",n:"Use code WNE6V4YC",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DZ27FQXX",img:"img/B0DZ27FQXX.jpg"},
 {t:"Transformers Scooby Doo Mysterious Prime & Automutt Converting Action Figure Set",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0G2P7VN8F",img:"img/B0G2P7VN8F.jpg"},
 {t:"Vibration Plate Exercise Machines",c:"Home",e:"🏠",n:"Use code T9JHAZEL",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H3H9WRM9",img:"img/B0H3H9WRM9.jpg"},
 {t:"Hylands Calms Forte, Support for sleeplessness & restlessness, 100ct",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0BLG9WQ5J",img:"img/B0BLG9WQ5J.jpg"},
