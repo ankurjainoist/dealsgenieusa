@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Squishy Making Kit for Kids - DIY 5 Squishies, Craft Kits",c:"Toys",e:"🧸",n:"40% off with code TZHSTG0S",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HNZQ15HM",img:"img/B0HNZQ15HM.jpg"},
 {t:"LOreal Voluminous Mascaras (Blackest Black)",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B07SHZ2RYV",img:"img/B07SHZ2RYV.jpg"},
 {t:"OXILAM Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code YI077GIK",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DQKH71GW",img:"img/B0DQKH71GW.jpg"},
 {t:"Red Bull Sugar Free Energy Drinks",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FYQS8RRL",img:"img/B0FYQS8RRL.jpg"},
