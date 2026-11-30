@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"6 Pack Solar Lanterns Outdoor Waterproof Flickering Flame",c:"Home",e:"🏠",n:"50% off with code Y8GY1GEE",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GZ3RJ2WX",img:"img/B0GZ3RJ2WX.jpg"},
 {t:"Electric Scooter",c:"Home",e:"🏠",n:"50% off with code PBCZ2BQK",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HPT2FVNN",img:"img/B0HPT2FVNN.jpg"},
 {t:"26 Egg Incubator, Automatic Egg Turner",c:"Home",e:"🏠",n:"50% off with code 6C4U25OFF",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HCZ4FBSB",img:"img/B0HCZ4FBSB.jpg"},
 {t:"50 in 4K UHD Smart Fire TV for amazing streaming",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F1DGM1TM",img:"img/B0F1DGM1TM.jpg"},
