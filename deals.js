@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LEGO Harry Potter Luna Lovegood’s HoUse 76467",c:"Toys",e:"🧸",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FMS6562Z",img:"img/B0FMS6562Z.jpg"},
 {t:"Winter Snow Shovels (34 in)",c:"Home",e:"🏠",n:"50% off with code M2R49KS6",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HNKGY4VB",img:"img/B0HNKGY4VB.jpg"},
 {t:"Rose Pamper Spa Gift Sets",c:"Home",e:"🏠",n:"50% off with code VGYU8AL5",dt:"Nov 30",l:"https://www.amazon.com/dp/B0D5D7K29X",img:"img/B0D5D7K29X.jpg"},
 {t:"In stock!",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H7818YHY",img:"img/B0H7818YHY.jpg"},
