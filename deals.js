@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"BLUETOOTH HEADPHONES",c:"Electronics",e:"🔌",n:"60% off with code E1EBHD2A",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DL5DM8MD",img:"img/B0DL5DM8MD.jpg"},
 {t:"Therabody TheraFace Depuffing Wand Hot & Cold Skincare Tool, Gold",c:"Tools",e:"🔧",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GTN8TP9P",img:"img/B0GTN8TP9P.jpg"},
 {t:"Native Body Lotion for Women & Men, Coconut & Vanilla Scent, 16.5 fl oz",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D484X4RL",img:"img/B0D484X4RL.jpg"},
 {t:"kate spade new york Womens Puffed Pull on Bootie",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D7CT6DWM",img:"img/B0D7CT6DWM.jpg"},
