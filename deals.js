@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"INABA Churu Sprinkles Dog Meal Topper, Chicken Beef, 18ct",c:"Pets",e:"🐾",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FNBDJ2PX",img:"img/B0FNBDJ2PX.jpg"},
 {t:"HydroJug Ease2o 14oz Kids Water Bottle, Straw & Chug Lid, Ladybug",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GV1N48DV",img:"img/B0GV1N48DV.jpg"},
 {t:"Sulifeel Rainbow Unicorn Roller Skates",c:"Home",e:"🏠",n:"Use code SFJCAQSX",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DC313K11",img:"img/B0DC313K11.jpg"},
 {t:"EcoNour 27 in Snow Brush & Ice Scraper for Car Windshield with Foam Grip(Red)",c:"Auto",e:"🚗",dt:"Nov 30",l:"https://www.amazon.com/dp/B0B314L6BD",img:"img/B0B314L6BD.jpg"},
