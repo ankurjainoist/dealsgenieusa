@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"24-Pack Fruity Lip Balm Set Hydrating Travel-Sized Lip Mask Set",c:"Beauty",e:"💄",n:"Use code E04WD8VE",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GYFJGD3H",img:"img/B0GYFJGD3H.jpg"},
 {t:"stila Stay All Day Liquid Lipstick, Long-Lasting Matte Lip Color + 10%",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DL8FYNMX",img:"img/B0DL8FYNMX.jpg"},
 {t:"Alani Nu Energy Drinks",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DWQC12R5",img:"img/B0DWQC12R5.jpg"},
 {t:"GAP Womens Mid Rise Baggy Denim",c:"Fashion",e:"👗",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DP3MCVCV",img:"img/B0DP3MCVCV.jpg"},
