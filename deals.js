@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"dalba Piedmont White Truffle Double Serum & Cream (2.46 oz)",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B09NN88V83",img:"img/B09NN88V83.jpg"},
 {t:"Valery Madelyn Lighted Christmas Tree Topper Gnome with Timer, 16.5 White and Gold Fabric Cute Santa Gnome",c:"Home",e:"🎄",dt:"Nov 30",l:"https://www.amazon.com/dp/B09XHY6WXB",img:"img/B09XHY6WXB.jpg"},
 {t:"Milk Makeup Cooling Water Jelly Tint – Long-Lasting Sheer Lip + Cheek Stain",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CQ2XNQ79",img:"img/B0CQ2XNQ79.jpg"},
 {t:"Anker soundcore 2 Portable Bluetooth Speaker, 24-Hour Playtime",c:"Electronics",e:"🔌",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HD6NZY14",img:"img/B0HD6NZY14.jpg"},
