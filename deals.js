@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ninja DualZone Air Fryers",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H1DB4KLX",img:"img/B0H1DB4KLX.jpg"},
 {t:"Kitsch XL Satin Bonnet for Sleeping - Pearlized Cream & Coastal Blue Print",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GSCQPRM3",img:"img/B0GSCQPRM3.jpg"},
 {t:"LEGO Creator 3 in 1 Space Astronaut 31152",c:"Toys",e:"🧸",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CGYM2LMB",img:"img/B0CGYM2LMB.jpg"},
 {t:"PHILIPS 5500 Series Fully Automatic Espresso Machine, LatteGo Milk System",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DBHTL3CN",img:"img/B0DBHTL3CN.jpg"},
