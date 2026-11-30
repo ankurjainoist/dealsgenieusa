@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Oster Vortex Glass Blender, Reversible Steel Blades, 800 Watt, Garnet",c:"Tools",e:"🔧",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H38BGNW8",img:"img/B0H38BGNW8.jpg"},
 {t:"Dolce&Gabbana Light Blue, Eau De Toilette, For Women",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0F6NRL6D5",img:"img/B0F6NRL6D5.jpg"},
 {t:"BLUETOOTH HEADPHONES",c:"Electronics",e:"🔌",n:"60% off with code E1EBHD2A",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DL5DM8MD",img:"img/B0DL5DM8MD.jpg"},
 {t:"Therabody TheraFace Depuffing Wand Hot & Cold Skincare Tool, Gold",c:"Tools",e:"🔧",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GTN8TP9P",img:"img/B0GTN8TP9P.jpg"},
