@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3-in-1 Magnetic Wireless Charging Stations",c:"Home",e:"🏠",n:"Use code F26UPXE2",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FCYF44FY",img:"img/B0FCYF44FY.jpg"},
 {t:"Tommy Hilfiger Men’s Dress Chronograph Watch",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0725SBKPJ",img:"img/B0725SBKPJ.jpg"},
 {t:"Matrix Food Hydrating Hair Masks",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0BZB3GTZP",img:"img/B0BZB3GTZP.jpg"},
 {t:"Pantene Hair Care Regimens",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FNF6MLT4",img:"img/B0FNF6MLT4.jpg"},
