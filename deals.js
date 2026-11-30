@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bathroom Rug Sets (Red)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FDG5RYKQ",img:"img/B0FDG5RYKQ.jpg"},
 {t:"STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Ash",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CJZW65R3",img:"img/B0CJZW65R3.jpg"},
 {t:"KEV RGB Solar Spot Lights",c:"Home",e:"🏠",n:"Use code W9JREBIZ",dt:"Nov 30",l:"https://www.amazon.com/dp/B0C6F7T7T9",img:"img/B0C6F7T7T9.jpg"},
 {t:"Christmas Gift Bags",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H9L27677",img:"img/B0H9L27677.jpg"},
