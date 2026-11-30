@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Dirt Bike for Teens &ults",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GT443D5C",img:"img/B0GT443D5C.jpg"},
 {t:"Desk Lamp with Remote for Reading & Lighting",c:"Home",e:"🏠",n:"Use code 47WC92S1",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DWSK82XW",img:"img/B0DWSK82XW.jpg"},
 {t:"6ft Artificial Olive Trees",c:"Home",e:"🏠",n:"Use code AAGSQDG7",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FVS8LW8Z",img:"img/B0FVS8LW8Z.jpg"},
 {t:"Magnetic Power Bank 10000mAh ultra-slim portable charger",c:"Electronics",e:"🔌",n:"Use code M54S5H1Z",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H4L14R1T",img:"img/B0H4L14R1T.jpg"},
