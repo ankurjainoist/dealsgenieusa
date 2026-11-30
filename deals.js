@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sony SRS-XB100 Wireless Bluetooth Portable Lightweight Speaker, Light Gray",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0C296VD7T",img:"img/B0C296VD7T.jpg"},
 {t:"Under Armour Mens Ignite Pro Slide Sandal",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D15NMRNT",img:"img/B0D15NMRNT.jpg"},
 {t:"Armani Beauty Acqua di Gioia Eau de Parfum - Fresh Aquatic Womens Perfume",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B003MUTDUI",img:"img/B003MUTDUI.jpg"},
 {t:"adidas Mens Purechill Slide Sandal",c:"Fashion",e:"👗",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FKNG1ZWF",img:"img/B0FKNG1ZWF.jpg"},
