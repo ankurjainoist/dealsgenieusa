@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"People love these - Hydrating Sheet Masks",c:"Beauty",e:"💄",n:"Use code NEDTA0GH",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HDSZXMQ7",img:"img/B0HDSZXMQ7.jpg"},
 {t:"Trading Card Binders (900 Pocket)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0HFVJMS96",img:"img/B0HFVJMS96.jpg"},
 {t:"Electric Dirt Bike for Teens &ults",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GT443D5C",img:"img/B0GT443D5C.jpg"},
 {t:"Desk Lamp with Remote for Reading & Lighting",c:"Home",e:"🏠",n:"Use code 47WC92S1",dt:"Nov 29",l:"https://www.amazon.com/dp/B0DWSK82XW",img:"img/B0DWSK82XW.jpg"},
