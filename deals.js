@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ClimbHope Bamboo Laundry Hampers",c:"Home",e:"🏠",n:"Use code JQEUBVIO",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HRTBL1F4",img:"img/B0HRTBL1F4.jpg"},
 {t:"Tata Harper Nourishing Oil Cleanser, 2-in-1 Cleanser & Makeup Remover",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B00TGBT460",img:"img/B00TGBT460.jpg"},
 {t:"Sol de Janeiro Travel Shower Kits",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0BZWWB6FB",img:"img/B0BZWWB6FB.jpg"},
 {t:"NEOGEN All-Day Makeup Setting Sprays",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B08ZSDG7KX",img:"img/B08ZSDG7KX.jpg"},
