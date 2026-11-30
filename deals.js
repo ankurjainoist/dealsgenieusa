@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Matrix Food Hydrating Hair Masks",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0BZB3GTZP",img:"img/B0BZB3GTZP.jpg"},
 {t:"Pantene Hair Care Regimens",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FNF6MLT4",img:"img/B0FNF6MLT4.jpg"},
 {t:"Billie Eilish Eau de Parfum Perfume for Women",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B09MZXJ9GW",img:"img/B09MZXJ9GW.jpg"},
 {t:"Gerardos Ride-On Unicorns",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B08WXCNJKN",img:"img/B08WXCNJKN.jpg"},
