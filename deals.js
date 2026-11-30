@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GuruNanda Teeth Whitening Strips",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GMW87RSS",img:"img/B0GMW87RSS.jpg"},
 {t:"Guess Eau de Parfum Spray for Women, 2.5 Fluid Ounce",c:"Fashion",e:"👗",dt:"Nov 30",l:"https://www.amazon.com/dp/B000ARDBH2",img:"img/B000ARDBH2.jpg"},
 {t:"Crocs Classic Fuzz Scuff",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DZ1PBNTG",img:"img/B0DZ1PBNTG.jpg"},
 {t:"Summer Fridays Jet Lag Duo, Mini Face Mask + Hydrogel Under-Eye Patches",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HB6Z65TX",img:"img/B0HB6Z65TX.jpg"},
