@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Maxwell HoUse K-Cup Coffee Pods, 48 ct Box, Original Roast Medium Roast",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CB1R8MHC",img:"img/B0CB1R8MHC.jpg"},
 {t:"Maxwell HoUse Ground Coffee, Breakfast Blend Mild Roast, 38.8 oz Canister",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0862Y5W72",img:"img/B0862Y5W72.jpg"},
 {t:"Rossetta Astronaut Galaxy Projectors",c:"Electronics",e:"🔌",n:"40% off with code 99MND16Z",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CC5LZFBR",img:"img/B0CC5LZFBR.jpg"},
 {t:"Heated Rechargeable Coffee Mugs",c:"Kitchen",e:"🍳",n:"Use code CH0HSEF4",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H6X193CX",img:"img/B0H6X193CX.jpg"},
