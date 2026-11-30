@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sol de Janeiro Travel Shower Kits",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0BZWWB6FB",img:"img/B0BZWWB6FB.jpg"},
 {t:"NEOGEN All-Day Makeup Setting Sprays",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B08ZSDG7KX",img:"img/B08ZSDG7KX.jpg"},
 {t:"Evereden Kids Detangling Shampoo & Conditioner, Dermatologist-Tested, Vegan",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CHLK84TF",img:"img/B0CHLK84TF.jpg"},
 {t:"Magnetic Portable Phone Chargers",c:"Electronics",e:"🔌",n:"50% off with code C8LEP841",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FKY7YL23",img:"img/B0FKY7YL23.jpg"},
