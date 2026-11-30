@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Sticker Printer, PM290 Sticker Maker Machine with 3 Roll Paper",c:"Home",e:"🏠",n:"45% off with code WUIX388M",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FLXQ8D69",img:"img/B0FLXQ8D69.jpg"},
 {t:"Coleman Sundome Camping Tent with Rainfly, 2/3/4/6 Person Tent Sets Up in 10 Mins",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0D7QFZNS7",img:"img/B0D7QFZNS7.jpg"},
 {t:"Nespresso Vertuo Up Coffee & Espresso Maker by DeLonghi, White",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GLFR6Y37",img:"img/B0GLFR6Y37.jpg"},
 {t:"Echo Show 5 (3rd Gen) withjustable Stand with USB-C Charging Port, Charcoal",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0BZXT6R57",img:"img/B0BZXT6R57.jpg"},
