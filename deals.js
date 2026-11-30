@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TOSHIBA 50” Class M450 Series QLED 4K UHD Smart Fire TV, Voice Remote with Alexa, Stream Live TV Without Cable",c:"Electronics",e:"🔌",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GTWS2JNF",img:"img/B0GTWS2JNF.jpg"},
 {t:"Coconut Charcoal Compost Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HBPHYFJ8",img:"img/B0HBPHYFJ8.jpg"},
 {t:"PlayMonster The Original Hacky Sack Footbag Core 70s, 80’s Toys - Material Bag - Hacky Ball, Foot Bag Kick",c:"Toys",e:"🧸",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GD8L8RRS",img:"img/B0GD8L8RRS.jpg"},
 {t:"BaBylissPRO Nano Titanium Prima Ionic Hair Straightener – Professional Flat Iron & Curling Iron in One",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B01FIODPY0",img:"img/B01FIODPY0.jpg"},
