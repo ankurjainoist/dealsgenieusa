@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tufted Boho King Comforter Sets",c:"Home",e:"🏠",n:"Use code 7LSI5BYW",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DXV53BD1",img:"img/B0DXV53BD1.jpg"},
 {t:"adidas Mens 3-Stripes Tricot Track Top",c:"Fashion",e:"👗",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CZP8TCKZ",img:"img/B0CZP8TCKZ.jpg"},
 {t:"Beetles Gel Nail Polish Kit with U V Light - 80Pcs 55 Colors Gel Nail Kit",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CL4RWBYR",img:"img/B0CL4RWBYR.jpg"},
 {t:"MechLands Aula F108 Wireless Gaming Keyboards",c:"Home",e:"🏠",n:"Use code 79IIIVLE",dt:"Nov 30",l:"https://www.amazon.com/dp/B0F7X7JK3Q",img:"img/B0F7X7JK3Q.jpg"},
