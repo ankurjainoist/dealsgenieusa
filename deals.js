@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Gift Bags",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H9L27677",img:"img/B0H9L27677.jpg"},
 {t:"Hydroponics Growing System: 10 Pods Stainless Steel",c:"Home",e:"🏠",n:"Use code 7U5CM86W",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H3V4MCTK",img:"img/B0H3V4MCTK.jpg"},
 {t:"Full Ventilated Foam Mattress Toppers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B07NDZNGBC",img:"img/B07NDZNGBC.jpg"},
 {t:"24-Pack Fruity Lip Balm Set Hydrating Travel-Sized Lip Mask Set",c:"Beauty",e:"💄",n:"Use code E04WD8VE",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GYFJGD3H",img:"img/B0GYFJGD3H.jpg"},
