@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vibration Plate Exercise Machines",c:"Home",e:"🏠",n:"Use code T9JHAZEL",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H3H9WRM9",img:"img/B0H3H9WRM9.jpg"},
 {t:"Hylands Calms Forte, Support for sleeplessness & restlessness, 100ct",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0BLG9WQ5J",img:"img/B0BLG9WQ5J.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Nov 30",l:"https://www.amazon.com/dp/B06Y1GGZ51",img:"img/B06Y1GGZ51.jpg"},
 {t:"GuruNanda Teeth Whitening Strips",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GMW87RSS",img:"img/B0GMW87RSS.jpg"},
