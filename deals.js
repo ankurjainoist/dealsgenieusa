@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Tree Ribbons (Gold)",c:"Home",e:"🎄",n:"50% off with code N7FUQ67A",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HNZRWF19",img:"img/B0HNZRWF19.jpg"},
 {t:"Fluffy Fleece Wearable Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0G4QY4DRH",img:"img/B0G4QY4DRH.jpg"},
 {t:"Whirlpool Dishwasher Rack Wheels",c:"Home",e:"🏠",n:"50% off with code XMG75V94",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HJV3ZYBT",img:"img/B0HJV3ZYBT.jpg"},
 {t:"50FT RGB Outdoor String Lights",c:"Home",e:"🏠",n:"Use code EY7TO1G5",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HBMM284Z",img:"img/B0HBMM284Z.jpg"},
