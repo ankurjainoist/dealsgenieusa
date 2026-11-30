@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LEGO Creator 3 in 1 Space Astronaut 31152",c:"Toys",e:"🧸",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CGYM2LMB",img:"img/B0CGYM2LMB.jpg"},
 {t:"PHILIPS 5500 Series Fully Automatic Espresso Machine, LatteGo Milk System",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DBHTL3CN",img:"img/B0DBHTL3CN.jpg"},
 {t:"Pantenger Chamomile & Ginger Teas",c:"Grocery",e:"🛒",n:"Clip the 50% coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0847TFJKY",img:"img/B0847TFJKY.jpg"},
 {t:"Smart 4K Projectors with Google TV",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HRFSYX8C",img:"img/B0HRFSYX8C.jpg"},
