@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Remote Control Monster Trucks",c:"Auto",e:"🚗",n:"Use code GEUO0Y7C",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H2985R93",img:"img/B0H2985R93.jpg"},
 {t:"Polaroid Go Gen3 Pokmon Cameras",c:"Electronics",e:"🔌",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H62WBVQN",img:"img/B0H62WBVQN.jpg"},
 {t:"HEEYA Ice Scrapers with Snow Brush",c:"Home",e:"🏠",n:"Use code B7C5NXQ0",dt:"Nov 30",l:"https://www.amazon.com/dp/B0C7QNNFVV",img:"img/B0C7QNNFVV.jpg"},
 {t:"1080P HD Dash Cams",c:"Home",e:"🏠",n:"Use code 6C84AF0H",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HQ6BP2CS",img:"img/B0HQ6BP2CS.jpg"},
