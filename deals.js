@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LEGO Pokémon Venusaur, Charizard and Blastoise 72153",c:"Toys",e:"🧸",dt:"Nov 30",l:"https://www.amazon.com/dp/B0G2SYW75X",img:"img/B0G2SYW75X.jpg"},
 {t:"Verdusa Striped Linen Pants",c:"Fashion",e:"👗",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GTP7D9SH",img:"img/B0GTP7D9SH.jpg"},
 {t:"Ninja DualZone Air Fryers",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H1DB4KLX",img:"img/B0H1DB4KLX.jpg"},
 {t:"Kitsch XL Satin Bonnet for Sleeping - Pearlized Cream & Coastal Blue Print",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GSCQPRM3",img:"img/B0GSCQPRM3.jpg"},
