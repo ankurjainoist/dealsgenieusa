@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SO LOW! 6 Pack",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CGWF2BRF",img:"img/B0CGWF2BRF.jpg"},
 {t:"Smart Chore Chart Displays",c:"Electronics",e:"🔌",n:"50% off with code 3OMYK20V",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H32G46Z7",img:"img/B0H32G46Z7.jpg"},
 {t:"Blood Sugar Monitor Kits",c:"Electronics",e:"🔌",n:"Use code 1B9BGWTG",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HJW315QD",img:"img/B0HJW315QD.jpg"},
 {t:"CM DEAL - Memory Foam Glamping Roll Up Futon Mattress",c:"Home",e:"🏠",n:"50% off with code 3B24F49R",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FVXKLCXQ",img:"img/B0FVXKLCXQ.jpg"},
