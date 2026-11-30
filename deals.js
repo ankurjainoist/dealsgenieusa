@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Diamond Painting Pen",c:"Home",e:"🏠",n:"50% off with code RQZRVRNB",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HBPQHCQD",img:"img/B0HBPQHCQD.jpg"},
 {t:"9FT Christmas Garland with Light, Natural Layered Dual-Length Cedar Garland",c:"Home",e:"🎄",n:"Use code STWSHY0A",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H9SKWR9Z",img:"img/B0H9SKWR9Z.jpg"},
 {t:"DOUXO Skin & Coat SPA - Skin Health+ Soft Chews for Dogs, Omega 3 Skin & Coat Supplement, 60 Chews",c:"Pets",e:"🐾",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GRWKVQ36",img:"img/B0GRWKVQ36.jpg"},
 {t:"Sussurro Maternity Sashes (Blue)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0B561MGB5",img:"img/B0B561MGB5.jpg"},
