@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LOreal Voluminous Mascaras (Blackest Black)",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B07SHZ2RYV",img:"img/B07SHZ2RYV.jpg"},
 {t:"OXILAM Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code YI077GIK",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DQKH71GW",img:"img/B0DQKH71GW.jpg"},
 {t:"Red Bull Sugar Free Energy Drinks",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FYQS8RRL",img:"img/B0FYQS8RRL.jpg"},
 {t:"Hot Cold Facial Cleansing Brush, 3-Speed Silicone Face Brush",c:"Home",e:"🏠",n:"77% off with code FKN9P5V1",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HK47B56Z",img:"img/B0HK47B56Z.jpg"},
