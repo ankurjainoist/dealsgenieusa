@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Large FarmhoUse Gear Wall Clocks",c:"Home",e:"🏠",n:"Use code O2G0MBFM",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H49GNX62",img:"img/B0H49GNX62.jpg"},
 {t:"Stanley All Day Julienne Soft Cooler Bag and Lunch Box, Insulated Travel Bag with Zipper, BPA-Free",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HJB2BMZB",img:"img/B0HJB2BMZB.jpg"},
 {t:"Style Edit Texture Boost Sprays",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GZX16XVK",img:"img/B0GZX16XVK.jpg"},
 {t:"Gyn&Joy Maple Leaf Brooches",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B09C8LPTZZ",img:"img/B09C8LPTZZ.jpg"},
