@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Thermal Fleece Lined Tights",c:"Home",e:"🏠",n:"Use code S2S4UX80",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HGQ39GV9",img:"img/B0HGQ39GV9.jpg"},
 {t:"Mibro Lite3 Pro Smartwatches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DF7LT52H",img:"img/B0DF7LT52H.jpg"},
 {t:"this will be a great gift for students or anyone on the go!",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HL8DLCX6",img:"img/B0HL8DLCX6.jpg"},
 {t:"SO LOW! 6 Pack",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CGWF2BRF",img:"img/B0CGWF2BRF.jpg"},
