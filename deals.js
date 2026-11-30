@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PlayMonster The Original Hacky Sack Footbag Core 70s, 80’s Toys - Material Bag - Hacky Ball, Foot Bag Kick",c:"Toys",e:"🧸",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GD8L8RRS",img:"img/B0GD8L8RRS.jpg"},
 {t:"BaBylissPRO Nano Titanium Prima Ionic Hair Straightener – Professional Flat Iron & Curling Iron in One",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B01FIODPY0",img:"img/B01FIODPY0.jpg"},
 {t:"Charlotte Tilbury Airbrush Flawless Finish Setting Powder",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0BJW76388",img:"img/B0BJW76388.jpg"},
 {t:"NIrV,venture Bible for Early Readers, Leathersoft, Pink, Full Color",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/0310745209",img:"img/0310745209.jpg"},
