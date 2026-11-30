@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Billie Eilish Eau de Parfum Perfume for Women",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B09MZXJ9GW",img:"img/B09MZXJ9GW.jpg"},
 {t:"Gerardos Ride-On Unicorns",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B08WXCNJKN",img:"img/B08WXCNJKN.jpg"},
 {t:"iPhone 17 Pro Max Cases with Clip",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FX58TTY9",img:"img/B0FX58TTY9.jpg"},
 {t:"6 Pack Solar Lanterns Outdoor Waterproof Flickering Flame",c:"Home",e:"🏠",n:"50% off with code Y8GY1GEE",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GZ3RJ2WX",img:"img/B0GZ3RJ2WX.jpg"},
