@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"48 Inch Snow Shovel with Inflatable Wheels, for Garden Outdoor",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HDYD24RJ",img:"img/B0HDYD24RJ.jpg"},
 {t:"8FT Christmas Inflatable Santa",c:"Home",e:"🎄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HC6V8KSF",img:"img/B0HC6V8KSF.jpg"},
 {t:"AKUMAX Wood Slat Acoustic Wall Panels",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FC1P6SXK",img:"img/B0FC1P6SXK.jpg"},
 {t:"Cozy Bliss Cooling Mattress Pad",c:"Home",e:"🏠",n:"50% off with code 5JCM4F7F",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GDXS7B6S",img:"img/B0GDXS7B6S.jpg"},
