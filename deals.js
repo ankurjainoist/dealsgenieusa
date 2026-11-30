@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Touchland Kurami Hand Sanitizer Sprays",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H97Q66ZN",img:"img/B0H97Q66ZN.jpg"},
 {t:"Eight O’Clock Coffee, The Original, Medium Roast Whole Bean Coffee, 18 Ounce, Sweet, Fruity, Well-Balanced",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FNRS6WDB",img:"img/B0FNRS6WDB.jpg"},
 {t:"USA 250th Anniversary Coins",c:"Home",e:"🏠",n:"50% off with code T2PYEQBX",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GTK4HJN3",img:"img/B0GTK4HJN3.jpg"},
 {t:"NAUTICA Voyage N83 - Eau de Toilette Spray 3.3 fl oz (100 ml)",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B07GJ67M26",img:"img/B07GJ67M26.jpg"},
