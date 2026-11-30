@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MP3 Player with Bluetooth 5.3, 1.8 in Screen, Color-Block Music Player",c:"Electronics",e:"🔌",n:"50% off with code QU3BYNPQ (works on Pink-32GB)",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HHX8SFVB",img:"img/B0HHX8SFVB.jpg"},
 {t:"Heated Electric Blankets",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FFZDWLCL",img:"img/B0FFZDWLCL.jpg"},
 {t:"Smart Rings for Women & Men",c:"Electronics",e:"🔌",n:"Use code WIMBPVMC",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H28QJQPV",img:"img/B0H28QJQPV.jpg"},
 {t:"Touchland Hello Kitty Hand Sanitizers Deal",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GV5QZKQW"},
