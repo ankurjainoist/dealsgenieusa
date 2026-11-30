@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Icymi",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0D8V3F6FJ",img:"img/B0D8V3F6FJ.jpg"},
 {t:"OREO Chocolate Sandwich Cookies, Family Size, 3 Packs",c:"Grocery",e:"🛒",dt:"Nov 29",l:"https://www.amazon.com/dp/B07ZR3D5T9",img:"img/B07ZR3D5T9.jpg"},
 {t:"Adidas Girls 3-Stripe Track Sets",c:"Home",e:"🏠",dt:"Nov 29",l:"https://www.amazon.com/dp/B0GKBY4ZW5",img:"img/B0GKBY4ZW5.jpg"},
 {t:"tarte kiss & conceal shape tape concealer & maracuja juicy lip balm duo, Amazon exclusive full coverage",c:"Beauty",e:"💄",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H6XSH56Y",img:"img/B0H6XSH56Y.jpg"},
