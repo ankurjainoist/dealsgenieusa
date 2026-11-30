@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Charlotte Tilbury Lip Cheat Liners",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DL3JFSG8",img:"img/B0DL3JFSG8.jpg"},
 {t:"Hasbro Candy Land Bluey Board Games",c:"Grocery",e:"🛒",dt:"Nov 30",l:"https://www.amazon.com/dp/B0D19HPGY5",img:"img/B0D19HPGY5.jpg"},
 {t:"Childrens Place Family Matching Holiday Pajamas",c:"Kids",e:"🎨",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GVQ1CL2M",img:"img/B0GVQ1CL2M.jpg"},
 {t:"Ninja Luxe Caf Pro Coffee Machines",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B0F5JFTR1Q",img:"img/B0F5JFTR1Q.jpg"},
