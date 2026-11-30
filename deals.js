@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"6ft Artificial Olive Trees",c:"Home",e:"🏠",n:"Use code AAGSQDG7",dt:"Nov 29",l:"https://www.amazon.com/dp/B0FVS8LW8Z",img:"img/B0FVS8LW8Z.jpg"},
 {t:"Magnetic Power Bank 10000mAh ultra-slim portable charger",c:"Electronics",e:"🔌",n:"Use code M54S5H1Z",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H4L14R1T",img:"img/B0H4L14R1T.jpg"},
 {t:"Beautiful Oversized Cardigans",c:"Home",e:"🏠",n:"50% off with code S7XZBS38",dt:"Nov 29",l:"https://www.amazon.com/dp/B0H45K3C63",img:"img/B0H45K3C63.jpg"},
 {t:"Sony SRS-XB100 Wireless Bluetooth Portable Lightweight Speaker, Light Gray",c:"Electronics",e:"🔌",dt:"Nov 29",l:"https://www.amazon.com/dp/B0C296VD7T",img:"img/B0C296VD7T.jpg"},
