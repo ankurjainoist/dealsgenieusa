@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Charlotte Tilbury Airbrush Flawless Finish Setting Powder",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0BJW76388",img:"img/B0BJW76388.jpg"},
 {t:"NIrV,venture Bible for Early Readers, Leathersoft, Pink, Full Color",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/0310745209",img:"img/0310745209.jpg"},
 {t:"La Roche-Posay 12% Vitamin C Face Serum, 2 formulas with hyaluronic acid",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B07PM79MSC",img:"img/B07PM79MSC.jpg"},
 {t:"Urban Decay 24/7 Glide-On Waterproof Eyeliner Pencil - Smudge-proof Liner",c:"Kids",e:"🎨",dt:"Nov 30",l:"https://www.amazon.com/dp/B00C4VPH0G",img:"img/B00C4VPH0G.jpg"},
