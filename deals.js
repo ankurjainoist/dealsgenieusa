@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ONRXY 6-Compartment Snack Boxes",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HB3YPXTL",img:"img/B0HB3YPXTL.jpg"},
 {t:"Air Quality Monitors",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HC6P6S43",img:"img/B0HC6P6S43.jpg"},
 {t:"SKILLYES Red Light Therapy Masks",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FMRLWC9G",img:"img/B0FMRLWC9G.jpg"},
 {t:"Loprfonase Espresso Tamping Mats",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GZD25M83",img:"img/B0GZD25M83.jpg"},
