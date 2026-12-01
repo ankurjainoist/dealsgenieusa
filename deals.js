@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nostalgia Snow Cone Shaved Ice Machine - Retro Table-Top Slushie Machine Makes 20 Icy Treats - Includes 2",c:"Kitchen",e:"🍳",dt:"Dec 1",l:"https://www.amazon.com/dp/B00197WV7I",img:"img/B00197WV7I.jpg"},
 {t:"Split Fiction, Nintendo Switch 2, Cartridge I VideoGame, English",c:"Games",e:"🎮",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HJB9K9Y7",img:"img/B0HJB9K9Y7.jpg"},
 {t:"Café Express Finish 2-Slice Toaster with Wide Slots, Bagel Mode",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HFTD8D69",img:"img/B0HFTD8D69.jpg"},
 {t:"12FT Giant Christmas Inflatables Decorations Outdoor Gingerbread Girl with Bright Full-Body LEDs, Large",c:"Home",e:"🎄",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HCNJWLJG",img:"img/B0HCNJWLJG.jpg"},
