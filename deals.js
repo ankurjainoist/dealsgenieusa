@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HEYDUDE Womens Wendy Cozy Slipper, Faux Shearling Upper",c:"Fashion",e:"👗",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FKMZ9CDZ",img:"img/B0FKMZ9CDZ.jpg"},
 {t:"Jorceray Luxury Spa Gift Baskets",c:"Home",e:"🏠",n:"Use code 3S74PZKE",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FLX5Q3DB",img:"img/B0FLX5Q3DB.jpg"},
 {t:"Harp 15-String Mahogany Harps",c:"Home",e:"🏠",n:"Clip the 45% coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GH2JQ1P2",img:"img/B0GH2JQ1P2.jpg"},
 {t:"Blue Buffalo Bits Chicken Training Treats, 1 oz, 12 ct",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B09S6R7R66",img:"img/B09S6R7R66.jpg"},
