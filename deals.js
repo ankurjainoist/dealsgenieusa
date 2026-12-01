@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Velenyth Baby Sorting Activity Toys",c:"Baby",e:"👶",n:"Use code JFFNNMD5",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GY39529G",img:"img/B0GY39529G.jpg"},
 {t:"Baby Car Cameras (1080P)",c:"Baby",e:"👶",n:"Use code EI8GE9IN",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H8SS119B",img:"img/B0H8SS119B.jpg"},
 {t:"Doritos Nacho Cheese Tortilla Chips",c:"Grocery",e:"🛒",dt:"Dec 1",l:"https://www.amazon.com/dp/B072C8HBGW",img:"img/B072C8HBGW.jpg"},
 {t:"Kleenex Ultra Soft Facial Tissues",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CTD3M2HD",img:"img/B0CTD3M2HD.jpg"},
