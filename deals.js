@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dr.Melaxin Necksphalt Neck Cream for Wrinkles & Sagging Skin, 1.76 fl oz",c:"Beauty",e:"💄",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CNC4FM93",img:"img/B0CNC4FM93.jpg"},
 {t:"Modelones Nail Strengthener and Growth, Nude Nail Polish Nail Hardener",c:"Beauty",e:"💄",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DSFPNWWD",img:"img/B0DSFPNWWD.jpg"},
 {t:"Irosiy Clear Acrylic Champagne Glasses",c:"Home",e:"🏠",n:"Use code MBG7N9LX",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GCZQR5XH",img:"img/B0GCZQR5XH.jpg"},
 {t:"Nostalgia Snow Cone Shaved Ice Machine - Retro Table-Top Slushie Machine Makes 20 Icy Treats - Includes 2",c:"Kitchen",e:"🍳",dt:"Dec 1",l:"https://www.amazon.com/dp/B00197WV7I",img:"img/B00197WV7I.jpg"},
