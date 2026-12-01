@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Laura Mercier Setting Powders",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0C2D2SHKG",img:"img/B0C2D2SHKG.jpg"},
 {t:"Nillkin Galaxy S25 Ultra Cases",c:"Home",e:"🏠",n:"Use code KXD9PQ1Z",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DR59RMYP",img:"img/B0DR59RMYP.jpg"},
 {t:"HoUsewarming Gift Cutting Board",c:"Home",e:"🏠",n:"50% off with code VLMSXX0P",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HKW25ZTL",img:"img/B0HKW25ZTL.jpg"},
 {t:"Caboodles Pretty in Petite Makeup Boxes",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B084TFPNW9",img:"img/B084TFPNW9.jpg"},
