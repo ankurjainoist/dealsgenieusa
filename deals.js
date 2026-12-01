@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Classic Sonic Collection - Nintendo Switch",c:"Games",e:"🎮",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HJ6XQN94",img:"img/B0HJ6XQN94.jpg"},
 {t:"FEELEAD 8FT Artificial Olive Trees",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0F4JXT2P7",img:"img/B0F4JXT2P7.jpg"},
 {t:"52USA Organic Shirataki Noodles",c:"Home",e:"🏠",n:"50% off with code KCB5SSJK",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HPTQPF41",img:"img/B0HPTQPF41.jpg"},
 {t:"Heart Shaped Charcuterie Board Set with Serving Tray for Christmas",c:"Home",e:"🎄",n:"55% off with code 1NAB7MI9",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HQZD8V3X",img:"img/B0HQZD8V3X.jpg"},
