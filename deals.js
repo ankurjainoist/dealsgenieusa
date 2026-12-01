@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Solar String Lights Outdoor",c:"Home",e:"🏠",n:"Use code ERWJ3I2Y",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GJ6R72S1",img:"img/B0GJ6R72S1.jpg"},
 {t:"Cardinal Sympathy Memorial Gifts",c:"Home",e:"🏠",n:"Use code X3TU0BH2",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H369FFCC",img:"img/B0H369FFCC.jpg"},
 {t:"Disney Store Official Toy Story 5 Figure Set –7 Fully Sculpted Disney Figures",c:"Toys",e:"🧸",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H133TXYB",img:"img/B0H133TXYB.jpg"},
 {t:"HOME GROWN 4 Bonsai Tree Starter Kit, Christmas Gardening Gift forults",c:"Home",e:"🎄",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FQ5M335R",img:"img/B0FQ5M335R.jpg"},
