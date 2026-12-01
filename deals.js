@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TCL 55-Inch F8D Series 144Hz 4K UHD QLED Smart Fire TV, HDR, 55F8D (2026)",c:"Electronics",e:"🔌",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GL9X4LFF",img:"img/B0GL9X4LFF.jpg"},
 {t:"Lyeasw Solar Frog Garden Statues",c:"Home",e:"🏠",n:"40% off with code H98D1WX8",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FPCK5HW7",img:"img/B0FPCK5HW7.jpg"},
 {t:"Brybelly Poker Keno Game Set with Cards and Chips -ult Family Casino Board Game Night Gift Includes Deck of",c:"Grocery",e:"🛒",dt:"Dec 1",l:"https://www.amazon.com/dp/B08HZD5XMM",img:"img/B08HZD5XMM.jpg"},
 {t:"Christmas Tree Skirts (48 Inch)",c:"Home",e:"🎄",n:"Use code KY2KGJC1",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FMQ7YPLZ",img:"img/B0FMQ7YPLZ.jpg"},
