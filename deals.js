@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dog Mat for Muddy Paws, 28x20 Absorbent Indoor Door Mat Mud Mat",c:"Pets",e:"🐾",n:"Use code BEL9FK8R",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H9Y5Q44W",img:"img/B0H9Y5Q44W.jpg"},
 {t:"58 in x 19 in Full Length Mirror, Black Arched Mirror & Aluminum Frame",c:"Home",e:"🏠",n:"Use code 67CRRM4H",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HBBXCB5G",img:"img/B0HBBXCB5G.jpg"},
 {t:"AVENGERS Marvel Studios Doomsday Titan Series Doctor Doom",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FDWW5P4D",img:"img/B0FDWW5P4D.jpg"},
 {t:"Berkshire Blanket Peanuts Sherpa Throw Blanket, 480gsm Warm Reversible Heavy Thick Throw for Couch, Bed &",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GGGJ6DQ9",img:"img/B0GGGJ6DQ9.jpg"},
