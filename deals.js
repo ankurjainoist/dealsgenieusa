@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Gold Birthday Decoration Sets",c:"Home",e:"🏠",n:"Use code VU1WMNXL",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CFQ9KTH2",img:"img/B0CFQ9KTH2.jpg"},
 {t:"Kocasall 3D Crystal Ball Nightlights",c:"Home",e:"🏠",n:"Use code PH9OQNWG",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DJKWFM28",img:"img/B0DJKWFM28.jpg"},
 {t:"Tide Power PODs + Downy Laundry Detergent Pods, 63 Count",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CQKSXHKJ",img:"img/B0CQKSXHKJ.jpg"},
 {t:"Custom Self-Inking Stamps",c:"Home",e:"🏠",n:"Use code 6RTVOKE0",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HBRC13GB",img:"img/B0HBRC13GB.jpg"},
