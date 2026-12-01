@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Buddle Diaper Cream Spatulas",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CRN1SL9F",img:"img/B0CRN1SL9F.jpg"},
 {t:"Christmas Factory Building Sets",c:"Home",e:"🎄",n:"Use code W4C11P09",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FQNZB4GQ",img:"img/B0FQNZB4GQ.jpg"},
 {t:"Astercook 13-Piece Knife Sets (Purple)",c:"Kitchen",e:"🍳",dt:"Dec 1",l:"https://www.amazon.com/dp/B0G4LWZMBP",img:"img/B0G4LWZMBP.jpg"},
 {t:"Felt Bulletin Board Tiles",c:"Home",e:"🏠",n:"Use code H6CKKU9Y",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HKJFMJT5",img:"img/B0HKJFMJT5.jpg"},
