@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Arched Pantry Cabinet-71 Kitchen Pantry Cabinet with Smooth Gliding Drawers andjustable Shelf, Wood Storage",c:"Kitchen",e:"🍳",n:"40% off with code FDUMNZ7Y",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HPJK46S7",img:"img/B0HPJK46S7.jpg"},
 {t:"30PCS Norfolk Pine Stems Christmas Greenery Kit for Holiday DIY Decor",c:"Home",e:"🎄",n:"50% off with code VB9W29",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H4TVL6G8",img:"img/B0H4TVL6G8.jpg"},
 {t:"Boot Dryer for Work Boots, 4-Head Shoe Dryer with Ozone Deodorizer",c:"Home",e:"🏠",n:"35% off with code 8PUL7UA5",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FF4DSJ7P",img:"img/B0FF4DSJ7P.jpg"},
 {t:"RK Royal Kludge M87 Gaming Keyboards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H87GHS7R",img:"img/B0H87GHS7R.jpg"},
