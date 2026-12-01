@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lumbar Support Pillow for Office Chair,High Back Memory Foam Cushion",c:"Home",e:"🏠",n:"50% off with code IQS1WGA6",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HK31VSG5",img:"img/B0HK31VSG5.jpg"},
 {t:"9Ft Christmas Garland Artificial Cedar Garland 180 Branches 7-Prong Design",c:"Home",e:"🎄",n:"50% off with code BGDPK0SF",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HGF94N1P",img:"img/B0HGF94N1P.jpg"},
 {t:"Snackles ZURU (Mentos) Hippo Super Sized 14 inch Plush by ZURU, Ultra Soft Plush, Collectible Plush with Real",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0BSBD94NG",img:"img/B0BSBD94NG.jpg"},
 {t:"0.5% Retinol Serum for Face, Encapsulated Retinol Skin Booster Serum + 30%",c:"Beauty",e:"💄",n:"50% off with code Q3Q7T99C",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H9RK1Z3D",img:"img/B0H9RK1Z3D.jpg"},
