@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Nail Clippers & Files",c:"Beauty",e:"💄",n:"50% off with code BWXG1F0J",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HGFY19TF",img:"img/B0HGFY19TF.jpg"},
 {t:"Interactive Automatic Hide and Seek Cat Toy",c:"Pets",e:"🐾",n:"50% off with code 661S4AYV",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HP1DYKS5",img:"img/B0HP1DYKS5.jpg"},
 {t:"X303 Electric Air Dusters",c:"Home",e:"🏠",n:"Use code BCUGRWB7",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H2M31FX4",img:"img/B0H2M31FX4.jpg"},
 {t:"Birthday Gifts for Women, 2026 Christmas Gifts for Her",c:"Fashion",e:"🎄",n:"Use code 2MCVCLN6",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FPM4YWDM",img:"img/B0FPM4YWDM.jpg"},
