@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Loprfonase Espresso Tamping Mats",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GZD25M83",img:"img/B0GZD25M83.jpg"},
 {t:"OIASKET Woven Storage Baskets",c:"Home",e:"🏠",n:"Clip the 45% coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DP4WBFGT",img:"img/B0DP4WBFGT.jpg"},
 {t:"Giftgarden Christmas Village Centerpieces",c:"Home",e:"🎄",n:"Use code OCSQTLNG",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FBWC4YGL",img:"img/B0FBWC4YGL.jpg"},
 {t:"Bare Home Deep Pocket 22 in Sheet Set 1800 Ultra-Soft (Full, Black)",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DC1K526M",img:"img/B0DC1K526M.jpg"},
