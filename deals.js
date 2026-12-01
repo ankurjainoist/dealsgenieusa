@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ergonomic Kneeling Chairs",c:"Home",e:"🏠",n:"Use code SITBETTER10",dt:"Dec 1",l:"https://www.amazon.com/dp/B09TR668V5",img:"img/B09TR668V5.jpg"},
 {t:"Waterdrop C2S Countertop Water Filters",c:"Home",e:"🏠",n:"Use code MKVRQ4MA",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GYRWYBZY",img:"img/B0GYRWYBZY.jpg"},
 {t:"Buddle Diaper Cream Spatulas",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CRN1SL9F",img:"img/B0CRN1SL9F.jpg"},
 {t:"Christmas Factory Building Sets",c:"Home",e:"🎄",n:"Use code W4C11P09",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FQNZB4GQ",img:"img/B0FQNZB4GQ.jpg"},
