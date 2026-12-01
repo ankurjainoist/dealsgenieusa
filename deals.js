@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TempPro Digital Hygrometers",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B07WCR5Y4B",img:"img/B07WCR5Y4B.jpg"},
 {t:"Zeagoo Womens Ribbed Knit Tees",c:"Fashion",e:"👗",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GTVSGDPK",img:"img/B0GTVSGDPK.jpg"},
 {t:"Hexgears Mag68 Gaming Keyboards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FT3HTHGW",img:"img/B0FT3HTHGW.jpg"},
 {t:"This color only",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0B5XZN7QZ",img:"img/B0B5XZN7QZ.jpg"},
