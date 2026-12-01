@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NuPhy Air75 V3 Mechanical Keyboards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FFFR1CDQ",img:"img/B0FFFR1CDQ.jpg"},
 {t:"PREGGO Conception Support for Her with CoQ10 – OBGYN-Formulated, 30-Day",c:"Health",e:"💊",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CXJG8GXC",img:"img/B0CXJG8GXC.jpg"},
 {t:"Ray-Ban RB4165 Justin Classic Square Sunglasses for Men for Women",c:"Fashion",e:"👗",dt:"Nov 30",l:"https://www.amazon.com/dp/B0052SDMJQ",img:"img/B0052SDMJQ.jpg"},
 {t:"100ft Permanent Outdoor Lights, 72 RGB, App Control, IP67",c:"Home",e:"🏠",n:"Use code ID64UPSB",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HC23BC9K",img:"img/B0HC23BC9K.jpg"},
