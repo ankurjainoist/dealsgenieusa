@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Split Fiction, Nintendo Switch 2, Cartridge I VideoGame, English",c:"Games",e:"🎮",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HJB9K9Y7",img:"img/B0HJB9K9Y7.jpg"},
 {t:"Café Express Finish 2-Slice Toaster with Wide Slots, Bagel Mode",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HFTD8D69",img:"img/B0HFTD8D69.jpg"},
 {t:"12FT Giant Christmas Inflatables Decorations Outdoor Gingerbread Girl with Bright Full-Body LEDs, Large",c:"Home",e:"🎄",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HCNJWLJG",img:"img/B0HCNJWLJG.jpg"},
 {t:"CUSHIONAIRE Masha Knee High Boots for Women with Pointed Toe Stiletto Heel",c:"Fashion",e:"👗",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HN43CGDN",img:"img/B0HN43CGDN.jpg"},
