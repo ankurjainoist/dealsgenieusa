@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Brybelly Poker Keno Game Set with Cards and Chips -ult Family Casino Board Game Night Gift Includes Deck of",c:"Grocery",e:"🛒",dt:"Dec 1",l:"https://www.amazon.com/dp/B08HZD5XMM",img:"img/B08HZD5XMM.jpg"},
 {t:"Christmas Tree Skirts (48 Inch)",c:"Home",e:"🎄",n:"Use code KY2KGJC1",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FMQ7YPLZ",img:"img/B0FMQ7YPLZ.jpg"},
 {t:"Momcozy Baby Scales",c:"Baby",e:"👶",n:"Use code 85OUDHUW",dt:"Dec 1",l:"https://www.amazon.com/dp/B0F18VQQFR",img:"img/B0F18VQQFR.jpg"},
 {t:"Ergonomic Kneeling Chairs",c:"Home",e:"🏠",n:"Use code SITBETTER10",dt:"Dec 1",l:"https://www.amazon.com/dp/B09TR668V5",img:"img/B09TR668V5.jpg"},
