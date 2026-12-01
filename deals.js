@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cocostar Magic Foam Paint Kits",c:"Home",e:"🏠",n:"Use code XVUEJJM2",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FS217Z5F",img:"img/B0FS217Z5F.jpg"},
 {t:"Smart Purse Lights",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0F8MXQ7MX",img:"img/B0F8MXQ7MX.jpg"},
 {t:"Pet Carriers for Small Dogs & Cats",c:"Pets",e:"🐾",n:"60% off with code YHPGWK4S",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H2DTNHWJ",img:"img/B0H2DTNHWJ.jpg"},
 {t:"Modern Pendant Lights, LED Pendant Light Fixtures for Kitchen Island, 3000K LED Pendant Lighting for Bedroom",c:"Kitchen",e:"🍳",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FXDWBCZP",img:"img/B0FXDWBCZP.jpg"},
