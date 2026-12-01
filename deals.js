@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Quaker Life Breakfast Cereal,Original,13oz Boxes,(Pack of 6",c:"Grocery",e:"🛒",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GHCSLXNW",img:"img/B0GHCSLXNW.jpg"},
 {t:"Foldable Tote Bag Keychain",c:"Fashion",e:"👗",n:"50% off with code BD3KN8TU",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HSVQ39GZ"},
 {t:"Foldable Wooden High Chair",c:"Home",e:"🏠",n:"45% off with code PPMXFXB3",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HF4NVYMH",img:"img/B0HF4NVYMH.jpg"},
 {t:"2-in-1 Baby Bassinet, Bedside Sleeper, Mesh Sides, Wheels & Storage Basket",c:"Baby",e:"👶",n:"50% off with code 5MZV34MT",dt:"Dec 1",l:"https://www.amazon.com/dp/B0D471KC5P",img:"img/B0D471KC5P.jpg"},
