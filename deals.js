@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Zeoprix Travel Neck Pillows",c:"Home",e:"🏠",n:"Use code RDBNQQ5E",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FCSM9THX",img:"img/B0FCSM9THX.jpg"},
 {t:"Queen Waterproof Bamboo Mattress Protector",c:"Home",e:"🏠",n:"50% off with code 4KOS32Q1",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CJB4XKQQ",img:"img/B0CJB4XKQQ.jpg"},
 {t:"Only (Reg. )",c:"Home",e:"🏠",n:"50% off with code U31RDVZC",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GY32GFH7",img:"img/B0GY32GFH7.jpg"},
 {t:"Quaker Life Breakfast Cereal,Original,13oz Boxes,(Pack of 6",c:"Grocery",e:"🛒",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GHCSLXNW",img:"img/B0GHCSLXNW.jpg"},
