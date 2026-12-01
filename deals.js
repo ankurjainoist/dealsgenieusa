@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Drunk Elephant D-Bronzi Sunshine DROPS - Bronzing Color Serum DROPS - Clean Clinical Skincare - Cruelty-Free",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B07DXLBZGF",img:"img/B07DXLBZGF.jpg"},
 {t:"Wireless Security Cameras (4MP)",c:"Electronics",e:"🔌",n:"40% off with code F18IYJWL",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HF7XZHPY",img:"img/B0HF7XZHPY.jpg"},
 {t:"Drunk Elephant Sili Body Lotion - 240 ml/8 fl oz - Lightweight Daily Lotion - Clean Clinical Skincare -",c:"Beauty",e:"💄",dt:"Dec 1",l:"https://www.amazon.com/dp/B084MMSHFW",img:"img/B084MMSHFW.jpg"},
 {t:"National Geographic Pottery Wheel for Kids Complete Beginner Kit",c:"Kids",e:"🎨",dt:"Dec 1",l:"https://www.amazon.com/dp/B093MCN1QQ",img:"img/B093MCN1QQ.jpg"},
