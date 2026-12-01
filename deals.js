@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sol de Janeiro Hair & Body Perfume Mist Bundle, 590ml Cheirosa Fragrances",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GNW3W8J9",img:"img/B0GNW3W8J9.jpg"},
 {t:"Lavazza Tabl Espresso Machines",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H3QL8K5J",img:"img/B0H3QL8K5J.jpg"},
 {t:"Hummingbird Solar Lights",c:"Home",e:"🏠",n:"Use code 56PMT34Q",dt:"Nov 30",l:"https://www.amazon.com/dp/B0F8VLYBPD",img:"img/B0F8VLYBPD.jpg"},
 {t:"Dinosaur Baby Security Blankets",c:"Baby",e:"👶",n:"50% off with code IQEM1XZ4",dt:"Nov 30",l:"https://www.amazon.com/dp/B0D6LF8XRH",img:"img/B0D6LF8XRH.jpg"},
