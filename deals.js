@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Drunk Elephant Sili Body Lotion - 240 ml/8 fl oz - Lightweight Daily Lotion - Clean Clinical Skincare -",c:"Beauty",e:"💄",dt:"Dec 1",l:"https://www.amazon.com/dp/B084MMSHFW",img:"img/B084MMSHFW.jpg"},
 {t:"National Geographic Pottery Wheel for Kids Complete Beginner Kit",c:"Kids",e:"🎨",dt:"Dec 1",l:"https://www.amazon.com/dp/B093MCN1QQ",img:"img/B093MCN1QQ.jpg"},
 {t:"Purina Tidy Cats Lightweight Litters",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B07KYBW95S",img:"img/B07KYBW95S.jpg"},
 {t:"Magnetic RV Screen Doors",c:"Home",e:"🏠",n:"50% off with code PRF3XSTW",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GY88LQ14",img:"img/B0GY88LQ14.jpg"},
