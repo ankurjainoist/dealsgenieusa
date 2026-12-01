@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sol de Janeiro Cheirosa Perfume Mists",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HK2T4WNX",img:"img/B0HK2T4WNX.jpg"},
 {t:"OLAPLEX Curl Shampoos",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HF9X4WSJ",img:"img/B0HF9X4WSJ.jpg"},
 {t:"Olay Super Cream Face Moisturizers SPF 30",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FRNPBM2Q",img:"img/B0FRNPBM2Q.jpg"},
 {t:"Turtle Beach Rematch Wireless Controllers (Starry Dream)",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HGD5KN33",img:"img/B0HGD5KN33.jpg"},
