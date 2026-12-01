@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Laapee Acoustic Wall Panels",c:"Home",e:"🏠",n:"40% off with code W6PJ9UYI",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DQ42P92K",img:"img/B0DQ42P92K.jpg"},
 {t:"Ultrasound Picture Frames",c:"Home",e:"🏠",n:"Use code AWSWTUWL",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H97Q9TNK",img:"img/B0H97Q9TNK.jpg"},
 {t:"SATA 2000A Jump Starters",c:"Home",e:"🏠",n:"Use code IPILXIKI",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GWV6FTPR",img:"img/B0GWV6FTPR.jpg"},
 {t:"VALEHOWL Camping Sleeping Pads",c:"Home",e:"🏠",n:"Use code EHCT33SX",dt:"Nov 30",l:"https://www.amazon.com/dp/B0C8YTVJ28",img:"img/B0C8YTVJ28.jpg"},
