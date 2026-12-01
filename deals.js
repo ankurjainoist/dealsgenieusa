@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Blue Buffalo Bits Chicken Training Treats, 1 oz, 12 ct",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B09S6R7R66",img:"img/B09S6R7R66.jpg"},
 {t:"Gold Birthday Decoration Sets",c:"Home",e:"🏠",n:"Use code VU1WMNXL",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CFQ9KTH2",img:"img/B0CFQ9KTH2.jpg"},
 {t:"Kocasall 3D Crystal Ball Nightlights",c:"Home",e:"🏠",n:"Use code PH9OQNWG",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DJKWFM28",img:"img/B0DJKWFM28.jpg"},
 {t:"Tide Power PODs + Downy Laundry Detergent Pods, 63 Count",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CQKSXHKJ",img:"img/B0CQKSXHKJ.jpg"},
