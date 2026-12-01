@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Charmin Ultra Soft Toilet Paper, 6 Mega Rolls = 24 Regular Rolls",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FLFR269F",img:"img/B0FLFR269F.jpg"},
 {t:"Electric Nail Clippers & Files",c:"Beauty",e:"💄",n:"50% off with code BWXG1F0J",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HGFY19TF",img:"img/B0HGFY19TF.jpg"},
 {t:"Interactive Automatic Hide and Seek Cat Toy",c:"Pets",e:"🐾",n:"50% off with code 661S4AYV",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HP1DYKS5",img:"img/B0HP1DYKS5.jpg"},
 {t:"X303 Electric Air Dusters",c:"Home",e:"🏠",n:"Use code BCUGRWB7",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H2M31FX4",img:"img/B0H2M31FX4.jpg"},
