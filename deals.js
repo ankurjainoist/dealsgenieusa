@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"This color only",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0B5XZN7QZ",img:"img/B0B5XZN7QZ.jpg"},
 {t:"RawChemistry Raw Pheromone-InfUsed Men’s Cologne, 1 Ounce",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B08GG7VBJ8",img:"img/B08GG7VBJ8.jpg"},
 {t:"Starlink Wall Mounts",c:"Home",e:"🏠",n:"Use code MMTMVLDG",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HR4NX7GN",img:"img/B0HR4NX7GN.jpg"},
 {t:"Hero Blockvent Calendars",c:"Home",e:"🏠",n:"Use code A6RCV798",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FMRF49F2",img:"img/B0FMRF49F2.jpg"},
