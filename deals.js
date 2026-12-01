@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ray-Ban RB4165 Justin Classic Square Sunglasses for Men for Women",c:"Fashion",e:"👗",dt:"Nov 30",l:"https://www.amazon.com/dp/B0052SDMJQ",img:"img/B0052SDMJQ.jpg"},
 {t:"100ft Permanent Outdoor Lights, 72 RGB, App Control, IP67",c:"Home",e:"🏠",n:"Use code ID64UPSB",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HC23BC9K",img:"img/B0HC23BC9K.jpg"},
 {t:"Laapee Acoustic Wall Panels",c:"Home",e:"🏠",n:"40% off with code W6PJ9UYI",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DQ42P92K",img:"img/B0DQ42P92K.jpg"},
 {t:"Ultrasound Picture Frames",c:"Home",e:"🏠",n:"Use code AWSWTUWL",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H97Q9TNK",img:"img/B0H97Q9TNK.jpg"},
