@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TALIX Zeta Laptop Power Banks",c:"Electronics",e:"🔌",n:"Use code XQJIZBJT",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HDZ6GVZX",img:"img/B0HDZ6GVZX.jpg"},
 {t:"AROEVE Hot Air Styler Brushes",c:"Home",e:"🏠",n:"Use code PAJ62R93",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GVDNXGZ5",img:"img/B0GVDNXGZ5.jpg"},
 {t:"Oakley Holbrook XL Sunglasses",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B077Z6Y9QF",img:"img/B077Z6Y9QF.jpg"},
 {t:"Bartesian Duet Cocktail Maker - Capsule Machine for Home Bar",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0BRNZKT4H",img:"img/B0BRNZKT4H.jpg"},
