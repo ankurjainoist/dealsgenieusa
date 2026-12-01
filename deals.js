@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Folgers Black Silk Instant Coffee, Dark Roast, 6 Jars",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GGVNWMSH",img:"img/B0GGVNWMSH.jpg"},
 {t:"BePuzzled, Dragon Deluxe Original 3D Crystal Puzzle, Ages 12 and Up",c:"Toys",e:"🧸",dt:"Dec 1",l:"https://www.amazon.com/dp/B078214NKD",img:"img/B078214NKD.jpg"},
 {t:"Check yours",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B07XCVX9B1",img:"img/B07XCVX9B1.jpg"},
 {t:"Mini Magnetic Tiles Learn Letters Travel Toys for 3+ Year Old Boys Girls",c:"Toys",e:"🧸",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HMBPJ568",img:"img/B0HMBPJ568.jpg"},
