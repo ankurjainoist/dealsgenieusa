@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kleenex Ultra Soft Facial Tissues",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CTD3M2HD",img:"img/B0CTD3M2HD.jpg"},
 {t:"VEEKTOMX Portable Power Banks",c:"Home",e:"🏠",n:"Use code JAA3WSBN",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GFDYHMB7",img:"img/B0GFDYHMB7.jpg"},
 {t:"Cordless Hair Straightener Brushes",c:"Beauty",e:"💄",n:"Use code EOV1T58J",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GXJW4LXD",img:"img/B0GXJW4LXD.jpg"},
 {t:"Starbucks by Nespresso Original, Single-Origin Colombia, 50-count",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B07Q1DSJ1R",img:"img/B07Q1DSJ1R.jpg"},
