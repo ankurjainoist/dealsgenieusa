@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bare Home Deep Pocket 22 in Sheet Set 1800 Ultra-Soft (Full, Black)",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DC1K526M",img:"img/B0DC1K526M.jpg"},
 {t:"ML Lighting Beverlly 3-Light Chandelier Ceiling Light Matte Black",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0BNTKM852",img:"img/B0BNTKM852.jpg"},
 {t:"LLZ iPhone 15 Cases with Strap",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CYZFTY5W",img:"img/B0CYZFTY5W.jpg"},
 {t:"Kodak x Barbie Instant Smartphone Portable Photo Printer, Full Color, Wireless, Zink 2x3” (5.1x7.5 cm)",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DJTLYR3S",img:"img/B0DJTLYR3S.jpg"},
