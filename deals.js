@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JWJ Mens Athletic Gym Workout Shorts Lightweight Quick Dry Running Basketball Shorts with Zipper Pockets",c:"Fashion",e:"👗",n:"Use code V6BPNSYE",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DPKCFXSD",img:"img/B0DPKCFXSD.jpg"},
 {t:"Grand Theft Auto V - PlayStation 5",c:"Games",e:"🎮",dt:"Dec 1",l:"https://www.amazon.com/dp/B09WC3DX9Q",img:"img/B09WC3DX9Q.jpg"},
 {t:"Bumble Bee Albacore Tuna Cans",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B002XPPAA0",img:"img/B002XPPAA0.jpg"},
 {t:"VASAGLE Set of 2 Rocking Chairs Bundle, with Footrest, Gray",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HRV3M8Z9",img:"img/B0HRV3M8Z9.jpg"},
