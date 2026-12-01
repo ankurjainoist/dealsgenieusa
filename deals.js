@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tide Power PODs + Downy Laundry Detergent Pods, 63 Count",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CQKSXHKJ",img:"img/B0CQKSXHKJ.jpg"},
 {t:"Custom Self-Inking Stamps",c:"Home",e:"🏠",n:"Use code 6RTVOKE0",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HBRC13GB",img:"img/B0HBRC13GB.jpg"},
 {t:"Bissell PowerClean Pet Vacuums",c:"Pets",e:"🐾",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DQLLPYGM",img:"img/B0DQLLPYGM.jpg"},
 {t:"Doritos Tortilla Chips Variety Pack",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B08QLWY7ZG",img:"img/B08QLWY7ZG.jpg"},
