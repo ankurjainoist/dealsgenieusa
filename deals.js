@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dixie Large Paper Plates 10 Inch, 150 Ct Disposable Paper Plate Pack",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B074PY4Y8Y",img:"img/B074PY4Y8Y.jpg"},
 {t:"Rachael Ray Cook + Create Nonstick Frying Pan/Skillet, 10 Inch - Almond",c:"Kitchen",e:"🍳",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CCZRJPH7",img:"img/B0CCZRJPH7.jpg"},
 {t:"Gaming Headsets with Microphone",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GCZX49TZ",img:"img/B0GCZX49TZ.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DD5TF8YG",img:"img/B0DD5TF8YG.jpg"},
