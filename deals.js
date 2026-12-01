@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Tree Skirts (48 Inch)",c:"Home",e:"🎄",n:"Use code KY2KGJC1",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FMQ7YPLZ",img:"img/B0FMQ7YPLZ.jpg"},
 {t:"Momcozy Baby Scales",c:"Baby",e:"👶",n:"Use code 85OUDHUW",dt:"Dec 1",l:"https://www.amazon.com/dp/B0F18VQQFR",img:"img/B0F18VQQFR.jpg"},
 {t:"Ergonomic Kneeling Chairs",c:"Home",e:"🏠",n:"Use code SITBETTER10",dt:"Dec 1",l:"https://www.amazon.com/dp/B09TR668V5",img:"img/B09TR668V5.jpg"},
 {t:"Waterdrop C2S Countertop Water Filters",c:"Home",e:"🏠",n:"Use code MKVRQ4MA",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GYRWYBZY",img:"img/B0GYRWYBZY.jpg"},
