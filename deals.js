@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Inception Series-Soccer Balls Size 5 Professional Athlete 3D Particle PU Leather Provide Comfortable Foot",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FSKNNMFW",img:"img/B0FSKNNMFW.jpg"},
 {t:"3-Arm Desk Microphone Stands",c:"Home",e:"🏠",n:"50% off with code K5PZR3JJ",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H25MCVNZ",img:"img/B0H25MCVNZ.jpg"},
 {t:"Cesar Classic Loaf in Sauce Wet Dog Food, Meaty Selects, 3.5 oz, 36 count",c:"Pets",e:"🐾",dt:"Dec 1",l:"https://www.amazon.com/dp/B071J1BFTX",img:"img/B071J1BFTX.jpg"},
 {t:"Folgers Black Silk Instant Coffee, Dark Roast, 6 Jars",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GGVNWMSH",img:"img/B0GGVNWMSH.jpg"},
