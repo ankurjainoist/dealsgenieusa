@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"XL Dog Crate Furniture (Grey)",c:"Pets",e:"🐾",n:"50% off with code J9QAPO1A",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HNVRPR8K",img:"img/B0HNVRPR8K.jpg"},
 {t:"Womens Pajama Sets Soft Button Up Pjs Cute Short Sleeve Lounge Set",c:"Fashion",e:"👗",n:"50% off with code Q2V3IXBZ",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HMJCV8PV",img:"img/B0HMJCV8PV.jpg"},
 {t:"BESWON Universal Handgun Cleaning Kits",c:"Home",e:"🏠",n:"Use code CP78XWXN",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GZW5BZTG",img:"img/B0GZW5BZTG.jpg"},
 {t:"Princess Dress Up for Girls 4-6, Toys for Girls, Unicorn Cape Set",c:"Fashion",e:"👗",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CBQ52S46",img:"img/B0CBQ52S46.jpg"},
