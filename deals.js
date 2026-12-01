@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Starlink Wall Mounts",c:"Home",e:"🏠",n:"Use code MMTMVLDG",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HR4NX7GN",img:"img/B0HR4NX7GN.jpg"},
 {t:"Hero Blockvent Calendars",c:"Home",e:"🏠",n:"Use code A6RCV798",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FMRF49F2",img:"img/B0FMRF49F2.jpg"},
 {t:"NuPhy Air75 V3 Mechanical Keyboards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0FFFR1CDQ",img:"img/B0FFFR1CDQ.jpg"},
 {t:"PREGGO Conception Support for Her with CoQ10 – OBGYN-Formulated, 30-Day",c:"Health",e:"💊",n:"Clip the coupon",dt:"Nov 30",l:"https://www.amazon.com/dp/B0CXJG8GXC",img:"img/B0CXJG8GXC.jpg"},
