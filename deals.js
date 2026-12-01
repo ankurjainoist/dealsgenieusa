@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Birthday Gifts for Women, 2026 Christmas Gifts for Her",c:"Fashion",e:"🎄",n:"Use code 2MCVCLN6",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FPM4YWDM",img:"img/B0FPM4YWDM.jpg"},
 {t:"Smart Ring for Women Men, Two-Tone Gold Silver Health Tracker Ring with Sleep Heart Rate Blood Oxygen Monitor",c:"Electronics",e:"🔌",n:"Use code H1SMARTRING",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H8XPHPPF",img:"img/B0H8XPHPPF.jpg"},
 {t:"Dog Mat for Muddy Paws, 28x20 Absorbent Indoor Door Mat Mud Mat",c:"Pets",e:"🐾",n:"Use code BEL9FK8R",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H9Y5Q44W",img:"img/B0H9Y5Q44W.jpg"},
 {t:"58 in x 19 in Full Length Mirror, Black Arched Mirror & Aluminum Frame",c:"Home",e:"🏠",n:"Use code 67CRRM4H",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HBBXCB5G",img:"img/B0HBBXCB5G.jpg"},
