@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Doritos Tortilla Chips Variety Pack",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B08QLWY7ZG",img:"img/B08QLWY7ZG.jpg"},
 {t:"Don’t miss it - Amazon business",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HBBGJ9YT",img:"img/B0HBBGJ9YT.jpg"},
 {t:"Velenyth Baby Sorting Activity Toys",c:"Baby",e:"👶",n:"Use code JFFNNMD5",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GY39529G",img:"img/B0GY39529G.jpg"},
 {t:"Baby Car Cameras (1080P)",c:"Baby",e:"👶",n:"Use code EI8GE9IN",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H8SS119B",img:"img/B0H8SS119B.jpg"},
