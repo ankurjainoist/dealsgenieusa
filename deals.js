@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DD5TF8YG",img:"img/B0DD5TF8YG.jpg"},
 {t:"NEXHOME PRO Cooling Comforters (Queen)",c:"Home",e:"🏠",n:"50% off with code LL5UPJGI",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GH7KW6CZ",img:"img/B0GH7KW6CZ.jpg"},
 {t:"Kids Light-Up Roller Shoes",c:"Fashion",e:"👗",n:"Use code UAB7FNCW",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CGB33LYN",img:"img/B0CGB33LYN.jpg"},
 {t:"Zeoprix Travel Neck Pillows",c:"Home",e:"🏠",n:"Use code RDBNQQ5E",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FCSM9THX",img:"img/B0FCSM9THX.jpg"},
