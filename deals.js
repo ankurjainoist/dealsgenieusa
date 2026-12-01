@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bakken 5 Quart Ceramic Coated Stock Pot with Lid, Easy to Clean Nonstick Pot, Tempered Glass Lid, Riveted",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FWTVL83G",img:"img/B0FWTVL83G.jpg"},
 {t:"BAMBANG Bread Box, Double Layer Bamboo Bread Bin for Homemade Bread Bakers and Corner Kitchen Countertop with",c:"Kitchen",e:"🍳",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FWBBGCD8",img:"img/B0FWBBGCD8.jpg"},
 {t:"Inception Series-Soccer Balls Size 5 Professional Athlete 3D Particle PU Leather Provide Comfortable Foot",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FSKNNMFW",img:"img/B0FSKNNMFW.jpg"},
 {t:"3-Arm Desk Microphone Stands",c:"Home",e:"🏠",n:"50% off with code K5PZR3JJ",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H25MCVNZ",img:"img/B0H25MCVNZ.jpg"},
