@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KitchenAid Kitchen Towels (4-Pack)",c:"Kitchen",e:"🍳",dt:"Nov 30",l:"https://www.amazon.com/dp/B08J8CM68R",img:"img/B08J8CM68R.jpg"},
 {t:"DAE Prickly Pear Hair Oils",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B09J1L5KXF",img:"img/B09J1L5KXF.jpg"},
 {t:"Sol de Janeiro Hair & Body Perfume Mist Bundle, 590ml Cheirosa Fragrances",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GNW3W8J9",img:"img/B0GNW3W8J9.jpg"},
 {t:"Lavazza Tabl Espresso Machines",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H3QL8K5J",img:"img/B0H3QL8K5J.jpg"},
