@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lavazza Tabl Espresso Machines",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H3QL8K5J",img:"img/B0H3QL8K5J.jpg"},
 {t:"Hummingbird Solar Lights",c:"Home",e:"🏠",n:"Use code 56PMT34Q",dt:"Nov 30",l:"https://www.amazon.com/dp/B0F8VLYBPD",img:"img/B0F8VLYBPD.jpg"},
 {t:"Dinosaur Baby Security Blankets",c:"Baby",e:"👶",n:"50% off with code IQEM1XZ4",dt:"Nov 30",l:"https://www.amazon.com/dp/B0D6LF8XRH",img:"img/B0D6LF8XRH.jpg"},
 {t:"Queen Bedsure Boho Comforter Sets",c:"Home",e:"🏠",n:"Use code 3QPPAONA",dt:"Nov 30",l:"https://www.amazon.com/dp/B0D2C51KBV",img:"img/B0D2C51KBV.jpg"},
