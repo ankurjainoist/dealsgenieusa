@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nusoulra 72-Color Acrylic Paint Markers",c:"Kids",e:"🎨",n:"40% off with code ZKGZR8RN",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GM1M7GHQ",img:"img/B0GM1M7GHQ.jpg"},
 {t:"Bemkiru Nintendo Switch Chargers",c:"Games",e:"🎮",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GVYJMPQG",img:"img/B0GVYJMPQG.jpg"},
 {t:"Men Women Neoprene Cell Phone Sleeve Pouch Case Bag with Crossbody Strap/Neck Lanyard 7.5 X 4.3 in (Geometric",c:"Fashion",e:"👗",dt:"Dec 1",l:"https://www.amazon.com/dp/B0G59TJB2W",img:"img/B0G59TJB2W.jpg"},
 {t:"Cocostar Magic Foam Paint Kits",c:"Home",e:"🏠",n:"Use code XVUEJJM2",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FS217Z5F",img:"img/B0FS217Z5F.jpg"},
