@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VALEHOWL Camping Sleeping Pads",c:"Home",e:"🏠",n:"Use code EHCT33SX",dt:"Nov 30",l:"https://www.amazon.com/dp/B0C8YTVJ28",img:"img/B0C8YTVJ28.jpg"},
 {t:"Printer Stands with Storage",c:"Home",e:"🏠",n:"Use code 5B7708VM",dt:"Nov 30",l:"https://www.amazon.com/dp/B0G1SXQ3WB",img:"img/B0G1SXQ3WB.jpg"},
 {t:"Folding Sleeper Sofas (Olive)",c:"Home",e:"🏠",n:"Use code 8OK31I7T",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GS4GQ5VC",img:"img/B0GS4GQ5VC.jpg"},
 {t:"Hedwerx Sport Headbands",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Nov 30",l:"https://www.amazon.com/dp/B0DD361YJG",img:"img/B0DD361YJG.jpg"},
