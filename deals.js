@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Snackles ZURU (Mentos) Hippo Super Sized 14 inch Plush by ZURU, Ultra Soft Plush, Collectible Plush with Real",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0BSBD94NG",img:"img/B0BSBD94NG.jpg"},
 {t:"0.5% Retinol Serum for Face, Encapsulated Retinol Skin Booster Serum + 30%",c:"Beauty",e:"💄",n:"50% off with code Q3Q7T99C",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H9RK1Z3D",img:"img/B0H9RK1Z3D.jpg"},
 {t:"15-Pack Vacuum Storage Bags for Travel with Cordless Electric Pump",c:"Home",e:"🏠",n:"50% off with code XPIVL3FX",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HJL3B8P3",img:"img/B0HJL3B8P3.jpg"},
 {t:"Arched Pantry Cabinet-71 Kitchen Pantry Cabinet with Smooth Gliding Drawers andjustable Shelf, Wood Storage",c:"Kitchen",e:"🍳",n:"40% off with code FDUMNZ7Y",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HPJK46S7",img:"img/B0HPJK46S7.jpg"},
