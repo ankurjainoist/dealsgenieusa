@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Caboodles Pretty in Petite Makeup Boxes",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B084TFPNW9",img:"img/B084TFPNW9.jpg"},
 {t:"TULA Plumping Lip Glosses",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0D9PDYCG1",img:"img/B0D9PDYCG1.jpg"},
 {t:"Sol de Janeiro Cheirosa Perfume Mists",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HK2T4WNX",img:"img/B0HK2T4WNX.jpg"},
 {t:"OLAPLEX Curl Shampoos",c:"Beauty",e:"💄",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HF9X4WSJ",img:"img/B0HF9X4WSJ.jpg"},
