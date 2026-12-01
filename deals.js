@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Selfie Monitor Screen, Wireless Magnetic Back Camera Monitor with Metal Body",c:"Electronics",e:"🔌",n:"Use code B1IW1XP3",dt:"Nov 30",l:"https://www.amazon.com/dp/B0GWV5BFZQ",img:"img/B0GWV5BFZQ.jpg"},
 {t:"Obsession (2026) - Collector’s Edition Blu-ray + Digital",c:"Home",e:"🏠",dt:"Nov 30",l:"https://www.amazon.com/dp/B0H42NZYC3",img:"img/B0H42NZYC3.jpg"},
 {t:"RC Excavator Toy Gift",c:"Toys",e:"🧸",n:"50% off with code YTPQJ775",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HFVGLRYK",img:"img/B0HFVGLRYK.jpg"},
 {t:"Cordless Glue Gun",c:"Home",e:"🏠",n:"35% off with code G7NXMBSV",dt:"Nov 30",l:"https://www.amazon.com/dp/B0HJZHT7P1",img:"img/B0HJZHT7P1.jpg"},
