@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AVENGERS Marvel Studios Doomsday Titan Series Doctor Doom",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FDWW5P4D",img:"img/B0FDWW5P4D.jpg"},
 {t:"Berkshire Blanket Peanuts Sherpa Throw Blanket, 480gsm Warm Reversible Heavy Thick Throw for Couch, Bed &",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GGGJ6DQ9",img:"img/B0GGGJ6DQ9.jpg"},
 {t:"HEYDUDE Womens Wendy Cozy Slipper, Faux Shearling Upper",c:"Fashion",e:"👗",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FKMZ9CDZ",img:"img/B0FKMZ9CDZ.jpg"},
 {t:"Jorceray Luxury Spa Gift Baskets",c:"Home",e:"🏠",n:"Use code 3S74PZKE",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FLX5Q3DB",img:"img/B0FLX5Q3DB.jpg"},
