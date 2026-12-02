@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Steel Tongue Drums (Malachite Green)",c:"Home",e:"🏠",n:"50% off with code CFLTMSH0",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H1T8X79W",img:"img/B0H1T8X79W.jpg"},
 {t:"Orange LED Flameless Spiral Taper Candles, 9.8 in Real Wax, Halloween Decor",c:"Home",e:"🎃",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FDKLXTF3",img:"img/B0FDKLXTF3.jpg"},
 {t:"Toddlers Portable Potty Training Seat, Travel Folding Potty Seat for Toddlers Boys & Girls, Non-Slip-Blue",c:"Baby",e:"👶",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H2DKY23Q",img:"img/B0H2DKY23Q.jpg"},
 {t:"Sourbellies Apple Cider Vinegar Shots",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0DWJJ46GW",img:"img/B0DWJJ46GW.jpg"},
