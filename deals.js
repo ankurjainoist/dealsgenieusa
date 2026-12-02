@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Maxx Action Dig Rig Dump Trucks",c:"Auto",e:"🚗",dt:"Dec 2",l:"https://www.amazon.com/dp/B0BCXFP7VT",img:"img/B0BCXFP7VT.jpg"},
 {t:"Graffiti Art Zombie Green Scary Walking Dead Bedside Table Lamps with USB Port for Bedroom Lamp Accent Table",c:"Kids",e:"🎨",dt:"Dec 2",l:"https://www.amazon.com/dp/B0DDC85HSP",img:"img/B0DDC85HSP.jpg"},
 {t:"UPRUBE Vacuum Sealers",c:"Home",e:"🏠",n:"Clip the 49% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HSVYC2C9",img:"img/B0HSVYC2C9.jpg"},
 {t:"MOFREE Beaded Apple Watch Bands",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0CYPQBGG3",img:"img/B0CYPQBGG3.jpg"},
