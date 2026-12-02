@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Safari Ltd. Basking Shark Figurines",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0012MZQYA",img:"img/B0012MZQYA.jpg"},
 {t:"JSKNB Rechargeable LED Spotlights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0CNQNG6WT",img:"img/B0CNQNG6WT.jpg"},
 {t:"CFKEJI Fog Machines with LED Lights",c:"Home",e:"🏠",n:"40% off with code JDLURJ5C",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HNVLGS26",img:"img/B0HNVLGS26.jpg"},
 {t:"Stouchi Anki Remotes",c:"Home",e:"🏠",n:"50% off with code WQLED0MR",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H1CHSMQ2",img:"img/B0H1CHSMQ2.jpg"},
