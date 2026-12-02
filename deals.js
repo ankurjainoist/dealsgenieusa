@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"YoungsTex Plaid Velvet Curtains--2 Panels for most options",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H6F239KR",img:"img/B0H6F239KR.jpg"},
 {t:"S.Fine Paint Thickness Gauges",c:"Home",e:"🏠",n:"40% off with code NIAKXOF4",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HHN73B58",img:"img/B0HHN73B58.jpg"},
 {t:"Waterless Essential Oil DiffUser Starter Kit with 5 Scent Oils – Cold Air Scent Machine, 1000 Sq Ft Coverage",c:"Home",e:"🏠",n:"45% off with code 1J5SMD3S",dt:"Dec 2",l:"https://www.amazon.com/dp/B0GS58RZHH",img:"img/B0GS58RZHH.jpg"},
 {t:"Striped Cafe Kitchen Curtains",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B09C5SWQ48",img:"img/B09C5SWQ48.jpg"},
