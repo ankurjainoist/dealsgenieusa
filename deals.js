@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"8-Foot Christmas Nutcracker Inflatables",c:"Home",e:"🎄",n:"50% off with code J6TKN935",dt:"Dec 2",l:"https://www.amazon.com/dp/B0DG2MWNK8",img:"img/B0DG2MWNK8.jpg"},
 {t:"Sulugood Cordless Roller Blinds",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B09SKTHSFY",img:"img/B09SKTHSFY.jpg"},
 {t:"Safari Ltd. Basking Shark Figurines",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0012MZQYA",img:"img/B0012MZQYA.jpg"},
 {t:"JSKNB Rechargeable LED Spotlights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0CNQNG6WT",img:"img/B0CNQNG6WT.jpg"},
