@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Super Bright Coon Hunting Headlamp, High Lumen LED Headlight with Battery Level Display, Waterproof",c:"Electronics",e:"🔌",dt:"Dec 2",l:"https://www.amazon.com/dp/B0F9XFH71J",img:"img/B0F9XFH71J.jpg"},
 {t:"Deli Electric Pencil Sharpeners",c:"Kids",e:"🎨",n:"50% off with code 4A3KUIWV",dt:"Dec 2",l:"https://www.amazon.com/dp/B0GQYK2K3F",img:"img/B0GQYK2K3F.jpg"},
 {t:"Steel Tongue Drums (Malachite Green)",c:"Home",e:"🏠",n:"50% off with code CFLTMSH0",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H1T8X79W",img:"img/B0H1T8X79W.jpg"},
 {t:"Orange LED Flameless Spiral Taper Candles, 9.8 in Real Wax, Halloween Decor",c:"Home",e:"🎃",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FDKLXTF3",img:"img/B0FDKLXTF3.jpg"},
