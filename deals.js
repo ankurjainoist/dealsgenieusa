@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Melissa & Doug Play Kitchen Toys",c:"Kitchen",e:"🍳",dt:"Dec 2",l:"https://www.amazon.com/dp/B0CT7LFN1L",img:"img/B0CT7LFN1L.jpg"},
 {t:"NutriChef Nonstick Bakeware Sets",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0F79VM9SR",img:"img/B0F79VM9SR.jpg"},
 {t:"Electric Salt and Pepper Grinders",c:"Home",e:"🏠",n:"Use code 5233PZ7I",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HJHFL19F",img:"img/B0HJHFL19F.jpg"},
 {t:"Washing Machine Cleaner Tablets",c:"Home",e:"🏠",n:"Use code YD7E9BOS",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H3463RW6",img:"img/B0H3463RW6.jpg"},
