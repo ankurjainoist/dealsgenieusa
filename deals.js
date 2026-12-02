@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LEGO Creator 3 in 1 Wild Animals: Majestic Lion",c:"Toys",e:"🧸",dt:"Dec 2",l:"https://www.amazon.com/dp/B0G2T2MSHQ",img:"img/B0G2T2MSHQ.jpg"},
 {t:"Disposable Toilet Cleaning System - Toilet Brush Kit with 36 High-Performance Refills, Wall Mounted Toilet",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FHBB78FD",img:"img/B0FHBB78FD.jpg"},
 {t:"Hiwhy Scrapbook Binder Albums",c:"Home",e:"🏠",n:"40% off with code S7FKWRXI",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FCMDXT99",img:"img/B0FCMDXT99.jpg"},
 {t:"Microwave Sandwich Makers (Orange)",c:"Home",e:"🏠",n:"Use code NFMKJE7J",dt:"Dec 2",l:"https://www.amazon.com/dp/B0G6ZJ2KLS",img:"img/B0G6ZJ2KLS.jpg"},
