@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sourbellies Apple Cider Vinegar Shots",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0DWJJ46GW",img:"img/B0DWJJ46GW.jpg"},
 {t:"Neutrogena Hydro Boost Under Eye Cream, Fragrance Free, 0.5 oz",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B00NR1YIKM",img:"img/B00NR1YIKM.jpg"},
 {t:"% off + bonus item",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FXG2BDTJ"},
 {t:"napfun Neck Pillow for Traveling, Upgraded Travel Neck Pillow for Airplane 100% Pure Memory Foam Travel",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B07SRRQS5B",img:"img/B07SRRQS5B.jpg"},
