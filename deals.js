@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"EVCERE Bluetooth Hearing Aids",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H2VZ18VG",img:"img/B0H2VZ18VG.jpg"},
 {t:"adidas Girls Volleyball Quickset Sleeveless Jersey",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0DP2G9KHJ",img:"img/B0DP2G9KHJ.jpg"},
 {t:"Sursip 16oz Insulated Margarita Tumbler, Cocktail Glass with Lid & Straws",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H2DNXF1Y",img:"img/B0H2DNXF1Y.jpg"},
 {t:"LEGO Creator 3 in 1 Wild Animals: Majestic Lion",c:"Toys",e:"🧸",dt:"Dec 2",l:"https://www.amazon.com/dp/B0G2T2MSHQ",img:"img/B0G2T2MSHQ.jpg"},
