@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MOLERANI Cropped Cardigans",c:"Home",e:"🏠",n:"50% off with code FHRW6VSA",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H29R5HPT",img:"img/B0H29R5HPT.jpg"},
 {t:"Heating Pad",c:"Home",e:"🏠",n:"65% off with code DJZGGA0A",dt:"Dec 1",l:"https://www.amazon.com/dp/B0F3W5JF4W",img:"img/B0F3W5JF4W.jpg"},
 {t:"PDRN Under Eye Patches",c:"Home",e:"🏠",n:"Use code MBSEF25R",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HHMV4TGS",img:"img/B0HHMV4TGS.jpg"},
 {t:"GOTHAM STEEL 10 Inch Nonstick Crepe Pan Griddle with Crepe Spreader",c:"Kitchen",e:"🍳",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HBSQZVYP",img:"img/B0HBSQZVYP.jpg"},
