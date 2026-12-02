@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Baby Bassinets Bedside Sleepers",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FYG3F8H3",img:"img/B0FYG3F8H3.jpg"},
 {t:"MSTONAL Small Clear Makeup Bags",c:"Beauty",e:"💄",n:"50% off with code ZQFK769G",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FHB27VP4",img:"img/B0FHB27VP4.jpg"},
 {t:"SWESGI Fairing Support Brackets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0BN3QB1L3",img:"img/B0BN3QB1L3.jpg"},
 {t:"Norton 360 Deluxe 2027 Antivirus, 3 Devices, Auto-Renews [Download]",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B07Q8JGCSQ",img:"img/B07Q8JGCSQ.jpg"},
