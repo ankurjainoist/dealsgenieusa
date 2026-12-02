@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Salt and Pepper Grinders",c:"Home",e:"🏠",n:"Use code 5233PZ7I",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HJHFL19F",img:"img/B0HJHFL19F.jpg"},
 {t:"Washing Machine Cleaner Tablets",c:"Home",e:"🏠",n:"Use code YD7E9BOS",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H3463RW6",img:"img/B0H3463RW6.jpg"},
 {t:"Permanent Outdoor RGB Christmas Lights",c:"Home",e:"🎄",n:"Use code HQ4DBPSW",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H2CX37Y2",img:"img/B0H2CX37Y2.jpg"},
 {t:"Cybrasc Solar Porch Lights (2-Pack)",c:"Home",e:"🏠",n:"Use code BWTNA31J",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FMNG59XL",img:"img/B0FMNG59XL.jpg"},
