@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"OLANLY Thick Bathroom Rugs (Grey)",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FG352VVX",img:"img/B0FG352VVX.jpg"},
 {t:"Carters Santa Fleece Bodysuits 2pk",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B09VVX3VQP",img:"img/B09VVX3VQP.jpg"},
 {t:"Maxx Action Dig Rig Dump Trucks",c:"Auto",e:"🚗",dt:"Dec 2",l:"https://www.amazon.com/dp/B0BCXFP7VT",img:"img/B0BCXFP7VT.jpg"},
 {t:"Graffiti Art Zombie Green Scary Walking Dead Bedside Table Lamps with USB Port for Bedroom Lamp Accent Table",c:"Kids",e:"🎨",dt:"Dec 2",l:"https://www.amazon.com/dp/B0DDC85HSP",img:"img/B0DDC85HSP.jpg"},
