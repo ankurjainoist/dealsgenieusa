@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Santa Candle Warmer Lamp",c:"Home",e:"🎄",dt:"Dec 2",r:1796241619424,l:"https://www.amazon.com/dp/B0HKW2BTCR",img:"img/B0HKW2BTCR.jpg"},
 {t:"Baby Nasal Aspirator",c:"Baby",e:"👶",n:"50% off with code 1IGSIZ3X",dt:"Dec 2",r:1796239819462,l:"https://www.amazon.com/dp/B08CMWHD3B",img:"img/B08CMWHD3B.jpg"},
 {t:"3-Tier Night Stands",c:"Home",e:"🏠",dt:"Dec 2",r:1796239819462,l:"https://www.amazon.com/dp/B0CM327PZ1",img:"img/B0CM327PZ1.jpg"},
 {t:"Towel Warmer, Luxury Towel Warmer Bucket, Large Towel Warmer",c:"Home",e:"🏠",n:"Use code IYEMKAX6",dt:"Dec 2",r:1796239819462,l:"https://www.amazon.com/dp/B08ZMXQRPZ",img:"img/B08ZMXQRPZ.jpg"},
