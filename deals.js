@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wooden Letter Piggy Bank",c:"Home",e:"🏠",n:"45% off with code 0NFSW6AF",dt:"Dec 2",r:1796236219569,l:"https://www.amazon.com/dp/B0CZ92V2QN",img:"img/B0CZ92V2QN.jpg"},
 {t:"Melissa & Doug Dust Sweep Mop Sets",c:"Home",e:"🏠",dt:"Dec 2",r:1796234419648,l:"https://www.amazon.com/dp/B07PBXRJ7G",img:"img/B07PBXRJ7G.jpg"},
 {t:"LifeLove LED Table Lamp with Soft Warm Light, Energy Saving Night Light for Bedroom Living Room Office, Ideal",c:"Home",e:"🏠",dt:"Dec 2",r:1796234419648,l:"https://www.amazon.com/dp/B0HFFYV49D",img:"img/B0HFFYV49D.jpg"},
 {t:"GPS Drones with 4K Cameras",c:"Electronics",e:"🔌",n:"Use code 0R00YVD7",dt:"Dec 2",r:1796234419648,l:"https://www.amazon.com/dp/B0HK7SPT45",img:"img/B0HK7SPT45.jpg"},
