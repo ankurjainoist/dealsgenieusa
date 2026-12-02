@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Decorations, Christmas Tree Flameless Candles with Snowflake",c:"Home",e:"🎄",n:"40% off with code EVG9JG42 (works on Green and White)",dt:"Dec 2",l:"https://www.amazon.com/dp/B0D5QXQVGM",img:"img/B0D5QXQVGM.jpg"},
 {t:"RoseArt - My Happy Place - Forest Cabin Home 1000 Piece Jigsaw Puzzle - Tranquil Lake Sunset Scene - Made in",c:"Toys",e:"🧸",dt:"Dec 2",l:"https://www.amazon.com/dp/B09D99Q8J1",img:"img/B09D99Q8J1.jpg"},
 {t:"Wireless GPS Dog Fences",c:"Pets",e:"🐾",n:"Clip the 40% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HF73LB9H",img:"img/B0HF73LB9H.jpg"},
 {t:"YoungsTex Plaid Velvet Curtains--2 Panels for most options",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H6F239KR",img:"img/B0H6F239KR.jpg"},
