@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Zip Tie Gun Kits with Cable Ties",c:"Electronics",e:"🔌",n:"Use code ASBBOA73",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HBRG9V4F",img:"img/B0HBRG9V4F.jpg"},
 {t:"Walnut Wood Guitar Pick Holders",c:"Home",e:"🏠",n:"50% off with code DGYX307H",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H9QPNFGH",img:"img/B0H9QPNFGH.jpg"},
 {t:"Mosquito Bite Relief Pen",c:"Home",e:"🏠",n:"55% off with code RREEAA39",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FBWX7QR6",img:"img/B0FBWX7QR6.jpg"},
 {t:"INOVIVA Nugget Ice Makers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H6ZKJWFY",img:"img/B0H6ZKJWFY.jpg"},
