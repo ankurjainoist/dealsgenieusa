@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JASZDOT 43 in Touch Screen Kiosks",c:"Home",e:"🏠",n:"Use code 9EHTLHW9",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H3V525J6",img:"img/B0H3V525J6.jpg"},
 {t:"Tonies Wooden Storage Shelves",c:"Home",e:"🏠",n:"Coupon: 50% off",dt:"Dec 2",l:"https://www.amazon.com/dp/B0F98KSZML",img:"img/B0F98KSZML.jpg"},
 {t:"KidKraft Retro Wooden Play Kitchen and Refrigerator 2-Piece Set with Faucet, Sink, Burners and Working Knobs",c:"Kitchen",e:"🍳",dt:"Dec 2",l:"https://www.amazon.com/dp/B001706BRI",img:"img/B001706BRI.jpg"},
 {t:"Baby Bassinets Bedside Sleepers",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FYG3F8H3",img:"img/B0FYG3F8H3.jpg"},
