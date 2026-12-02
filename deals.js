@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"OLIPOP 6g Fiber Prebiotic Soda, Classic Soda Variety, 12 fl oz, 12 Pack",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DWHVFK7S",img:"img/B0DWHVFK7S.jpg"},
 {t:"EWX Silicone Fridge Mats",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0D53YPJRP",img:"img/B0D53YPJRP.jpg"},
 {t:"Survival First Aid Kits (255Pcs)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HMS3V1SL",img:"img/B0HMS3V1SL.jpg"},
 {t:"Titanium Flat Iron Hair Straightener",c:"Beauty",e:"💄",n:"57% off with code ZZ7RWZEA",dt:"Dec 1",l:"https://www.amazon.com/dp/B0F23ZLJRZ",img:"img/B0F23ZLJRZ.jpg"},
