@@ -17,7 +17,11 @@ h1{font-size:1.3rem;margin:6px 0}
 button,.btn{font:inherit;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:10px;padding:9px 12px;cursor:pointer;text-decoration:none;display:inline-block}
 button.p{background:var(--gold);color:#1b1440;border-color:var(--gold)}
 button.on{outline:2px solid var(--gold)}
-.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:12px;margin:12px 0}
+.blk{border:2px solid var(--border);border-radius:18px;padding:10px;margin:18px 0}
+.blk.done{opacity:.4}
+.bh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;padding:2px 4px}
+.bh b{font-size:1rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:12px;margin:10px 0}
 .card.done{opacity:.45}
 .card img{width:100%;max-height:420px;object-fit:contain;border-radius:12px;background:#fff;margin:8px 0}
 .t{font-weight:800;line-height:1.35}
@@ -30,12 +34,9 @@ button.on{outline:2px solid var(--gold)}
 <body>
 <div class="wrap">
 <h1>🧾 Copy Desk</h1>
-<p class="muted">Deals update here automatically. Tap a button, then paste into Facebook or Reddit. For photos: copy or save the image, then paste or upload it.</p>
+<p class="muted">Each block = one cron run. Use the block buttons to take the whole set, or the card buttons for one deal. "Text + image" puts both on the clipboard at once.</p>
 <div class="bar">
 <button id="fToday" class="on">Today</button><button id="fAll">All</button><button id="fDone">Show done</button>
-</div>
-<div class="bar">
-<button class="p" id="allFb">Copy all · Facebook</button><button class="p" id="allRd">Copy all · Reddit</button>
 </div>
 <div id="list"></div>
 </div>
@@ -43,7 +44,7 @@ button.on{outline:2px solid var(--gold)}
 <script>
 (function(){
 var TAG='dealsgenie203-20',DISC='As an Amazon Associate I earn from qualifying purchases.';
-var D=(window.DEALS||[]).slice(),mode='today',showDone=false,done={},cur=[];
+var D=(window.DEALS||[]).slice(),mode='today',showDone=false,done={},G=[];
 var list=document.getElementById('list');
 try{done=JSON.parse(localStorage.getItem('cd_done')||'{}')}catch(e){}
 function saveDone(){try{localStorage.setItem('cd_done',JSON.stringify(done))}catch(e){}}
@@ -64,31 +65,74 @@ function fbText(d){var p=parts(d),l='🔥 '+d.t+'\n';
 function rdText(d){var p=parts(d),l='**'+d.t+'**\n\n';
  if(d.n)l+='🎟 '+(p.code?p.pre+'**'+p.code+'**'+p.post:'**'+d.n+'**')+'\n\n';
  return l+'🛒 '+link(d)}
-function visible(){var t=today();return D.filter(function(d){return asin(d)&&(mode==='all'||d.dt===t)&&(showDone||!done[asin(d)])})}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function flash(b,t){var o=b.textContent;b.textContent=t;setTimeout(function(){b.textContent=o},1400)}
-function copy(t,b){
- function fb(){var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');flash(b,'Copied ✓')}catch(e){flash(b,'Failed')}document.body.removeChild(a)}
- if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(function(){flash(b,'Copied ✓')},fb);else fb()}
-async function copyImg(src,b){try{
- var im=new Image();im.src=src;await im.decode();
+function flash(b,t){var o=b.textContent;b.textContent=t;setTimeout(function(){b.textContent=o},1500)}
+
+// ---- grouping: one block per cron run (field r), older deals without r are grouped by date ----
+function visible(){var t=today();return D.filter(function(d){return asin(d)&&(mode==='all'||d.dt===t)&&(showDone||!done[asin(d)])})}
+function groups(L){var g=[],m={};
+ L.forEach(function(d){var k=d.r?'r'+d.r:'d'+(d.dt||'');
+  if(!m[k]){m[k]={r:d.r||0,dt:d.dt,items:[]};g.push(m[k])}m[k].items.push(d)});
+ g.forEach(function(x){if(x.r)x.items.reverse()});   // oldest first = the order they were posted
+ return g}
+function label(g){var n=g.items.length+' deal'+(g.items.length>1?'s':'');
+ if(g.r)return new Date(g.r).toLocaleString([],{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})+' · '+n;
+ return 'Earlier · '+(g.dt||'')+' · '+n}
+
+// ---- clipboard helpers ----
+function plainCopy(t,b,msg){
+ function fb(){var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');flash(b,msg||'Copied ✓')}catch(e){flash(b,'Failed')}document.body.removeChild(a)}
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(function(){flash(b,msg||'Copied ✓')},fb);else fb()}
+async function imgBlob(src){var im=new Image();im.src=src;await im.decode();
  var c=document.createElement('canvas');c.width=im.naturalWidth;c.height=im.naturalHeight;c.getContext('2d').drawImage(im,0,0);
- var bl=await new Promise(function(r){c.toBlob(r,'image/png')});
- await navigator.clipboard.write([new ClipboardItem({'image/png':bl})]);flash(b,'Copied ✓')}
+ return new Promise(function(r){c.toBlob(r,'image/png')})}
+async function copyImg(src,b){try{
+ await navigator.clipboard.write([new ClipboardItem({'image/png':await imgBlob(src)})]);flash(b,'Copied ✓')}
  catch(e){flash(b,'Use Save image')}}
-function render(){var L=visible(),h='';cur=L;
- if(!L.length)h='<p class="muted">No deals for this filter yet. New deals appear after the next cron run.</p>';
- L.forEach(function(d,i){var p=parts(d),n='',k=asin(d),u=link(d);
-  if(d.n)n=p.code?esc(p.pre)+'<b>'+esc(p.code)+'</b>'+esc(p.post):'<b>'+esc(d.n)+'</b>';
-  h+='<div class="card'+(done[k]?' done':'')+'"><div class="t">'+esc(d.e||'🛒')+' '+esc(d.t)+'</div>'+(n?'<div class="n">🎟 '+n+'</div>':'')+
-  '<div class="lk">🛒 <a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(u)+'</a></div>'+
-  (d.img?'<img src="'+esc(d.img)+'" alt="" loading="lazy">':'')+
-  '<div class="acts"><button data-a="fb" data-i="'+i+'">Facebook text</button><button data-a="rd" data-i="'+i+'">Reddit text</button><button data-a="lnk" data-i="'+i+'">Copy link</button>'+
-  (d.img?'<button data-a="img" data-i="'+i+'">Copy image</button><a class="btn" href="'+esc(d.img)+'" download="'+k+'.jpg">Save image</a>':'')+
-  '<button data-a="done" data-i="'+i+'">'+(done[k]?'Undo done':'Done ✓')+'</button></div></div>'});
+// text + image in ONE clipboard item
+async function copyBoth(d,b){var t=fbText(d);
+ try{var it={'text/plain':new Blob([t],{type:'text/plain'})};
+  if(d.img)it['image/png']=await imgBlob(d.img);
+  await navigator.clipboard.write([new ClipboardItem(it)]);flash(b,d.img?'Text + image ✓':'Copied ✓')}
+ catch(e){plainCopy(t,b,'Text only ✓')}}
+// phone share sheet: all images + all text of a block, then pick Facebook
+async function shareBlock(g,b){
+ var text=g.items.map(fbText).join('\n\n')+'\n\n'+DISC,files=[];
+ try{
+  for(var i=0;i<g.items.length;i++){var d=g.items[i];if(!d.img)continue;
+   var bl=await (await fetch(d.img)).blob();files.push(new File([bl],asin(d)+'.jpg',{type:bl.type||'image/jpeg'}))}
+  var data={text:text,files:files};
+  if(!(navigator.canShare&&navigator.canShare(data)))data={text:text};
+  await navigator.share(data)}
+ catch(e){if(e&&e.name!=='AbortError')flash(b,'Share not supported')}}
+
+function render(){G=groups(visible());var h='';
+ if(!G.length)h='<p class="muted">No deals for this filter yet. New deals appear after the next cron run.</p>';
+ G.forEach(function(g,gi){
+  var allDone=g.items.every(function(d){return done[asin(d)]});
+  h+='<div class="blk'+(allDone?' done':'')+'"><div class="bh"><b>🕒 '+esc(label(g))+'</b></div>'+
+  '<div class="acts"><button class="p" data-a="bfb" data-g="'+gi+'">Copy block · Facebook</button><button data-a="brd" data-g="'+gi+'">Copy block · Reddit</button><button data-a="bsh" data-g="'+gi+'">Share block + images</button><button data-a="bdone" data-g="'+gi+'">'+(allDone?'Undo block':'Block done ✓')+'</button></div>';
+  g.items.forEach(function(d,i){var p=parts(d),n='',k=asin(d),u=link(d);
+   if(d.n)n=p.code?esc(p.pre)+'<b>'+esc(p.code)+'</b>'+esc(p.post):'<b>'+esc(d.n)+'</b>';
+   h+='<div class="card'+(done[k]?' done':'')+'"><div class="t">'+esc(d.e||'🛒')+' '+esc(d.t)+'</div>'+(n?'<div class="n">🎟 '+n+'</div>':'')+
+   '<div class="lk">🛒 <a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(u)+'</a></div>'+
+   (d.img?'<img src="'+esc(d.img)+'" alt="" loading="lazy">':'')+
+   '<div class="acts"><button class="p" data-a="both" data-g="'+gi+'" data-i="'+i+'">'+(d.img?'Copy text + image':'Copy text')+'</button><button data-a="rd" data-g="'+gi+'" data-i="'+i+'">Reddit text</button><button data-a="lnk" data-g="'+gi+'" data-i="'+i+'">Copy link</button>'+
+   (d.img?'<button data-a="img" data-g="'+gi+'" data-i="'+i+'">Copy image</button><a class="btn" href="'+esc(d.img)+'" download="'+k+'.jpg">Save image</a>':'')+
+   '<button data-a="done" data-g="'+gi+'" data-i="'+i+'">'+(done[k]?'Undo done':'Done ✓')+'</button></div></div>'});
+  h+='</div>'});
  list.innerHTML=h}
-list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!b.dataset.a)return;var d=cur[+b.dataset.i],a=b.dataset.a;
- if(a==='fb')copy(fbText(d),b);else if(a==='rd')copy(rdText(d),b);else if(a==='lnk')copy(link(d),b);else if(a==='img')copyImg(d.img,b);
+
+list.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!b.dataset.a)return;
+ var g=G[+b.dataset.g],a=b.dataset.a,d=g&&g.items[+b.dataset.i];
+ if(a==='bfb')plainCopy(g.items.map(fbText).join('\n\n')+'\n\n'+DISC,b);
+ else if(a==='brd')plainCopy(g.items.map(rdText).join('\n\n---\n\n')+'\n\n*'+DISC+'*',b);
+ else if(a==='bsh')shareBlock(g,b);
+ else if(a==='bdone'){var all=g.items.every(function(x){return done[asin(x)]});g.items.forEach(function(x){if(all)delete done[asin(x)];else done[asin(x)]=1});saveDone();render()}
+ else if(a==='both')copyBoth(d,b);
+ else if(a==='rd')plainCopy(rdText(d),b);
+ else if(a==='lnk')plainCopy(link(d),b);
+ else if(a==='img')copyImg(d.img,b);
  else if(a==='done'){var k=asin(d);if(done[k])delete done[k];else done[k]=1;saveDone();render()}});
 function setMode(m,sd){mode=m;showDone=sd;
  document.getElementById('fToday').className=m==='today'?'on':'';document.getElementById('fAll').className=m==='all'?'on':'';
@@ -96,8 +140,6 @@ function setMode(m,sd){mode=m;showDone=sd;
 document.getElementById('fToday').onclick=function(){setMode('today',showDone)};
 document.getElementById('fAll').onclick=function(){setMode('all',showDone)};
 document.getElementById('fDone').onclick=function(){setMode(mode,!showDone)};
-document.getElementById('allFb').onclick=function(){var L=visible();copy('🔥 Amazon USA Deals · '+today()+'\n\n'+L.map(fbText).join('\n\n')+'\n\n'+DISC,this)};
-document.getElementById('allRd').onclick=function(){var L=visible();copy('## Amazon USA Deals · '+today()+'\n\n'+L.map(rdText).join('\n\n---\n\n')+'\n\n*'+DISC+'*',this)};
 render();
 })();
 </script>
