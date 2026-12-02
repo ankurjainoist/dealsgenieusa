@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"DayIn Heated Blankets",c:"Home",e:"🏠",n:"40% off with code FI9O3T0J",dt:"Dec 2",r:1796236219569,l:"https://www.amazon.com/dp/B0HCYR2MR4",img:"img/B0HCYR2MR4.jpg"},
 {t:"LAUNCH Creader HD Truck Diagnostic Scanners",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 2",r:1796236219569,l:"https://www.amazon.com/dp/B0GFFBM7CV",img:"img/B0GFFBM7CV.jpg"},
 {t:"GreenPan Advanced 12 in Crepe Maker, Ceramic Nonstick PFAS-Free Coating, Adjustable Temperature Control",c:"Home",e:"🏠",dt:"Dec 2",r:1796236219569,l:"https://www.amazon.com/dp/B0H3WDJYZ7",img:"img/B0H3WDJYZ7.jpg"},
 {t:"Wooden Letter Piggy Bank",c:"Home",e:"🏠",n:"45% off with code 0NFSW6AF",dt:"Dec 2",r:1796236219569,l:"https://www.amazon.com/dp/B0CZ92V2QN",img:"img/B0CZ92V2QN.jpg"},
