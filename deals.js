@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MZCNU Back Massagers with Heat",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 2",r:1796250619628,l:"https://www.amazon.com/dp/B0HDLYH45D",img:"img/B0HDLYH45D.jpg"},
 {t:"Cordless Electric Lunch Box Rechargeable SET",c:"Home",e:"🏠",n:"33% off with code CC1NIVWL",dt:"Dec 2",r:1796250619628,l:"https://www.amazon.com/dp/B0HJQS6531",img:"img/B0HJQS6531.jpg"},
 {t:"2 Slice Toaster Large Touch Screen",c:"Home",e:"🏠",n:"40% off with code 83023FYT",dt:"Dec 2",r:1796250619628,l:"https://www.amazon.com/dp/B0GD7BK6PN",img:"img/B0GD7BK6PN.jpg"},
 {t:"Nugget Ice Maker Countertop",c:"Home",e:"🏠",n:"42% off with code ZDE49WUH",dt:"Dec 2",r:1796250619628,l:"https://www.amazon.com/dp/B0H1HXD37D",img:"img/B0H1HXD37D.jpg"},
