@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AFM/DFM Cylinder Disablers",c:"Home",e:"🏠",n:"Use code OBD261124",dt:"Dec 2",r:1796254219475,l:"https://www.amazon.com/dp/B0HGLB5DQG",img:"img/B0HGLB5DQG.jpg"},
 {t:"ATFIXM Rechargeable Tactical Flashlights",c:"Home",e:"🏠",n:"Use code 33S1D62F",dt:"Dec 2",r:1796252419495,l:"https://www.amazon.com/dp/B0H4V4F1WG",img:"img/B0H4V4F1WG.jpg"},
 {t:"JBL Vibe Buds 2 - True Wireless Noise Cancelling Earbuds with JBL Pure Bass Sound & Smart Ambient Technology",c:"Electronics",e:"🔌",dt:"Dec 2",r:1796252419495,l:"https://www.amazon.com/dp/B0DW97WTZ5",img:"img/B0DW97WTZ5.jpg"},
 {t:"Noritake ColorTrio Blue 4-Piece Coupe Place Setting, Service for 1",c:"Home",e:"🏠",dt:"Dec 2",r:1796252419495,l:"https://www.amazon.com/dp/B0C3WVKHBN",img:"img/B0C3WVKHBN.jpg"},
