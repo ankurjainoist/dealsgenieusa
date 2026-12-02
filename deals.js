@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Evcing iPhone 17 Pro Max Waterproof Cases",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FJFC8Q9D",img:"img/B0FJFC8Q9D.jpg"},
 {t:"MERACH Walking Pad Treadmills with Incline",c:"Home",e:"🏠",n:"Use code KBYBY45F",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HJZQGPW5",img:"img/B0HJZQGPW5.jpg"},
 {t:"Velvet Christmas Ball Ornaments",c:"Home",e:"🎄",n:"Use code 321DGV3D",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H7HFS3J3",img:"img/B0H7HFS3J3.jpg"},
 {t:"Christmas Shower Curtain Hooks",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0CDVSNFFR",img:"img/B0CDVSNFFR.jpg"},
