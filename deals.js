@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lighted Birch Trees (Set of 3)",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0D9H3YWBT",img:"img/B0D9H3YWBT.jpg"},
 {t:"Pamo Babe Pack and Play 4-in-1 Baby Playard with Bassinet & Changing Table, Foldable Portable Playpen with",c:"Baby",e:"👶",dt:"Dec 2",l:"https://www.amazon.com/dp/B0BMFQFZSH",img:"img/B0BMFQFZSH.jpg"},
 {t:"LOreal Age Perfect Eye Creams",c:"Beauty",e:"💄",dt:"Dec 2",l:"https://www.amazon.com/dp/B098QZL96Z",img:"img/B098QZL96Z.jpg"},
 {t:"WHLICKS Foldable Rollator Walkers",c:"Home",e:"🏠",n:"Clip the 48% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H71NDCLZ",img:"img/B0H71NDCLZ.jpg"},
