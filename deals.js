@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Personalized Cotton Storage Baskets",c:"Home",e:"🏠",n:"49% off with code HIOEY06O",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GWZRR1VH",img:"img/B0GWZRR1VH.jpg"},
 {t:"Electric Salt and Pepper Grinder Set Automatic",c:"Home",e:"🏠",n:"40% off with code BX5YWRAE",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DJSQQ1ZW",img:"img/B0DJSQQ1ZW.jpg"},
 {t:"Lazy Susan Organizer for Cabinet, 8 in Acacia Wood Turntable Tray",c:"Home",e:"🏠",n:"45% off with code 2KTEMO7W",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HJCPFHPC",img:"img/B0HJCPFHPC.jpg"},
 {t:"Steak Knives, 4.5 Inch Serrated Steak Knives Set of 6, Ideal Gift",c:"Home",e:"🏠",n:"45% off with code 9L7GC51G",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HKH9ZNCX",img:"img/B0HKH9ZNCX.jpg"},
