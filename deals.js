@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rechargeable LED Headlamps",c:"Home",e:"🏠",n:"Use code GHNSWZL5",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HB8V7R4L",img:"img/B0HB8V7R4L.jpg"},
 {t:"Drunk Elephant C-Tango Multivitamin Eye Cream - Vitamin C Eye Cream - Clean Clinical Skincare",c:"Beauty",e:"💄",dt:"Dec 2",l:"https://www.amazon.com/dp/B07CNJPVXP",img:"img/B07CNJPVXP.jpg"},
 {t:"Glacier Fresh Bosch Refrigerator Water Filters",c:"Home",e:"🏠",n:"5% off with code KPONDEAL",dt:"Dec 2",l:"https://www.amazon.com/dp/B09BC589SX",img:"img/B09BC589SX.jpg"},
 {t:"IGK Good Behavior 4-in-1 Prep Spray, Heat Protectant, Leave-In Detangler",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B08HY9C5P6",img:"img/B08HY9C5P6.jpg"},
