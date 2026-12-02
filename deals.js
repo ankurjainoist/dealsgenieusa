@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Spa Advent Calendars for Women",c:"Fashion",e:"👗",n:"Clip the 40% coupon",dt:"Dec 2",r:1796243419430,l:"https://www.amazon.com/dp/B0FBGNV1TN",img:"img/B0FBGNV1TN.jpg"},
 {t:"Bunion Corrector for Women & Men, Adjustable Bunion Splint, 1Pcs",c:"Fashion",e:"👗",n:"50% off with code 2P9ZIBHG",dt:"Dec 2",r:1796241619424,l:"https://www.amazon.com/dp/B0HR1L9Z9W",img:"img/B0HR1L9Z9W.jpg"},
 {t:"Wooden Rattle for Toddler, 6Pcs Montessori Toddler Toys Set",c:"Baby",e:"👶",n:"Use code 761KZOI9",dt:"Dec 2",r:1796241619424,l:"https://www.amazon.com/dp/B0FQNXK5B2",img:"img/B0FQNXK5B2.jpg"},
 {t:"Portable Mini Handheld Fans",c:"Home",e:"🏠",n:"Use code XQCBRAPD",dt:"Dec 2",r:1796241619424,l:"https://www.amazon.com/dp/B0GYJF7KWN",img:"img/B0GYJF7KWN.jpg"},
