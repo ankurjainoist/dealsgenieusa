@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GOTHAM STEEL 10 Inch Nonstick Crepe Pan Griddle with Crepe Spreader",c:"Kitchen",e:"🍳",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HBSQZVYP",img:"img/B0HBSQZVYP.jpg"},
 {t:"KOFORUS Magnetic Tool Mats",c:"Tools",e:"🔧",n:"Use code 5R9ZWPME",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H5R5TMNH",img:"img/B0H5R5TMNH.jpg"},
 {t:"Womens Cable Knit Cardigans",c:"Electronics",e:"🔌",n:"Use code G07CSKDQ",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H3P8PX68",img:"img/B0H3P8PX68.jpg"},
 {t:"JBL Go 4 Bluetooth Speakers",c:"Electronics",e:"🔌",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CTNTFBNX",img:"img/B0CTNTFBNX.jpg"},
