@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toddlers Portable Potty Training Seat, Travel Folding Potty Seat for Toddlers Boys & Girls, Non-Slip-Blue",c:"Baby",e:"👶",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H2DKY23Q",img:"img/B0H2DKY23Q.jpg"},
 {t:"Sourbellies Apple Cider Vinegar Shots",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0DWJJ46GW",img:"img/B0DWJJ46GW.jpg"},
 {t:"Neutrogena Hydro Boost Under Eye Cream, Fragrance Free, 0.5 oz",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B00NR1YIKM",img:"img/B00NR1YIKM.jpg"},
 {t:"% off + bonus item",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FXG2BDTJ"},
