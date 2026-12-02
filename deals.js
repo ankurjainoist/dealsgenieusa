@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bird Table Lamp",c:"Home",e:"🏠",n:"50% off with code CGSHG87W",dt:"Dec 2",r:1796238019793,l:"https://www.amazon.com/dp/B0C9PV8KTG",img:"img/B0C9PV8KTG.jpg"},
 {t:"PrinceDeco Stretch Sofa Covers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",r:1796238019793,l:"https://www.amazon.com/dp/B0FRXN3PTC",img:"img/B0FRXN3PTC.jpg"},
 {t:"DayIn Heated Blankets",c:"Home",e:"🏠",n:"40% off with code FI9O3T0J",dt:"Dec 2",r:1796236219569,l:"https://www.amazon.com/dp/B0HCYR2MR4",img:"img/B0HCYR2MR4.jpg"},
 {t:"LAUNCH Creader HD Truck Diagnostic Scanners",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 2",r:1796236219569,l:"https://www.amazon.com/dp/B0GFFBM7CV",img:"img/B0GFFBM7CV.jpg"},
