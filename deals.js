@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ekouaer Summer Lounge Sets",c:"Home",e:"🏠",n:"Use code F5N2RB24",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HCYVLFF5",img:"img/B0HCYVLFF5.jpg"},
 {t:"Indestructible Bed",c:"Home",e:"🏠",n:"50% off with code 62YYE7BZ",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HB5S3QQ8",img:"img/B0HB5S3QQ8.jpg"},
 {t:"Dimmable Candle Warmer Lamps",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FSLLVDDR",img:"img/B0FSLLVDDR.jpg"},
 {t:"OLANLY Thick Bathroom Rugs (Grey)",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FG352VVX",img:"img/B0FG352VVX.jpg"},
