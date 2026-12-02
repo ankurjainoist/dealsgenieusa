@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Avanti Linens - Christmas 2 Pack Fingertip Towels, Soft & Absorbent Cotton",c:"Home",e:"🎄",dt:"Dec 1",l:"https://www.amazon.com/dp/B08L8TT8KP",img:"img/B08L8TT8KP.jpg"},
 {t:"2-Pack LED Flashlights Rechargeable",c:"Home",e:"🏠",n:"50% off with code QCD9IU7T",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H82FBLKJ",img:"img/B0H82FBLKJ.jpg"},
 {t:"Extra Large Wooden Fast Sling Puck Game",c:"Home",e:"🏠",n:"40% off with code 0BQG05JE",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DF58V544",img:"img/B0DF58V544.jpg"},
 {t:"Google Pixel 11 Pro XL - Unlocked Smartphone, Gemini - 256 GB - Olive",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H82WYQNT",img:"img/B0H82WYQNT.jpg"},
