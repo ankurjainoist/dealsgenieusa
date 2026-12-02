@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Learning Resources Coding Critters MagiCODErs Blazer the Dragon",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B097F34KJ9",img:"img/B097F34KJ9.jpg"},
 {t:"Hammock Stroller Seat Attachments",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FRBY9VZV",img:"img/B0FRBY9VZV.jpg"},
 {t:"Hot Tools Pro Artist Black Gold Quietair Power Dryer, 1875 Watts",c:"Tools",e:"🔧",dt:"Dec 2",l:"https://www.amazon.com/dp/B0B69SGQFZ",img:"img/B0B69SGQFZ.jpg"},
 {t:"Cute Cat Ear Steering Wheel Covers",c:"Pets",e:"🐾",n:"50% off with code 6LZ2PGLV",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H7GKFSLD",img:"img/B0H7GKFSLD.jpg"},
