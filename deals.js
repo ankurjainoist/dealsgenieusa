@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Cable Knit Cardigans",c:"Electronics",e:"🔌",n:"Use code G07CSKDQ",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H3P8PX68",img:"img/B0H3P8PX68.jpg"},
 {t:"JBL Go 4 Bluetooth Speakers",c:"Electronics",e:"🔌",dt:"Dec 1",l:"https://www.amazon.com/dp/B0CTNTFBNX",img:"img/B0CTNTFBNX.jpg"},
 {t:"Lays Barbecue Potato Chips",c:"Grocery",e:"🛒",dt:"Dec 1",l:"https://www.amazon.com/dp/B0792MBN94",img:"img/B0792MBN94.jpg"},
 {t:"Ninja Blast Max Portable Blender, Twist & Go, 22oz, Lavender, BC251LD",c:"Kitchen",e:"🍳",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DB8WZGSQ",img:"img/B0DB8WZGSQ.jpg"},
