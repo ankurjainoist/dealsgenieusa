@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CFKEJI Fog Machines with LED Lights",c:"Home",e:"🏠",n:"40% off with code JDLURJ5C",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HNVLGS26",img:"img/B0HNVLGS26.jpg"},
 {t:"Stouchi Anki Remotes",c:"Home",e:"🏠",n:"50% off with code WQLED0MR",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H1CHSMQ2",img:"img/B0H1CHSMQ2.jpg"},
 {t:"JASZDOT 43 in Touch Screen Kiosks",c:"Home",e:"🏠",n:"Use code 9EHTLHW9",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H3V525J6",img:"img/B0H3V525J6.jpg"},
 {t:"Tonies Wooden Storage Shelves",c:"Home",e:"🏠",n:"Coupon: 50% off",dt:"Dec 2",l:"https://www.amazon.com/dp/B0F98KSZML",img:"img/B0F98KSZML.jpg"},
