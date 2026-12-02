@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cute Cat Ear Steering Wheel Covers",c:"Pets",e:"🐾",n:"50% off with code 6LZ2PGLV",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H7GKFSLD",img:"img/B0H7GKFSLD.jpg"},
 {t:"Samsung 34 in Ultra-WQHD Monitors",c:"Electronics",e:"🔌",dt:"Dec 2",l:"https://www.amazon.com/dp/B0C1KPXPM9",img:"img/B0C1KPXPM9.jpg"},
 {t:"Desk Goose Statues (Set of 2)",c:"Home",e:"🏠",n:"Use code RRCJMRQN",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HNK83JKF",img:"img/B0HNK83JKF.jpg"},
 {t:"Electric Food Warming Mats",c:"Home",e:"🏠",n:"Use code 9I9E5DVK",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FMDH9LJN",img:"img/B0FMDH9LJN.jpg"},
