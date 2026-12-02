@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GPS Drones with 4K Cameras",c:"Electronics",e:"🔌",n:"Use code 0R00YVD7",dt:"Dec 2",r:1796234419648,l:"https://www.amazon.com/dp/B0HK7SPT45",img:"img/B0HK7SPT45.jpg"},
 {t:"Prettygarden Bell Sleeve Lace Tops",c:"Home",e:"🏠",n:"Use code VKWBIS8N",dt:"Dec 2",r:1796234419648,l:"https://www.amazon.com/dp/B0GWMS2BDF",img:"img/B0GWMS2BDF.jpg"},
 {t:"Launch G700 OBD2 Scanners",c:"Home",e:"🏠",n:"58% off with code UZIGMRKV",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H6M9TRKQ",img:"img/B0H6M9TRKQ.jpg"},
 {t:"ALORAIR Magnetic Dryer Vent Connectors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H8Z1RC1F",img:"img/B0H8Z1RC1F.jpg"},
