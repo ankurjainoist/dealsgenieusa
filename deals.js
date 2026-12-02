@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dirt Rocket MX650 Electric Bikes",c:"Home",e:"🏠",dt:"Dec 2",r:1796247019645,l:"https://www.amazon.com/dp/B000FK7C60",img:"img/B000FK7C60.jpg"},
 {t:"Solar Post Cap Lights",c:"Home",e:"🏠",dt:"Dec 2",r:1796247019645,l:"https://www.amazon.com/dp/B0DX74R4PF",img:"img/B0DX74R4PF.jpg"},
 {t:"Hylands Kids Cough Syrup and Mucus Relief Daytime and Nighttime Combo Pack",c:"Kids",e:"🎨",dt:"Dec 2",r:1796247019645,l:"https://www.amazon.com/dp/B0GHCDCY52",img:"img/B0GHCDCY52.jpg"},
 {t:"Squishmallows Original 12in Cam the Calico Cat (Select Series)",c:"Pets",e:"🐾",dt:"Dec 2",r:1796247019645,l:"https://www.amazon.com/dp/B0HRB8TYGQ",img:"img/B0HRB8TYGQ.jpg"},
