@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"32-in-1 Magnetic Ratchet Screwdrivers",c:"Tools",e:"🔧",n:"Use code MMWEK6KS",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GHW6W4PP",img:"img/B0GHW6W4PP.jpg"},
 {t:"Gerber Stage 2 Baby Food Peas, Baby Peas Puree Tub, Noded Salt, No Artificial Colors or Flavors, Baby Puree",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B00V3CTJK6",img:"img/B00V3CTJK6.jpg"},
 {t:"Safari Ltd. Triceratops Dinosaur Figures",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0012N6IEG",img:"img/B0012N6IEG.jpg"},
 {t:"Folding Sofa Beds (Beige)",c:"Home",e:"🏠",n:"Use code ZOMQONUV",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HQNWZT7M",img:"img/B0HQNWZT7M.jpg"},
