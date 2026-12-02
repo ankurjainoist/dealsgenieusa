@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Safari Ltd. Triceratops Dinosaur Figures",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0012N6IEG",img:"img/B0012N6IEG.jpg"},
 {t:"Folding Sofa Beds (Beige)",c:"Home",e:"🏠",n:"Use code ZOMQONUV",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HQNWZT7M",img:"img/B0HQNWZT7M.jpg"},
 {t:"Nike Boys’ Dri-FIT Essentials Micro Multi-Pack Boxer Briefs",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B09X36LPGW",img:"img/B09X36LPGW.jpg"},
 {t:"GOO GOO Tape-In Hair Extensions",c:"Beauty",e:"💄",n:"Use code 10WB0RSP",dt:"Dec 1",l:"https://www.amazon.com/dp/B0F6LSJX2F",img:"img/B0F6LSJX2F.jpg"},
