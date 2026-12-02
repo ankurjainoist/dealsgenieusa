@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electronic Cornhole Board Sets",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FH7NLFCP",img:"img/B0FH7NLFCP.jpg"},
 {t:"STEM 12-in-1 Solar Robot Building Kit",c:"Home",e:"🏠",n:"45% off with code 1OJVCGRJ (works on 12in1-blue Grey and Orange Blue))",dt:"Dec 1",l:"https://www.amazon.com/dp/B07T1NZD27",img:"img/B07T1NZD27.jpg"},
 {t:"Kinetic Sand Sweet Station Set, Moldable Play Sand Sensory Toys, Ages 5+",c:"Toys",e:"🧸",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GGN98CTL",img:"img/B0GGN98CTL.jpg"},
 {t:"OLIPOP 6g Fiber Prebiotic Soda, Classic Soda Variety, 12 fl oz, 12 Pack",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DWHVFK7S",img:"img/B0DWHVFK7S.jpg"},
