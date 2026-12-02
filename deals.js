@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GuruNanda Essential Oil Sets",c:"Home",e:"🏠",dt:"Dec 2",r:1796245219732,l:"https://www.amazon.com/dp/B07CSFM3VH",img:"img/B07CSFM3VH.jpg"},
 {t:"11 Inch Android Tablets with Keyboard",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 2",r:1796245219732,l:"https://www.amazon.com/dp/B0HFRN5DKQ",img:"img/B0HFRN5DKQ.jpg"},
 {t:"Sleep Zone Queen Cooling Comforters",c:"Home",e:"🏠",n:"Use code YRPD9END",dt:"Dec 2",r:1796245219732,l:"https://www.amazon.com/dp/B0D1KL3F2B",img:"img/B0D1KL3F2B.jpg"},
 {t:"Plantar Fasciitis Insoles",c:"Home",e:"🏠",n:"Use code NJA46QHV",dt:"Dec 2",r:1796243419430,l:"https://www.amazon.com/dp/B0GF873JQZ",img:"img/B0GF873JQZ.jpg"},
