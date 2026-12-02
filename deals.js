@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"% off + bonus item",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FXG2BDTJ"},
 {t:"napfun Neck Pillow for Traveling, Upgraded Travel Neck Pillow for Airplane 100% Pure Memory Foam Travel",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B07SRRQS5B",img:"img/B07SRRQS5B.jpg"},
 {t:"Wristiani Apple Watch Band Cases (2 Pack)",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FPWY2169",img:"img/B0FPWY2169.jpg"},
 {t:"HexClad 1QT Hybrid Nonstick Saucier with Lid, Induction Ready",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B09JWH1QGL",img:"img/B09JWH1QGL.jpg"},
