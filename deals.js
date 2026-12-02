@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JBL Vibe Buds 2 - True Wireless Noise Cancelling Earbuds with JBL Pure Bass Sound & Smart Ambient Technology",c:"Electronics",e:"🔌",dt:"Dec 2",r:1796252419495,l:"https://www.amazon.com/dp/B0DW97WTZ5",img:"img/B0DW97WTZ5.jpg"},
 {t:"Noritake ColorTrio Blue 4-Piece Coupe Place Setting, Service for 1",c:"Home",e:"🏠",dt:"Dec 2",r:1796252419495,l:"https://www.amazon.com/dp/B0C3WVKHBN",img:"img/B0C3WVKHBN.jpg"},
 {t:"Winter Fingerless Fishing Gloves",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 2",r:1796252419495,l:"https://www.amazon.com/dp/B09DL515FQ",img:"img/B09DL515FQ.jpg"},
 {t:"MZCNU Back Massagers with Heat",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 2",r:1796250619628,l:"https://www.amazon.com/dp/B0HDLYH45D",img:"img/B0HDLYH45D.jpg"},
