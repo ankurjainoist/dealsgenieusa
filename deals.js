@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Squishmallows Original 12in Cam the Calico Cat (Select Series)",c:"Pets",e:"🐾",dt:"Dec 2",r:1796247019645,l:"https://www.amazon.com/dp/B0HRB8TYGQ",img:"img/B0HRB8TYGQ.jpg"},
 {t:"Anti-Wobble Rolling Laptop Tables",c:"Electronics",e:"🔌",n:"Use code OT7IW9H8",dt:"Dec 2",r:1796245219732,l:"https://www.amazon.com/dp/B0HC18KNQB",img:"img/B0HC18KNQB.jpg"},
 {t:"GuruNanda Essential Oil Sets",c:"Home",e:"🏠",dt:"Dec 2",r:1796245219732,l:"https://www.amazon.com/dp/B07CSFM3VH",img:"img/B07CSFM3VH.jpg"},
 {t:"11 Inch Android Tablets with Keyboard",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 2",r:1796245219732,l:"https://www.amazon.com/dp/B0HFRN5DKQ",img:"img/B0HFRN5DKQ.jpg"},
