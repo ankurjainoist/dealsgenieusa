@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lazy Susan Organizer for Cabinet, 8 in Acacia Wood Turntable Tray",c:"Home",e:"🏠",n:"45% off with code 2KTEMO7W",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HJCPFHPC",img:"img/B0HJCPFHPC.jpg"},
 {t:"Steak Knives, 4.5 Inch Serrated Steak Knives Set of 6, Ideal Gift",c:"Home",e:"🏠",n:"45% off with code 9L7GC51G",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HKH9ZNCX",img:"img/B0HKH9ZNCX.jpg"},
 {t:"32-in-1 Magnetic Ratchet Screwdrivers",c:"Tools",e:"🔧",n:"Use code MMWEK6KS",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GHW6W4PP",img:"img/B0GHW6W4PP.jpg"},
 {t:"Gerber Stage 2 Baby Food Peas, Baby Peas Puree Tub, Noded Salt, No Artificial Colors or Flavors, Baby Puree",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B00V3CTJK6",img:"img/B00V3CTJK6.jpg"},
