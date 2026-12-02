@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cordless Electric Lunch Box Rechargeable SET",c:"Home",e:"🏠",n:"33% off with code CC1NIVWL",dt:"Dec 2",r:1796250619628,l:"https://www.amazon.com/dp/B0HJQS6531",img:"img/B0HJQS6531.jpg"},
 {t:"2 Slice Toaster Large Touch Screen",c:"Home",e:"🏠",n:"40% off with code 83023FYT",dt:"Dec 2",r:1796250619628,l:"https://www.amazon.com/dp/B0GD7BK6PN",img:"img/B0GD7BK6PN.jpg"},
 {t:"Nugget Ice Maker Countertop",c:"Home",e:"🏠",n:"42% off with code ZDE49WUH",dt:"Dec 2",r:1796250619628,l:"https://www.amazon.com/dp/B0H1HXD37D",img:"img/B0H1HXD37D.jpg"},
 {t:"2-Pack 24 Inch Christmas Wreath",c:"Home",e:"🎄",n:"54% off with code TL8TC87H",dt:"Dec 2",r:1796248819693,l:"https://www.amazon.com/dp/B0FFSJ3VCD",img:"img/B0FFSJ3VCD.jpg"},
