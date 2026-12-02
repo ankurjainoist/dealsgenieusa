@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Microwave Sandwich Makers (Orange)",c:"Home",e:"🏠",n:"Use code NFMKJE7J",dt:"Dec 2",l:"https://www.amazon.com/dp/B0G6ZJ2KLS",img:"img/B0G6ZJ2KLS.jpg"},
 {t:"Alcedo Bluetooth Blood Pressure Monitors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0BZ94MTM9",img:"img/B0BZ94MTM9.jpg"},
 {t:"AQQA Fish Tank Heaters 1000W",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FL24NJNF",img:"img/B0FL24NJNF.jpg"},
 {t:"BOVIP Lightweight Hydration Back,15L Multipurpose Hiking Backpack with 1.5L Water Bladder ,Hydro Water",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FHBMNHSC",img:"img/B0FHBMNHSC.jpg"},
