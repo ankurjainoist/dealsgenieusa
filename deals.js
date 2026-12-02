@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Launch G700 OBD2 Scanners",c:"Home",e:"🏠",n:"58% off with code UZIGMRKV",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H6M9TRKQ",img:"img/B0H6M9TRKQ.jpg"},
 {t:"ALORAIR Magnetic Dryer Vent Connectors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H8Z1RC1F",img:"img/B0H8Z1RC1F.jpg"},
 {t:"Tide Evo Laundry Detergents",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HBY6SG9M",img:"img/B0HBY6SG9M.jpg"},
 {t:"Lenny & Larry’s Complete Cremes Chocolate Sandwich Cookies 5g 12 Pack",c:"Grocery",e:"🛒",dt:"Dec 2",l:"https://www.amazon.com/dp/B09PQJ4VP8",img:"img/B09PQJ4VP8.jpg"},
