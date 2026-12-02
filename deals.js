@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Extra Large Wooden Fast Sling Puck Game",c:"Home",e:"🏠",n:"40% off with code 0BQG05JE",dt:"Dec 1",l:"https://www.amazon.com/dp/B0DF58V544",img:"img/B0DF58V544.jpg"},
 {t:"Google Pixel 11 Pro XL - Unlocked Smartphone, Gemini - 256 GB - Olive",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H82WYQNT",img:"img/B0H82WYQNT.jpg"},
 {t:"HUOKU Black Vanity Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 1",l:"https://www.amazon.com/dp/B0D292YX5X",img:"img/B0D292YX5X.jpg"},
 {t:"500Pcs Pipe Cleaners Flowers Kit",c:"Home",e:"🏠",n:"50% off with code E4QWT6A9",dt:"Dec 1",l:"https://www.amazon.com/dp/B0GMQDRPTX",img:"img/B0GMQDRPTX.jpg"},
