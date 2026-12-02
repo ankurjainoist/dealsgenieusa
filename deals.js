@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Towel Warmer, Luxury Towel Warmer Bucket, Large Towel Warmer",c:"Home",e:"🏠",n:"Use code IYEMKAX6",dt:"Dec 2",r:1796239819462,l:"https://www.amazon.com/dp/B08ZMXQRPZ",img:"img/B08ZMXQRPZ.jpg"},
 {t:"Yumika Ear Wax Removal Kits",c:"Home",e:"🏠",n:"Use code 3CKCCPW3",dt:"Dec 2",r:1796239819462,l:"https://www.amazon.com/dp/B0G4V5GT6J",img:"img/B0G4V5GT6J.jpg"},
 {t:"Trident Cinnamon Sugar Free Gum, 12 Packs of 14 Pieces (168 Total Pieces)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",r:1796238019793,l:"https://www.amazon.com/dp/B0725SHZ43",img:"img/B0725SHZ43.jpg"},
 {t:"HyperX Origins 2 Keyboards",c:"Home",e:"🏠",n:"Clip the 43% coupon",dt:"Dec 2",r:1796238019793,l:"https://www.amazon.com/dp/B0GJ13LGJX",img:"img/B0GJ13LGJX.jpg"},
