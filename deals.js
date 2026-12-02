@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Duracell Coppertop AAA Batteries",c:"Home",e:"🏠",dt:"Dec 2",r:1796248819693,l:"https://www.amazon.com/dp/B0B2KWHKYT",img:"img/B0B2KWHKYT.jpg"},
 {t:"USB C Fast Charging Charger",c:"Electronics",e:"🔌",n:"Use code VEV599UK",dt:"Dec 2",r:1796248819693,l:"https://www.amazon.com/dp/B0FDVZS7M1",img:"img/B0FDVZS7M1.jpg"},
 {t:"Cardinals Christmas Wreath",c:"Home",e:"🎄",n:"49% off with code W8P4OW5S",dt:"Dec 2",r:1796248819693,l:"https://www.amazon.com/dp/B0HJBRVR6T",img:"img/B0HJBRVR6T.jpg"},
 {t:"Dirt Rocket MX650 Electric Bikes",c:"Home",e:"🏠",dt:"Dec 2",r:1796247019645,l:"https://www.amazon.com/dp/B000FK7C60",img:"img/B000FK7C60.jpg"},
