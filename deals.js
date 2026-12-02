@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"UPRUBE Vacuum Sealers",c:"Home",e:"🏠",n:"Clip the 49% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HSVYC2C9",img:"img/B0HSVYC2C9.jpg"},
 {t:"MOFREE Beaded Apple Watch Bands",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0CYPQBGG3",img:"img/B0CYPQBGG3.jpg"},
 {t:"Red Light Therapy Face Masks",c:"Beauty",e:"💄",n:"Use code 89A5S4BZ",dt:"Dec 2",l:"https://www.amazon.com/dp/B0GL2H3HL5",img:"img/B0GL2H3HL5.jpg"},
 {t:"Solar Christmas String Lights",c:"Home",e:"🎄",n:"Use code NQRZ5AQ5",dt:"Dec 2",l:"https://www.amazon.com/dp/B0GHRYHCQ4",img:"img/B0GHRYHCQ4.jpg"},
