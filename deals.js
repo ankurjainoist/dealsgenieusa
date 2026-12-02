@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GOO GOO Tape-In Hair Extensions",c:"Beauty",e:"💄",n:"Use code 10WB0RSP",dt:"Dec 1",l:"https://www.amazon.com/dp/B0F6LSJX2F",img:"img/B0F6LSJX2F.jpg"},
 {t:"Cowboy Boots for Women",c:"Fashion",e:"👗",n:"Use code 5BWZHFER",dt:"Dec 1",l:"https://www.amazon.com/dp/B0H7MJSH45",img:"img/B0H7MJSH45.jpg"},
 {t:"OGHom Portable Garment Steamers",c:"Home",e:"🏠",dt:"Dec 1",l:"https://www.amazon.com/dp/B0FYF2X322",img:"img/B0FYF2X322.jpg"},
 {t:"Kids Digital Cameras",c:"Electronics",e:"🔌",n:"Use code TER334WQ",dt:"Dec 1",l:"https://www.amazon.com/dp/B0HGFPGQGN",img:"img/B0HGFPGQGN.jpg"},
