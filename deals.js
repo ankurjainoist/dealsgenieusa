@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Chibery Cabinet Hardware Pulls",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0BLN7JD1R",img:"img/B0BLN7JD1R.jpg"},
 {t:"Drunk Elephant Bora Barrier Repair Cream - Ultra-Rich Moisturizer - Clean Clinical Skincare - Cruelty-Free -",c:"Beauty",e:"💄",dt:"Dec 2",l:"https://www.amazon.com/dp/B0GPYGX947",img:"img/B0GPYGX947.jpg"},
 {t:"Rechargeable LED Headlamps",c:"Home",e:"🏠",n:"Use code GHNSWZL5",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HB8V7R4L",img:"img/B0HB8V7R4L.jpg"},
 {t:"Drunk Elephant C-Tango Multivitamin Eye Cream - Vitamin C Eye Cream - Clean Clinical Skincare",c:"Beauty",e:"💄",dt:"Dec 2",l:"https://www.amazon.com/dp/B07CNJPVXP",img:"img/B07CNJPVXP.jpg"},
