@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Baseball Crossbody Purses",c:"Home",e:"🏠",n:"50% off with code Q1RRMGJB (works on A01-beige With Red)",dt:"Dec 2",l:"https://www.amazon.com/dp/B0D8HQZQ6K",img:"img/B0D8HQZQ6K.jpg"},
 {t:"Kontowlite Rechargeable Bike Lights",c:"Home",e:"🏠",n:"Use code Y46EU53J",dt:"Dec 2",l:"https://www.amazon.com/dp/B0GY1SLPTD",img:"img/B0GY1SLPTD.jpg"},
 {t:"Christmas Tree Neon Sign, Smart RGB Light Up Xmas Decor for Window Wall",c:"Electronics",e:"🎄",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HG1NX8VD",img:"img/B0HG1NX8VD.jpg"},
 {t:"Christmas Decorations, Christmas Tree Flameless Candles with Snowflake",c:"Home",e:"🎄",n:"40% off with code EVG9JG42 (works on Green and White)",dt:"Dec 2",l:"https://www.amazon.com/dp/B0D5QXQVGM",img:"img/B0D5QXQVGM.jpg"},
