@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"BOVIP Lightweight Hydration Back,15L Multipurpose Hiking Backpack with 1.5L Water Bladder ,Hydro Water",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FHBMNHSC",img:"img/B0FHBMNHSC.jpg"},
 {t:"Purple Dragon Tactical Fixed Blade Knives",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FXGJRL34",img:"img/B0FXGJRL34.jpg"},
 {t:"Girls Bathrobes Coral Fleece Button Down Hooded Robes Cute Rabbit Ears Bath Robe Fuzzy Warm Soft Sleepwear",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FDWBBBPP",img:"img/B0FDWBBBPP.jpg"},
 {t:"Food Warming Mats (25.615 Inch)",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 2",l:"https://www.amazon.com/dp/B0HDXTYW91",img:"img/B0HDXTYW91.jpg"},
