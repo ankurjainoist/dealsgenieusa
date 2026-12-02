@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"IGK Good Behavior 4-in-1 Prep Spray, Heat Protectant, Leave-In Detangler",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B08HY9C5P6",img:"img/B08HY9C5P6.jpg"},
 {t:"Soothfeel Long Sleeve Workout Shirts",c:"Home",e:"🏠",n:"Use code NO8PHW04",dt:"Dec 2",l:"https://www.amazon.com/dp/B0H68YCT1G",img:"img/B0H68YCT1G.jpg"},
 {t:"Electronic Cornhole Board Sets",c:"Home",e:"🏠",dt:"Dec 2",l:"https://www.amazon.com/dp/B0FH7NLFCP",img:"img/B0FH7NLFCP.jpg"},
 {t:"STEM 12-in-1 Solar Robot Building Kit",c:"Home",e:"🏠",n:"45% off with code 1OJVCGRJ (works on 12in1-blue Grey and Orange Blue))",dt:"Dec 1",l:"https://www.amazon.com/dp/B07T1NZD27",img:"img/B07T1NZD27.jpg"},
