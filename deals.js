@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stainless Steel Hand Juicer",c:"Home",e:"🏠",n:"50% off with code J6LS8CDG",dt:"Dec 2",r:1796259619417,l:"https://www.amazon.com/dp/B0GQS249HK",img:"img/B0GQS249HK.jpg"},
 {t:"Sega Gear Wireless Gaming Headsets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",r:1796259619417,l:"https://www.amazon.com/dp/B0HPL6KZ87",img:"img/B0HPL6KZ87.jpg"},
 {t:"Tafts Extra-Thick Bath Mats",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",r:1796257820179,l:"https://www.amazon.com/dp/B07Y8RFLQW",img:"img/B07Y8RFLQW.jpg"},
 {t:"Kleenex Lotion Facial Tissues, 8 Flat Boxes, 180 Tissues per Box",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 2",r:1796257820179,l:"https://www.amazon.com/dp/B0CTD31XYF",img:"img/B0CTD31XYF.jpg"},
