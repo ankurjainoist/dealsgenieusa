@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Blazers for Women Business Casual Long Sleeve Dressy Suit Jackets",c:"Fashion",e:"👗",n:"40% off with code UOX1DSVX",dt:"Dec 3",r:1796313619532,l:"https://www.amazon.com/dp/B0G3XCF5DY",img:"img/B0G3XCF5DY.jpg"},
 {t:"Mens Slip On Shoes, Wide Toe Box",c:"Fashion",e:"👗",n:"65% off with code 1YBPEN9N",dt:"Dec 3",r:1796311819684,l:"https://www.amazon.com/dp/B0GGZSFTVZ",img:"img/B0GGZSFTVZ.jpg"},
 {t:"3in2 Multi Charging Cable 2PC 6FT",c:"Electronics",e:"🔌",n:"50% off with code 236E6F68",dt:"Dec 3",r:1796311819684,l:"https://www.amazon.com/dp/B0H3NM1GB3",img:"img/B0H3NM1GB3.jpg"},
 {t:"Microscopes for Kids with Bug Catcher (Green)",c:"Kids",e:"🎨",n:"Use code ELBDVDTK",dt:"Dec 3",r:1796311819684,l:"https://www.amazon.com/dp/B0F2MP3QSR",img:"img/B0F2MP3QSR.jpg"},
