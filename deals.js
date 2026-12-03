@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Buttery Soft Yoga Leggings",c:"Home",e:"🏠",dt:"Dec 2",r:1796272219613,l:"https://www.amazon.com/dp/B0BNVP7XVC",img:"img/B0BNVP7XVC.jpg"},
 {t:"Beyyon Rechargeable Hand Warmers",c:"Home",e:"🏠",n:"56% off with code BEYYONGX",dt:"Dec 2",r:1796270419556,l:"https://www.amazon.com/dp/B0CD21WF4B",img:"img/B0CD21WF4B.jpg"},
 {t:"Womens Summer Dresses",c:"Fashion",e:"👗",n:"Use code 50OPT6H5",dt:"Dec 2",r:1796270419556,l:"https://www.amazon.com/dp/B0DV3SQRWV",img:"img/B0DV3SQRWV.jpg"},
 {t:"Toys RC Race Cars",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 2",r:1796270419556,l:"https://www.amazon.com/dp/B0H8TZDT6F",img:"img/B0H8TZDT6F.jpg"},
