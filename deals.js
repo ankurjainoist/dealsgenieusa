@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Touchland Wild Watermelon Hydrating Hand Sanitizer Spray 3 Pack Travel Size",c:"Home",e:"🏠",dt:"Dec 3",r:1796292019674,l:"https://www.amazon.com/dp/B0G16DVH6H",img:"img/B0G16DVH6H.jpg"},
 {t:"Air Quality Monitor Meters",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 3",r:1796290219553,l:"https://www.amazon.com/dp/B0HNJPB2W9",img:"img/B0HNJPB2W9.jpg"},
 {t:"Liquid Death Sparkling Energy - Murder Mystery (Cherry, Cream, Spice), Zero Sugar Energy Drink, Unextreme",c:"Beauty",e:"💄",dt:"Dec 3",r:1796290219553,l:"https://www.amazon.com/dp/B0FVB3JXKR",img:"img/B0FVB3JXKR.jpg"},
 {t:"SKYN Elite – 36 Count – Ultra-Thin, Lubricated Latex-Free Condoms",c:"Home",e:"🏠",dt:"Dec 3",r:1796290219553,l:"https://www.amazon.com/dp/B0735Q681B",img:"img/B0735Q681B.jpg"},
