@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Apple 3-in-1 Wireless Charging Stations (Grey)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796313619532,l:"https://www.amazon.com/dp/B0F9PDG38F",img:"img/B0F9PDG38F.jpg"},
 {t:"Lounge Sets for Women 2026 Zip Up Sweat Set Striped Tracksuits",c:"Fashion",e:"👗",n:"40% off with code DUH17QI6",dt:"Dec 3",r:1796313619532,l:"https://www.amazon.com/dp/B0D5R28BY6",img:"img/B0D5R28BY6.jpg"},
 {t:"Blazers for Women Business Casual Long Sleeve Dressy Suit Jackets",c:"Fashion",e:"👗",n:"40% off with code UOX1DSVX",dt:"Dec 3",r:1796313619532,l:"https://www.amazon.com/dp/B0G3XCF5DY",img:"img/B0G3XCF5DY.jpg"},
 {t:"Mens Slip On Shoes, Wide Toe Box",c:"Fashion",e:"👗",n:"65% off with code 1YBPEN9N",dt:"Dec 3",r:1796311819684,l:"https://www.amazon.com/dp/B0GGZSFTVZ",img:"img/B0GGZSFTVZ.jpg"},
