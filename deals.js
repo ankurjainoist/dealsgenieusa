@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Rogue Prince of Persia Immortal Edition - Nintendo Switch",c:"Games",e:"🎮",dt:"Dec 3",r:1796297419561,l:"https://www.amazon.com/dp/B0G62W6QH3",img:"img/B0G62W6QH3.jpg"},
 {t:"LEGO Star Wars Venator-Class Attack Cruiser 75441",c:"Toys",e:"🧸",dt:"Dec 3",r:1796297419561,l:"https://www.amazon.com/dp/B0FMS843F4",img:"img/B0FMS843F4.jpg"},
 {t:"WANTELL Donut Pillows for Hemorrhoids",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796297419561,l:"https://www.amazon.com/dp/B0GRGXP4GT",img:"img/B0GRGXP4GT.jpg"},
 {t:"Plano Angled Tackle System with Three 3560 Stowaway Boxes, Fishing Tackle Storage, Premium Tackle Storage",c:"Home",e:"🏠",dt:"Dec 3",r:1796297419561,l:"https://www.amazon.com/dp/B006PKXVAA",img:"img/B006PKXVAA.jpg"},
