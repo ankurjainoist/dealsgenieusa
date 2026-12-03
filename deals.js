@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Peets Coffee Espresso Capsules, Medium and Dark Roast Variety Pack, 80CT",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 3",r:1796288419453,l:"https://www.amazon.com/dp/B0C3NLVTC8",img:"img/B0C3NLVTC8.jpg"},
 {t:"JBL Quantum Gaming Headsets",c:"Home",e:"🏠",dt:"Dec 3",r:1796286619516,l:"https://www.amazon.com/dp/B0DRM949PC",img:"img/B0DRM949PC.jpg"},
 {t:"Christmas Wreaths with Red Bow",c:"Home",e:"🎄",n:"Use code HXE9T62J",dt:"Dec 3",r:1796286619516,l:"https://www.amazon.com/dp/B0HG9N3MRN",img:"img/B0HG9N3MRN.jpg"},
 {t:"Wooden Folding Step Stools",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796286619516,l:"https://www.amazon.com/dp/B0HC7993TJ",img:"img/B0HC7993TJ.jpg"},
