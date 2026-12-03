@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wireless Bluetooth Headsets with Mic",c:"Electronics",e:"🔌",n:"Use code M56G807Z",dt:"Dec 3",r:1796310019688,l:"https://www.amazon.com/dp/B0GTP4171Q",img:"img/B0GTP4171Q.jpg"},
 {t:"Vintage Floral Linen Curtains, 2 Panels",c:"Home",e:"🏠",dt:"Dec 3",r:1796308219600,l:"https://www.amazon.com/dp/B0H1C5F52N",img:"img/B0H1C5F52N.jpg"},
 {t:"Toddler Step Stool, Wooden Height-Adjustable 3-Step Stool for Kids",c:"Baby",e:"👶",n:"40% off with code WKMNUY42",dt:"Dec 3",r:1796308219600,l:"https://www.amazon.com/dp/B0H32PCS3N",img:"img/B0H32PCS3N.jpg"},
 {t:"100 or 150FT Permanent Outdoor Lights for HoUse, RGB+IC Lights",c:"Home",e:"🏠",n:"76% off with code VXB0LVH0",dt:"Dec 3",r:1796308219600,l:"https://www.amazon.com/dp/B0DYD8ZCWR",img:"img/B0DYD8ZCWR.jpg"},
