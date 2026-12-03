@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nike Club Fleece Sweatshirts",c:"Fashion",e:"👗",dt:"Dec 2",r:1796261419493,l:"https://www.amazon.com/dp/B0DPGL7KDP",img:"img/B0DPGL7KDP.jpg"},
 {t:"Double Burner Griddle Pan",c:"Kitchen",e:"🍳",n:"50% off with code NCVBZRJB",dt:"Dec 2",r:1796259619417,l:"https://www.amazon.com/dp/B0H7S4H75Z",img:"img/B0H7S4H75Z.jpg"},
 {t:"Stainless Steel Hand Juicer",c:"Home",e:"🏠",n:"50% off with code J6LS8CDG",dt:"Dec 2",r:1796259619417,l:"https://www.amazon.com/dp/B0GQS249HK",img:"img/B0GQS249HK.jpg"},
 {t:"Sega Gear Wireless Gaming Headsets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",r:1796259619417,l:"https://www.amazon.com/dp/B0HPL6KZ87",img:"img/B0HPL6KZ87.jpg"},
