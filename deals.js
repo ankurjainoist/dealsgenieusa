@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Pressure Washers (Green)",c:"Home",e:"🏠",n:"Use code FS09N2P4",dt:"Dec 3",r:1796284819676,l:"https://www.amazon.com/dp/B0HMKZPG71",img:"img/B0HMKZPG71.jpg"},
 {t:"CalmoPot Toddler Potty Trainers",c:"Baby",e:"👶",n:"50% off with code CHUHE0000",dt:"Dec 3",r:1796284819676,l:"https://www.amazon.com/dp/B0HSN6PLNN",img:"img/B0HSN6PLNN.jpg"},
 {t:"Frigidaire Gallery 35 Pint Smart Dehumidifier with MERV 14 Air Filter",c:"Electronics",e:"🔌",dt:"Dec 3",r:1796284819676,l:"https://www.amazon.com/dp/B0DFZZ7KRR",img:"img/B0DFZZ7KRR.jpg"},
 {t:"CeraVe Renewing Salicylic Acid Cleansers",c:"Home",e:"🏠",dt:"Dec 3",r:1796284819676,l:"https://www.amazon.com/dp/B00U1YCRD8",img:"img/B00U1YCRD8.jpg"},
