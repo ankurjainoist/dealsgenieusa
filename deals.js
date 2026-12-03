@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wooden Tabletop Easel for Kid, Smooth Double Sided Drawing Board, No Assembly Needed ，Ideal Gift for Ages 3+",c:"Home",e:"🏠",dt:"Dec 3",r:1796317219522,l:"https://www.amazon.com/dp/B0F62WBYZB",img:"img/B0F62WBYZB.jpg"},
 {t:"Addlon Solar String Lights",c:"Home",e:"🏠",n:"Use code KK6JU41K",dt:"Dec 3",r:1796315419658,l:"https://www.amazon.com/dp/B0CDBF7YC9",img:"img/B0CDBF7YC9.jpg"},
 {t:"89pcs DIY Craft Headband Making Kit",c:"Home",e:"🏠",n:"40% off with code WUXJR92L (works on Gift Vibe)",dt:"Dec 3",r:1796315419658,l:"https://www.amazon.com/dp/B0FM45G3SZ",img:"img/B0FM45G3SZ.jpg"},
 {t:"SONGMICS LED Jewelry Cabinet Standing, Lockable Armoire",c:"Fashion",e:"👗",dt:"Dec 3",r:1796315419658,l:"https://www.amazon.com/dp/B088WPLW6R",img:"img/B088WPLW6R.jpg"},
