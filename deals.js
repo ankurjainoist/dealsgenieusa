@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Beard Club Premium Beard Growth Kit - Growth Oil, Vitamins, Vitamin Spray & Boar Bristle Brush - Gift Set",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 3",r:1796288419453,l:"https://www.amazon.com/dp/B0CH1GPTZW",img:"img/B0CH1GPTZW.jpg"},
 {t:"Crispy Bitter Melon Chips",c:"Grocery",e:"🛒",n:"Clip the 50% coupon",dt:"Dec 3",r:1796288419453,l:"https://www.amazon.com/dp/B0HDQWMTJ8",img:"img/B0HDQWMTJ8.jpg"},
 {t:"Peets Coffee Espresso Capsules, Medium and Dark Roast Variety Pack, 80CT",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 3",r:1796288419453,l:"https://www.amazon.com/dp/B0C3NLVTC8",img:"img/B0C3NLVTC8.jpg"},
 {t:"JBL Quantum Gaming Headsets",c:"Home",e:"🏠",dt:"Dec 3",r:1796286619516,l:"https://www.amazon.com/dp/B0DRM949PC",img:"img/B0DRM949PC.jpg"},
