@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Addlon Solar String Lights",c:"Home",e:"🏠",n:"Use code KK6JU41K",dt:"Dec 3",r:1796315419658,l:"https://www.amazon.com/dp/B0CDBF7YC9",img:"img/B0CDBF7YC9.jpg"},
 {t:"89pcs DIY Craft Headband Making Kit",c:"Home",e:"🏠",n:"40% off with code WUXJR92L (works on Gift Vibe)",dt:"Dec 3",r:1796315419658,l:"https://www.amazon.com/dp/B0FM45G3SZ",img:"img/B0FM45G3SZ.jpg"},
 {t:"SONGMICS LED Jewelry Cabinet Standing, Lockable Armoire",c:"Fashion",e:"👗",dt:"Dec 3",r:1796315419658,l:"https://www.amazon.com/dp/B088WPLW6R",img:"img/B088WPLW6R.jpg"},
 {t:"13-in-1 Unicorn Dream Truck Toy for Girls Aged 2-6, Unicorn Transport Truck with 10 Magnetic Cars and 2 Wings",c:"Auto",e:"🚗",n:"41% off with code KKDSIN10",dt:"Dec 3",r:1796315419658,l:"https://www.amazon.com/dp/B0H4LTWF68",img:"img/B0H4LTWF68.jpg"},
