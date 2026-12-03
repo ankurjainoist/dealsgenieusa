@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"RC Dump Truck, 9CH Remote Control Dump Truck with Metal Dump Bed, 45° Lifting & 360° Rotation, 2 Batteries",c:"Auto",e:"🚗",n:"50% off with code P1DB7L89",dt:"Dec 3",r:1796322619680,l:"https://www.amazon.com/dp/B0BBYVWBWK",img:"img/B0BBYVWBWK.jpg"},
 {t:"Stuffed Animal Christmas Gift with Christmas Tree Embroidery 9 In",c:"Home",e:"🎄",n:"50% off with code E14R0BIR",dt:"Dec 3",r:1796322619680,l:"https://www.amazon.com/dp/B0HKFWVW4X",img:"img/B0HKFWVW4X.jpg"},
 {t:"Massage Guns with 16 Heads",c:"Home",e:"🏠",n:"Use code WZ112WH3",dt:"Dec 3",r:1796322619680,l:"https://www.amazon.com/dp/B0GDW5NTX9",img:"img/B0GDW5NTX9.jpg"},
 {t:"Sarlar VR Carrying Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796320819847,l:"https://www.amazon.com/dp/B0DGT4SQQ7",img:"img/B0DGT4SQQ7.jpg"},
