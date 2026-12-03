@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Miracle Heart Magnetic iPhone Cases",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 3",r:1796337019681,l:"https://www.amazon.com/dp/B0FXM9PNQH",img:"img/B0FXM9PNQH.jpg"},
 {t:"JLab Go Air Pop+ Earbuds",c:"Electronics",e:"🔌",dt:"Dec 3",r:1796335219803,l:"https://www.amazon.com/dp/B0D878XJX9",img:"img/B0D878XJX9.jpg"},
 {t:"Tabletop Wrapping Paper Holders",c:"Home",e:"🏠",n:"Use code MFYU77XQ",dt:"Dec 3",r:1796335219803,l:"https://www.amazon.com/dp/B0H6X166S6",img:"img/B0H6X166S6.jpg"},
 {t:"2PCS 1000ml Pancake Batter Dispenser",c:"Home",e:"🏠",n:"Use code K7KRTAA6",dt:"Dec 3",r:1796335219803,l:"https://www.amazon.com/dp/B0HJZ3PX39",img:"img/B0HJZ3PX39.jpg"},
