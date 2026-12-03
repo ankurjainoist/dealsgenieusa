@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tara Toys TMNT Deluxe Activity Set Teenage Mutant Ninja Turtles Art & Craft Kit with Coloring, Stickers",c:"Toys",e:"🧸",dt:"Dec 2",r:1796256019776,l:"https://www.amazon.com/dp/B0D54WNXM8",img:"img/B0D54WNXM8.jpg"},
 {t:"Gulicola Natural Glass Baby Bottles",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 2",r:1796254219475,l:"https://www.amazon.com/dp/B0CCRXS265",img:"img/B0CCRXS265.jpg"},
 {t:"Amazon Fire HD 8 tablet, 8” HD Display, 4GB memory, 64GB, responsive and vibrant, designed for portable",c:"Home",e:"🏠",dt:"Dec 2",r:1796254219475,l:"https://www.amazon.com/dp/B0CVDZ7WYW",img:"img/B0CVDZ7WYW.jpg"},
 {t:"AFM/DFM Cylinder Disablers",c:"Home",e:"🏠",n:"Use code OBD261124",dt:"Dec 2",r:1796254219475,l:"https://www.amazon.com/dp/B0HGLB5DQG",img:"img/B0HGLB5DQG.jpg"},
