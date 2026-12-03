@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VOCOlinc RGB LED Strip Lights",c:"Home",e:"🏠",n:"40% off with code PBC92BCD",dt:"Dec 3",r:1796302819717,l:"https://www.amazon.com/dp/B0HF4MKRB5",img:"img/B0HF4MKRB5.jpg"},
 {t:"Wentronic Y04 Wireless Headphones",c:"Electronics",e:"🔌",n:"Use code OLM9XPAB",dt:"Dec 3",r:1796301019501,l:"https://www.amazon.com/dp/B0H7C3C72S",img:"img/B0H7C3C72S.jpg"},
 {t:"Clemm Portable Power Banks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796301019501,l:"https://www.amazon.com/dp/B0DXVKXRVJ",img:"img/B0DXVKXRVJ.jpg"},
 {t:"Bedazzled Heart Twin Duvet Covers",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 3",r:1796301019501,l:"https://www.amazon.com/dp/B0GWY1W867",img:"img/B0GWY1W867.jpg"},
