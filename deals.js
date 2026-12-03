@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3 Pack Girls Baggy Sweatpants Wide Leg Sweat Pants",c:"Fashion",e:"👗",dt:"Dec 3",r:1796319019748,l:"https://www.amazon.com/dp/B0H1CNJ9FY",img:"img/B0H1CNJ9FY.jpg"},
 {t:"❃𝙐𝙣𝙙𝙚𝙧 3⃣ Shower Steamers Aromatherapy Gifts for #ad",c:"Home",e:"🏠",dt:"Dec 3",r:1796317219522,l:"https://www.amazon.com/dp/B0GJSDYCKP",img:"img/B0GJSDYCKP.jpg"},
 {t:"Kids Ski Goggles Snow Anti-Fog 100% UV Protection Snowboard for 3-14",c:"Kids",e:"🎨",n:"56% off with code YRR5VTW8",dt:"Dec 3",r:1796317219522,l:"https://www.amazon.com/dp/B0DJW64R46",img:"img/B0DJW64R46.jpg"},
 {t:"Wooden Tabletop Easel for Kid, Smooth Double Sided Drawing Board, No Assembly Needed ，Ideal Gift for Ages 3+",c:"Home",e:"🏠",dt:"Dec 3",r:1796317219522,l:"https://www.amazon.com/dp/B0F62WBYZB",img:"img/B0F62WBYZB.jpg"},
