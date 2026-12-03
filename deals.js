@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toys RC Race Cars",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 2",r:1796270419556,l:"https://www.amazon.com/dp/B0H8TZDT6F",img:"img/B0H8TZDT6F.jpg"},
 {t:"Puffer Jacket",c:"Home",e:"🏠",n:"53% off with code BPCOAT28",dt:"Dec 2",r:1796270419556,l:"https://www.amazon.com/dp/B0H9HMCD6G",img:"img/B0H9HMCD6G.jpg"},
 {t:"Red Light Therapy Neck Massagers",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 2",r:1796268619518,l:"https://www.amazon.com/dp/B0H38T1WYM",img:"img/B0H38T1WYM.jpg"},
 {t:"Silicone Kitchen Cooking Utensils Sets",c:"Kitchen",e:"🍳",n:"Use code A5R8P5C8",dt:"Dec 2",r:1796268619518,l:"https://www.amazon.com/dp/B0G6YKY3JW",img:"img/B0G6YKY3JW.jpg"},
