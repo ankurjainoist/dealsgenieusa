@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Balloon Garland Arch Kits",c:"Home",e:"🎄",dt:"Dec 3",r:1796310019688,l:"https://www.amazon.com/dp/B0FP8P789D",img:"img/B0FP8P789D.jpg"},
 {t:"Magnetic Rechargeable Hand Warmers Built-in Loop, Palm-sized, 2-Pack",c:"Home",e:"🏠",n:"50% off with code B5NB6HAN",dt:"Dec 3",r:1796310019688,l:"https://www.amazon.com/dp/B0HJBG7D5Q",img:"img/B0HJBG7D5Q.jpg"},
 {t:"Rotary Cheese Graters",c:"Home",e:"🏠",dt:"Dec 3",r:1796310019688,l:"https://www.amazon.com/dp/B0G6ZY4TDV",img:"img/B0G6ZY4TDV.jpg"},
 {t:"Wireless Bluetooth Headsets with Mic",c:"Electronics",e:"🔌",n:"Use code M56G807Z",dt:"Dec 3",r:1796310019688,l:"https://www.amazon.com/dp/B0GTP4171Q",img:"img/B0GTP4171Q.jpg"},
