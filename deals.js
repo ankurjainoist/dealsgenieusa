@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bathroom Counter Organizers",c:"Home",e:"🏠",n:"Use code 70PUHGHC",dt:"Dec 3",r:1796340619656,l:"https://www.amazon.com/dp/B0GL8G5ZMN",img:"img/B0GL8G5ZMN.jpg"},
 {t:"Cordless Waterproof Beard Trimmers",c:"Beauty",e:"💄",n:"Use code YMP3J86T",dt:"Dec 3",r:1796340619656,l:"https://www.amazon.com/dp/B0GGQQ2NQ1",img:"img/B0GGQQ2NQ1.jpg"},
 {t:"USB C Wall Charger, Compact Charger Block",c:"Electronics",e:"🔌",n:"Use code KZJEVX77",dt:"Dec 3",r:1796340619656,l:"https://www.amazon.com/dp/B0FH4S2VK6",img:"img/B0FH4S2VK6.jpg"},
 {t:"Under Desk Heater",c:"Home",e:"🏠",n:"30% off with code 289PNKBJ",dt:"Dec 3",r:1796338819540,l:"https://www.amazon.com/dp/B0HPJDMS38",img:"img/B0HPJDMS38.jpg"},
