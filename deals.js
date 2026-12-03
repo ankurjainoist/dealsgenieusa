@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Tartan Plaid Gnomes",c:"Home",e:"🎄",n:"Use code 2EEQNNL0",dt:"Dec 2",r:1796268619518,l:"https://www.amazon.com/dp/B0H9LQ3FMF",img:"img/B0H9LQ3FMF.jpg"},
 {t:"Fisher-Price DJ Tables (Pink)",c:"Home",e:"🏠",dt:"Dec 2",r:1796266819714,l:"https://www.amazon.com/dp/B0DWG25H47",img:"img/B0DWG25H47.jpg"},
 {t:"Bookshelf Dishwasher Magnet Covers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 2",r:1796266819714,l:"https://www.amazon.com/dp/B0FH4XBDX3",img:"img/B0FH4XBDX3.jpg"},
 {t:"CELSIUS PLAYA VIBE Sparkling Pina Colada, Sugar Free Energy Drink, 12 Fl Oz (Pack of 12)",c:"Home",e:"🏠",dt:"Dec 2",r:1796266819714,l:"https://www.amazon.com/dp/B0DYPFTFS9",img:"img/B0DYPFTFS9.jpg"},
