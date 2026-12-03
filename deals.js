@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LISEN Magnetic Portable Chargers",c:"Electronics",e:"🔌",n:"Use code NYPBFCM40",dt:"Dec 3",r:1796274019388,l:"https://www.amazon.com/dp/B0GS9FXX1H",img:"img/B0GS9FXX1H.jpg"},
 {t:"Odoland Snowshoe Sets",c:"Home",e:"🏠",n:"Use code 6TZEHY72",dt:"Dec 3",r:1796274019388,l:"https://www.amazon.com/dp/B07V4342Y4",img:"img/B07V4342Y4.jpg"},
 {t:"PRETEC Diamond Cutting Wheels",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796274019388,l:"https://www.amazon.com/dp/B0FHPM5BBD",img:"img/B0FHPM5BBD.jpg"},
 {t:"Boy Smells Cherry Slay Hair and Body Mist – 3 oz – Black Cherry, Amaretto & Oakwood – Fruity Shimmer Mist",c:"Beauty",e:"💄",dt:"Dec 2",r:1796272219613,l:"https://www.amazon.com/dp/B0FZD2ZRCM",img:"img/B0FZD2ZRCM.jpg"},
