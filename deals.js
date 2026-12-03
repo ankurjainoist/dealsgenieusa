@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Ankle Socks",c:"Fashion",e:"👗",dt:"Dec 3",r:1796319019748,l:"https://www.amazon.com/dp/B0G8JGFQ47",img:"img/B0G8JGFQ47.jpg"},
 {t:"Utopia Bedding Burrito Tortilla Blanket",c:"Home",e:"🏠",dt:"Dec 3",r:1796319019748,l:"https://www.amazon.com/dp/B0GZGZB94N",img:"img/B0GZGZB94N.jpg"},
 {t:"AI Translation Earbuds",c:"Electronics",e:"🔌",n:"Use code R56A02ND",dt:"Dec 3",r:1796319019748,l:"https://www.amazon.com/dp/B0FMFDSYMY",img:"img/B0FMFDSYMY.jpg"},
 {t:"3 Pack Girls Baggy Sweatpants Wide Leg Sweat Pants",c:"Fashion",e:"👗",dt:"Dec 3",r:1796319019748,l:"https://www.amazon.com/dp/B0H1CNJ9FY",img:"img/B0H1CNJ9FY.jpg"},
