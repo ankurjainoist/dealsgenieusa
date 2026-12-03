@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CeraVe Renewing Salicylic Acid Cleansers",c:"Home",e:"🏠",dt:"Dec 3",r:1796284819676,l:"https://www.amazon.com/dp/B00U1YCRD8",img:"img/B00U1YCRD8.jpg"},
 {t:"Sensodyne Pronamel Whitening Toothpastes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796283019473,l:"https://www.amazon.com/dp/B0DDCQ534S",img:"img/B0DDCQ534S.jpg"},
 {t:"FanttikRide T9 Electric Scooters",c:"Home",e:"🏠",n:"44% off with code SDT9APBF",dt:"Dec 3",r:1796283019473,l:"https://www.amazon.com/dp/B0CF241958",img:"img/B0CF241958.jpg"},
 {t:"7-in-1 Wire Stripper Tools",c:"Tools",e:"🔧",n:"Use code 110IJY3C",dt:"Dec 3",r:1796283019473,l:"https://www.amazon.com/dp/B0FHHCJJPK",img:"img/B0FHHCJJPK.jpg"},
