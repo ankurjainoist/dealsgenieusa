@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Solar Starburst Garden Lights",c:"Home",e:"🏠",n:"Use code 1YD9A8WW",dt:"Dec 2",r:1796263219416,l:"https://www.amazon.com/dp/B0GTMLT77B",img:"img/B0GTMLT77B.jpg"},
 {t:"VTech Drill and Learn Toolboxes",c:"Tools",e:"🔧",dt:"Dec 2",r:1796261419493,l:"https://www.amazon.com/dp/B09MVVRFC5",img:"img/B09MVVRFC5.jpg"},
 {t:"Freeman 14 Piece Love To Mask Variety Pack, Face Masks",c:"Beauty",e:"💄",dt:"Dec 2",r:1796261419493,l:"https://www.amazon.com/dp/B092LL4FXX",img:"img/B092LL4FXX.jpg"},
 {t:"Nike Club Fleece Sweatshirts",c:"Fashion",e:"👗",dt:"Dec 2",r:1796261419493,l:"https://www.amazon.com/dp/B0DPGL7KDP",img:"img/B0DPGL7KDP.jpg"},
