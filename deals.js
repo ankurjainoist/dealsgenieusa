@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Massage Guns with 16 Heads",c:"Home",e:"🏠",n:"Use code WZ112WH3",dt:"Dec 3",r:1796322619680,l:"https://www.amazon.com/dp/B0GDW5NTX9",img:"img/B0GDW5NTX9.jpg"},
 {t:"Sarlar VR Carrying Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796320819847,l:"https://www.amazon.com/dp/B0DGT4SQQ7",img:"img/B0DGT4SQQ7.jpg"},
 {t:"Charmin Ultra Soft Toilet Papers",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 3",r:1796320819847,l:"https://www.amazon.com/dp/B09YLN9GX7",img:"img/B09YLN9GX7.jpg"},
 {t:"Bumble Bee Chunk Light Tuna",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 3",r:1796320819847,l:"https://www.amazon.com/dp/B09WB3C4KM",img:"img/B09WB3C4KM.jpg"},
