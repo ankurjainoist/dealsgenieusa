@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"4PCS Stainless Steel Mixing Bowls, Metal Bowl Set",c:"Home",e:"🏠",n:"Use code MQZODTR5",dt:"Dec 3",r:1796326219614,l:"https://www.amazon.com/dp/B0HJ7H6TG2",img:"img/B0HJ7H6TG2.jpg"},
 {t:"JSAUX VR Battery Packs",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 3",r:1796324419689,l:"https://www.amazon.com/dp/B0CS2X9SRJ",img:"img/B0CS2X9SRJ.jpg"},
 {t:"Disposable Tongue Scrapers set",c:"Home",e:"🏠",n:"50% off with code Q3CI4CQ3",dt:"Dec 3",r:1796324419689,l:"https://www.amazon.com/dp/B0F5HWYFPX",img:"img/B0F5HWYFPX.jpg"},
 {t:"Hot Hair Tools Organizer Bag",c:"Tools",e:"🔧",n:"50% off with code RRGEOO3S",dt:"Dec 3",r:1796324419689,l:"https://www.amazon.com/dp/B0GC5GMCRB",img:"img/B0GC5GMCRB.jpg"},
