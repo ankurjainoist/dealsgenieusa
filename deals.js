@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MidTen 7MM Red Laser Bore Sights",c:"Home",e:"🏠",n:"40% off with code HNLCC99A",dt:"Dec 3",r:1796331619644,l:"https://www.amazon.com/dp/B0CTC9KMBH",img:"img/B0CTC9KMBH.jpg"},
 {t:"Levi’s Women’s Perfect Crewneck Tee Shirt (Also Available in Plus)",c:"Fashion",e:"👗",dt:"Dec 3",r:1796331619644,l:"https://www.amazon.com/dp/B081YX5B7M",img:"img/B081YX5B7M.jpg"},
 {t:"Womens 2 Piece Matching Lounge Sets Travel Fall Fashion Outfits",c:"Fashion",e:"👗",n:"Use code ELLJXP25",dt:"Dec 3",r:1796331619644,l:"https://www.amazon.com/dp/B0HBWJFMHV",img:"img/B0HBWJFMHV.jpg"},
 {t:"OUTZAC Electric Bike Pumps",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796331619644,l:"https://www.amazon.com/dp/B0G6WHQ37N",img:"img/B0G6WHQ37N.jpg"},
