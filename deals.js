@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Soprano Recorders for Kids (Pink)",c:"Kids",e:"🎨",n:"40% off with code U3UX3HO2",dt:"Dec 3",r:1796281219521,l:"https://www.amazon.com/dp/B0DCNNW45D",img:"img/B0DCNNW45D.jpg"},
 {t:"Amazon Echo Show 11s",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796281219521,l:"https://www.amazon.com/dp/B0DC91H3JK",img:"img/B0DC91H3JK.jpg"},
 {t:"Safari Ltd. Pegasus Toy Figures",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 3",r:1796279419652,l:"https://www.amazon.com/dp/B0013M2KH0",img:"img/B0013M2KH0.jpg"},
 {t:"PetSafe Wireless Dog Fence System, Up To 1/2 Acre",c:"Pets",e:"🐾",dt:"Dec 3",r:1796279419652,l:"https://www.amazon.com/dp/B0001ZWZ8O",img:"img/B0001ZWZ8O.jpg"},
