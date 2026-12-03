@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dog Christmas Sweaters",c:"Pets",e:"🎄",dt:"Dec 3",r:1796275819640,l:"https://www.amazon.com/dp/B07HP1N56M",img:"img/B07HP1N56M.jpg"},
 {t:"RX Luxury 3-in-1 Baby Strollers",c:"Baby",e:"👶",n:"50% off with code 2026RX11A",dt:"Dec 3",r:1796274019388,l:"https://www.amazon.com/dp/B0GY945V6G",img:"img/B0GY945V6G.jpg"},
 {t:"LISEN Magnetic Portable Chargers",c:"Electronics",e:"🔌",n:"Use code NYPBFCM40",dt:"Dec 3",r:1796274019388,l:"https://www.amazon.com/dp/B0GS9FXX1H",img:"img/B0GS9FXX1H.jpg"},
 {t:"Odoland Snowshoe Sets",c:"Home",e:"🏠",n:"Use code 6TZEHY72",dt:"Dec 3",r:1796274019388,l:"https://www.amazon.com/dp/B07V4342Y4",img:"img/B07V4342Y4.jpg"},
