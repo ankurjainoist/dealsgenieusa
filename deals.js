@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SwaddleMe by Ingenuity Ingenuity Original Baby Swaddle, Ladybug Picnic",c:"Baby",e:"👶",dt:"Dec 3",r:1796301019501,l:"https://www.amazon.com/dp/B08KF9VT3F",img:"img/B08KF9VT3F.jpg"},
 {t:"CaLefort Under Counter Ice Makers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796299219584,l:"https://www.amazon.com/dp/B0HL9MCP4M",img:"img/B0HL9MCP4M.jpg"},
 {t:"Simdu Joy-Con Charging Docks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796299219584,l:"https://www.amazon.com/dp/B0G3WHZTSH",img:"img/B0G3WHZTSH.jpg"},
 {t:"Teenage Mutant Ninja Turtles Low Top Sneakers for Men & Women, Officially Licensed TMNT Casual Lace Up Shoes",c:"Fashion",e:"👗",dt:"Dec 3",r:1796299219584,l:"https://www.amazon.com/dp/B0DV66BK9Z",img:"img/B0DV66BK9Z.jpg"},
