@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Microscopes for Kids with Bug Catcher (Green)",c:"Kids",e:"🎨",n:"Use code ELBDVDTK",dt:"Dec 3",r:1796311819684,l:"https://www.amazon.com/dp/B0F2MP3QSR",img:"img/B0F2MP3QSR.jpg"},
 {t:"13 PCS Stainless Steel Cookware Set with Steamer - Pots and Pans Set with Stay Cool Handles, Silver",c:"Kitchen",e:"🍳",n:"40% off with code 54WPGY14",dt:"Dec 3",r:1796311819684,l:"https://www.amazon.com/dp/B0HNN6GK7T",img:"img/B0HNN6GK7T.jpg"},
 {t:"Christmas Balloon Garland Arch Kits",c:"Home",e:"🎄",dt:"Dec 3",r:1796310019688,l:"https://www.amazon.com/dp/B0FP8P789D",img:"img/B0FP8P789D.jpg"},
 {t:"Magnetic Rechargeable Hand Warmers Built-in Loop, Palm-sized, 2-Pack",c:"Home",e:"🏠",n:"50% off with code B5NB6HAN",dt:"Dec 3",r:1796310019688,l:"https://www.amazon.com/dp/B0HJBG7D5Q",img:"img/B0HJBG7D5Q.jpg"},
