@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens 2 Piece Matching Lounge Sets Travel Fall Fashion Outfits",c:"Fashion",e:"👗",n:"Use code ELLJXP25",dt:"Dec 3",r:1796331619644,l:"https://www.amazon.com/dp/B0HBWJFMHV",img:"img/B0HBWJFMHV.jpg"},
 {t:"OUTZAC Electric Bike Pumps",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796331619644,l:"https://www.amazon.com/dp/B0G6WHQ37N",img:"img/B0G6WHQ37N.jpg"},
 {t:"Astercook Large Bamboo Cutting Boards",c:"Home",e:"🏠",n:"Use code XPA9SU23",dt:"Dec 3",r:1796329819641,l:"https://www.amazon.com/dp/B0GX5HKKMW",img:"img/B0GX5HKKMW.jpg"},
 {t:"LG 32GX850A-B 32-inch UltraGear Glossy OLED 4K UHD 165Hz Gaming Monitor",c:"Electronics",e:"🔌",dt:"Dec 3",r:1796329819641,l:"https://www.amazon.com/dp/B0FLQLPNNH",img:"img/B0FLQLPNNH.jpg"},
