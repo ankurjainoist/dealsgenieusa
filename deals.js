@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PetSafe Wireless Dog Fence System, Up To 1/2 Acre",c:"Pets",e:"🐾",dt:"Dec 3",r:1796279419652,l:"https://www.amazon.com/dp/B0001ZWZ8O",img:"img/B0001ZWZ8O.jpg"},
 {t:"Melissa & Doug Wooden Sound Puzzles",c:"Toys",e:"🧸",dt:"Dec 3",r:1796279419652,l:"https://www.amazon.com/dp/B0CW88CPZB",img:"img/B0CW88CPZB.jpg"},
 {t:"Hamilton Beach 45 Cup Coffee Urn and Hot Beverage Dispenser, Silver",c:"Kitchen",e:"🍳",dt:"Dec 3",r:1796279419652,l:"https://www.amazon.com/dp/B00008IH9R",img:"img/B00008IH9R.jpg"},
 {t:"LINGHUFOX 86 in Smart Interactive Whiteboards",c:"Electronics",e:"🔌",n:"Use code SLGLK3JR",dt:"Dec 3",r:1796277619746,l:"https://www.amazon.com/dp/B0CP2BD3PM",img:"img/B0CP2BD3PM.jpg"},
