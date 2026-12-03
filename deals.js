@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Charmin Ultra Soft Toilet Papers",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 3",r:1796320819847,l:"https://www.amazon.com/dp/B09YLN9GX7",img:"img/B09YLN9GX7.jpg"},
 {t:"Bumble Bee Chunk Light Tuna",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 3",r:1796320819847,l:"https://www.amazon.com/dp/B09WB3C4KM",img:"img/B09WB3C4KM.jpg"},
 {t:"Nissin Top Ramen Noodle Soup, Shrimp Flavor (Pack of 24)",c:"Home",e:"🏠",dt:"Dec 3",r:1796320819847,l:"https://www.amazon.com/dp/B079T6HZXK",img:"img/B079T6HZXK.jpg"},
 {t:"Magsafe Car Mount, Vacuum Magnetic Phone",c:"Auto",e:"🚗",n:"Use code 06B88Y9Y",dt:"Dec 3",r:1796319194632,l:"https://www.amazon.com/dp/B0G7TX2BF2",img:"img/B0G7TX2BF2.jpg"},
