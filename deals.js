@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JMOIRE Onyx Makeup Brush Holders",c:"Beauty",e:"💄",n:"50% off with code VQ43PUPL",dt:"Dec 3",r:1796293819499,l:"https://www.amazon.com/dp/B0FQV963YX",img:"img/B0FQV963YX.jpg"},
 {t:"roborock F25 XT Wet Dry Vacuum Mop, Cordless Vacuum Cleaner, APP Control",c:"Home",e:"🏠",dt:"Dec 3",r:1796292019674,l:"https://www.amazon.com/dp/B0DHTW17RR",img:"img/B0DHTW17RR.jpg"},
 {t:"Truly Beauty Luxury Shave Butter, Hydrating Womens Shave Cream",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 3",r:1796292019674,l:"https://www.amazon.com/dp/B0D9BB9W3B",img:"img/B0D9BB9W3B.jpg"},
 {t:"Touchland Wild Watermelon Hydrating Hand Sanitizer Spray 3 Pack Travel Size",c:"Home",e:"🏠",dt:"Dec 3",r:1796292019674,l:"https://www.amazon.com/dp/B0G16DVH6H",img:"img/B0G16DVH6H.jpg"},
