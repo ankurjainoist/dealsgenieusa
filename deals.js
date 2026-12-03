@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"5 Pack Fridge Fruit Storage Containers with Colander & Handle Lids",c:"Home",e:"🏠",n:"40% off with code D3X2C6ZZ",dt:"Dec 3",r:1796308219600,l:"https://www.amazon.com/dp/B0FFB3ZG18",img:"img/B0FFB3ZG18.jpg"},
 {t:"Rythboom Neckband Bluetooth Headphones",c:"Electronics",e:"🔌",n:"Use code 157CU1KP",dt:"Dec 3",r:1796306419542,l:"https://www.amazon.com/dp/B0HJ5231DH",img:"img/B0HJ5231DH.jpg"},
 {t:"Baby Toys 0-12 Months, Caterpillar Musical Plush Stuffed Toy for Infant",c:"Baby",e:"👶",n:"42% off with code 6GLRSESK",dt:"Dec 3",r:1796306419542,l:"https://www.amazon.com/dp/B0FL1YSJWS",img:"img/B0FL1YSJWS.jpg"},
 {t:"Air Purifiers for Home Large Room up to 2200 ft² ,Ture HEPA Filter, Ivory",c:"Home",e:"🏠",n:"32% off with code 5MS93XR5",dt:"Dec 3",r:1796306419542,l:"https://www.amazon.com/dp/B0HMCT6CLB",img:"img/B0HMCT6CLB.jpg"},
