@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Plano Angled Tackle System with Three 3560 Stowaway Boxes, Fishing Tackle Storage, Premium Tackle Storage",c:"Home",e:"🏠",dt:"Dec 3",r:1796297419561,l:"https://www.amazon.com/dp/B006PKXVAA",img:"img/B006PKXVAA.jpg"},
 {t:"10 Pack Fence Feed Feeder 4.5 Quart Hanging Chicken Feeder Trough with Brush & Scoop Black Goat Hanging Fence",c:"Home",e:"🏠",dt:"Dec 3",r:1796295619837,l:"https://www.amazon.com/dp/B0DRF8QV7L",img:"img/B0DRF8QV7L.jpg"},
 {t:"Happy Glow Light Up Bears (Blue)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796295619837,l:"https://www.amazon.com/dp/B0GFBGLMHM",img:"img/B0GFBGLMHM.jpg"},
 {t:"Seesii Mini Grease Guns",c:"Home",e:"🏠",n:"Use code KSWAZ96D",dt:"Dec 3",r:1796295619837,l:"https://www.amazon.com/dp/B0GF1ND977",img:"img/B0GF1ND977.jpg"},
