@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Upgraded Under Cabinet Lighting",c:"Home",e:"🏠",n:"40% off with code ZXG9R9TG",dt:"Dec 3",r:1796324419689,l:"https://www.amazon.com/dp/B0HPNYT377",img:"img/B0HPNYT377.jpg"},
 {t:"RestTwill Waterproof Mattress Protectors",c:"Home",e:"🏠",n:"Use code 636ASZAD",dt:"Dec 3",r:1796322619680,l:"https://www.amazon.com/dp/B0GW8J1VZ2",img:"img/B0GW8J1VZ2.jpg"},
 {t:"RC Dump Truck, 9CH Remote Control Dump Truck with Metal Dump Bed, 45° Lifting & 360° Rotation, 2 Batteries",c:"Auto",e:"🚗",n:"50% off with code P1DB7L89",dt:"Dec 3",r:1796322619680,l:"https://www.amazon.com/dp/B0BBYVWBWK",img:"img/B0BBYVWBWK.jpg"},
 {t:"Stuffed Animal Christmas Gift with Christmas Tree Embroidery 9 In",c:"Home",e:"🎄",n:"50% off with code E14R0BIR",dt:"Dec 3",r:1796322619680,l:"https://www.amazon.com/dp/B0HKFWVW4X",img:"img/B0HKFWVW4X.jpg"},
