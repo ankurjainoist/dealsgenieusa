@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sleeveless Bodysuits",c:"Home",e:"🏠",n:"Use code F119XE8F",dt:"Dec 3",r:1796337019681,l:"https://www.amazon.com/dp/B0DQV778YJ",img:"img/B0DQV778YJ.jpg"},
 {t:"Cordless Portable Washers (Milwaukee 18V)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796337019681,l:"https://www.amazon.com/dp/B0HK48K9K2",img:"img/B0HK48K9K2.jpg"},
 {t:"Nespresso Vertuo Pop+ Coffee Machines",c:"Kitchen",e:"🍳",dt:"Dec 3",r:1796337019681,l:"https://www.amazon.com/dp/B0DVD67F76",img:"img/B0DVD67F76.jpg"},
 {t:"Miracle Heart Magnetic iPhone Cases",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 3",r:1796337019681,l:"https://www.amazon.com/dp/B0FXM9PNQH",img:"img/B0FXM9PNQH.jpg"},
