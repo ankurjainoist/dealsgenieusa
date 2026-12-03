@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Harimau Embroidery Starter Kits",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 3",r:1796295500976,l:"https://www.amazon.com/dp/B0H2TPFWJW",img:"img/B0H2TPFWJW.jpg"},
 {t:"VEHLIVE OBD2 Diagnostic Scanners",c:"Home",e:"🏠",n:"50% off with code 7THR23EO",dt:"Dec 3",r:1796295494154,l:"https://www.amazon.com/dp/B0FQNN896R",img:"img/B0FQNN896R.jpg"},
 {t:"DecorLovee Snowman Red Christmas Bed Runners for Cal King Size Bed, Xmas Tree Balls Decorative Bed Throws for",c:"Home",e:"🎄",dt:"Dec 3",r:1796293819499,l:"https://www.amazon.com/dp/B0DG5MF8DW",img:"img/B0DG5MF8DW.jpg"},
 {t:"Leather Desk Pad Protector,Large Desk mat, 48 inx17 in,Light Blue",c:"Home",e:"🏠",dt:"Dec 3",r:1796293819499,l:"https://www.amazon.com/dp/B0DC6F7TBC",img:"img/B0DC6F7TBC.jpg"},
