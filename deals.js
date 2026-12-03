@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"30 Inch Body Wave Lace Front Wigs",c:"Home",e:"🏠",n:"Use code TY46XUC6",dt:"Dec 3",r:1796328019642,l:"https://www.amazon.com/dp/B0HRDXVDF4",img:"img/B0HRDXVDF4.jpg"},
 {t:"8x10 Area Rugs, Abstract Morden Soft Washable Rug",c:"Home",e:"🏠",n:"Use code IVVIYWZ4",dt:"Dec 3",r:1796326219614,l:"https://www.amazon.com/dp/B0FY3GJF4G",img:"img/B0FY3GJF4G.jpg"},
 {t:"YOOLIFE Travel Toiletry Bags (Purple)",c:"Home",e:"🏠",n:"Use code W07YOVNE",dt:"Dec 3",r:1796326219614,l:"https://www.amazon.com/dp/B0FPD8MCNN",img:"img/B0FPD8MCNN.jpg"},
 {t:"4PCS Stainless Steel Mixing Bowls, Metal Bowl Set",c:"Home",e:"🏠",n:"Use code MQZODTR5",dt:"Dec 3",r:1796326219614,l:"https://www.amazon.com/dp/B0HJ7H6TG2",img:"img/B0HJ7H6TG2.jpg"},
