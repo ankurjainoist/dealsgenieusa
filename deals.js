@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Baby Toys 0-12 Months, Caterpillar Musical Plush Stuffed Toy for Infant",c:"Baby",e:"👶",n:"42% off with code 6GLRSESK",dt:"Dec 3",r:1796306419542,l:"https://www.amazon.com/dp/B0FL1YSJWS",img:"img/B0FL1YSJWS.jpg"},
 {t:"Air Purifiers for Home Large Room up to 2200 ft² ,Ture HEPA Filter, Ivory",c:"Home",e:"🏠",n:"32% off with code 5MS93XR5",dt:"Dec 3",r:1796306419542,l:"https://www.amazon.com/dp/B0HMCT6CLB",img:"img/B0HMCT6CLB.jpg"},
 {t:"Christmas Tablecloths 6 Pack, 54 x 108 Inch",c:"Home",e:"🎄",dt:"Dec 3",r:1796304619500,l:"https://www.amazon.com/dp/B0H82V8VNM",img:"img/B0H82V8VNM.jpg"},
 {t:"Essential Oil DiffUser, 250ML Humidifier withWhite Noise Machine, LED Mood Lighting, TouchScreen,Timer",c:"Home",e:"🏠",dt:"Dec 3",r:1796304619500,l:"https://www.amazon.com/dp/B0FQJGLYKP",img:"img/B0FQJGLYKP.jpg"},
