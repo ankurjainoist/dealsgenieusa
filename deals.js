@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tabletop Wrapping Paper Holders",c:"Home",e:"🏠",n:"Use code MFYU77XQ",dt:"Dec 3",r:1796335219803,l:"https://www.amazon.com/dp/B0H6X166S6",img:"img/B0H6X166S6.jpg"},
 {t:"2PCS 1000ml Pancake Batter Dispenser",c:"Home",e:"🏠",n:"Use code K7KRTAA6",dt:"Dec 3",r:1796335219803,l:"https://www.amazon.com/dp/B0HJZ3PX39",img:"img/B0HJZ3PX39.jpg"},
 {t:"Furinno EFFICIENT Desk, 28.6” Wide Gaming Desk with 3 Open Side Shelves, Laptop Notebook Computer Desk",c:"Electronics",e:"🔌",dt:"Dec 3",r:1796333419552,l:"https://www.amazon.com/dp/B092CTD3XR",img:"img/B092CTD3XR.jpg"},
 {t:"Kids Digital Cameras (Green)",c:"Electronics",e:"🔌",n:"50% off with code KW3ESENQ",dt:"Dec 3",r:1796333419552,l:"https://www.amazon.com/dp/B0FJQZ8MZY",img:"img/B0FJQZ8MZY.jpg"},
