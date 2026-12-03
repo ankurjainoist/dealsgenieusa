@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GORILLA GRIP Padded Ironing Board Cover, 15x54, Blue",c:"Home",e:"🏠",dt:"Dec 3",r:1796304619500,l:"https://www.amazon.com/dp/B07PDTLFFC",img:"img/B07PDTLFFC.jpg"},
 {t:"Sirwu No-Drill Window Cameras",c:"Tools",e:"🔧",n:"Use code DD87KCPG",dt:"Dec 3",r:1796302819717,l:"https://www.amazon.com/dp/B0FMRGX7VJ",img:"img/B0FMRGX7VJ.jpg"},
 {t:"kate spade new york Botanical Stripe Oven Mitt 2-Pack Set, 7” x 13”, Green/Pink",c:"Home",e:"🏠",dt:"Dec 3",r:1796302819717,l:"https://www.amazon.com/dp/B0CFYKX7ZM",img:"img/B0CFYKX7ZM.jpg"},
 {t:"VOCOlinc RGB LED Strip Lights",c:"Home",e:"🏠",n:"40% off with code PBC92BCD",dt:"Dec 3",r:1796302819717,l:"https://www.amazon.com/dp/B0HF4MKRB5",img:"img/B0HF4MKRB5.jpg"},
