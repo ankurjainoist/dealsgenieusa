@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Furinno EFFICIENT Desk, 28.6” Wide Gaming Desk with 3 Open Side Shelves, Laptop Notebook Computer Desk",c:"Electronics",e:"🔌",dt:"Dec 3",r:1796333419552,l:"https://www.amazon.com/dp/B092CTD3XR",img:"img/B092CTD3XR.jpg"},
 {t:"Kids Digital Cameras (Green)",c:"Electronics",e:"🔌",n:"50% off with code KW3ESENQ",dt:"Dec 3",r:1796333419552,l:"https://www.amazon.com/dp/B0FJQZ8MZY",img:"img/B0FJQZ8MZY.jpg"},
 {t:"Traeger Pro 22 Wood Pellet Grill & Smoker, 572 Sq In",c:"Kitchen",e:"🍳",dt:"Dec 3",r:1796333419552,l:"https://www.amazon.com/dp/B07GLK1NC2",img:"img/B07GLK1NC2.jpg"},
 {t:"Blue Christmas Tree Dishwasher Magnets",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 3",r:1796333419552,l:"https://www.amazon.com/dp/B0B9NFVGXF",img:"img/B0B9NFVGXF.jpg"},
