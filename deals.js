@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Air Quality Monitor Meters",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 3",r:1796290219553,l:"https://www.amazon.com/dp/B0HNJPB2W9",img:"img/B0HNJPB2W9.jpg"},
 {t:"Liquid Death Sparkling Energy - Murder Mystery (Cherry, Cream, Spice), Zero Sugar Energy Drink, Unextreme",c:"Beauty",e:"💄",dt:"Dec 3",r:1796290219553,l:"https://www.amazon.com/dp/B0FVB3JXKR",img:"img/B0FVB3JXKR.jpg"},
 {t:"SKYN Elite – 36 Count – Ultra-Thin, Lubricated Latex-Free Condoms",c:"Home",e:"🏠",dt:"Dec 3",r:1796290219553,l:"https://www.amazon.com/dp/B0735Q681B",img:"img/B0735Q681B.jpg"},
 {t:"Kismile SCA Certified 8-Cup Coffee Maker, 6-Min Quick Brew, Hot & Cold Brew Coffee Machine, Adjustable Flow",c:"Kitchen",e:"🍳",dt:"Dec 3",r:1796288419453,l:"https://www.amazon.com/dp/B0HF8B59S7",img:"img/B0HF8B59S7.jpg"},
