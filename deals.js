@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"7-in-1 Wire Stripper Tools",c:"Tools",e:"🔧",n:"Use code 110IJY3C",dt:"Dec 3",r:1796283019473,l:"https://www.amazon.com/dp/B0FHHCJJPK",img:"img/B0FHHCJJPK.jpg"},
 {t:"FEISEDY Sports Sunglasses",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796283019473,l:"https://www.amazon.com/dp/B0CVWYCSZS",img:"img/B0CVWYCSZS.jpg"},
 {t:"UEEBAI Samsung Galaxy A53 Wallet Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796281219521,l:"https://www.amazon.com/dp/B09N95B3LH",img:"img/B09N95B3LH.jpg"},
 {t:"Temporary Tattoo Printers",c:"Home",e:"🏠",n:"Use code ZEYKS7UW",dt:"Dec 3",r:1796281219521,l:"https://www.amazon.com/dp/B0HKFY873Z",img:"img/B0HKFY873Z.jpg"},
