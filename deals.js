@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Disposable Tongue Scrapers set",c:"Home",e:"🏠",n:"50% off with code Q3CI4CQ3",dt:"Dec 3",r:1796324419689,l:"https://www.amazon.com/dp/B0F5HWYFPX",img:"img/B0F5HWYFPX.jpg"},
 {t:"Hot Hair Tools Organizer Bag",c:"Tools",e:"🔧",n:"50% off with code RRGEOO3S",dt:"Dec 3",r:1796324419689,l:"https://www.amazon.com/dp/B0GC5GMCRB",img:"img/B0GC5GMCRB.jpg"},
 {t:"Upgraded Under Cabinet Lighting",c:"Home",e:"🏠",n:"40% off with code ZXG9R9TG",dt:"Dec 3",r:1796324419689,l:"https://www.amazon.com/dp/B0HPNYT377",img:"img/B0HPNYT377.jpg"},
 {t:"RestTwill Waterproof Mattress Protectors",c:"Home",e:"🏠",n:"Use code 636ASZAD",dt:"Dec 3",r:1796322619680,l:"https://www.amazon.com/dp/B0GW8J1VZ2",img:"img/B0GW8J1VZ2.jpg"},
