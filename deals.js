@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kleenex Lotion Facial Tissues, 8 Flat Boxes, 180 Tissues per Box",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 2",r:1796257820179,l:"https://www.amazon.com/dp/B0CTD31XYF",img:"img/B0CTD31XYF.jpg"},
 {t:"TRESemm Hydrating Shampoos",c:"Beauty",e:"💄",n:"Subscribe & Save available",dt:"Dec 2",r:1796257820179,l:"https://www.amazon.com/dp/B08BTMXSG6",img:"img/B08BTMXSG6.jpg"},
 {t:"EKVANBEL Wireless Bluetooth Headsets",c:"Electronics",e:"🔌",n:"44% off with code MMDV02JQ",dt:"Dec 2",r:1796256019776,l:"https://www.amazon.com/dp/B0HFK1SVH8",img:"img/B0HFK1SVH8.jpg"},
 {t:"Bridika Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"Use code T3UOCEVL",dt:"Dec 2",r:1796256019776,l:"https://www.amazon.com/dp/B0H8SJ1PHT",img:"img/B0H8SJ1PHT.jpg"},
