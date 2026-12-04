@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Crayola Pip-Squeaks Washable Markers 65ct, Coloring Art Supplies for Kids",c:"Kids",e:"🎨",dt:"Dec 3",r:1796346019685,l:"https://www.amazon.com/dp/B00AHAJDQU",img:"img/B00AHAJDQU.jpg"},
 {t:"ZEROMX UV Resin Jewelry Making Kit",c:"Fashion",e:"👗",n:"Use code AYLCAWAG",dt:"Dec 3",r:1796346019685,l:"https://www.amazon.com/dp/B0GFLT8ZCM",img:"img/B0GFLT8ZCM.jpg"},
 {t:"Waterfall Christmas Tree Lights",c:"Home",e:"🎄",n:"Use code H2ATK6HE",dt:"Dec 3",r:1796344219659,l:"https://www.amazon.com/dp/B0HC61SHFX",img:"img/B0HC61SHFX.jpg"},
 {t:"Kids Animal Plush Winter Hat Scarves",c:"Kids",e:"🎨",n:"Use code V5U3Q9YD",dt:"Dec 3",r:1796344219659,l:"https://www.amazon.com/dp/B0HJCRWLWV",img:"img/B0HJCRWLWV.jpg"},
