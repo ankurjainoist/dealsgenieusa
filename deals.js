@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Connect 4 Frenzy Games",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796421619649,l:"https://www.amazon.com/dp/B0DR9MQYDW",img:"img/B0DR9MQYDW.jpg"},
 {t:"Heavy Duty Steam Cleaners",c:"Home",e:"🏠",n:"Use code XT176M9E",dt:"Dec 4",r:1796419819608,l:"https://www.amazon.com/dp/B0HQ7D8ZSS",img:"img/B0HQ7D8ZSS.jpg"},
 {t:"Shark Cordless Anti-Allergen Stick Vacuum Cleaner - Red - IZ362H",c:"Home",e:"🏠",dt:"Dec 4",r:1796419819608,l:"https://www.amazon.com/dp/B089X2NKFV",img:"img/B089X2NKFV.jpg"},
 {t:"Lysol Toilet Bowl Cleaner Clinging Gel, Power 4 Pack",c:"Home",e:"🏠",dt:"Dec 4",r:1796419819608,l:"https://www.amazon.com/dp/B0CRWRHLCF",img:"img/B0CRWRHLCF.jpg"},
