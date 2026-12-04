@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hot Chocolate Balls",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 3",r:1796357401143,l:"https://www.amazon.com/dp/B0CMXZFYV2",img:"img/B0CMXZFYV2.jpg"},
 {t:"Crazy design but only",c:"Home",e:"🏠",dt:"Dec 3",r:1796357394848,l:"https://www.amazon.com/dp/B0H86ZGQJM",img:"img/B0H86ZGQJM.jpg"},
 {t:"Magnetic Wireless Chargers 25W",c:"Electronics",e:"🔌",n:"Use code 3NSTM52Y",dt:"Dec 3",r:1796356819503,l:"https://www.amazon.com/dp/B0GQZ4WJDC",img:"img/B0GQZ4WJDC.jpg"},
 {t:"Flat Plug Power Strips",c:"Electronics",e:"🔌",n:"Use code KYCVZ1Q8",dt:"Dec 3",r:1796356819503,l:"https://www.amazon.com/dp/B0BP24L24W",img:"img/B0BP24L24W.jpg"},
