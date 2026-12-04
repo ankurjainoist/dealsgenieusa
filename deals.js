@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Diamond Painting Kits",c:"Home",e:"🎄",n:"47% off with code JIPAIVSR",dt:"Dec 4",r:1796416219592,l:"https://www.amazon.com/dp/B0HHHWSRCB",img:"img/B0HHHWSRCB.jpg"},
 {t:"Skechers Womens Go Walk Lite-15430 Boat Shoe,navy,10 M US",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 4",r:1796416219592,l:"https://www.amazon.com/dp/B072KT1DDP",img:"img/B072KT1DDP.jpg"},
 {t:"Space Heater for Indoor Use, Portable Heaters with 75° Oscillation",c:"Home",e:"🏠",n:"35% off with code BCS7VOY2",dt:"Dec 4",r:1796414419743,l:"https://www.amazon.com/dp/B0HBP9VDTD",img:"img/B0HBP9VDTD.jpg"},
 {t:"Christmas Kitchen Mats",c:"Kitchen",e:"🎄",n:"50% off with code M1Y4UNE6",dt:"Dec 4",r:1796414419743,l:"https://www.amazon.com/dp/B0HB4VY4ST",img:"img/B0HB4VY4ST.jpg"},
