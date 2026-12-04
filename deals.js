@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WORKPRO Adjustable Wrenches",c:"Tools",e:"🔧",n:"Use code QCI7NSVD",dt:"Dec 4",r:1796427019492,l:"https://www.amazon.com/dp/B0DJVQ85YW",img:"img/B0DJVQ85YW.jpg"},
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Clip the 40% coupon",dt:"Dec 4",r:1796427019492,l:"https://www.amazon.com/dp/B0HK88CC1B",img:"img/B0HK88CC1B.jpg"},
 {t:"Pink Pilates Ring and Ball Sets",c:"Fashion",e:"👗",n:"Use code Z4TN5S3T",dt:"Dec 4",r:1796427019492,l:"https://www.amazon.com/dp/B0FN45S63S",img:"img/B0FN45S63S.jpg"},
 {t:"Engraving Pens Rotary Tools",c:"Tools",e:"🔧",n:"45% off with code 6BER645E",dt:"Dec 4",r:1796427019492,l:"https://www.amazon.com/dp/B0GZZG9DXX",img:"img/B0GZZG9DXX.jpg"},
