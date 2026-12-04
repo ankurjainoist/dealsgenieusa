@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Yarn Winder",c:"Home",e:"🏠",n:"40% off with code SVWCZ0Z7",dt:"Dec 4",r:1796400019949,l:"https://www.amazon.com/dp/B0HMHV682J",img:"img/B0HMHV682J.jpg"},
 {t:"Glass Smart Hummingbird Feeder",c:"Electronics",e:"🔌",n:"77% off with code 2JRAV20Z",dt:"Dec 4",r:1796400019949,l:"https://www.amazon.com/dp/B0HDC2CYZ1",img:"img/B0HDC2CYZ1.jpg"},
 {t:"Mens Quarter Zip Pullover Sweater Cable Knit",c:"Electronics",e:"🔌",n:"45% off with code 10T0DW1F",dt:"Dec 4",r:1796400019949,l:"https://www.amazon.com/dp/B0HH9JYQRJ",img:"img/B0HH9JYQRJ.jpg"},
 {t:"FRESKO Air Purifiers",c:"Home",e:"🏠",n:"Use code ZO1ILSM5",dt:"Dec 4",r:1796398219532,l:"https://www.amazon.com/dp/B0GJ5SF3N6",img:"img/B0GJ5SF3N6.jpg"},
