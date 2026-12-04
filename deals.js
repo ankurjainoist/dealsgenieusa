@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Activity Books for Toddlers 1-3, Felt Montessori Busy Book for Toddlers",c:"Baby",e:"👶",n:"44% off with code HGFXDAS7",dt:"Dec 4",r:1796401819894,l:"https://www.amazon.com/dp/B0H2GR25D5",img:"img/B0H2GR25D5.jpg"},
 {t:"Premium Golf Cleaning Kit",c:"Home",e:"🏠",n:"40% off with code 9ZQ6JXSZ",dt:"Dec 4",r:1796401819894,l:"https://www.amazon.com/dp/B0HK7ZNMMK",img:"img/B0HK7ZNMMK.jpg"},
 {t:"COMAX Folding Sofa Beds",c:"Home",e:"🏠",n:"Use code COMAX35ORG",dt:"Dec 4",r:1796401819894,l:"https://www.amazon.com/dp/B0HC1XCW7M",img:"img/B0HC1XCW7M.jpg"},
 {t:"Electric Yarn Winder",c:"Home",e:"🏠",n:"40% off with code SVWCZ0Z7",dt:"Dec 4",r:1796400019949,l:"https://www.amazon.com/dp/B0HMHV682J",img:"img/B0HMHV682J.jpg"},
