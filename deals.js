@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tesla Magnetic Phone Mounts",c:"Home",e:"🏠",n:"Use code TRW2FJJ3",dt:"Dec 4",r:1796385619675,l:"https://www.amazon.com/dp/B0DQ4KH321",img:"img/B0DQ4KH321.jpg"},
 {t:"Winchoice Magnetic Building Blocks",c:"Toys",e:"🧸",n:"50% off with code 81QPEWLG",dt:"Dec 4",r:1796385619675,l:"https://www.amazon.com/dp/B0F4QZZDNZ",img:"img/B0F4QZZDNZ.jpg"},
 {t:"VKSAO Floral Diaper Caddies",c:"Baby",e:"👶",n:"Use code YKM7CL2T",dt:"Dec 4",r:1796385619675,l:"https://www.amazon.com/dp/B0FT8L5MKP",img:"img/B0FT8L5MKP.jpg"},
 {t:"Bushbinoc Night Vision Goggles",c:"Home",e:"🏠",n:"50% off with code OVXWK98J",dt:"Dec 4",r:1796383819579,l:"https://www.amazon.com/dp/B0DH2KRBS8",img:"img/B0DH2KRBS8.jpg"},
