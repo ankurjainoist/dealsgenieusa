@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Thank You Gift Set",c:"Home",e:"🏠",n:"Use code VT2RAN1T",dt:"Dec 4",r:1796362219637,l:"https://www.amazon.com/dp/B0GR8CXWTZ",img:"img/B0GR8CXWTZ.jpg"},
 {t:"2K WiFi Window Security Cameras",c:"Electronics",e:"🔌",n:"Use code RGU1MMK1",dt:"Dec 4",r:1796360419590,l:"https://www.amazon.com/dp/B0GC2LGSTV",img:"img/B0GC2LGSTV.jpg"},
 {t:"High-Speed Ionic Hair Dryers",c:"Beauty",e:"💄",n:"Use code V7T2ST3A",dt:"Dec 4",r:1796360419590,l:"https://www.amazon.com/dp/B0H8Y4CJYB",img:"img/B0H8Y4CJYB.jpg"},
 {t:"IPL Hair Removal Devices",c:"Beauty",e:"💄",n:"Use code 0G7KWNZ5",dt:"Dec 4",r:1796360419590,l:"https://www.amazon.com/dp/B0GTYBP73M",img:"img/B0GTYBP73M.jpg"},
