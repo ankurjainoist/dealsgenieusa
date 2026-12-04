@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Hand Warmers Rechargeable, 2 Pack 6000mAh LED Display",c:"Home",e:"🏠",n:"Use code L7VDVA1C",dt:"Dec 3",r:1796351419747,l:"https://www.amazon.com/dp/B0CHJ83DNH",img:"img/B0CHJ83DNH.jpg"},
 {t:"Dad Jokes Calendars 2027",c:"Home",e:"🏠",n:"Use code 491JZLYG",dt:"Dec 3",r:1796349619448,l:"https://www.amazon.com/dp/B0HH3JDWJM",img:"img/B0HH3JDWJM.jpg"},
 {t:"Christmas Linen Table Runners",c:"Home",e:"🎄",dt:"Dec 3",r:1796349619448,l:"https://www.amazon.com/dp/B0HDYGF6F5",img:"img/B0HDYGF6F5.jpg"},
 {t:"Ninja Kitchen System Pro Blenders",c:"Kitchen",e:"🍳",dt:"Dec 3",r:1796349619448,l:"https://www.amazon.com/dp/B00939I7EK",img:"img/B00939I7EK.jpg"},
