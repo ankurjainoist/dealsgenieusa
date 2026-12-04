@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lavazza Qualità Oro Ground Coffee, Medium Roast, 100% Arabica, 8.8 oz Tin (Pack of 4)",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 4",r:1796374819500,l:"https://www.amazon.com/dp/B001E5E0CE",img:"img/B001E5E0CE.jpg"},
 {t:"Oura Ring 5 Smart Ring - Black - Size 10 - Fitness & Sleep Tracker",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796374819500,l:"https://www.amazon.com/dp/B0GRK5691T",img:"img/B0GRK5691T.jpg"},
 {t:"Funnymon Highland Cow Diamond Art Kits",c:"Kids",e:"🎨",n:"50% off with code 6D5EWM2V",dt:"Dec 4",r:1796374819500,l:"https://www.amazon.com/dp/B0HKJ3TS6R",img:"img/B0HKJ3TS6R.jpg"},
 {t:"4PCS 32 in Artificial Christmas Teardrop Swags, Norfolk Pine & Cedar Swag",c:"Home",e:"🎄",dt:"Dec 4",r:1796374819500,l:"https://www.amazon.com/dp/B0GTTWTX8Y",img:"img/B0GTTWTX8Y.jpg"},
