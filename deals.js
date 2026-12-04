@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ironing Board, 2-in-1 Ironing and Steaming Board, 14″ x 43″",c:"Home",e:"🏠",n:"37% off with code OZZ2RD4H (works on Gray)",dt:"Dec 4",r:1796392819469,l:"https://www.amazon.com/dp/B0H6WF7KFB",img:"img/B0H6WF7KFB.jpg"},
 {t:"FDA Cleared Blood Pressure Monitor Upper Arm BP Machine for Home Use",c:"Electronics",e:"🔌",n:"50% off with code E4PBC09Z (works on White)",dt:"Dec 4",r:1796392819469,l:"https://www.amazon.com/dp/B0F9JLS8DS",img:"img/B0F9JLS8DS.jpg"},
 {t:"Mens Button Down Long Sleeve Cotton Flannel Shirts",c:"Fashion",e:"👗",n:"50% off with code 1Z72HLLL",dt:"Dec 4",r:1796391019472,l:"https://www.amazon.com/dp/B0H6SPCGDT",img:"img/B0H6SPCGDT.jpg"},
 {t:"Mens Softshell Jacket Fleece Lined Lightweight Water Resistant Coat",c:"Fashion",e:"👗",n:"41% off with code 3VM2PTZC",dt:"Dec 4",r:1796391019472,l:"https://www.amazon.com/dp/B0HD6MBFJT",img:"img/B0HD6MBFJT.jpg"},
