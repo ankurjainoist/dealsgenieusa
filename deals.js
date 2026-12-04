@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"XRhinorth Racing Steering Wheel Stands",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796396419469,l:"https://www.amazon.com/dp/B0D1CTFCRN",img:"img/B0D1CTFCRN.jpg"},
 {t:"Electric Diamond Painting Pens",c:"Home",e:"🏠",n:"50% off with code RQZRVRNB",dt:"Dec 4",r:1796394619648,l:"https://www.amazon.com/dp/B0HBVCJLHM",img:"img/B0HBVCJLHM.jpg"},
 {t:"Waterproof Shower Lamp, Rechargeable Bathroom Lamp for Shower",c:"Home",e:"🏠",n:"60% off with code KXONE0ZK",dt:"Dec 4",r:1796394619648,l:"https://www.amazon.com/dp/B0HFHJVKV2",img:"img/B0HFHJVKV2.jpg"},
 {t:"52pc Watercolor Paint Set for Kids and Beginners",c:"Kids",e:"🎨",n:"50% off with code AJL8KZN4",dt:"Dec 4",r:1796394619648,l:"https://www.amazon.com/dp/B0FJ31Y1TB",img:"img/B0FJ31Y1TB.jpg"},
