@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Intex Dura-Beam Twin Air Mattresses",c:"Home",e:"🏠",dt:"Dec 3",r:1796356819503,l:"https://www.amazon.com/dp/B0869D64HL",img:"img/B0869D64HL.jpg"},
 {t:"Shark SpeedStyle Ionic Hair Dryer w/Concentrator, Lightweight, HD301",c:"Beauty",e:"💄",dt:"Dec 3",r:1796355019437,l:"https://www.amazon.com/dp/B0DGQR6KRT",img:"img/B0DGQR6KRT.jpg"},
 {t:"Winter Beanie Hat Scarf Gloves Sets",c:"Fashion",e:"👗",n:"Use code 2S4ORFTV",dt:"Dec 3",r:1796355019437,l:"https://www.amazon.com/dp/B0CC2JKVVF",img:"img/B0CC2JKVVF.jpg"},
 {t:"Automatic Electric Milk Frother and Steamer",c:"Home",e:"🏠",n:"73% off with code 82XLCTEV",dt:"Dec 3",r:1796355019437,l:"https://www.amazon.com/dp/B0HR12ZGHM",img:"img/B0HR12ZGHM.jpg"},
