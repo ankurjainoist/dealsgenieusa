@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TRULY SOFT Henry Plaid 3 Piece Full/Queen Quilt Set",c:"Home",e:"🏠",dt:"Dec 3",r:1796342419715,l:"https://www.amazon.com/dp/B0H2LTL68P",img:"img/B0H2LTL68P.jpg"},
 {t:"Melissa & Doug Double-Sided Wooden Star Diner Restaurant with Play Food",c:"Toys",e:"🧸",dt:"Dec 3",r:1796340619656,l:"https://www.amazon.com/dp/B072N3Y64F",img:"img/B072N3Y64F.jpg"},
 {t:"Bathroom Counter Organizers",c:"Home",e:"🏠",n:"Use code 70PUHGHC",dt:"Dec 3",r:1796340619656,l:"https://www.amazon.com/dp/B0GL8G5ZMN",img:"img/B0GL8G5ZMN.jpg"},
 {t:"Cordless Waterproof Beard Trimmers",c:"Beauty",e:"💄",n:"Use code YMP3J86T",dt:"Dec 3",r:1796340619656,l:"https://www.amazon.com/dp/B0GGQQ2NQ1",img:"img/B0GGQQ2NQ1.jpg"},
