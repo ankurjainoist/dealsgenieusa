@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"IPL Hair Removal Devices",c:"Beauty",e:"💄",n:"Use code 0G7KWNZ5",dt:"Dec 4",r:1796360419590,l:"https://www.amazon.com/dp/B0GTYBP73M",img:"img/B0GTYBP73M.jpg"},
 {t:"Katerk Cordless Hot Glue Guns",c:"Home",e:"🏠",n:"Use code KHGLZOKI",dt:"Dec 4",r:1796360419590,l:"https://www.amazon.com/dp/B0GSVKRBST",img:"img/B0GSVKRBST.jpg"},
 {t:"Viking Non Stick Sauce Pan with Glass Lid, 1 Quart Hard Anodized Nonstick Saucepan Cooking Pot, Dishwasher",c:"Kitchen",e:"🍳",dt:"Dec 3",r:1796358619425,l:"https://www.amazon.com/dp/B073WVXSCF",img:"img/B073WVXSCF.jpg"},
 {t:"LED Christmas Bows",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 3",r:1796358619425,l:"https://www.amazon.com/dp/B0CDKGQYL8",img:"img/B0CDKGQYL8.jpg"},
