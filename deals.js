@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mens Softshell Jacket Fleece Lined Lightweight Water Resistant Coat",c:"Fashion",e:"👗",n:"41% off with code 3VM2PTZC",dt:"Dec 4",r:1796391019472,l:"https://www.amazon.com/dp/B0HD6MBFJT",img:"img/B0HD6MBFJT.jpg"},
 {t:"Boys Girls Fleece Lined Jacket, Warm Coat with Detachable Hood 5-14Y",c:"Fashion",e:"👗",n:"40% off with code J200DVEB",dt:"Dec 4",r:1796391019472,l:"https://www.amazon.com/dp/B0HN7S9FD3",img:"img/B0HN7S9FD3.jpg"},
 {t:"Grovecraft Cordless Pole Pruners",c:"Home",e:"🏠",n:"67% off with code IBFJFKYB",dt:"Dec 4",r:1796391019472,l:"https://www.amazon.com/dp/B0HR47S7ML",img:"img/B0HR47S7ML.jpg"},
 {t:"Cardigan Sweaters for Women Lightweight Long Sleeve V Neck",c:"Fashion",e:"👗",dt:"Dec 4",r:1796389219607,l:"https://www.amazon.com/dp/B0GZZH9DHZ",img:"img/B0GZZH9DHZ.jpg"},
