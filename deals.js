@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ninja Kitchen System Pro Blenders",c:"Kitchen",e:"🍳",dt:"Dec 3",r:1796349619448,l:"https://www.amazon.com/dp/B00939I7EK",img:"img/B00939I7EK.jpg"},
 {t:"Porch Goose Costumes",c:"Home",e:"🏠",n:"Use code 5T5B4BT5",dt:"Dec 3",r:1796349619448,l:"https://www.amazon.com/dp/B0HH92NJY2",img:"img/B0HH92NJY2.jpg"},
 {t:"Roku Ultra, Ultimate Streaming Player - 4K Streaming Device for TV",c:"Home",e:"🏠",dt:"Dec 3",r:1796347819483,l:"https://www.amazon.com/dp/B0DF44RTTP",img:"img/B0DF44RTTP.jpg"},
 {t:"Russel Molly Bible Study Journals",c:"Home",e:"🏠",n:"Use code 2DE0QGDA",dt:"Dec 3",r:1796347819483,l:"https://www.amazon.com/dp/B0G8ZJ2H6X",img:"img/B0G8ZJ2H6X.jpg"},
