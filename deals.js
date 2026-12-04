@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Babrvma Blue Light Reading Glasses",c:"Home",e:"🏠",n:"Use code M7ZR1177",dt:"Dec 4",r:1796412619641,l:"https://www.amazon.com/dp/B0GBV1ST1H",img:"img/B0GBV1ST1H.jpg"},
 {t:"Bentley Pollinator Flower Seeds (25 Pack)",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 4",r:1796412619641,l:"https://www.amazon.com/dp/B0CVQZS5YP",img:"img/B0CVQZS5YP.jpg"},
 {t:"Cordless Compressed Air Dusters",c:"Home",e:"🏠",n:"Use code JIWE11Y8",dt:"Dec 4",r:1796412619641,l:"https://www.amazon.com/dp/B0F1JZX8BS",img:"img/B0F1JZX8BS.jpg"},
 {t:"Water Filter Replacements",c:"Home",e:"🏠",n:"Use code U74Q32B7",dt:"Dec 4",r:1796410819894,l:"https://www.amazon.com/dp/B0HGG8M54W",img:"img/B0HGG8M54W.jpg"},
