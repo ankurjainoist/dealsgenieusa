@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"COSY HOMEER Hallway Runner Rugs",c:"Home",e:"🏠",n:"50% off with code COZY9052",dt:"Dec 4",r:1796383819579,l:"https://www.amazon.com/dp/B0GG9BQSWK",img:"img/B0GG9BQSWK.jpg"},
 {t:"EUARNE Red Light Therapy Masks",c:"Beauty",e:"💄",n:"Use code QPH94GPI",dt:"Dec 4",r:1796382019798,l:"https://www.amazon.com/dp/B0H38XC33N",img:"img/B0H38XC33N.jpg"},
 {t:"BROBIG Warming Food Mats",c:"Home",e:"🏠",n:"40% off with code VLZ395KG",dt:"Dec 4",r:1796382019798,l:"https://www.amazon.com/dp/B0FPQY8TYT",img:"img/B0FPQY8TYT.jpg"},
 {t:"Enesco Our Name is Mud Teacher Plants Seeds Hanging Wind Chime, 28 Inch, Multicolor",c:"Home",e:"🏠",dt:"Dec 4",r:1796382019798,l:"https://www.amazon.com/dp/B0CZPD9692",img:"img/B0CZPD9692.jpg"},
