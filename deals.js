@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"My First Christmas Baby Girl Romper SET",c:"Baby",e:"🎄",n:"35% off with code KMCCBOMT",dt:"Dec 4",r:1796403619717,l:"https://www.amazon.com/dp/B0H8RM58F1",img:"img/B0H8RM58F1.jpg"},
 {t:"8-Piece Baby Foam Climbing Blocks Set",c:"Baby",e:"👶",n:"40% off with code WJ6LWNAP",dt:"Dec 4",r:1796403619717,l:"https://www.amazon.com/dp/B0HJVB7215",img:"img/B0HJVB7215.jpg"},
 {t:"My First Christmas Tree SET",c:"Home",e:"🎄",n:"36% off with code 4C27RI4K",dt:"Dec 4",r:1796403619717,l:"https://www.amazon.com/dp/B0DCNN28QG",img:"img/B0DCNN28QG.jpg"},
 {t:"PreOrder February 15",c:"Home",e:"🏠",dt:"Dec 4",r:1796403619717,l:"https://www.amazon.com/dp/B07JJGV7DW",img:"img/B07JJGV7DW.jpg"},
