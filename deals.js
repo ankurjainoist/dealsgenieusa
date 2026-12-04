@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Disney Store Official Belle Once Upon a Story Doll",c:"Toys",e:"🧸",dt:"Dec 3",r:1796358619425,l:"https://www.amazon.com/dp/B0FKJYNHY3",img:"img/B0FKJYNHY3.jpg"},
 {t:"Werthers Cookie Butter Caramels",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 3",r:1796357412990,l:"https://www.amazon.com/dp/B0CKRWGVQQ",img:"img/B0CKRWGVQQ.jpg"},
 {t:"JBL CLIP 5 Waterproof Speakers",c:"Electronics",e:"🔌",dt:"Dec 3",r:1796357410279,l:"https://www.amazon.com/dp/B0CTP1XHBX",img:"img/B0CTP1XHBX.jpg"},
 {t:"Yankee Candle Cinnamon Stick Candles",c:"Home",e:"🏠",dt:"Dec 3",r:1796357406256,l:"https://www.amazon.com/dp/B0F3DQ4PRV",img:"img/B0F3DQ4PRV.jpg"},
