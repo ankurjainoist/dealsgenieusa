@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VACASSO Jump Starters 12V 4000A",c:"Home",e:"🏠",n:"Use code B669JQ35",dt:"Dec 3",r:1796351419747,l:"https://www.amazon.com/dp/B0FKH2BKP5",img:"img/B0FKH2BKP5.jpg"},
 {t:"Lace Cotton Sundresses",c:"Home",e:"🏠",n:"Use code ERD4RGV3",dt:"Dec 3",r:1796351419747,l:"https://www.amazon.com/dp/B0HJ8CX2TD",img:"img/B0HJ8CX2TD.jpg"},
 {t:"Electric Hand Warmers Rechargeable, 2 Pack 6000mAh LED Display",c:"Home",e:"🏠",n:"Use code L7VDVA1C",dt:"Dec 3",r:1796351419747,l:"https://www.amazon.com/dp/B0CHJ83DNH",img:"img/B0CHJ83DNH.jpg"},
 {t:"Dad Jokes Calendars 2027",c:"Home",e:"🏠",n:"Use code 491JZLYG",dt:"Dec 3",r:1796349619448,l:"https://www.amazon.com/dp/B0HH3JDWJM",img:"img/B0HH3JDWJM.jpg"},
