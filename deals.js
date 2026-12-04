@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CAROTE Non-Stick Cookware Sets",c:"Kitchen",e:"🍳",dt:"Dec 4",r:1796407219522,l:"https://www.amazon.com/dp/B0B2K47S1T",img:"img/B0B2K47S1T.jpg"},
 {t:"Climbing Stair Slide Toys",c:"Toys",e:"🧸",n:"Use code 45RQ0IOZ",dt:"Dec 4",r:1796407219522,l:"https://www.amazon.com/dp/B0FLX1FNCD",img:"img/B0FLX1FNCD.jpg"},
 {t:"4 Pack LCD Writing Tablet for Kids",c:"Kids",e:"🎨",dt:"Dec 4",r:1796405614233,l:"https://www.amazon.com/dp/B0C5DD53RG",img:"img/B0C5DD53RG.jpg"},
 {t:"Wooden Deck Bird Feeders",c:"Home",e:"🏠",n:"Use code 94KWFHF7",dt:"Dec 4",r:1796405610889,l:"https://www.amazon.com/dp/B0DHGG4WK4",img:"img/B0DHGG4WK4.jpg"},
