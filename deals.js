@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Red Light Therapy Mask for Face: Integrated Silicone Light Therapy Device",c:"Beauty",e:"💄",n:"Use code FVDPTVY4",dt:"Dec 3",r:1796346019685,l:"https://www.amazon.com/dp/B0F63SWKBS",img:"img/B0F63SWKBS.jpg"},
 {t:"3D Baseball USB-C Cables",c:"Electronics",e:"🔌",n:"Use code TGLSW2Q2",dt:"Dec 3",r:1796346019685,l:"https://www.amazon.com/dp/B0GR8PDQCQ",img:"img/B0GR8PDQCQ.jpg"},
 {t:"Crayola Pip-Squeaks Washable Markers 65ct, Coloring Art Supplies for Kids",c:"Kids",e:"🎨",dt:"Dec 3",r:1796346019685,l:"https://www.amazon.com/dp/B00AHAJDQU",img:"img/B00AHAJDQU.jpg"},
 {t:"ZEROMX UV Resin Jewelry Making Kit",c:"Fashion",e:"👗",n:"Use code AYLCAWAG",dt:"Dec 3",r:1796346019685,l:"https://www.amazon.com/dp/B0GFLT8ZCM",img:"img/B0GFLT8ZCM.jpg"},
