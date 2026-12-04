@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"FHI Heat UNbrush Disney Collection - Mickey MoUse or Minnie MoUse",c:"Home",e:"🏠",dt:"Dec 4",r:1796405419703,l:"https://www.amazon.com/dp/B0DMTNJWDX",img:"img/B0DMTNJWDX.jpg"},
 {t:"Apple AirPods 5 Wireless Earbuds",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796405419703,l:"https://www.amazon.com/dp/B0HJB69GJL",img:"img/B0HJB69GJL.jpg"},
 {t:"Carhartt Paxton Graphic Sweatshirts",c:"Fashion",e:"👗",dt:"Dec 4",r:1796405419703,l:"https://www.amazon.com/dp/B0GXGNZR5V",img:"img/B0GXGNZR5V.jpg"},
 {t:"My First Christmas Baby Girl Romper SET",c:"Baby",e:"🎄",n:"35% off with code KMCCBOMT",dt:"Dec 4",r:1796403619717,l:"https://www.amazon.com/dp/B0H8RM58F1",img:"img/B0H8RM58F1.jpg"},
