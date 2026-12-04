@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VOERJIA Electric Snow Shovels",c:"Home",e:"🏠",n:"40% off with code Z0ILYB4Y",dt:"Dec 4",r:1796425219534,l:"https://www.amazon.com/dp/B0HJ2GKXKM",img:"img/B0HJ2GKXKM.jpg"},
 {t:"Chfeila Magnetic Golf Cart Phone Holders",c:"Home",e:"🏠",n:"Use code 3YI9NCRQ",dt:"Dec 4",r:1796425219534,l:"https://www.amazon.com/dp/B0GJZB5DFG",img:"img/B0GJZB5DFG.jpg"},
 {t:"DecorbyHannah 9ct 2.36inch Christmas Ornaments Tree Decorations Copper Gold",c:"Home",e:"🎄",dt:"Dec 4",r:1796423419524,l:"https://www.amazon.com/dp/B0CYLKGVXL",img:"img/B0CYLKGVXL.jpg"},
 {t:"Adidas Boys Iconic Joggers",c:"Home",e:"🏠",dt:"Dec 4",r:1796423419524,l:"https://www.amazon.com/dp/B096YJT2SG",img:"img/B096YJT2SG.jpg"},
