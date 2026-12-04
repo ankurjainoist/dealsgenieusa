@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NYX Smushy SOS Hydrating Lip Masks",c:"Beauty",e:"💄",dt:"Dec 4",r:1796407219522,l:"https://www.amazon.com/dp/B0GTVQTKG2",img:"img/B0GTVQTKG2.jpg"},
 {t:"12FT Santa Climbing Ladder Lights",c:"Home",e:"🏠",n:"Use code 8GO42QTF",dt:"Dec 4",r:1796407219522,l:"https://www.amazon.com/dp/B0HFRT3T92",img:"img/B0HFRT3T92.jpg"},
 {t:"CAROTE Non-Stick Cookware Sets",c:"Kitchen",e:"🍳",dt:"Dec 4",r:1796407219522,l:"https://www.amazon.com/dp/B0B2K47S1T",img:"img/B0B2K47S1T.jpg"},
 {t:"Climbing Stair Slide Toys",c:"Toys",e:"🧸",n:"Use code 45RQ0IOZ",dt:"Dec 4",r:1796407219522,l:"https://www.amazon.com/dp/B0FLX1FNCD",img:"img/B0FLX1FNCD.jpg"},
