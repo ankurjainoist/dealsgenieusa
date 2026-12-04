@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Night Owl Wireless Security Camera",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796378419935,l:"https://www.amazon.com/dp/B09LRKTQKT",img:"img/B09LRKTQKT.jpg"},
 {t:"Ionic Hair Dryers",c:"Beauty",e:"💄",n:"50% off with code 8JEPLHTO",dt:"Dec 4",r:1796376619485,l:"https://www.amazon.com/dp/B0G564JKTY",img:"img/B0G564JKTY.jpg"},
 {t:"Sony 55 Inch BRAVIA 6 OLED 4K HDR Smart Google TV with Gemini (K-55A60)",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796376619485,l:"https://www.amazon.com/dp/B0HB7QZ58Y",img:"img/B0HB7QZ58Y.jpg"},
 {t:"Baby Bottle Detergent Tablets",c:"Baby",e:"👶",n:"50% off with code 4IA81TBM",dt:"Dec 4",r:1796376619485,l:"https://www.amazon.com/dp/B0H6JPN1C4",img:"img/B0H6JPN1C4.jpg"},
