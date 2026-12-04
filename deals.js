@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Aquaphor Advanced Therapy Healing Ointment Skin Protectant, 14 OZ",c:"Health",e:"💊",dt:"Dec 4",r:1796364019425,l:"https://www.amazon.com/dp/B006IB5T4W",img:"img/B006IB5T4W.jpg"},
 {t:"Dragoart Knight2 Wireless Tattoo Machines",c:"Home",e:"🏠",n:"Use code F2A0SETQ",dt:"Dec 4",r:1796364019425,l:"https://www.amazon.com/dp/B0D83Q4NZT",img:"img/B0D83Q4NZT.jpg"},
 {t:"Grove Square Cappuccino Pods, French Vanilla, Single Serve , 24 Count (Pack of 1)",c:"Home",e:"🏠",dt:"Dec 4",r:1796364019425,l:"https://www.amazon.com/dp/B005K4Q1YA",img:"img/B005K4Q1YA.jpg"},
 {t:"Christmas Gingerbread Serving Trays",c:"Home",e:"🎄",n:"Clip the 35% coupon",dt:"Dec 4",r:1796362219637,l:"https://www.amazon.com/dp/B0HKW71H6Z",img:"img/B0HKW71H6Z.jpg"},
