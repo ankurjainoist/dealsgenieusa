@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cardigan Sweaters for Women Lightweight Long Sleeve V Neck",c:"Fashion",e:"👗",dt:"Dec 4",r:1796389219607,l:"https://www.amazon.com/dp/B0GZZH9DHZ",img:"img/B0GZZH9DHZ.jpg"},
 {t:"Marysun Highland Cow Plushes",c:"Home",e:"🏠",n:"Use code DNE7QQ0O",dt:"Dec 4",r:1796389219607,l:"https://www.amazon.com/dp/B0DD6BBY8C",img:"img/B0DD6BBY8C.jpg"},
 {t:"Womens Button Down Cardigan Sweater",c:"Fashion",e:"👗",n:"45% off with code VE5UXL15",dt:"Dec 4",r:1796389219607,l:"https://www.amazon.com/dp/B0FLPBCCWF",img:"img/B0FLPBCCWF.jpg"},
 {t:"Womens Floral Oversized Cardigan Open Front",c:"Fashion",e:"👗",n:"50% off with code YIN583T2",dt:"Dec 4",r:1796389219607,l:"https://www.amazon.com/dp/B0H6G6H1XN",img:"img/B0H6G6H1XN.jpg"},
