@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kids Animal Plush Winter Hat Scarves",c:"Kids",e:"🎨",n:"Use code V5U3Q9YD",dt:"Dec 3",r:1796344219659,l:"https://www.amazon.com/dp/B0HJCRWLWV",img:"img/B0HJCRWLWV.jpg"},
 {t:"Wireless Padded Bras Pack",c:"Home",e:"🏠",n:"Use code RMSBBEFE",dt:"Dec 3",r:1796344219659,l:"https://www.amazon.com/dp/B0GGRY5W5M",img:"img/B0GGRY5W5M.jpg"},
 {t:"Womens Fleece Lined Running Jackets",c:"Fashion",e:"👗",n:"Use code D8KD0SFC",dt:"Dec 3",r:1796344219659,l:"https://www.amazon.com/dp/B0HH9HQMNS",img:"img/B0HH9HQMNS.jpg"},
 {t:"Stanley Everyday Subscribeurban Mugs",c:"Kitchen",e:"🍳",n:"Subscribe & Save available",dt:"Dec 3",r:1796342419715,l:"https://www.amazon.com/dp/B0HF2LFW9M",img:"img/B0HF2LFW9M.jpg"},
