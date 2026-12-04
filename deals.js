@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Apple USB-C Fast Chargers",c:"Electronics",e:"🔌",n:"Use code TX8SYCZB",dt:"Dec 4",r:1796365819600,l:"https://www.amazon.com/dp/B0CNK4TKMV",img:"img/B0CNK4TKMV.jpg"},
 {t:"Vicks Sinus Inhaler for Sinus Relief, Works with VapoPads (1 Included)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796364019425,l:"https://www.amazon.com/dp/B075FYVVFH",img:"img/B075FYVVFH.jpg"},
 {t:"Aquaphor Advanced Therapy Healing Ointment Skin Protectant, 14 OZ",c:"Health",e:"💊",dt:"Dec 4",r:1796364019425,l:"https://www.amazon.com/dp/B006IB5T4W",img:"img/B006IB5T4W.jpg"},
 {t:"Dragoart Knight2 Wireless Tattoo Machines",c:"Home",e:"🏠",n:"Use code F2A0SETQ",dt:"Dec 4",r:1796364019425,l:"https://www.amazon.com/dp/B0D83Q4NZT",img:"img/B0D83Q4NZT.jpg"},
