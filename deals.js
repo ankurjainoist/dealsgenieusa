@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Funnymon Highland Cow Diamond Art Kits",c:"Kids",e:"🎨",n:"50% off with code 6D5EWM2V",dt:"Dec 4",r:1796374819500,l:"https://www.amazon.com/dp/B0HKJ3TS6R",img:"img/B0HKJ3TS6R.jpg"},
 {t:"4PCS 32 in Artificial Christmas Teardrop Swags, Norfolk Pine & Cedar Swag",c:"Home",e:"🎄",dt:"Dec 4",r:1796374819500,l:"https://www.amazon.com/dp/B0GTTWTX8Y",img:"img/B0GTTWTX8Y.jpg"},
 {t:"Tughlax Rechargeable LED Flashlights",c:"Home",e:"🏠",n:"50% off with code LPLAG3AD",dt:"Dec 4",r:1796373019590,l:"https://www.amazon.com/dp/B0FQ54KJWQ",img:"img/B0FQ54KJWQ.jpg"},
 {t:"SAUCE Hair Perfume Spray, Jasmine Bliss, 5.2 Fl Oz, For Everyday Use",c:"Beauty",e:"💄",dt:"Dec 4",r:1796373019590,l:"https://www.amazon.com/dp/B0DXQ9D11Z",img:"img/B0DXQ9D11Z.jpg"},
