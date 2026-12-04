@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Simple Joys Teething Bibs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 3",r:1796342419715,l:"https://www.amazon.com/dp/B01M5JGOSG",img:"img/B01M5JGOSG.jpg"},
 {t:"Smart Door Locks with Face Recognition",c:"Electronics",e:"🔌",n:"50% off with code TFVXLX84",dt:"Dec 3",r:1796342419715,l:"https://www.amazon.com/dp/B0H2ZD1L2Z",img:"img/B0H2ZD1L2Z.jpg"},
 {t:"TRULY SOFT Henry Plaid 3 Piece Full/Queen Quilt Set",c:"Home",e:"🏠",dt:"Dec 3",r:1796342419715,l:"https://www.amazon.com/dp/B0H2LTL68P",img:"img/B0H2LTL68P.jpg"},
 {t:"Melissa & Doug Double-Sided Wooden Star Diner Restaurant with Play Food",c:"Toys",e:"🧸",dt:"Dec 3",r:1796340619656,l:"https://www.amazon.com/dp/B072N3Y64F",img:"img/B072N3Y64F.jpg"},
