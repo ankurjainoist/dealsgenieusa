@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Boys Girls Fleece Lined Jacket, Warm Coat with Detachable Hood 5-14Y",c:"Fashion",e:"👗",n:"40% off with code J200DVEB",dt:"Dec 4",r:1796391019472,l:"https://www.amazon.com/dp/B0HN7S9FD3",img:"img/B0HN7S9FD3.jpg"},
 {t:"Grovecraft Cordless Pole Pruners",c:"Home",e:"🏠",n:"67% off with code IBFJFKYB",dt:"Dec 4",r:1796391019472,l:"https://www.amazon.com/dp/B0HR47S7ML",img:"img/B0HR47S7ML.jpg"},
 {t:"Cardigan Sweaters for Women Lightweight Long Sleeve V Neck",c:"Fashion",e:"👗",dt:"Dec 4",r:1796389219607,l:"https://www.amazon.com/dp/B0GZZH9DHZ",img:"img/B0GZZH9DHZ.jpg"},
 {t:"Marysun Highland Cow Plushes",c:"Home",e:"🏠",n:"Use code DNE7QQ0O",dt:"Dec 4",r:1796389219607,l:"https://www.amazon.com/dp/B0DD6BBY8C",img:"img/B0DD6BBY8C.jpg"},
