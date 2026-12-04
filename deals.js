@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"4PCS 32 in Artificial Christmas Teardrop Swags, Norfolk Pine & Cedar Swag",c:"Home",e:"🎄",dt:"Dec 4",r:1796374819500,l:"https://www.amazon.com/dp/B0GTTWTX8Y",img:"img/B0GTTWTX8Y.jpg"},
 {t:"Tughlax Rechargeable LED Flashlights",c:"Home",e:"🏠",n:"50% off with code LPLAG3AD",dt:"Dec 4",r:1796373019590,l:"https://www.amazon.com/dp/B0FQ54KJWQ",img:"img/B0FQ54KJWQ.jpg"},
 {t:"SAUCE Hair Perfume Spray, Jasmine Bliss, 5.2 Fl Oz, For Everyday Use",c:"Beauty",e:"💄",dt:"Dec 4",r:1796373019590,l:"https://www.amazon.com/dp/B0DXQ9D11Z",img:"img/B0DXQ9D11Z.jpg"},
 {t:"GE Smart Scale for Body Fat with BMI Muscle Mass: 5.3-inch Handle Display",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796373019590,l:"https://www.amazon.com/dp/B0HFWYPR7Z",img:"img/B0HFWYPR7Z.jpg"},
