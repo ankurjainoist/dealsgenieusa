@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Gingerbread Serving Trays",c:"Home",e:"🎄",n:"Clip the 35% coupon",dt:"Dec 4",r:1796362219637,l:"https://www.amazon.com/dp/B0HKW71H6Z",img:"img/B0HKW71H6Z.jpg"},
 {t:"Hawaiian Shaved Ice Machine S900A, White",c:"Kitchen",e:"🍳",dt:"Dec 4",r:1796362219637,l:"https://www.amazon.com/dp/B004UBMRKG",img:"img/B004UBMRKG.jpg"},
 {t:"Thank You Gift Set",c:"Home",e:"🏠",n:"Use code VT2RAN1T",dt:"Dec 4",r:1796362219637,l:"https://www.amazon.com/dp/B0GR8CXWTZ",img:"img/B0GR8CXWTZ.jpg"},
 {t:"2K WiFi Window Security Cameras",c:"Electronics",e:"🔌",n:"Use code RGU1MMK1",dt:"Dec 4",r:1796360419590,l:"https://www.amazon.com/dp/B0GC2LGSTV",img:"img/B0GC2LGSTV.jpg"},
