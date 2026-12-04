@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Yunkeeeper Fabric Storage Cubes",c:"Home",e:"🏠",n:"50% off with code SJ28Y5Z6",dt:"Dec 4",r:1796371219574,l:"https://www.amazon.com/dp/B0DFVH657M",img:"img/B0DFVH657M.jpg"},
 {t:"Hadley Designs Potty Training Charts",c:"Home",e:"🏠",n:"Use code J4MHU8HB",dt:"Dec 4",r:1796371219574,l:"https://www.amazon.com/dp/B0CH32X8XP",img:"img/B0CH32X8XP.jpg"},
 {t:"Duratuff Car Interior Wipes",c:"Auto",e:"🚗",n:"50% off with code CREATOR7312",dt:"Dec 4",r:1796369419648,l:"https://www.amazon.com/dp/B0HLMW7N3G",img:"img/B0HLMW7N3G.jpg"},
 {t:"VKLIVING King Cooling Comforters",c:"Home",e:"🏠",n:"Use code NNAVBOV7",dt:"Dec 4",r:1796369419648,l:"https://www.amazon.com/dp/B0BMKQ6HBS",img:"img/B0BMKQ6HBS.jpg"},
