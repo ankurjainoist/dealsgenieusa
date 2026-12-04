@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Space Heater for Indoor Use, Portable Heaters with 75° Oscillation",c:"Home",e:"🏠",n:"35% off with code BCS7VOY2",dt:"Dec 4",r:1796414419743,l:"https://www.amazon.com/dp/B0HBP9VDTD",img:"img/B0HBP9VDTD.jpg"},
 {t:"Christmas Kitchen Mats",c:"Kitchen",e:"🎄",n:"50% off with code M1Y4UNE6",dt:"Dec 4",r:1796414419743,l:"https://www.amazon.com/dp/B0HB4VY4ST",img:"img/B0HB4VY4ST.jpg"},
 {t:"3-Tier Expandable Spice Rack",c:"Home",e:"🏠",n:"40% off with code HE9D7UVQ",dt:"Dec 4",r:1796414419743,l:"https://www.amazon.com/dp/B0H4T3GTLT",img:"img/B0H4T3GTLT.jpg"},
 {t:"Hanukkah Refrigerator Handle Cover set",c:"Home",e:"🏠",n:"50% off with code IPTMJ7C4",dt:"Dec 4",r:1796412619641,l:"https://www.amazon.com/dp/B0H36WG5M3",img:"img/B0H36WG5M3.jpg"},
