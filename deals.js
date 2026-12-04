@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Steamer for Clothes,Travel Clothes Steamer Handheld Steam Iron 2 in 1",c:"Home",e:"🏠",n:"50% off with code RHENTQP9",dt:"Dec 4",r:1796410819894,l:"https://www.amazon.com/dp/B0HL7QJM32",img:"img/B0HL7QJM32.jpg"},
 {t:"Toddler Boy Girl Shoes Cartoon Animal Slippers",c:"Baby",e:"👶",dt:"Dec 4",r:1796409019808,l:"https://www.amazon.com/dp/B07H53VNRM",img:"img/B07H53VNRM.jpg"},
 {t:"Multi-Device Charging Stations",c:"Home",e:"🏠",n:"Use code 864ZGJ29",dt:"Dec 4",r:1796409019808,l:"https://www.amazon.com/dp/B0HNJHYPC8",img:"img/B0HNJHYPC8.jpg"},
 {t:"52USA Passion Fruit Popping Boba",c:"Home",e:"🏠",n:"50% off with code W77SZIIG",dt:"Dec 4",r:1796409019808,l:"https://www.amazon.com/dp/B0HT2812X5",img:"img/B0HT2812X5.jpg"},
