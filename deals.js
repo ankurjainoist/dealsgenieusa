@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JBL CLIP 5 Waterproof Speakers",c:"Electronics",e:"🔌",dt:"Dec 3",r:1796357410279,l:"https://www.amazon.com/dp/B0CTP1XHBX",img:"img/B0CTP1XHBX.jpg"},
 {t:"Yankee Candle Cinnamon Stick Candles",c:"Home",e:"🏠",dt:"Dec 3",r:1796357406256,l:"https://www.amazon.com/dp/B0F3DQ4PRV",img:"img/B0F3DQ4PRV.jpg"},
 {t:"Hot Chocolate Balls",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 3",r:1796357401143,l:"https://www.amazon.com/dp/B0CMXZFYV2",img:"img/B0CMXZFYV2.jpg"},
 {t:"Crazy design but only",c:"Home",e:"🏠",dt:"Dec 3",r:1796357394848,l:"https://www.amazon.com/dp/B0H86ZGQJM",img:"img/B0H86ZGQJM.jpg"},
