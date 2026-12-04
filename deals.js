@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Purefittech Pheromone Perfume Oils",c:"Beauty",e:"💄",n:"Use code WNVXUXO6",dt:"Dec 3",r:1796353219607,l:"https://www.amazon.com/dp/B0FW9VDBBZ",img:"img/B0FW9VDBBZ.jpg"},
 {t:"Cole Haan Mens Button Up Wool Plush Mid Length Car Coat",c:"Auto",e:"🚗",dt:"Dec 3",r:1796353219607,l:"https://www.amazon.com/dp/B01LZ32YRG",img:"img/B01LZ32YRG.jpg"},
 {t:"Solar Christmas Pathway Lights Outdoor, Tree & Candy Cane Lights, 10 Pack",c:"Grocery",e:"🎄",n:"Use code UOMPEQF3",dt:"Dec 3",r:1796353219607,l:"https://www.amazon.com/dp/B0HCMYQ47B",img:"img/B0HCMYQ47B.jpg"},
 {t:"Pokemon: The Johto Journeys - The Complete Collection (Repackaged/DVD",c:"Home",e:"🏠",dt:"Dec 3",r:1796353219607,l:"https://www.amazon.com/dp/B012YPV0YS",img:"img/B012YPV0YS.jpg"},
