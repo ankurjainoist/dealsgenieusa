@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dayme Silk Sleep Mask Soft 3D Contour Blackout",c:"Beauty",e:"💄",n:"Use code FRWF3453",dt:"Dec 4",r:1796418019533,l:"https://www.amazon.com/dp/B0H68YK6ST",img:"img/B0H68YK6ST.jpg"},
 {t:"SLIMBELLE Built In Bra Strapless Shapewear Dress Slip for Women Tummy Control Full Slip Shaper Under Dresses",c:"Fashion",e:"👗",n:"Use code 9HW7YDWK",dt:"Dec 4",r:1796416219592,l:"https://www.amazon.com/dp/B0FSKR86M7",img:"img/B0FSKR86M7.jpg"},
 {t:"Christmas Diamond Painting Kits",c:"Home",e:"🎄",n:"47% off with code JIPAIVSR",dt:"Dec 4",r:1796416219592,l:"https://www.amazon.com/dp/B0HHHWSRCB",img:"img/B0HHHWSRCB.jpg"},
 {t:"Skechers Womens Go Walk Lite-15430 Boat Shoe,navy,10 M US",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 4",r:1796416219592,l:"https://www.amazon.com/dp/B072KT1DDP",img:"img/B072KT1DDP.jpg"},
