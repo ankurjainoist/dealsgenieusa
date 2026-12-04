@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Russel Molly Bible Study Journals",c:"Home",e:"🏠",n:"Use code 2DE0QGDA",dt:"Dec 3",r:1796347819483,l:"https://www.amazon.com/dp/B0G8ZJ2H6X",img:"img/B0G8ZJ2H6X.jpg"},
 {t:"GENIUSGIFT Smart FUse Beads Kits",c:"Electronics",e:"🔌",n:"50% off with code XU57FREO",dt:"Dec 3",r:1796347819483,l:"https://www.amazon.com/dp/B0HHS46VZ8",img:"img/B0HHS46VZ8.jpg"},
 {t:"HydroJug Sport 40 oz Insulated Stainless Steel Water Bottle, Wildrose",c:"Kitchen",e:"🍳",dt:"Dec 3",r:1796347819483,l:"https://www.amazon.com/dp/B09WGGXY3H",img:"img/B09WGGXY3H.jpg"},
 {t:"Red Light Therapy Mask for Face: Integrated Silicone Light Therapy Device",c:"Beauty",e:"💄",n:"Use code FVDPTVY4",dt:"Dec 3",r:1796346019685,l:"https://www.amazon.com/dp/B0F63SWKBS",img:"img/B0F63SWKBS.jpg"},
