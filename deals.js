@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Engraving Pens Rotary Tools",c:"Tools",e:"🔧",n:"45% off with code 6BER645E",dt:"Dec 4",r:1796427019492,l:"https://www.amazon.com/dp/B0GZZG9DXX",img:"img/B0GZZG9DXX.jpg"},
 {t:"Antique Brass Toilet Paper Holders",c:"Home",e:"🏠",n:"Use code TH0SU7W7",dt:"Dec 4",r:1796425219534,l:"https://www.amazon.com/dp/B0G3LHQ6R7",img:"img/B0G3LHQ6R7.jpg"},
 {t:"LEGO Pokémon SMART Play: Jigglypuff Concert 72159",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796425219534,l:"https://www.amazon.com/dp/B0G2SSGJ1Z",img:"img/B0G2SSGJ1Z.jpg"},
 {t:"VOERJIA Electric Snow Shovels",c:"Home",e:"🏠",n:"40% off with code Z0ILYB4Y",dt:"Dec 4",r:1796425219534,l:"https://www.amazon.com/dp/B0HJ2GKXKM",img:"img/B0HJ2GKXKM.jpg"},
