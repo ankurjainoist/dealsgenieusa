@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VKLIVING King Cooling Comforters",c:"Home",e:"🏠",n:"Use code NNAVBOV7",dt:"Dec 4",r:1796369419648,l:"https://www.amazon.com/dp/B0BMKQ6HBS",img:"img/B0BMKQ6HBS.jpg"},
 {t:"Jishane Magnetic Selfie Stick Tripods",c:"Home",e:"🏠",n:"40% off with code CYNZPV22",dt:"Dec 4",r:1796369419648,l:"https://www.amazon.com/dp/B0H6WXGTSG",img:"img/B0H6WXGTSG.jpg"},
 {t:"Cordless Heating Shoulder Massagers",c:"Health",e:"💊",n:"Use code D3KA7ORV",dt:"Dec 4",r:1796367619643,l:"https://www.amazon.com/dp/B0DDSNL2RJ",img:"img/B0DDSNL2RJ.jpg"},
 {t:"Rip Van Wafels Dutch Caramel Mini Stroopwafels - Low Carb Snacks (3g Net Carbs) - Non GMO Snack - Keto",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 4",r:1796367619643,l:"https://www.amazon.com/dp/B07RPCSP9L",img:"img/B07RPCSP9L.jpg"},
