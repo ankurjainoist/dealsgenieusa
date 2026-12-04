@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"XRhinorth Shifter/Handbrake Plates",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796387419527,l:"https://www.amazon.com/dp/B0FMYHJH8G",img:"img/B0FMYHJH8G.jpg"},
 {t:"Kids Golf Toy Sets",c:"Toys",e:"🧸",n:"Use code 1CEO5GA7",dt:"Dec 4",r:1796387419527,l:"https://www.amazon.com/dp/B0GYD9NJPH",img:"img/B0GYD9NJPH.jpg"},
 {t:"CINMOORE 2.5K Wireless Security Cameras",c:"Electronics",e:"🔌",n:"Use code 11YGBC22",dt:"Dec 4",r:1796385619675,l:"https://www.amazon.com/dp/B0GSFM98QM",img:"img/B0GSFM98QM.jpg"},
 {t:"Tesla Magnetic Phone Mounts",c:"Home",e:"🏠",n:"Use code TRW2FJJ3",dt:"Dec 4",r:1796385619675,l:"https://www.amazon.com/dp/B0DQ4KH321",img:"img/B0DQ4KH321.jpg"},
