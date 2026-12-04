@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bushbinoc Night Vision Goggles",c:"Home",e:"🏠",n:"50% off with code OVXWK98J",dt:"Dec 4",r:1796383819579,l:"https://www.amazon.com/dp/B0DH2KRBS8",img:"img/B0DH2KRBS8.jpg"},
 {t:"Pet Steam Grooming Brushes",c:"Pets",e:"🐾",n:"55% off with code ZW6GZNBY",dt:"Dec 4",r:1796383819579,l:"https://www.amazon.com/dp/B0G2L25DB3",img:"img/B0G2L25DB3.jpg"},
 {t:"Sportsnew Magnetic Water Bottle Carriers",c:"Kitchen",e:"🍳",n:"Use code A1V4A6KX",dt:"Dec 4",r:1796383819579,l:"https://www.amazon.com/dp/B0FKG56PMH",img:"img/B0FKG56PMH.jpg"},
 {t:"COSY HOMEER Hallway Runner Rugs",c:"Home",e:"🏠",n:"50% off with code COZY9052",dt:"Dec 4",r:1796383819579,l:"https://www.amazon.com/dp/B0GG9BQSWK",img:"img/B0GG9BQSWK.jpg"},
