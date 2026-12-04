@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Enesco Our Name is Mud Teacher Plants Seeds Hanging Wind Chime, 28 Inch, Multicolor",c:"Home",e:"🏠",dt:"Dec 4",r:1796382019798,l:"https://www.amazon.com/dp/B0CZPD9692",img:"img/B0CZPD9692.jpg"},
 {t:"Ergodyne ProFlex 1600 Back Support Brace, 9 in Extended Support, High Cut Front For Mobility, Small,Black",c:"Home",e:"🏠",dt:"Dec 4",r:1796380219813,l:"https://www.amazon.com/dp/B002BDTWNA",img:"img/B002BDTWNA.jpg"},
 {t:"HyperX Cloud Alpha Wired Gaming Headset for PC, PS4, PS5, Xbox, Nintendo",c:"Games",e:"🎮",dt:"Dec 4",r:1796380219813,l:"https://www.amazon.com/dp/B074NBSF9N",img:"img/B074NBSF9N.jpg"},
 {t:"Ninja HydraSense Intelligent Water Filtration System, Pink, WF1001PK1",c:"Home",e:"🏠",dt:"Dec 4",r:1796380219813,l:"https://www.amazon.com/dp/B0HLRL7X4L",img:"img/B0HLRL7X4L.jpg"},
