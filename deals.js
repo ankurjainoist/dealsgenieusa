@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Floral Oversized Cardigan Open Front",c:"Fashion",e:"👗",n:"50% off with code YIN583T2",dt:"Dec 4",r:1796389219607,l:"https://www.amazon.com/dp/B0H6G6H1XN",img:"img/B0H6G6H1XN.jpg"},
 {t:"Upstreman Portable Range Hoods",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796387419527,l:"https://www.amazon.com/dp/B0GQH255GV",img:"img/B0GQH255GV.jpg"},
 {t:"XRhinorth Shifter/Handbrake Plates",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796387419527,l:"https://www.amazon.com/dp/B0FMYHJH8G",img:"img/B0FMYHJH8G.jpg"},
 {t:"Kids Golf Toy Sets",c:"Toys",e:"🧸",n:"Use code 1CEO5GA7",dt:"Dec 4",r:1796387419527,l:"https://www.amazon.com/dp/B0GYD9NJPH",img:"img/B0GYD9NJPH.jpg"},
