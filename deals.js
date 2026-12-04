@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rip Van Wafels Dutch Caramel Mini Stroopwafels - Low Carb Snacks (3g Net Carbs) - Non GMO Snack - Keto",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 4",r:1796367619643,l:"https://www.amazon.com/dp/B07RPCSP9L",img:"img/B07RPCSP9L.jpg"},
 {t:"LED Christmas Red Spotlights",c:"Home",e:"🎄",n:"Use code BJCAUV9N",dt:"Dec 4",r:1796367619643,l:"https://www.amazon.com/dp/B0C8THDRZL",img:"img/B0C8THDRZL.jpg"},
 {t:"ENOMIR Smart Watches",c:"Electronics",e:"🔌",n:"Use code 5G15PI8V",dt:"Dec 4",r:1796365819600,l:"https://www.amazon.com/dp/B0GHQ36GQM",img:"img/B0GHQ36GQM.jpg"},
 {t:"JBL Tune 680NC (2026): Wireless on-ear Noise Cancelling headphones (Black)",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796365819600,l:"https://www.amazon.com/dp/B0GV1X9P2J",img:"img/B0GV1X9P2J.jpg"},
