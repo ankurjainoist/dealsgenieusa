@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Apple AirPods 5 Wireless Earbuds",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796405419703,l:"https://www.amazon.com/dp/B0HJB69GJL",img:"img/B0HJB69GJL.jpg"},
 {t:"Carhartt Paxton Graphic Sweatshirts",c:"Fashion",e:"👗",dt:"Dec 4",r:1796405419703,l:"https://www.amazon.com/dp/B0GXGNZR5V",img:"img/B0GXGNZR5V.jpg"},
 {t:"My First Christmas Baby Girl Romper SET",c:"Baby",e:"🎄",n:"35% off with code KMCCBOMT",dt:"Dec 4",r:1796403619717,l:"https://www.amazon.com/dp/B0H8RM58F1",img:"img/B0H8RM58F1.jpg"},
 {t:"8-Piece Baby Foam Climbing Blocks Set",c:"Baby",e:"👶",n:"40% off with code WJ6LWNAP",dt:"Dec 4",r:1796403619717,l:"https://www.amazon.com/dp/B0HJVB7215",img:"img/B0HJVB7215.jpg"},
