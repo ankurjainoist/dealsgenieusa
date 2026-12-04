@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kids Video Walkie Talkies",c:"Kids",e:"🎨",n:"Use code JFA5WPK1",dt:"Dec 4",r:1796421619649,l:"https://www.amazon.com/dp/B0GJSDJ4KT",img:"img/B0GJSDJ4KT.jpg"},
 {t:"Titanium Double-Sided Cutting Boards",c:"Home",e:"🏠",n:"50% off with code J9T0D7UR",dt:"Dec 4",r:1796421619649,l:"https://www.amazon.com/dp/B0GQRHC6V1",img:"img/B0GQRHC6V1.jpg"},
 {t:"Amythe Girls Backpack for School, 3PCS Kids Backpack Set",c:"Kids",e:"🎨",n:"Use code XATM42O9",dt:"Dec 4",r:1796421619649,l:"https://www.amazon.com/dp/B0GXVYMY2P",img:"img/B0GXVYMY2P.jpg"},
 {t:"Connect 4 Frenzy Games",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796421619649,l:"https://www.amazon.com/dp/B0DR9MQYDW",img:"img/B0DR9MQYDW.jpg"},
