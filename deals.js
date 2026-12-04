@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GE Smart Scale for Body Fat with BMI Muscle Mass: 5.3-inch Handle Display",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796373019590,l:"https://www.amazon.com/dp/B0HFWYPR7Z",img:"img/B0HFWYPR7Z.jpg"},
 {t:"Ufimcit Compression Knee Sleeves",c:"Health",e:"💊",n:"Clip the 50% coupon",dt:"Dec 4",r:1796371219574,l:"https://www.amazon.com/dp/B0H4XMDM69",img:"img/B0H4XMDM69.jpg"},
 {t:"EXKOIMAY Magnetic Car Phone Holders",c:"Auto",e:"🚗",n:"Use code E1M7I6S8",dt:"Dec 4",r:1796371219574,l:"https://www.amazon.com/dp/B0HH393MDL",img:"img/B0HH393MDL.jpg"},
 {t:"Yunkeeeper Fabric Storage Cubes",c:"Home",e:"🏠",n:"50% off with code SJ28Y5Z6",dt:"Dec 4",r:1796371219574,l:"https://www.amazon.com/dp/B0DFVH657M",img:"img/B0DFVH657M.jpg"},
