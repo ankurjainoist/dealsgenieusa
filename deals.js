@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"REVLON SmoothStay 1 in Coconut Oil InfUsed Curling Iron",c:"Home",e:"🏠",dt:"Dec 4",r:1796380219813,l:"https://www.amazon.com/dp/B0BDTM9XVS",img:"img/B0BDTM9XVS.jpg"},
 {t:"WYZE Floodlight Camera v2, 2K HD Outdoor Security Camera with 2800 Lumens",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796378419935,l:"https://www.amazon.com/dp/B0C9VYBBST",img:"img/B0C9VYBBST.jpg"},
 {t:"Silonn Nugget Ice Maker Countertop, 44lbs/24H Soft Chewable Sonic Ice Machine with 3L Removable Water Tank",c:"Kitchen",e:"🍳",dt:"Dec 4",r:1796378419935,l:"https://www.amazon.com/dp/B0G194Y31M",img:"img/B0G194Y31M.jpg"},
 {t:"Night Owl Wireless Security Camera",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796378419935,l:"https://www.amazon.com/dp/B09LRKTQKT",img:"img/B09LRKTQKT.jpg"},
