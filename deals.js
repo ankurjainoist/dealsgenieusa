@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cole Haan Mens Button Up Wool Plush Mid Length Car Coat",c:"Auto",e:"🚗",dt:"Dec 3",r:1796353219607,l:"https://www.amazon.com/dp/B01LZ32YRG",img:"img/B01LZ32YRG.jpg"},
 {t:"Solar Christmas Pathway Lights Outdoor, Tree & Candy Cane Lights, 10 Pack",c:"Grocery",e:"🎄",n:"Use code UOMPEQF3",dt:"Dec 3",r:1796353219607,l:"https://www.amazon.com/dp/B0HCMYQ47B",img:"img/B0HCMYQ47B.jpg"},
 {t:"Pokemon: The Johto Journeys - The Complete Collection (Repackaged/DVD",c:"Home",e:"🏠",dt:"Dec 3",r:1796353219607,l:"https://www.amazon.com/dp/B012YPV0YS",img:"img/B012YPV0YS.jpg"},
 {t:"JSIWOTH Wainscoting Wall Panels",c:"Home",e:"🏠",n:"40% off with code S7FKWRXI",dt:"Dec 3",r:1796351419747,l:"https://www.amazon.com/dp/B0GS9FRX7G",img:"img/B0GS9FRX7G.jpg"},
