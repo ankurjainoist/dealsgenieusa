@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Winter Beanie Hat Scarf Gloves Sets",c:"Fashion",e:"👗",n:"Use code 2S4ORFTV",dt:"Dec 3",r:1796355019437,l:"https://www.amazon.com/dp/B0CC2JKVVF",img:"img/B0CC2JKVVF.jpg"},
 {t:"Automatic Electric Milk Frother and Steamer",c:"Home",e:"🏠",n:"73% off with code 82XLCTEV",dt:"Dec 3",r:1796355019437,l:"https://www.amazon.com/dp/B0HR12ZGHM",img:"img/B0HR12ZGHM.jpg"},
 {t:"50 Pack Disposable Meal Prep Containers",c:"Home",e:"🏠",n:"40% off with code 00A74HNQ",dt:"Dec 3",r:1796355019437,l:"https://www.amazon.com/dp/B0H9CFFXTS",img:"img/B0H9CFFXTS.jpg"},
 {t:"Purefittech Pheromone Perfume Oils",c:"Beauty",e:"💄",n:"Use code WNVXUXO6",dt:"Dec 3",r:1796353219607,l:"https://www.amazon.com/dp/B0FW9VDBBZ",img:"img/B0FW9VDBBZ.jpg"},
