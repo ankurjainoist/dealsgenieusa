@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Childrens Place Christmas Pajama Sets",c:"Kids",e:"🎄",dt:"Dec 4",r:1796418019533,l:"https://www.amazon.com/dp/B0HC8CJW19",img:"img/B0HC8CJW19.jpg"},
 {t:"Cushioned Anti-Fatigue Kitchen Mats",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 4",r:1796418019533,l:"https://www.amazon.com/dp/B0HHFGKH5X",img:"img/B0HHFGKH5X.jpg"},
 {t:"Olive Green Ribbed LED Flameless Pillar Candles",c:"Home",e:"🏠",n:"Use code LM6JXM5K",dt:"Dec 4",r:1796418019533,l:"https://www.amazon.com/dp/B0HCNH6BJ1",img:"img/B0HCNH6BJ1.jpg"},
 {t:"Dayme Silk Sleep Mask Soft 3D Contour Blackout",c:"Beauty",e:"💄",n:"Use code FRWF3453",dt:"Dec 4",r:1796418019533,l:"https://www.amazon.com/dp/B0H68YK6ST",img:"img/B0H68YK6ST.jpg"},
