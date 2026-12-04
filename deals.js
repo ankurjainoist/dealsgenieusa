@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HyperX Cloud Alpha Wired Gaming Headset for PC, PS4, PS5, Xbox, Nintendo",c:"Games",e:"🎮",dt:"Dec 4",r:1796380219813,l:"https://www.amazon.com/dp/B074NBSF9N",img:"img/B074NBSF9N.jpg"},
 {t:"Ninja HydraSense Intelligent Water Filtration System, Pink, WF1001PK1",c:"Home",e:"🏠",dt:"Dec 4",r:1796380219813,l:"https://www.amazon.com/dp/B0HLRL7X4L",img:"img/B0HLRL7X4L.jpg"},
 {t:"REVLON SmoothStay 1 in Coconut Oil InfUsed Curling Iron",c:"Home",e:"🏠",dt:"Dec 4",r:1796380219813,l:"https://www.amazon.com/dp/B0BDTM9XVS",img:"img/B0BDTM9XVS.jpg"},
 {t:"WYZE Floodlight Camera v2, 2K HD Outdoor Security Camera with 2800 Lumens",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796378419935,l:"https://www.amazon.com/dp/B0C9VYBBST",img:"img/B0C9VYBBST.jpg"},
