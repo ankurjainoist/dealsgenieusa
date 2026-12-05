@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PURE ERA Gingham Sheets",c:"Home",e:"🏠",n:"Use code CEQG0ZVO",dt:"Dec 4",r:1796432419452,l:"https://www.amazon.com/dp/B0GR57T4KR",img:"img/B0GR57T4KR.jpg"},
 {t:"SEESE Turbo Cordless Leaf Blowers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796432419452,l:"https://www.amazon.com/dp/B0FX36NLPW",img:"img/B0FX36NLPW.jpg"},
 {t:"Weighted Ropeless Battle Ropes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796432419452,l:"https://www.amazon.com/dp/B0GSGQF8PF",img:"img/B0GSGQF8PF.jpg"},
 {t:"ICHAOZE Electric Facial Massagers",c:"Health",e:"💊",n:"40% off with code NWE2NVK2",dt:"Dec 4",r:1796430619680,l:"https://www.amazon.com/dp/B0H7W4MLMJ",img:"img/B0H7W4MLMJ.jpg"},
