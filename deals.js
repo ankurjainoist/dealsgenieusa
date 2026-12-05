@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nose Hair Trimmers for Men",c:"Beauty",e:"💄",n:"Use code VWH4J08E",dt:"Dec 4",r:1796437819624,l:"https://www.amazon.com/dp/B0HJ7J74X9",img:"img/B0HJ7J74X9.jpg"},
 {t:"Broom and Mop Organizers",c:"Home",e:"🏠",n:"Use code HDGPMVLD",dt:"Dec 4",r:1796437819624,l:"https://www.amazon.com/dp/B0HDS574M8",img:"img/B0HDS574M8.jpg"},
 {t:"Nespresso Vertuo Pop+ Coffee & Espresso Maker by Breville, Black & Gold",c:"Kitchen",e:"🍳",dt:"Dec 4",r:1796437819624,l:"https://www.amazon.com/dp/B0D712DKKD",img:"img/B0D712DKKD.jpg"},
 {t:"Tomee Nintendo DS Lite AC Adapters",c:"Games",e:"🎮",n:"Clip the coupon",dt:"Dec 4",r:1796437819624,l:"https://www.amazon.com/dp/B000N8UYR8",img:"img/B000N8UYR8.jpg"},
