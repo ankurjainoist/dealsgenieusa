@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LED Drawing Boards with Markers",c:"Kids",e:"🎨",n:"40% off with code V4HEJKQC",dt:"Dec 5",r:1796508019892,l:"https://www.amazon.com/dp/B0H14XT327",img:"img/B0H14XT327.jpg"},
 {t:"Baby Food Maker Pro Steamers",c:"Baby",e:"👶",n:"Use code RXRLDMBZ",dt:"Dec 5",r:1796506219600,l:"https://www.amazon.com/dp/B0GF6WLD6X",img:"img/B0GF6WLD6X.jpg"},
 {t:"Melissa & Doug Shape, Model, and Mold Clay Activity Set - 4 Tubs of Modeling Dough and Tools",c:"Tools",e:"🔧",dt:"Dec 5",r:1796506219600,l:"https://www.amazon.com/dp/B000062SPJ",img:"img/B000062SPJ.jpg"},
 {t:"YADU Air Purifier Large Room, Home UP to 2,083 sq ft, H13 True HEPA Filter",c:"Home",e:"🏠",n:"Use code 7RFU5AYD",dt:"Dec 5",r:1796506219600,l:"https://www.amazon.com/dp/B0GL9KF2NV",img:"img/B0GL9KF2NV.jpg"},
