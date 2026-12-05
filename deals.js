@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"2 Pack Rechargeable Flashlight",c:"Home",e:"🏠",n:"40% off with code N9NBEN92",dt:"Dec 5",r:1796486419542,l:"https://www.amazon.com/dp/B0H1CZDYCD",img:"img/B0H1CZDYCD.jpg"},
 {t:"Christmas Paper Plate--100 or 200 Pcs",c:"Home",e:"🎄",n:"50% off with code WJI3TH51",dt:"Dec 5",r:1796486419542,l:"https://www.amazon.com/dp/B0FNR9NVXK",img:"img/B0FNR9NVXK.jpg"},
 {t:"Leg Massager with Heat for Pain Relief",c:"Health",e:"💊",n:"Use code HUL2YO9X",dt:"Dec 5",r:1796486419542,l:"https://www.amazon.com/dp/B0H3NW7J8F",img:"img/B0H3NW7J8F.jpg"},
 {t:"OREO Double Stuf Golden Sandwich Cookies, King Size, 12 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 5",r:1796484619603,l:"https://www.amazon.com/dp/B0DGVSDPCD",img:"img/B0DGVSDPCD.jpg"},
