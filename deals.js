@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tonsil Stone Remover Tools (Black)",c:"Tools",e:"🔧",n:"Use code YEF9206Y",dt:"Dec 4",r:1796436019624,l:"https://www.amazon.com/dp/B0GFWPFKNY",img:"img/B0GFWPFKNY.jpg"},
 {t:"Foam Climbing Toy Sets",c:"Toys",e:"🧸",n:"Use code 55PPWJ1203",dt:"Dec 4",r:1796436019624,l:"https://www.amazon.com/dp/B0G6RJKND7",img:"img/B0G6RJKND7.jpg"},
 {t:"Tummy Time Mats",c:"Home",e:"🏠",n:"Use code J0E2608Q",dt:"Dec 4",r:1796436019624,l:"https://www.amazon.com/dp/B0G8HXV5QK",img:"img/B0G8HXV5QK.jpg"},
 {t:"Toddler Bluetooth Sleep Headbands",c:"Baby",e:"👶",n:"Use code NPKCV215",dt:"Dec 4",r:1796436019624,l:"https://www.amazon.com/dp/B0H8R7ZYXV",img:"img/B0H8R7ZYXV.jpg"},
