@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PUPGSIS Podcast Equipment Bundles",c:"Home",e:"🏠",n:"45% off with code CBGOZMP6",dt:"Dec 5",r:1796502619714,l:"https://www.amazon.com/dp/B0FB8VQM7B",img:"img/B0FB8VQM7B.jpg"},
 {t:"Natures Path Organic Old Fashioned Oats, 18 oz (Pack of 6)",c:"Home",e:"🏠",dt:"Dec 5",r:1796502619714,l:"https://www.amazon.com/dp/B000LKUZOU",img:"img/B000LKUZOU.jpg"},
 {t:"Space Heaters with Oscillation",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796502619714,l:"https://www.amazon.com/dp/B0HBQ8JM99",img:"img/B0HBQ8JM99.jpg"},
 {t:"Christmas Reindeer Door Mat Set",c:"Home",e:"🎄",n:"50% off with code ZAJ7OHKS",dt:"Dec 5",r:1796500819549,l:"https://www.amazon.com/dp/B0CGLBPPLG",img:"img/B0CGLBPPLG.jpg"},
