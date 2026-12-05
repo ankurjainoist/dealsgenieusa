@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Beard Club Signature Blend Mens Cologne – Eau de Parfum Spray 1.7 Fl Oz (50ml) Cologne for Men – Long",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 5",r:1796490019521,l:"https://www.amazon.com/dp/B0FSCD99KM",img:"img/B0FSCD99KM.jpg"},
 {t:"Expandable Carry on Luggage 20 Inch, 22x14x9 Hardside TSA Lock",c:"Home",e:"🏠",n:"50% off with code KV7YK6DP",dt:"Dec 5",r:1796488219469,l:"https://www.amazon.com/dp/B0GS96HXLX",img:"img/B0GS96HXLX.jpg"},
 {t:"Crossbody Sling Bag with Water Bottle Holder, Ultralight Water Repellent",c:"Kitchen",e:"🍳",n:"40% off with code 6344GB77",dt:"Dec 5",r:1796488219469,l:"https://www.amazon.com/dp/B0H9CPS679",img:"img/B0H9CPS679.jpg"},
 {t:"FOCHIER 3-Tier Storage Carts",c:"Home",e:"🏠",n:"Use code MYY635BT",dt:"Dec 5",r:1796488219469,l:"https://www.amazon.com/dp/B0H1W6RF2X",img:"img/B0H1W6RF2X.jpg"},
