@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",c:"Electronics",e:"🔌",dt:"Dec 5",r:1796459419558,l:"https://www.amazon.com/dp/B0CZPHPJLN",img:"img/B0CZPHPJLN.jpg"},
 {t:"Betsey Johnson - King Quilt Set with Shams, Reversible Bedding Set",c:"Home",e:"🏠",dt:"Dec 5",r:1796459419558,l:"https://www.amazon.com/dp/B0DVZPJVLT",img:"img/B0DVZPJVLT.jpg"},
 {t:"Disney Junior Minnie MoUse Marvelous Market, Pretend Play Cash Register with Realistic Sounds",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 5",r:1796457619582,l:"https://www.amazon.com/dp/B08TB48LMH",img:"img/B08TB48LMH.jpg"},
 {t:"My First Library: Boxset of 10 Board Books for Kids",c:"Kids",e:"🎨",dt:"Dec 5",r:1796457619582,l:"https://www.amazon.com/dp/9387779262",img:"img/9387779262.jpg"},
