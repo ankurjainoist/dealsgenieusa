@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Cordless Car Vacuums",c:"Auto",e:"🚗",n:"Use code H6WLEYTQ",dt:"Dec 5",r:1796499019698,l:"https://www.amazon.com/dp/B0G5PLBLL4",img:"img/B0G5PLBLL4.jpg"},
 {t:"22 Inch Tabletop Christmas Tree, Pre-Lit Mini Artificial Christmas Tree",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 5",r:1796499019698,l:"https://www.amazon.com/dp/B0GWMC16PP",img:"img/B0GWMC16PP.jpg"},
 {t:"219 Pcs Doll Clothes and Accessories Kit, Include Princess Gowns, Fashion Skirt, Slip Dresses",c:"Fashion",e:"👗",n:"Use code KTGK9T2V",dt:"Dec 5",r:1796499019698,l:"https://www.amazon.com/dp/B087G8GNSS",img:"img/B087G8GNSS.jpg"},
 {t:"HIUIH Rechargeable Hand Warmers",c:"Home",e:"🏠",n:"Use code JEKMZDVI",dt:"Dec 5",r:1796497219553,l:"https://www.amazon.com/dp/B0HFDCZGFJ",img:"img/B0HFDCZGFJ.jpg"},
