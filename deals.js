@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Acer Magnetic Golf Cart Phone Holders",c:"Home",e:"🏠",n:"Use code ACEROB01Z",dt:"Dec 4",r:1796430619680,l:"https://www.amazon.com/dp/B0H1HSCR53",img:"img/B0H1HSCR53.jpg"},
 {t:"Kayamaen Matcha Ceremonial Sticks",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 4",r:1796430619680,l:"https://www.amazon.com/dp/B0H6LSJTFS",img:"img/B0H6LSJTFS.jpg"},
 {t:"Facilife Cork Boards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796430619680,l:"https://www.amazon.com/dp/B08MKYNBHD",img:"img/B08MKYNBHD.jpg"},
 {t:"24ct 1.57 in Small Christmas Ball Ornaments Set",c:"Home",e:"🎄",dt:"Dec 4",r:1796428819480,l:"https://www.amazon.com/dp/B0FD811Q19",img:"img/B0FD811Q19.jpg"},
