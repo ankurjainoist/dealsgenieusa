@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"4K Handheld Action Cameras",c:"Electronics",e:"🔌",n:"Use code ADHGFAKE",dt:"Dec 5",r:1796493619756,l:"https://www.amazon.com/dp/B0GY7SYQ1J",img:"img/B0GY7SYQ1J.jpg"},
 {t:"Christmas Snowflake Projector Lights",c:"Electronics",e:"🎄",n:"Use code VS4SMZ4B",dt:"Dec 5",r:1796493619756,l:"https://www.amazon.com/dp/B0H6XY77X3",img:"img/B0H6XY77X3.jpg"},
 {t:"Lenny & Larry’s Cookie-fied Protein Bar Variety Pack, 12g Protein, 8 Pack",c:"Home",e:"🏠",dt:"Dec 5",r:1796491819601,l:"https://www.amazon.com/dp/B0FH5CMWTD",img:"img/B0FH5CMWTD.jpg"},
 {t:"Lenny & Larry’s High Protein Bar Choco Hazelnut, 20g Plant Protein, 12 Pack",c:"Home",e:"🏠",dt:"Dec 5",r:1796491819601,l:"https://www.amazon.com/dp/B0GQWC1N97",img:"img/B0GQWC1N97.jpg"},
