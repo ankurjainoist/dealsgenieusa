@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Atharionyxore Mushroom Chocolates",c:"Grocery",e:"🛒",n:"67% off with code SYL321",dt:"Dec 5",r:1796450419471,l:"https://www.amazon.com/dp/B0HNNXLBG8",img:"img/B0HNNXLBG8.jpg"},
 {t:"Telesin Magnetic Phone Camera Grips",c:"Electronics",e:"🔌",n:"Use code 94DS9WCS",dt:"Dec 5",r:1796450419471,l:"https://www.amazon.com/dp/B0F83VZPM7",img:"img/B0F83VZPM7.jpg"},
 {t:"GobiDex Magnetic Family Action Figures for Doll HoUse",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 5",r:1796450419471,l:"https://www.amazon.com/dp/B0HDPN7HT3",img:"img/B0HDPN7HT3.jpg"},
 {t:"Turmeric Curcumin Supplement – 1200mg Organic Turmeric + BioPerine. 60 Caps",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 5",r:1796448619417,l:"https://www.amazon.com/dp/B0112M60KI",img:"img/B0112M60KI.jpg"},
