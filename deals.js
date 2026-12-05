@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vitalibre Multi Collagen Peptides",c:"Home",e:"🏠",n:"Use code R6VGWQQ8",dt:"Dec 5",r:1796509819511,l:"https://www.amazon.com/dp/B0FCFD8MQF",img:"img/B0FCFD8MQF.jpg"},
 {t:"Lenox Jack Skellington Sledding Ornament",c:"Home",e:"🏠",dt:"Dec 5",r:1796509819511,l:"https://www.amazon.com/dp/B0GM51KWSR",img:"img/B0GM51KWSR.jpg"},
 {t:"Container Furniture Direct Luxe Corduroy Sofa with 5 Matching Toss Pillows, Sleek Design, Spacious and",c:"Home",e:"🏠",dt:"Dec 5",r:1796508019892,l:"https://www.amazon.com/dp/B0CTCJ4624",img:"img/B0CTCJ4624.jpg"},
 {t:"Bluey: The Most Amazing Advent Calendar Book Bundle",c:"Home",e:"🏠",dt:"Dec 5",r:1796508019892,l:"https://www.amazon.com/dp/0241769922",img:"img/0241769922.jpg"},
