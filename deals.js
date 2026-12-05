@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"BESTING Cordless Ankle Foot Massagers",c:"Health",e:"💊",n:"Use code FGRAAU3O",dt:"Dec 5",r:1796513419782,l:"https://www.amazon.com/dp/B0G1Y1Z4HB",img:"img/B0G1Y1Z4HB.jpg"},
 {t:"Viva Signature Cloth Paper Towels, 16 Family Triple, 141 Sheets per Roll",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796513419782,l:"https://www.amazon.com/dp/B0G23M32N2",img:"img/B0G23M32N2.jpg"},
 {t:"Coolflask 32 oz Water Bottle Insulated Slim Series Stainless Steel",c:"Kitchen",e:"🍳",n:"Use code S1JZOEZI",dt:"Dec 5",r:1796511619643,l:"https://www.amazon.com/dp/B0GY8BFCR1",img:"img/B0GY8BFCR1.jpg"},
 {t:"JIAE 2PCS 10000mAh Battery Pack for Heated Vest",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 5",r:1796511619643,l:"https://www.amazon.com/dp/B0HJCMR1GP",img:"img/B0HJCMR1GP.jpg"},
