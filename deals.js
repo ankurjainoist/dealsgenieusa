@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Artificial Norfolk Pine Christmas Tree 3 ft",c:"Home",e:"🎄",n:"50% off with code TMBN92XO",dt:"Dec 4",r:1796441419483,l:"https://www.amazon.com/dp/B0HG9ZL6KF",img:"img/B0HG9ZL6KF.jpg"},
 {t:"Smart Trash Cans",c:"Electronics",e:"🔌",n:"Use code ENBUJT7V",dt:"Dec 4",r:1796439619432,l:"https://www.amazon.com/dp/B0F3212Y9H",img:"img/B0F3212Y9H.jpg"},
 {t:"Mini Pottery Wheels",c:"Home",e:"🏠",n:"Use code AZ4FJE1H",dt:"Dec 4",r:1796439619432,l:"https://www.amazon.com/dp/B0F1F3K7SS",img:"img/B0F1F3K7SS.jpg"},
 {t:"Narrow Side Tables with Steel Frame",c:"Home",e:"🏠",n:"Use code 67A20513",dt:"Dec 4",r:1796439619432,l:"https://www.amazon.com/dp/B0G58KFVNT",img:"img/B0G58KFVNT.jpg"},
