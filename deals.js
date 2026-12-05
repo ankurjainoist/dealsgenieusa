@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HAPBEAR Suede Yoga Mats",c:"Home",e:"🏠",n:"Use code NQDLFGWE",dt:"Dec 5",r:1796454019865,l:"https://www.amazon.com/dp/B0FDGJW346",img:"img/B0FDGJW346.jpg"},
 {t:"Babonir Electric Wine Openers",c:"Home",e:"🏠",n:"Use code NBQ2LFWV",dt:"Dec 5",r:1796452219687,l:"https://www.amazon.com/dp/B0F9FK6FKY",img:"img/B0F9FK6FKY.jpg"},
 {t:"Truly Beauty Luxury Body Oil, Hydrating Shimmer Oil for Glowing Skin",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796452219687,l:"https://www.amazon.com/dp/B0DBZ62MBS",img:"img/B0DBZ62MBS.jpg"},
 {t:"AOBEKOS Plantar Fasciitis Relief Insoles",c:"Home",e:"🏠",n:"54% off with code PTVHZMLU",dt:"Dec 5",r:1796452219687,l:"https://www.amazon.com/dp/B0DP5GYNKR",img:"img/B0DP5GYNKR.jpg"},
