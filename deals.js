@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JIAE 2PCS 10000mAh Battery Pack for Heated Vest",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 5",r:1796511619643,l:"https://www.amazon.com/dp/B0HJCMR1GP",img:"img/B0HJCMR1GP.jpg"},
 {t:"Carhartt Womens Marquette Heart Full-Zip Sweatshirt 107756",c:"Fashion",e:"👗",dt:"Dec 5",r:1796511619643,l:"https://www.amazon.com/dp/B0GXGWDMXZ",img:"img/B0GXGWDMXZ.jpg"},
 {t:"HOME GROWN 25 Variety Survival Seed Vault 14,200+ Heirloom Non-GMO Vegetable Seeds for Planting, High",c:"Home",e:"🏠",dt:"Dec 5",r:1796509819511,l:"https://www.amazon.com/dp/B08VF6Y258",img:"img/B08VF6Y258.jpg"},
 {t:"Vitalibre Multi Collagen Peptides",c:"Home",e:"🏠",n:"Use code R6VGWQQ8",dt:"Dec 5",r:1796509819511,l:"https://www.amazon.com/dp/B0FCFD8MQF",img:"img/B0FCFD8MQF.jpg"},
