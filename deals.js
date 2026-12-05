@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Compact Clothes Dryers",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 5",r:1796468419495,l:"https://www.amazon.com/dp/B0H6FMK9GB",img:"img/B0H6FMK9GB.jpg"},
 {t:"National Tree Company Artificial Spring Wreath, Woven Branch Base, Decorated with Spring Blooms, Berries",c:"Home",e:"🏠",dt:"Dec 5",r:1796466619450,l:"https://www.amazon.com/dp/B09RGRXB2F",img:"img/B09RGRXB2F.jpg"},
 {t:"Interactive Laser Pointer Cat Toys",c:"Pets",e:"🐾",n:"50% off with code H28DPBB7",dt:"Dec 5",r:1796466619450,l:"https://www.amazon.com/dp/B0G4V23JWZ",img:"img/B0G4V23JWZ.jpg"},
 {t:"B2prity Bikini Sets for Women Two Piece Swimsuit Mid Rise Color Block Bathing Suit Tie Back Swimwear",c:"Fashion",e:"👗",dt:"Dec 5",r:1796466619450,l:"https://www.amazon.com/dp/B0FLXC1F1Q",img:"img/B0FLXC1F1Q.jpg"},
