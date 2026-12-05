@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Candle Bridge with 7 Warm White LED Flameless Candles, Battery Operated Scandinavian Holiday Window",c:"Electronics",e:"🎄",n:"Clip the 40% coupon",dt:"Dec 5",r:1796484619603,l:"https://www.amazon.com/dp/B0HHDDB1N6",img:"img/B0HHDDB1N6.jpg"},
 {t:"Portable Sound Machine with AI Cry Detection",c:"Home",e:"🏠",n:"55% off with code AFHXA7OM (works on Putty Gray)",dt:"Dec 5",r:1796484619603,l:"https://www.amazon.com/dp/B0H8RZ65QK",img:"img/B0H8RZ65QK.jpg"},
 {t:"Snow Tube Inflatable",c:"Home",e:"🏠",n:"43% off with code EVTIZXOB",dt:"Dec 5",r:1796484619603,l:"https://www.amazon.com/dp/B0HF84F7T7",img:"img/B0HF84F7T7.jpg"},
 {t:"Drawer Organizer for Clothes, Nursery Drawer Divider, 10 or 18pk",c:"Baby",e:"👶",n:"50% off with code 21OU9LVV",dt:"Dec 5",r:1796484438079,l:"https://www.amazon.com/dp/B0H2VMKQF4",img:"img/B0H2VMKQF4.jpg"},
