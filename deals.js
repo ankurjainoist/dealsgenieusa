@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Solar Fence Lights (8 Pack)",c:"Home",e:"🏠",n:"Use code 3D71EZTS",dt:"Dec 5",r:1796454019865,l:"https://www.amazon.com/dp/B0G4W6WTLQ",img:"img/B0G4W6WTLQ.jpg"},
 {t:"Jane Iredale Skintuition Radiance-Boosting Liquid Foundation",c:"Home",e:"🏠",dt:"Dec 5",r:1796454019865,l:"https://www.amazon.com/dp/B0DYQ4TYSR",img:"img/B0DYQ4TYSR.jpg"},
 {t:"HAPBEAR Suede Yoga Mats",c:"Home",e:"🏠",n:"Use code NQDLFGWE",dt:"Dec 5",r:1796454019865,l:"https://www.amazon.com/dp/B0FDGJW346",img:"img/B0FDGJW346.jpg"},
 {t:"Babonir Electric Wine Openers",c:"Home",e:"🏠",n:"Use code NBQ2LFWV",dt:"Dec 5",r:1796452219687,l:"https://www.amazon.com/dp/B0F9FK6FKY",img:"img/B0F9FK6FKY.jpg"},
