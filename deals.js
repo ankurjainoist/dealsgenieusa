@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Smseace Heat Shrink Wire Connectors",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 5",r:1796463019431,l:"https://www.amazon.com/dp/B0G9M9LT6H",img:"img/B0G9M9LT6H.jpg"},
 {t:"Goooo",c:"Home",e:"🏠",dt:"Dec 5",r:1796463019431,l:"https://www.amazon.com/dp/B0BBWGQZND",img:"img/B0BBWGQZND.jpg"},
 {t:"Greenworks Push Electric Lawn Mower Kit, 60V, 21-Inch",c:"Home",e:"🏠",dt:"Dec 5",r:1796463019431,l:"https://www.amazon.com/dp/B0C2ZPBHC7",img:"img/B0C2ZPBHC7.jpg"},
 {t:"Iceman by Chefman Trio Ice Cream Maker, No Pre-Freezing with Built-In Compressor, for Ice Cream, Froyo",c:"Beauty",e:"💄",dt:"Dec 5",r:1796461219624,l:"https://www.amazon.com/dp/B0GMSK4KYJ",img:"img/B0GMSK4KYJ.jpg"},
