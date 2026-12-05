@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Chocolate Chip Cookie Bags",c:"Grocery",e:"🛒",dt:"Dec 5",r:1796495419517,l:"https://www.amazon.com/dp/B0CYTLX5Y1",img:"img/B0CYTLX5Y1.jpg"},
 {t:"LAURA GELLER Spackle Makeup Primer, Champagne Glow",c:"Beauty",e:"💄",dt:"Dec 5",r:1796493619756,l:"https://www.amazon.com/dp/B08JCQGCRN",img:"img/B08JCQGCRN.jpg"},
 {t:"Bamboo Couch Arm Trays",c:"Home",e:"🏠",n:"Use code L9C6CB4U",dt:"Dec 5",r:1796493619756,l:"https://www.amazon.com/dp/B0GWY47NGD",img:"img/B0GWY47NGD.jpg"},
 {t:"4K Handheld Action Cameras",c:"Electronics",e:"🔌",n:"Use code ADHGFAKE",dt:"Dec 5",r:1796493619756,l:"https://www.amazon.com/dp/B0GY7SYQ1J",img:"img/B0GY7SYQ1J.jpg"},
