@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"DUGAO Windshield Snow Covers",c:"Auto",e:"🚗",n:"40% off with code SYP91UC6",dt:"Dec 5",r:1796446819606,l:"https://www.amazon.com/dp/B0DDCMLW5R",img:"img/B0DDCMLW5R.jpg"},
 {t:"Wireless Meat Thermometer Bluetooth",c:"Electronics",e:"🔌",n:"Use code DANQ4V5S",dt:"Dec 5",r:1796446819606,l:"https://www.amazon.com/dp/B0GYDCV3DM",img:"img/B0GYDCV3DM.jpg"},
 {t:"Ckorzen Plaid Christmas Rugs",c:"Home",e:"🎄",n:"Use code 5HX0KC8P",dt:"Dec 5",r:1796446819606,l:"https://www.amazon.com/dp/B0BBYX7N3M",img:"img/B0BBYX7N3M.jpg"},
 {t:"ELLE - Infrared Red Light Therapy Lamp for Skin and Wellness Care",c:"Health",e:"💊",dt:"Dec 5",r:1796446819606,l:"https://www.amazon.com/dp/B0H2MYXHFM",img:"img/B0H2MYXHFM.jpg"},
