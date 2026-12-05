@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toddler Bluetooth Sleep Headbands",c:"Baby",e:"👶",n:"Use code NPKCV215",dt:"Dec 4",r:1796436019624,l:"https://www.amazon.com/dp/B0H8R7ZYXV",img:"img/B0H8R7ZYXV.jpg"},
 {t:"Alabama Crimson Tide Youth Uniforms",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796434219455,l:"https://www.amazon.com/dp/B07KCZDVF6",img:"img/B07KCZDVF6.jpg"},
 {t:"Dunkin’ Original Blend Medium Roast Coffee, Keurig K-Cup Pods, 60 Count",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 4",r:1796434219455,l:"https://www.amazon.com/dp/B00XA1075Y",img:"img/B00XA1075Y.jpg"},
 {t:"SAILUN Stackable Storage Cabinets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796434219455,l:"https://www.amazon.com/dp/B0HGKKCMQR",img:"img/B0HGKKCMQR.jpg"},
