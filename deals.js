@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Iceman by Chefman Trio Ice Cream Maker, No Pre-Freezing with Built-In Compressor, for Ice Cream, Froyo",c:"Beauty",e:"💄",dt:"Dec 5",r:1796461219624,l:"https://www.amazon.com/dp/B0GMSK4KYJ",img:"img/B0GMSK4KYJ.jpg"},
 {t:"DPFACE Red Light Face Masks",c:"Beauty",e:"💄",n:"50% off with code TRN6XRGW",dt:"Dec 5",r:1796461219624,l:"https://www.amazon.com/dp/B0GGHRHN8L",img:"img/B0GGHRHN8L.jpg"},
 {t:"Avidlove Sexy Night Gowns for Woman Slit Lace Trim Lingerie with thong",c:"Home",e:"🏠",dt:"Dec 5",r:1796461219624,l:"https://www.amazon.com/dp/B09BN535ZH",img:"img/B09BN535ZH.jpg"},
 {t:"Bluetooth Wireless Earpiece Headsets",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 5",r:1796459419558,l:"https://www.amazon.com/dp/B0H6LDKKJ2",img:"img/B0H6LDKKJ2.jpg"},
