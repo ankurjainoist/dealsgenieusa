@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MRS. MEYERS CLEAN DAY Hand Soap Refill, Geranium Scent, 33 Fl Oz Bottle",c:"Kitchen",e:"🍳",dt:"Dec 5",r:1796513419782,l:"https://www.amazon.com/dp/B00261ZYB6",img:"img/B00261ZYB6.jpg"},
 {t:"Cwitl Gardening Aprons with Pockets",c:"Home",e:"🏠",n:"46% off with code S2CFUIUQ",dt:"Dec 5",r:1796513419782,l:"https://www.amazon.com/dp/B0HKSBDJXK",img:"img/B0HKSBDJXK.jpg"},
 {t:"BESTING Cordless Ankle Foot Massagers",c:"Health",e:"💊",n:"Use code FGRAAU3O",dt:"Dec 5",r:1796513419782,l:"https://www.amazon.com/dp/B0G1Y1Z4HB",img:"img/B0G1Y1Z4HB.jpg"},
 {t:"Viva Signature Cloth Paper Towels, 16 Family Triple, 141 Sheets per Roll",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796513419782,l:"https://www.amazon.com/dp/B0G23M32N2",img:"img/B0G23M32N2.jpg"},
