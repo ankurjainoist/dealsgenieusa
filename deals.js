@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Little Blue Truck’s Christmas: A Christmas Holiday Book for Kids ― A Christmas Counting Book About Trees",c:"Auto",e:"🎄",dt:"Dec 5",r:1796504419462,l:"https://www.amazon.com/dp/0544320417",img:"img/0544320417.jpg"},
 {t:"5-in-1 Toddler Tricycles",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 5",r:1796502619714,l:"https://www.amazon.com/dp/B0G8TRLML7",img:"img/B0G8TRLML7.jpg"},
 {t:"PUPGSIS Podcast Equipment Bundles",c:"Home",e:"🏠",n:"45% off with code CBGOZMP6",dt:"Dec 5",r:1796502619714,l:"https://www.amazon.com/dp/B0FB8VQM7B",img:"img/B0FB8VQM7B.jpg"},
 {t:"Natures Path Organic Old Fashioned Oats, 18 oz (Pack of 6)",c:"Home",e:"🏠",dt:"Dec 5",r:1796502619714,l:"https://www.amazon.com/dp/B000LKUZOU",img:"img/B000LKUZOU.jpg"},
