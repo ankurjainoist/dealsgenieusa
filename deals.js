@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"16Pack Solar Pathway Lights Outdoor, Warm White LED Waterproof Solar Lights",c:"Home",e:"🏠",n:"40% off with code X25QQAKW",dt:"Dec 5",r:1796475619473,l:"https://www.amazon.com/dp/B0GKCW5GKF",img:"img/B0GKCW5GKF.jpg"},
 {t:"Philips 6-Outlet Extender Surge Protector, 4 Pack, Wall Tap; 900 Joules",c:"Home",e:"🏠",dt:"Dec 5",r:1796475619473,l:"https://www.amazon.com/dp/B0846717J2",img:"img/B0846717J2.jpg"},
 {t:"Greater Than Games, Compounded: The Peer-Reviewed Edition, Science Strategy Board Game, Worker Placement &",c:"Home",e:"🏠",dt:"Dec 5",r:1796475619473,l:"https://www.amazon.com/dp/B0C59K1NV3",img:"img/B0C59K1NV3.jpg"},
 {t:"Velking Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code TIREPUMPVK",dt:"Dec 5",r:1796475619473,l:"https://www.amazon.com/dp/B0HB3XCSM7",img:"img/B0HB3XCSM7.jpg"},
