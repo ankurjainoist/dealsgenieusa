@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Instant Pot 4Qt Vortex 6-in-1 Mini Air Fryer, Custom Program Options, Air Fry, Broil, Roast, Dehydrate, Bake",c:"Kitchen",e:"🍳",dt:"Dec 5",r:1796464819567,l:"https://www.amazon.com/dp/B0F9B4YCZF",img:"img/B0F9B4YCZF.jpg"},
 {t:"Garmin Dash Cam Mini 3, Ultracompact 1080p HD Dash Cam",c:"Home",e:"🏠",dt:"Dec 5",r:1796463019431,l:"https://www.amazon.com/dp/B0DDM7PFLW",img:"img/B0DDM7PFLW.jpg"},
 {t:"Smseace Heat Shrink Wire Connectors",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 5",r:1796463019431,l:"https://www.amazon.com/dp/B0G9M9LT6H",img:"img/B0G9M9LT6H.jpg"},
 {t:"Goooo",c:"Home",e:"🏠",dt:"Dec 5",r:1796463019431,l:"https://www.amazon.com/dp/B0BBWGQZND",img:"img/B0BBWGQZND.jpg"},
