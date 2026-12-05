@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Little Monsters Mess Remover Stain Treatment Spray, 1-Pack, Kid-Friendly",c:"Home",e:"🏠",dt:"Dec 5",r:1796490019521,l:"https://www.amazon.com/dp/B0GJTLV57V",img:"img/B0GJTLV57V.jpg"},
 {t:"Womens Long Sleeve Floral Ruched Cute Sweaters",c:"Fashion",e:"👗",n:"44% off with code Q8SYXB3K",dt:"Dec 5",r:1796490019521,l:"https://www.amazon.com/dp/B0H8FJBV61",img:"img/B0H8FJBV61.jpg"},
 {t:"Zoytone Shockproof iPhone Cases (Pink)",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 5",r:1796490019521,l:"https://www.amazon.com/dp/B0FPX47L64",img:"img/B0FPX47L64.jpg"},
 {t:"The Beard Club Signature Blend Mens Cologne – Eau de Parfum Spray 1.7 Fl Oz (50ml) Cologne for Men – Long",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 5",r:1796490019521,l:"https://www.amazon.com/dp/B0FSCD99KM",img:"img/B0FSCD99KM.jpg"},
