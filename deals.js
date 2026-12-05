@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Disney Junior Minnie MoUse Marvelous Market, Pretend Play Cash Register with Realistic Sounds",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 5",r:1796457619582,l:"https://www.amazon.com/dp/B08TB48LMH",img:"img/B08TB48LMH.jpg"},
 {t:"My First Library: Boxset of 10 Board Books for Kids",c:"Kids",e:"🎨",dt:"Dec 5",r:1796457619582,l:"https://www.amazon.com/dp/9387779262",img:"img/9387779262.jpg"},
 {t:"Save",c:"Home",e:"🏠",dt:"Dec 5",r:1796457619582,l:"https://www.amazon.com/dp/B0FLQQ6Q4P",img:"img/B0FLQQ6Q4P.jpg"},
 {t:"Jack Links Classics Original Jerky Sticks - (20 Count) 0.8 oz",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 5",r:1796457619582,l:"https://www.amazon.com/dp/B0BZTGLK88",img:"img/B0BZTGLK88.jpg"},
