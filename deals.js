@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Delta Children Canopy Toddler Bed, Disney Princess",c:"Baby",e:"👶",dt:"Dec 4",r:1796428819480,l:"https://www.amazon.com/dp/B09MSTM9VX",img:"img/B09MSTM9VX.jpg"},
 {t:"GobiDex Magnetic Blocks Building Toys Kids STEM",c:"Toys",e:"🧸",n:"Use code 6YGATQZH",dt:"Dec 4",r:1796428819480,l:"https://www.amazon.com/dp/B0DWMYTMDP",img:"img/B0DWMYTMDP.jpg"},
 {t:"WORKPRO Adjustable Wrenches",c:"Tools",e:"🔧",n:"Use code QCI7NSVD",dt:"Dec 4",r:1796427019492,l:"https://www.amazon.com/dp/B0DJVQ85YW",img:"img/B0DJVQ85YW.jpg"},
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Clip the 40% coupon",dt:"Dec 4",r:1796427019492,l:"https://www.amazon.com/dp/B0HK88CC1B",img:"img/B0HK88CC1B.jpg"},
