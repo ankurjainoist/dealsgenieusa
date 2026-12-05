@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bottle Washer Pro Machines",c:"Kitchen",e:"🍳",n:"40% off with code N8SWCMT0",dt:"Dec 5",r:1796470219449,l:"https://www.amazon.com/dp/B0GYPBZLMG",img:"img/B0GYPBZLMG.jpg"},
 {t:"360 Adjustable Phone Charger Holders",c:"Electronics",e:"🔌",n:"Use code 5T64VYJM",dt:"Dec 5",r:1796470219449,l:"https://www.amazon.com/dp/B0GKFLSHD4",img:"img/B0GKFLSHD4.jpg"},
 {t:"24 Pcs Outdoor Curtain Weights,Plastic Wrapped Waterproof Curtain Weights for Patio Pergola Cabana Gazebo",c:"Home",e:"🏠",dt:"Dec 5",r:1796468419495,l:"https://www.amazon.com/dp/B0DGY3PJMB",img:"img/B0DGY3PJMB.jpg"},
 {t:"Portable Neck Fan-5000mAh, Ultra Silence Neck Fan Rechargeable Wearable Personal Fan Blow Cold Air, Faster",c:"Home",e:"🏠",dt:"Dec 5",r:1796468419495,l:"https://www.amazon.com/dp/B0D5CDQC38",img:"img/B0D5CDQC38.jpg"},
