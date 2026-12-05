@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Whey Isolate Protein Gummies",c:"Home",e:"🏠",n:"Use code YXTWJKRO",dt:"Dec 5",r:1796484429899,l:"https://www.amazon.com/dp/B0HNMWS7YP",img:"img/B0HNMWS7YP.jpg"},
 {t:"Juicy Couture Charm Bracelet for Women, Gold Toned Charm Bracelets, 7.5 in-8 in",c:"Fashion",e:"👗",dt:"Dec 5",r:1796482819707,l:"https://www.amazon.com/dp/B0GZ7ZNHZL",img:"img/B0GZ7ZNHZL.jpg"},
 {t:"Ultra-Light Portable Stadium Seats",c:"Home",e:"🏠",n:"40% off with code LAJUST4I",dt:"Dec 5",r:1796482819707,l:"https://www.amazon.com/dp/B0H1S7N9XD",img:"img/B0H1S7N9XD.jpg"},
 {t:"Pooping Santa Toothpaste Topper",c:"Home",e:"🏠",n:"30% off with code QG2I013X",dt:"Dec 5",r:1796482819707,l:"https://www.amazon.com/dp/B0HR3V27K5",img:"img/B0HR3V27K5.jpg"},
