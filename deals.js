@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lenny & Larry’s High Protein Bar Choco Hazelnut, 20g Plant Protein, 12 Pack",c:"Home",e:"🏠",dt:"Dec 5",r:1796491819601,l:"https://www.amazon.com/dp/B0GQWC1N97",img:"img/B0GQWC1N97.jpg"},
 {t:"Lenny & Larry’s Protein Cookie Snickerdoodle, 8g Plant Protein, 12 Pack",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796491819601,l:"https://www.amazon.com/dp/B06X9CDK1P",img:"img/B06X9CDK1P.jpg"},
 {t:"Lenny & Larry’s Protein Cookie Big Time Brownie, 16g Plant Protein, 12 Pack",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796491819601,l:"https://www.amazon.com/dp/B004IJNAII",img:"img/B004IJNAII.jpg"},
 {t:"Little Monsters Mess Remover Stain Treatment Spray, 1-Pack, Kid-Friendly",c:"Home",e:"🏠",dt:"Dec 5",r:1796490019521,l:"https://www.amazon.com/dp/B0GJTLV57V",img:"img/B0GJTLV57V.jpg"},
