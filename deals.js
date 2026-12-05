@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Velking Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code TIREPUMPVK",dt:"Dec 5",r:1796475619473,l:"https://www.amazon.com/dp/B0HB3XCSM7",img:"img/B0HB3XCSM7.jpg"},
 {t:"STANDLE 42 Inch Ceiling Fans with Lights",c:"Home",e:"🏠",n:"Use code YYLDGDEW",dt:"Dec 5",r:1796473819797,l:"https://www.amazon.com/dp/B0GYWG93FQ",img:"img/B0GYWG93FQ.jpg"},
 {t:"Strapless Comfort Wireless Bra with Slip Silicone Bandeau Bralette Tube Top",c:"Home",e:"🏠",dt:"Dec 5",r:1796473819797,l:"https://www.amazon.com/dp/B0834SYH1L",img:"img/B0834SYH1L.jpg"},
 {t:"Girls Slippers Kids Fuzzy HoUse Shoes Slip-On",c:"Fashion",e:"👗",n:"40% off with code F6H2I2XJ",dt:"Dec 5",r:1796473819797,l:"https://www.amazon.com/dp/B0H15LMKZ2",img:"img/B0H15LMKZ2.jpg"},
