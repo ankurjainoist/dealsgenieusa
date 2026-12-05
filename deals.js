@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Turmeric Curcumin Supplement – 1200mg Organic Turmeric + BioPerine. 60 Caps",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 5",r:1796448619417,l:"https://www.amazon.com/dp/B0112M60KI",img:"img/B0112M60KI.jpg"},
 {t:"Izze Sparkling Juice, 4 Flavor Variety Pack, 8.4 Fl Oz (24 Count)",c:"Grocery",e:"🛒",dt:"Dec 5",r:1796448619417,l:"https://www.amazon.com/dp/B00XA0DP86",img:"img/B00XA0DP86.jpg"},
 {t:"Nike Womens AL8 Shoes",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 5",r:1796448619417,l:"https://www.amazon.com/dp/B0DCW1GVS7",img:"img/B0DCW1GVS7.jpg"},
 {t:"DUGAO Windshield Snow Covers",c:"Auto",e:"🚗",n:"40% off with code SYP91UC6",dt:"Dec 5",r:1796446819606,l:"https://www.amazon.com/dp/B0DDCMLW5R",img:"img/B0DDCMLW5R.jpg"},
