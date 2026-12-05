@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Snow Tube Inflatable",c:"Home",e:"🏠",n:"43% off with code EVTIZXOB",dt:"Dec 5",r:1796484619603,l:"https://www.amazon.com/dp/B0HF84F7T7",img:"img/B0HF84F7T7.jpg"},
 {t:"Drawer Organizer for Clothes, Nursery Drawer Divider, 10 or 18pk",c:"Baby",e:"👶",n:"50% off with code 21OU9LVV",dt:"Dec 5",r:1796484438079,l:"https://www.amazon.com/dp/B0H2VMKQF4",img:"img/B0H2VMKQF4.jpg"},
 {t:"Bathroom Rugs Non Slip Bath Mat Soft Absorbent",c:"Home",e:"🏠",n:"50% off with code 5XEEVTXT (works on all options)",dt:"Dec 5",r:1796484435502,l:"https://www.amazon.com/dp/B0CFL1S7H5",img:"img/B0CFL1S7H5.jpg"},
 {t:"Whey Isolate Protein Gummies",c:"Home",e:"🏠",n:"Use code YXTWJKRO",dt:"Dec 5",r:1796484429899,l:"https://www.amazon.com/dp/B0HNMWS7YP",img:"img/B0HNMWS7YP.jpg"},
