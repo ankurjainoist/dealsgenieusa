@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Jack Links Classics Original Jerky Sticks - (20 Count) 0.8 oz",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 5",r:1796457619582,l:"https://www.amazon.com/dp/B0BZTGLK88",img:"img/B0BZTGLK88.jpg"},
 {t:"Melissa & Doug K’s Kids, Flip Fish Stuffed Animal, Soft Baby Book, Multi-Textured Squeaking & Crinkling",c:"Baby",e:"👶",dt:"Dec 5",r:1796455819467,l:"https://www.amazon.com/dp/B00MYWGTGQ",img:"img/B00MYWGTGQ.jpg"},
 {t:"HexClad 3.3 Qt Hybrid Nonstick Deep Sauté Frying Pan & Lid, Induction Ready",c:"Kitchen",e:"🍳",dt:"Dec 5",r:1796455819467,l:"https://www.amazon.com/dp/B0D6HMB429",img:"img/B0D6HMB429.jpg"},
 {t:"FDS1 Adjustable Dumbbells (45lbs)",c:"Home",e:"🏠",n:"Use code HHBHBYL01",dt:"Dec 5",r:1796455819467,l:"https://www.amazon.com/dp/B0DB1FDJ9C",img:"img/B0DB1FDJ9C.jpg"},
