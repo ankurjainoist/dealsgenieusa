@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Track Pants 28 in/30 in/32 in/34 in",c:"Fashion",e:"👗",n:"46% off with code UMBJNQ9M",dt:"Dec 5",r:1796477419817,l:"https://www.amazon.com/dp/B0H7L7MHWQ",img:"img/B0H7L7MHWQ.jpg"},
 {t:"Womens Softshell Jacket Fleece Lined Water-Resistant Hooded Coat",c:"Fashion",e:"👗",n:"44% off with code 9L0DTFUA",dt:"Dec 5",r:1796477419817,l:"https://www.amazon.com/dp/B0HCTYLFFV",img:"img/B0HCTYLFFV.jpg"},
 {t:"Bike Tire Pumps with Gauge",c:"Auto",e:"🚗",n:"Use code PV0DM0VO",dt:"Dec 5",r:1796477419817,l:"https://www.amazon.com/dp/B0GXF1Z9DJ",img:"img/B0GXF1Z9DJ.jpg"},
 {t:"Heated Vest,Graphene Heated Vest for Men with 16000mAh Battery Pack",c:"Electronics",e:"🔌",n:"60% off with code GVESPPT5",dt:"Dec 5",r:1796477419817,l:"https://www.amazon.com/dp/B0HHHLYGC7",img:"img/B0HHHLYGC7.jpg"},
