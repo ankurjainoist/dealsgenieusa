@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Container Furniture Direct Luxe Corduroy Sofa with 5 Matching Toss Pillows, Sleek Design, Spacious and",c:"Home",e:"🏠",dt:"Dec 5",r:1796508019892,l:"https://www.amazon.com/dp/B0CTCJ4624",img:"img/B0CTCJ4624.jpg"},
 {t:"Bluey: The Most Amazing Advent Calendar Book Bundle",c:"Home",e:"🏠",dt:"Dec 5",r:1796508019892,l:"https://www.amazon.com/dp/0241769922",img:"img/0241769922.jpg"},
 {t:"TOVEEN Half Lens Reading Glasses",c:"Home",e:"🏠",n:"Use code NW6XW1RE",dt:"Dec 5",r:1796508019892,l:"https://www.amazon.com/dp/B0BG7Q59X8",img:"img/B0BG7Q59X8.jpg"},
 {t:"LED Drawing Boards with Markers",c:"Kids",e:"🎨",n:"40% off with code V4HEJKQC",dt:"Dec 5",r:1796508019892,l:"https://www.amazon.com/dp/B0H14XT327",img:"img/B0H14XT327.jpg"},
