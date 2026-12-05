@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PRETTYGARDEN Gingham Plaid Bomber Jackets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796495419517,l:"https://www.amazon.com/dp/B0HK4NNZBF",img:"img/B0HK4NNZBF.jpg"},
 {t:"Nike Unisex Adult Everyday Elevated Ankle Socks (6-Pack)",c:"Home",e:"🏠",dt:"Dec 5",r:1796495419517,l:"https://www.amazon.com/dp/B0FRCVSYLF",img:"img/B0FRCVSYLF.jpg"},
 {t:"Chocolate Chip Cookie Bags",c:"Grocery",e:"🛒",dt:"Dec 5",r:1796495419517,l:"https://www.amazon.com/dp/B0CYTLX5Y1",img:"img/B0CYTLX5Y1.jpg"},
 {t:"LAURA GELLER Spackle Makeup Primer, Champagne Glow",c:"Beauty",e:"💄",dt:"Dec 5",r:1796493619756,l:"https://www.amazon.com/dp/B08JCQGCRN",img:"img/B08JCQGCRN.jpg"},
