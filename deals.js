@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Leg Massager with Heat for Pain Relief",c:"Health",e:"💊",n:"Use code HUL2YO9X",dt:"Dec 5",r:1796486419542,l:"https://www.amazon.com/dp/B0H3NW7J8F",img:"img/B0H3NW7J8F.jpg"},
 {t:"OREO Double Stuf Golden Sandwich Cookies, King Size, 12 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 5",r:1796484619603,l:"https://www.amazon.com/dp/B0DGVSDPCD",img:"img/B0DGVSDPCD.jpg"},
 {t:"Christmas Candle Bridge with 7 Warm White LED Flameless Candles, Battery Operated Scandinavian Holiday Window",c:"Electronics",e:"🎄",n:"Clip the 40% coupon",dt:"Dec 5",r:1796484619603,l:"https://www.amazon.com/dp/B0HHDDB1N6",img:"img/B0HHDDB1N6.jpg"},
 {t:"Portable Sound Machine with AI Cry Detection",c:"Home",e:"🏠",n:"55% off with code AFHXA7OM (works on Putty Gray)",dt:"Dec 5",r:1796484619603,l:"https://www.amazon.com/dp/B0H8RZ65QK",img:"img/B0H8RZ65QK.jpg"},
