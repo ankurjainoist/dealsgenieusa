@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ultra-Light Portable Stadium Seats",c:"Home",e:"🏠",n:"40% off with code LAJUST4I",dt:"Dec 5",r:1796482819707,l:"https://www.amazon.com/dp/B0H1S7N9XD",img:"img/B0H1S7N9XD.jpg"},
 {t:"Pooping Santa Toothpaste Topper",c:"Home",e:"🏠",n:"30% off with code QG2I013X",dt:"Dec 5",r:1796482819707,l:"https://www.amazon.com/dp/B0HR3V27K5",img:"img/B0HR3V27K5.jpg"},
 {t:"Juicy Couture Cabana Stripe Reversible Bedding Set - Queen/Full Size - Black and Hot Pink Stripe Print – 6",c:"Home",e:"🏠",dt:"Dec 5",r:1796482819707,l:"https://www.amazon.com/dp/B0CR4CSYN5",img:"img/B0CR4CSYN5.jpg"},
 {t:"LightingWill Smart Outdoor Lights",c:"Electronics",e:"🔌",n:"Use code 3UI9PH1G",dt:"Dec 5",r:1796481019505,l:"https://www.amazon.com/dp/B0GS9KJMTN",img:"img/B0GS9KJMTN.jpg"},
