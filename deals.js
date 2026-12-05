@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LightingWill Smart Outdoor Lights",c:"Electronics",e:"🔌",n:"Use code 3UI9PH1G",dt:"Dec 5",r:1796481019505,l:"https://www.amazon.com/dp/B0GS9KJMTN",img:"img/B0GS9KJMTN.jpg"},
 {t:"SES 3D Contoured Heated Eye Mask Cordless Vibration for Eye Relief, Gray",c:"Beauty",e:"💄",dt:"Dec 5",r:1796481019505,l:"https://www.amazon.com/dp/B0G7ZKJDBG",img:"img/B0G7ZKJDBG.jpg"},
 {t:"Thermal Underwear for Men, Fleece Lined Long Johns Set Winter Base Layer",c:"Fashion",e:"👗",dt:"Dec 5",r:1796481019505,l:"https://www.amazon.com/dp/B0D9S8LKQZ",img:"img/B0D9S8LKQZ.jpg"},
 {t:"BEVA Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code 6M88YJRW",dt:"Dec 5",r:1796479219550,l:"https://www.amazon.com/dp/B0FN49ZKXJ",img:"img/B0FN49ZKXJ.jpg"},
