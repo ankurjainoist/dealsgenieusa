@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ELLE - Infrared Red Light Therapy Lamp for Skin and Wellness Care",c:"Health",e:"💊",dt:"Dec 5",r:1796446819606,l:"https://www.amazon.com/dp/B0H2MYXHFM",img:"img/B0H2MYXHFM.jpg"},
 {t:"AORRZER Grease Gun Couplers",c:"Home",e:"🏠",n:"Use code B9CGLOWX",dt:"Dec 4",r:1796445019770,l:"https://www.amazon.com/dp/B0BB5Q2Y96",img:"img/B0BB5Q2Y96.jpg"},
 {t:"Size Medium but check all",c:"Home",e:"🏠",dt:"Dec 4",r:1796445019770,l:"https://www.amazon.com/dp/B0CNC46HF1",img:"img/B0CNC46HF1.jpg"},
 {t:"Adjustable Appliance Pedestals",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 4",r:1796445019770,l:"https://www.amazon.com/dp/B0G1MF88S7",img:"img/B0G1MF88S7.jpg"},
