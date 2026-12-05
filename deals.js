@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Crossbody Sling Bag with Water Bottle Holder, Ultralight Water Repellent",c:"Kitchen",e:"🍳",n:"40% off with code 6344GB77",dt:"Dec 5",r:1796488219469,l:"https://www.amazon.com/dp/B0H9CPS679",img:"img/B0H9CPS679.jpg"},
 {t:"FOCHIER 3-Tier Storage Carts",c:"Home",e:"🏠",n:"Use code MYY635BT",dt:"Dec 5",r:1796488219469,l:"https://www.amazon.com/dp/B0H1W6RF2X",img:"img/B0H1W6RF2X.jpg"},
 {t:"Electric Compressed Air Dusters",c:"Home",e:"🏠",n:"Use code ZGP3R2JV",dt:"Dec 5",r:1796486419542,l:"https://www.amazon.com/dp/B0G51HF86J",img:"img/B0G51HF86J.jpg"},
 {t:"2 Pack Rechargeable Flashlight",c:"Home",e:"🏠",n:"40% off with code N9NBEN92",dt:"Dec 5",r:1796486419542,l:"https://www.amazon.com/dp/B0H1CZDYCD",img:"img/B0H1CZDYCD.jpg"},
