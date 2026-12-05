@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"100W USB C Laptop Charger, GaN Fast Charging",c:"Electronics",e:"🔌",n:"Use code K4SHYLFT",dt:"Dec 4",r:1796443219626,l:"https://www.amazon.com/dp/B0HC6YMGJ5",img:"img/B0HC6YMGJ5.jpg"},
 {t:"Multi-Level Cat HoUses",c:"Pets",e:"🐾",n:"50% off with code GCEM7WG4",dt:"Dec 4",r:1796443219626,l:"https://www.amazon.com/dp/B0G6BK881Z",img:"img/B0G6BK881Z.jpg"},
 {t:"Amazon Ember Artline 55 in with Fire TV (newest model), 4K Ultra HD QLED smart TV with free art and photos",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796443219626,l:"https://www.amazon.com/dp/B0FXNKVYDD",img:"img/B0FXNKVYDD.jpg"},
 {t:"6 Ft Red Velvet Bow Garland",c:"Home",e:"🏠",n:"40% off with code V30WCEOJ",dt:"Dec 4",r:1796441419483,l:"https://www.amazon.com/dp/B0H7J92LGK",img:"img/B0H7J92LGK.jpg"},
