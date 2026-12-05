@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Pottery Wheels",c:"Home",e:"🏠",n:"Use code AZ4FJE1H",dt:"Dec 4",r:1796439619432,l:"https://www.amazon.com/dp/B0F1F3K7SS",img:"img/B0F1F3K7SS.jpg"},
 {t:"Narrow Side Tables with Steel Frame",c:"Home",e:"🏠",n:"Use code 67A20513",dt:"Dec 4",r:1796439619432,l:"https://www.amazon.com/dp/B0G58KFVNT",img:"img/B0G58KFVNT.jpg"},
 {t:"Nose Hair Trimmers for Men",c:"Beauty",e:"💄",n:"Use code VWH4J08E",dt:"Dec 4",r:1796437819624,l:"https://www.amazon.com/dp/B0HJ7J74X9",img:"img/B0HJ7J74X9.jpg"},
 {t:"Broom and Mop Organizers",c:"Home",e:"🏠",n:"Use code HDGPMVLD",dt:"Dec 4",r:1796437819624,l:"https://www.amazon.com/dp/B0HDS574M8",img:"img/B0HDS574M8.jpg"},
