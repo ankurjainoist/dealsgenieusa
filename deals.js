@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Neck Fan-5000mAh, Ultra Silence Neck Fan Rechargeable Wearable Personal Fan Blow Cold Air, Faster",c:"Home",e:"🏠",dt:"Dec 5",r:1796468419495,l:"https://www.amazon.com/dp/B0D5CDQC38",img:"img/B0D5CDQC38.jpg"},
 {t:"Dryer Timers for GE Hotpoint",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796468419495,l:"https://www.amazon.com/dp/B0H7S4TCKY",img:"img/B0H7S4TCKY.jpg"},
 {t:"Portable Compact Clothes Dryers",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 5",r:1796468419495,l:"https://www.amazon.com/dp/B0H6FMK9GB",img:"img/B0H6FMK9GB.jpg"},
 {t:"National Tree Company Artificial Spring Wreath, Woven Branch Base, Decorated with Spring Blooms, Berries",c:"Home",e:"🏠",dt:"Dec 5",r:1796466619450,l:"https://www.amazon.com/dp/B09RGRXB2F",img:"img/B09RGRXB2F.jpg"},
