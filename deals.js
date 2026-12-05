@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KardiaMobile 6L 6-lead EKG Heart Monitor, Medical-grade accuracy, HSA&FSA",c:"Electronics",e:"🔌",dt:"Dec 5",r:1796464819567,l:"https://www.amazon.com/dp/B07RQW6SD5",img:"img/B07RQW6SD5.jpg"},
 {t:"Coronado Bathroom Shower Grab Bars",c:"Home",e:"🏠",n:"Clip the 43% coupon",dt:"Dec 5",r:1796464819567,l:"https://www.amazon.com/dp/B0BQ54PNGX",img:"img/B0BQ54PNGX.jpg"},
 {t:"Coochy Intimate Shaving Cream",c:"Beauty",e:"💄",dt:"Dec 5",r:1796464819567,l:"https://www.amazon.com/dp/B018GXUA9I",img:"img/B018GXUA9I.jpg"},
 {t:"Instant Pot 4Qt Vortex 6-in-1 Mini Air Fryer, Custom Program Options, Air Fry, Broil, Roast, Dehydrate, Bake",c:"Kitchen",e:"🍳",dt:"Dec 5",r:1796464819567,l:"https://www.amazon.com/dp/B0F9B4YCZF",img:"img/B0F9B4YCZF.jpg"},
