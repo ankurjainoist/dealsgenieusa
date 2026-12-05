@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pasta Maker Attachment for KitchenAid Mixer, 3-in-1 Metal Roller & Cutter",c:"Kitchen",e:"🍳",n:"20% off with code PKHS41J8",dt:"Dec 5",r:1796472019460,l:"https://www.amazon.com/dp/B0C6DKPPMH",img:"img/B0C6DKPPMH.jpg"},
 {t:"Thermal Underwear for Women Fleece Lined Base Layer Slim Fit, 2pc",c:"Fashion",e:"👗",n:"45% off with code KJHD1WGD",dt:"Dec 5",r:1796472019460,l:"https://www.amazon.com/dp/B0HFNRBZ1M",img:"img/B0HFNRBZ1M.jpg"},
 {t:"Amlie Home Queen Comforter Sets",c:"Home",e:"🏠",n:"Use code OMJDBSD2",dt:"Dec 5",r:1796470219449,l:"https://www.amazon.com/dp/B0F5WJPQQX",img:"img/B0F5WJPQQX.jpg"},
 {t:"YZJAJZY Mop Replacement Heads",c:"Home",e:"🏠",n:"Use code BDYRD3G4",dt:"Dec 5",r:1796470219449,l:"https://www.amazon.com/dp/B0G439GX9D",img:"img/B0G439GX9D.jpg"},
