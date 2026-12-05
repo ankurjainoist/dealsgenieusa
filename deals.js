@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Amazon Ember Artline 55 in with Fire TV (newest model), 4K Ultra HD QLED smart TV with free art and photos",c:"Electronics",e:"🔌",dt:"Dec 4",r:1796443219626,l:"https://www.amazon.com/dp/B0FXNKVYDD",img:"img/B0FXNKVYDD.jpg"},
 {t:"6 Ft Red Velvet Bow Garland",c:"Home",e:"🏠",n:"40% off with code V30WCEOJ",dt:"Dec 4",r:1796441419483,l:"https://www.amazon.com/dp/B0H7J92LGK",img:"img/B0H7J92LGK.jpg"},
 {t:"Hanes EcoSmart Fleece Sweatshirts",c:"Fashion",e:"👗",dt:"Dec 4",r:1796441419483,l:"https://www.amazon.com/dp/B01L8JJLXS",img:"img/B01L8JJLXS.jpg"},
 {t:"Artificial Norfolk Pine Christmas Tree 3 ft",c:"Home",e:"🎄",n:"50% off with code TMBN92XO",dt:"Dec 4",r:1796441419483,l:"https://www.amazon.com/dp/B0HG9ZL6KF",img:"img/B0HG9ZL6KF.jpg"},
