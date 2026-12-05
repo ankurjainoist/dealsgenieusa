@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"IPQXE 34 Pack Christmas Gift Bags Assorted Sizes- Reusable Tote Bags Non-Woven, Xmas Shopping Bags with",c:"Fashion",e:"🎄",dt:"Dec 5",r:1796479219550,l:"https://www.amazon.com/dp/B0FLD2QMLG",img:"img/B0FLD2QMLG.jpg"},
 {t:"GOOLOO DEEPSCAN OBD2 Scanners",c:"Home",e:"🏠",n:"41% off with code 130UFA56",dt:"Dec 5",r:1796479219550,l:"https://www.amazon.com/dp/B0FNQPZZVX",img:"img/B0FNQPZZVX.jpg"},
 {t:"Mens Thermal Long Snow Hooded Parka",c:"Fashion",e:"👗",dt:"Dec 5",r:1796479219550,l:"https://www.amazon.com/dp/B0FKZXF8Q6",img:"img/B0FKZXF8Q6.jpg"},
 {t:"Womens Track Pants 28 in/30 in/32 in/34 in",c:"Fashion",e:"👗",n:"46% off with code UMBJNQ9M",dt:"Dec 5",r:1796477419817,l:"https://www.amazon.com/dp/B0H7L7MHWQ",img:"img/B0H7L7MHWQ.jpg"},
