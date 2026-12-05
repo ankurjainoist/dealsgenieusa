@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Thermal Underwear for Men, Fleece Lined Long Johns Set Winter Base Layer",c:"Fashion",e:"👗",dt:"Dec 5",r:1796481019505,l:"https://www.amazon.com/dp/B0D9S8LKQZ",img:"img/B0D9S8LKQZ.jpg"},
 {t:"BEVA Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code 6M88YJRW",dt:"Dec 5",r:1796479219550,l:"https://www.amazon.com/dp/B0FN49ZKXJ",img:"img/B0FN49ZKXJ.jpg"},
 {t:"IPQXE 34 Pack Christmas Gift Bags Assorted Sizes- Reusable Tote Bags Non-Woven, Xmas Shopping Bags with",c:"Fashion",e:"🎄",dt:"Dec 5",r:1796479219550,l:"https://www.amazon.com/dp/B0FLD2QMLG",img:"img/B0FLD2QMLG.jpg"},
 {t:"GOOLOO DEEPSCAN OBD2 Scanners",c:"Home",e:"🏠",n:"41% off with code 130UFA56",dt:"Dec 5",r:1796479219550,l:"https://www.amazon.com/dp/B0FNQPZZVX",img:"img/B0FNQPZZVX.jpg"},
