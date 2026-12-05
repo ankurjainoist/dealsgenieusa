@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"24ct 1.57 in Small Christmas Ball Ornaments Set",c:"Home",e:"🎄",dt:"Dec 4",r:1796428819480,l:"https://www.amazon.com/dp/B0FD811Q19",img:"img/B0FD811Q19.jpg"},
 {t:"Slim Portable Chargers (10000mAh)",c:"Electronics",e:"🔌",n:"Use code 9CKIOAAJ",dt:"Dec 4",r:1796428819480,l:"https://www.amazon.com/dp/B0H28HTBSX",img:"img/B0H28HTBSX.jpg"},
 {t:"Delta Children Canopy Toddler Bed, Disney Princess",c:"Baby",e:"👶",dt:"Dec 4",r:1796428819480,l:"https://www.amazon.com/dp/B09MSTM9VX",img:"img/B09MSTM9VX.jpg"},
 {t:"GobiDex Magnetic Blocks Building Toys Kids STEM",c:"Toys",e:"🧸",n:"Use code 6YGATQZH",dt:"Dec 4",r:1796428819480,l:"https://www.amazon.com/dp/B0DWMYTMDP",img:"img/B0DWMYTMDP.jpg"},
