@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PlayPop 8 AI Active Play System for Kids & Families, Motion Gaming Console for TV, Controller-Free",c:"Toys",e:"🧸",dt:"Dec 6",r:1796598019723,l:"https://www.amazon.com/dp/B0H7J947SV",img:"img/B0H7J947SV.jpg"},
 {t:"Electric Food Warming Mats",c:"Home",e:"🏠",n:"50% off with code M3MT526D",dt:"Dec 6",r:1796598019723,l:"https://www.amazon.com/dp/B0HDTQ79ZK",img:"img/B0HDTQ79ZK.jpg"},
 {t:"Petino Pura Diaper Bag Backpacks",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 6",r:1796596219560,l:"https://www.amazon.com/dp/B0DMLLC6GB",img:"img/B0DMLLC6GB.jpg"},
 {t:"6 in 1 Hot Air Hair Styler",c:"Beauty",e:"💄",n:"Use code R4EUK6WZ",dt:"Dec 6",r:1796596219560,l:"https://www.amazon.com/dp/B0FHPY7QC1",img:"img/B0FHPY7QC1.jpg"},
