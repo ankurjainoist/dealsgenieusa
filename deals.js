@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"INOZTO Easy-Flat Staplers",c:"Home",e:"🏠",n:"50% off with code 2H4D76P8",dt:"Dec 6",r:1796572819538,l:"https://www.amazon.com/dp/B0FX3QNGFV",img:"img/B0FX3QNGFV.jpg"},
 {t:"Grabber Reacher Tools (2-Pack)",c:"Tools",e:"🔧",n:"Use code HYZG8OIK",dt:"Dec 6",r:1796572819538,l:"https://www.amazon.com/dp/B09L4KB34G",img:"img/B09L4KB34G.jpg"},
 {t:"DynastyEra Collagen Hydrogel Sleeping Masks",c:"Beauty",e:"💄",n:"Use code PEW4TAE3",dt:"Dec 6",r:1796571019538,l:"https://www.amazon.com/dp/B0GCMC6Z8M",img:"img/B0GCMC6Z8M.jpg"},
 {t:"Aluminum Shower Caddies (Silver)",c:"Home",e:"🏠",n:"40% off with code U218X2GV",dt:"Dec 6",r:1796571019538,l:"https://www.amazon.com/dp/B0G3WD88CW",img:"img/B0G3WD88CW.jpg"},
