@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Car Trash Cans",c:"Auto",e:"🚗",n:"Use code 7MS08RZ9",dt:"Dec 6",r:1796558419549,l:"https://www.amazon.com/dp/B0HTBNMN9Y",img:"img/B0HTBNMN9Y.jpg"},
 {t:"Memory Foam Wrist Rest MoUse Pads",c:"Home",e:"🏠",n:"Use code JXV0BGOP",dt:"Dec 6",r:1796556619408,l:"https://www.amazon.com/dp/B0HT66X4K1",img:"img/B0HT66X4K1.jpg"},
 {t:"HighBuy Boho Floral Duvet Cover Twin XL White Cotton Coquette Comforter Quilt Duvet Covers with Pink",c:"Home",e:"🏠",dt:"Dec 6",r:1796556619408,l:"https://www.amazon.com/dp/B0DDPT1YPM",img:"img/B0DDPT1YPM.jpg"},
 {t:"MontVoo Kitchen Runner Rugs",c:"Kitchen",e:"🍳",n:"Use code UMG0LK55",dt:"Dec 6",r:1796556619408,l:"https://www.amazon.com/dp/B092ML78KS",img:"img/B092ML78KS.jpg"},
