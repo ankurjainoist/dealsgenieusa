@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GobiDex Magnetic Tiles Farm Animals Toys for Boys Girls Age 3+ Years Old",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 6",r:1796553019729,l:"https://www.amazon.com/dp/B0FNK3WZPT",img:"img/B0FNK3WZPT.jpg"},
 {t:"Wireless MagSafe Charging Pads",c:"Home",e:"🏠",n:"50% off with code 4V46NPBV",dt:"Dec 6",r:1796551219807,l:"https://www.amazon.com/dp/B0GFWFD9F6",img:"img/B0GFWFD9F6.jpg"},
 {t:"HAPPY CURVES Smoothie 2.0 Bikini & Body Trimmer + Anti-Chafe Stick — Waterproof Rechargeable Bikini Groomer",c:"Beauty",e:"💄",dt:"Dec 6",r:1796551219807,l:"https://www.amazon.com/dp/B0G4CCH8SK",img:"img/B0G4CCH8SK.jpg"},
 {t:"First Aid Beauty KP Bump Eraser Body Scrub, 10% AHA Body Exfoliator",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796551219807,l:"https://www.amazon.com/dp/B0GSX5TMMJ",img:"img/B0GSX5TMMJ.jpg"},
