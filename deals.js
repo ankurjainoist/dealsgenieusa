@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KAWA 2K Dash Cams",c:"Home",e:"🏠",n:"Use code KAWAMPRO",dt:"Dec 6",r:1796536819659,l:"https://www.amazon.com/dp/B0FK2JTL77",img:"img/B0FK2JTL77.jpg"},
 {t:"LED Drawing Boards for Kids",c:"Kids",e:"🎨",n:"50% off with code 1FLIA60R",dt:"Dec 6",r:1796536819659,l:"https://www.amazon.com/dp/B0HCSVZRX6",img:"img/B0HCSVZRX6.jpg"},
 {t:"National Tree Company Pre-Lit Christmas Garlands",c:"Home",e:"🎄",dt:"Dec 6",r:1796536819659,l:"https://www.amazon.com/dp/B003MAEC1I",img:"img/B003MAEC1I.jpg"},
 {t:"Christmas Knit Hanging Stockings",c:"Home",e:"🎄",n:"Use code LNTS6DAM",dt:"Dec 6",r:1796535019386,l:"https://www.amazon.com/dp/B0FKG5C3G1",img:"img/B0FKG5C3G1.jpg"},
