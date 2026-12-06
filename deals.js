@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Anastasia Beverly Hills - DIPBROW Waterproof, Smudge-Proof Brow Pomade",c:"Home",e:"🏠",dt:"Dec 6",r:1796549419514,l:"https://www.amazon.com/dp/B00KNEDQ86",img:"img/B00KNEDQ86.jpg"},
 {t:"Depend Night Defense Adult Diapers for Women, Medium, 60 Count",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 6",r:1796549419514,l:"https://www.amazon.com/dp/B0BLG84F6Q",img:"img/B0BLG84F6Q.jpg"},
 {t:"Cologne Organizers for Men",c:"Home",e:"🏠",n:"50% off with code RU67S497",dt:"Dec 6",r:1796549419514,l:"https://www.amazon.com/dp/B0GG5DX61B",img:"img/B0GG5DX61B.jpg"},
 {t:"Pataday Once Daily Extra-Strength Relief Allergy Eye DROPS, 2.5 ml, 2 Pack",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796547619590,l:"https://www.amazon.com/dp/B08NYZWXN5",img:"img/B08NYZWXN5.jpg"},
