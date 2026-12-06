@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Petino Pura Diaper Bag Backpacks",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 6",r:1796596219560,l:"https://www.amazon.com/dp/B0DMLLC6GB",img:"img/B0DMLLC6GB.jpg"},
 {t:"6 in 1 Hot Air Hair Styler",c:"Beauty",e:"💄",n:"Use code R4EUK6WZ",dt:"Dec 6",r:1796596219560,l:"https://www.amazon.com/dp/B0FHPY7QC1",img:"img/B0FHPY7QC1.jpg"},
 {t:"Deep Pocket Queen Sheets",c:"Home",e:"🏠",n:"50% off with code AL169OFD",dt:"Dec 6",r:1796596219560,l:"https://www.amazon.com/dp/B0B3MB96C3",img:"img/B0B3MB96C3.jpg"},
 {t:"Featou Jump Starters with Air Compressor",c:"Home",e:"🏠",n:"50% off with code ETW3NGE0",dt:"Dec 6",r:1796594419585,l:"https://www.amazon.com/dp/B0CJJWJG6S",img:"img/B0CJJWJG6S.jpg"},
