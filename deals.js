@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ezebaby 3-in-1 Baby Bassinets",c:"Baby",e:"👶",n:"Use code 9VA1CRW0",dt:"Dec 6",r:1796594419585,l:"https://www.amazon.com/dp/B0DK8Y7DT5",img:"img/B0DK8Y7DT5.jpg"},
 {t:"Genuine Suede Clogs for Women Men Cork Footbed Mules Potato Shoes",c:"Fashion",e:"👗",n:"Use code SXQU06P7",dt:"Dec 6",r:1796594419585,l:"https://www.amazon.com/dp/B0C698TX8V",img:"img/B0C698TX8V.jpg"},
 {t:"BBQ Grill Prep & Carry Set",c:"Kitchen",e:"🍳",dt:"Dec 6",r:1796594419585,l:"https://www.amazon.com/dp/B0C3CF1BJD",img:"img/B0C3CF1BJD.jpg"},
 {t:"CALEMBOU Weather Series Keychains",c:"Home",e:"🏠",dt:"Dec 6",r:1796592619692,l:"https://www.amazon.com/dp/B0DFYFGFFB",img:"img/B0DFYFGFFB.jpg"},
