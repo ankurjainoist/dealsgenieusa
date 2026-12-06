@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KEQHAULI Embroidered Makeup Bags",c:"Beauty",e:"💄",n:"49% off with code DJB5WVZH",dt:"Dec 6",r:1796569219740,l:"https://www.amazon.com/dp/B0H877YS8M",img:"img/B0H877YS8M.jpg"},
 {t:"Artoid Mode 6PC Pink Bow Beige Gauze Table Runner 120 Inch 10FT,Glitter Metallic Foil Valentine’s Day Sheer",c:"Home",e:"🏠",dt:"Dec 6",r:1796567419746,l:"https://www.amazon.com/dp/B0GHN997J3",img:"img/B0GHN997J3.jpg"},
 {t:"Rechargeable Hand Warmers (2-Pack)",c:"Home",e:"🏠",n:"Use code HUGOLFQ5",dt:"Dec 6",r:1796567419746,l:"https://www.amazon.com/dp/B0HH8YRNH2",img:"img/B0HH8YRNH2.jpg"},
 {t:"PurrTek Cat Litter Box Liners — LitterWrap Drawstring Bags for Automatic & Self-Cleaning Litter Boxes",c:"Pets",e:"🐾",dt:"Dec 6",r:1796567419746,l:"https://www.amazon.com/dp/B0GT6W375L",img:"img/B0GT6W375L.jpg"},
