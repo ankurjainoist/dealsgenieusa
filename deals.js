@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Translation Pens with Touch Screen",c:"Home",e:"🏠",n:"Use code RZBRS8M4",dt:"Dec 6",r:1796560219745,l:"https://www.amazon.com/dp/B0HP5RZ5PW",img:"img/B0HP5RZ5PW.jpg"},
 {t:"ZZZones Cervical Neck Pillows",c:"Home",e:"🏠",n:"Use code ZZNECK50",dt:"Dec 6",r:1796560219745,l:"https://www.amazon.com/dp/B0DQJBDMCW",img:"img/B0DQJBDMCW.jpg"},
 {t:"Wellever Red Light Therapy Masks",c:"Beauty",e:"💄",n:"Use code Z2S7YAOU",dt:"Dec 6",r:1796560219745,l:"https://www.amazon.com/dp/B0FL26VZZ3",img:"img/B0FL26VZZ3.jpg"},
 {t:"AUTOMET Womens Color Block Long Sleeve Shirts Oversized Crewneck Casual Top",c:"Fashion",e:"👗",dt:"Dec 6",r:1796560219745,l:"https://www.amazon.com/dp/B0H4LYYZ81",img:"img/B0H4LYYZ81.jpg"},
