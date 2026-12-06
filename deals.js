@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Honest Company Multi-Use Baby Wipes, Geo Mood, Unscented, 576 Count",c:"Baby",e:"👶",dt:"Dec 5",r:1796515219659,l:"https://www.amazon.com/dp/B01NASH63G",img:"img/B01NASH63G.jpg"},
 {t:"Townley Girl Mermaid Bag Makeup Set with Lip Gloss & Nail Polish, Ages 3+",c:"Beauty",e:"💄",dt:"Dec 5",r:1796515219659,l:"https://www.amazon.com/dp/B084SLNHVZ",img:"img/B084SLNHVZ.jpg"},
 {t:"MRS. MEYERS CLEAN DAY Hand Soap Refill, Geranium Scent, 33 Fl Oz Bottle",c:"Kitchen",e:"🍳",dt:"Dec 5",r:1796513419782,l:"https://www.amazon.com/dp/B00261ZYB6",img:"img/B00261ZYB6.jpg"},
 {t:"Cwitl Gardening Aprons with Pockets",c:"Home",e:"🏠",n:"46% off with code S2CFUIUQ",dt:"Dec 5",r:1796513419782,l:"https://www.amazon.com/dp/B0HKSBDJXK",img:"img/B0HKSBDJXK.jpg"},
