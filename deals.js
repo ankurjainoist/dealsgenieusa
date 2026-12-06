@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"BBQ Grill Prep & Carry Set",c:"Kitchen",e:"🍳",dt:"Dec 6",r:1796594419585,l:"https://www.amazon.com/dp/B0C3CF1BJD",img:"img/B0C3CF1BJD.jpg"},
 {t:"CALEMBOU Weather Series Keychains",c:"Home",e:"🏠",dt:"Dec 6",r:1796592619692,l:"https://www.amazon.com/dp/B0DFYFGFFB",img:"img/B0DFYFGFFB.jpg"},
 {t:"Takeya Motivational Water Bottles (32oz)",c:"Kitchen",e:"🍳",dt:"Dec 6",r:1796592619692,l:"https://www.amazon.com/dp/B0BXTRGWHV",img:"img/B0BXTRGWHV.jpg"},
 {t:"Fleece Throw Blankets",c:"Home",e:"🏠",n:"Use code PGHCO8UG",dt:"Dec 6",r:1796592619692,l:"https://www.amazon.com/dp/B0GZNV77DV",img:"img/B0GZNV77DV.jpg"},
