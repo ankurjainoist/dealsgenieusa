@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rechargeable Hand Warmers (2-Pack)",c:"Home",e:"🏠",n:"Use code HUGOLFQ5",dt:"Dec 6",r:1796567419746,l:"https://www.amazon.com/dp/B0HH8YRNH2",img:"img/B0HH8YRNH2.jpg"},
 {t:"PurrTek Cat Litter Box Liners — LitterWrap Drawstring Bags for Automatic & Self-Cleaning Litter Boxes",c:"Pets",e:"🐾",dt:"Dec 6",r:1796567419746,l:"https://www.amazon.com/dp/B0GT6W375L",img:"img/B0GT6W375L.jpg"},
 {t:"Hudson Baby Unisex Baby Rayon Burpcloth 6pk, Black White, One Size",c:"Baby",e:"👶",dt:"Dec 6",r:1796565619593,l:"https://www.amazon.com/dp/B093YDY414",img:"img/B093YDY414.jpg"},
 {t:"Hedwerx Sport Headbands",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 6",r:1796565619593,l:"https://www.amazon.com/dp/B0G3VR456F",img:"img/B0G3VR456F.jpg"},
