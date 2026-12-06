@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Microsuede Winter Slippers HoUse Shoes Indoor Outdoor",c:"Fashion",e:"👗",dt:"Dec 6",r:1796542219653,l:"https://www.amazon.com/dp/B07ZSVMPQM",img:"img/B07ZSVMPQM.jpg"},
 {t:"LUX Dcor Waterproof Mattress Protectors",c:"Home",e:"🏠",n:"Use code DSLDC30",dt:"Dec 6",r:1796540419426,l:"https://www.amazon.com/dp/B0CWJ85PR4",img:"img/B0CWJ85PR4.jpg"},
 {t:"Fingerprint Fridge Locks",c:"Home",e:"🏠",n:"Use code 3XBE7R2U",dt:"Dec 6",r:1796540419426,l:"https://www.amazon.com/dp/B0H3T25TQ8",img:"img/B0H3T25TQ8.jpg"},
 {t:"Cotsoco Massage Guns with Heat & Cold",c:"Home",e:"🏠",n:"Use code 1HUGBCEU",dt:"Dec 6",r:1796540419426,l:"https://www.amazon.com/dp/B0FVRJDXHQ",img:"img/B0FVRJDXHQ.jpg"},
