@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hedwerx Sport Headbands",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 6",r:1796565619593,l:"https://www.amazon.com/dp/B0G3VR456F",img:"img/B0G3VR456F.jpg"},
 {t:"NIIMBOT D110 Label Makers",c:"Home",e:"🏠",n:"44% off with code QDKHJRV3",dt:"Dec 6",r:1796563819661,l:"https://www.amazon.com/dp/B0D3YSJ9GP",img:"img/B0D3YSJ9GP.jpg"},
 {t:"Retro Phone Handsets (Type-C)",c:"Home",e:"🏠",n:"Use code D06XYRAQ",dt:"Dec 6",r:1796563819661,l:"https://www.amazon.com/dp/B0HTC38366",img:"img/B0HTC38366.jpg"},
 {t:"GUND Baby Flappy Elephant 12-Inch Interactive Animated Musical Baby Toy",c:"Baby",e:"👶",dt:"Dec 6",r:1796563819661,l:"https://www.amazon.com/dp/B01AC7SF7K",img:"img/B01AC7SF7K.jpg"},
