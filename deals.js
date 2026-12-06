@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Aluminum Shower Caddies (Silver)",c:"Home",e:"🏠",n:"40% off with code U218X2GV",dt:"Dec 6",r:1796571019538,l:"https://www.amazon.com/dp/B0G3WD88CW",img:"img/B0G3WD88CW.jpg"},
 {t:"25 Pack - 24 oz Clear Plastic Cups With Lids and Straws, Iced Coffee Cups",c:"Kitchen",e:"🍳",dt:"Dec 6",r:1796571019538,l:"https://www.amazon.com/dp/B0HHHRTP8B",img:"img/B0HHHRTP8B.jpg"},
 {t:"Harry’s Foaming Shave Gel for Men with Aloe - 2 oz (6 Pack)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796571019538,l:"https://www.amazon.com/dp/B0GX7LPRJB",img:"img/B0GX7LPRJB.jpg"},
 {t:"(No title provided)",c:"Home",e:"🏠",n:"Use code XIHVGSAF",dt:"Dec 6",r:1796569219740,l:"https://www.amazon.com/dp/B0FY2DJD4P",img:"img/B0FY2DJD4P.jpg"},
