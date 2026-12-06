@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lighted Christmas Wreaths",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 5",r:1796524219750,l:"https://www.amazon.com/dp/B0HM71C3RX",img:"img/B0HM71C3RX.jpg"},
 {t:"DeWalt Jump Starters with Air Inflator",c:"Home",e:"🏠",dt:"Dec 5",r:1796524219750,l:"https://www.amazon.com/dp/B0CLX19L28",img:"img/B0CLX19L28.jpg"},
 {t:"Casual Piece Lounge Set",c:"Home",e:"🏠",n:"Use code 500HR3RV",dt:"Dec 5",r:1796524219750,l:"https://www.amazon.com/dp/B0FYQ5K3TL",img:"img/B0FYQ5K3TL.jpg"},
 {t:"Heated Dog Bed Medium Sized Dog, Heated Pet Bed Waterproof Cover, Medium Orthopedic Dog Sofa Bed Memory Foam",c:"Pets",e:"🐾",dt:"Dec 5",r:1796522419518,l:"https://www.amazon.com/dp/B0GMDCJN73",img:"img/B0GMDCJN73.jpg"},
