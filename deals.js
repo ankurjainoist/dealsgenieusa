@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Saw Palmetto Prostate Supplements",c:"Tools",e:"🔧",n:"Use code PEZR6GDE",dt:"Dec 6",r:1796533219793,l:"https://www.amazon.com/dp/B0FYMNYLJQ",img:"img/B0FYMNYLJQ.jpg"},
 {t:"NIIMBOT B21 Pro Label Makers",c:"Home",e:"🏠",n:"Use code YTEEFUJI",dt:"Dec 6",r:1796533219793,l:"https://www.amazon.com/dp/B0F6N52WD7",img:"img/B0F6N52WD7.jpg"},
 {t:"Size 6 womens but check all colors",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 6",r:1796533219793,l:"https://www.amazon.com/dp/B0CP68HVHF",img:"img/B0CP68HVHF.jpg"},
 {t:"Car Jump Starters with Air Compressor",c:"Auto",e:"🚗",n:"Use code IPBMIN58",dt:"Dec 6",r:1796533219793,l:"https://www.amazon.com/dp/B0HFZFQBTT",img:"img/B0HFZFQBTT.jpg"},
