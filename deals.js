@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dual Voltage Travel Hair Dryer SET",c:"Beauty",e:"💄",n:"42% off with code Z1HZFKWO",dt:"Dec 5",r:1796520619681,l:"https://www.amazon.com/dp/B0HD7D46VR",img:"img/B0HD7D46VR.jpg"},
 {t:"Electric Foil Shavers",c:"Home",e:"🏠",n:"77% off with code Y29S9MIU",dt:"Dec 5",r:1796520619681,l:"https://www.amazon.com/dp/B0HQGNZCW3",img:"img/B0HQGNZCW3.jpg"},
 {t:"WET DRY Electric Razor",c:"Home",e:"🏠",n:"43% off with code M6EE9OMP",dt:"Dec 5",r:1796520619681,l:"https://www.amazon.com/dp/B0GZP3Z1ZH",img:"img/B0GZP3Z1ZH.jpg"},
 {t:"Bumble Bee Chunk Light Tuna in Water, 2.5 oz Pouch (Pack of 12)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796520619681,l:"https://www.amazon.com/dp/B00374WK4U",img:"img/B00374WK4U.jpg"},
