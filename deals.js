@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Chenille Knit Throw Blankets",c:"Home",e:"🎄",n:"Use code YBOWDS95",dt:"Dec 6",r:1796583620051,l:"https://www.amazon.com/dp/B0HK3K3M4D",img:"img/B0HK3K3M4D.jpg"},
 {t:"Red Light Knee Massagers",c:"Health",e:"💊",n:"Use code YCXTKVT4",dt:"Dec 6",r:1796581819585,l:"https://www.amazon.com/dp/B0HHLWFHGZ",img:"img/B0HHLWFHGZ.jpg"},
 {t:"32 in Acacia Charcuterie Boards",c:"Home",e:"🏠",n:"Use code X9FY7SK4",dt:"Dec 6",r:1796581819585,l:"https://www.amazon.com/dp/B0FMK36CKY",img:"img/B0FMK36CKY.jpg"},
 {t:"JEDOUBAL AI Voice Recorders",c:"Home",e:"🏠",n:"Use code JVVF5V7W",dt:"Dec 6",r:1796581819585,l:"https://www.amazon.com/dp/B0H2HGJYD5",img:"img/B0H2HGJYD5.jpg"},
