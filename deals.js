@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Harry’s Foaming Shave Gel for Men with Aloe - 2 oz (6 Pack)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796571019538,l:"https://www.amazon.com/dp/B0GX7LPRJB",img:"img/B0GX7LPRJB.jpg"},
 {t:"(No title provided)",c:"Home",e:"🏠",n:"Use code XIHVGSAF",dt:"Dec 6",r:1796569219740,l:"https://www.amazon.com/dp/B0FY2DJD4P",img:"img/B0FY2DJD4P.jpg"},
 {t:"adidas Straw Lid Metal Water Bottle 600 mL",c:"Kitchen",e:"🍳",dt:"Dec 6",r:1796569219740,l:"https://www.amazon.com/dp/B0DH68DGHY",img:"img/B0DH68DGHY.jpg"},
 {t:"KEQHAULI Embroidered Makeup Bags",c:"Beauty",e:"💄",n:"49% off with code DJB5WVZH",dt:"Dec 6",r:1796569219740,l:"https://www.amazon.com/dp/B0H877YS8M",img:"img/B0H877YS8M.jpg"},
