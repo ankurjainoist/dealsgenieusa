@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Carters Baby Boy Pant Sets",c:"Baby",e:"👶",dt:"Dec 6",r:1796545819660,l:"https://www.amazon.com/dp/B0GYYFZVCY",img:"img/B0GYYFZVCY.jpg"},
 {t:"HiLIFE Portable Handheld Steamers",c:"Home",e:"🏠",n:"Use code ULGT5SKO",dt:"Dec 6",r:1796544019491,l:"https://www.amazon.com/dp/B0GFNBBBJX",img:"img/B0GFNBBBJX.jpg"},
 {t:"Guess Womens Lavonta",c:"Fashion",e:"👗",dt:"Dec 6",r:1796544019491,l:"https://www.amazon.com/dp/B0DP3GB36X",img:"img/B0DP3GB36X.jpg"},
 {t:"Fur Lined Memory Foam Clogs",c:"Home",e:"🏠",n:"Use code UUBWO2R8",dt:"Dec 6",r:1796544019491,l:"https://www.amazon.com/dp/B08HLG7KML",img:"img/B08HLG7KML.jpg"},
