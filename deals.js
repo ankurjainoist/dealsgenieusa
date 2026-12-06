@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HMDecor Solar Pathway Lights",c:"Home",e:"🏠",n:"Use code UPZ6KHPO",dt:"Dec 6",r:1796589019566,l:"https://www.amazon.com/dp/B0GD738Z39",img:"img/B0GD738Z39.jpg"},
 {t:"16 Head Massage Gun",c:"Home",e:"🏠",n:"50% off with code 9O7AEZGI",dt:"Dec 6",r:1796589019566,l:"https://www.amazon.com/dp/B0HJGW1G2L",img:"img/B0HJGW1G2L.jpg"},
 {t:"Christmas Mahjong Bag Set of 3",c:"Home",e:"🎄",n:"50% off with code 0542KRP5",dt:"Dec 6",r:1796587219640,l:"https://www.amazon.com/dp/B0HJC3VYXN",img:"img/B0HJC3VYXN.jpg"},
 {t:"Dinosaur Stunt Car",c:"Auto",e:"🚗",n:"50% off with code U8MFWB0U",dt:"Dec 6",r:1796587219640,l:"https://www.amazon.com/dp/B0H8N7DWCZ",img:"img/B0H8N7DWCZ.jpg"},
