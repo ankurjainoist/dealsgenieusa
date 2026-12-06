@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Free AI Smart Solar Bird Camera for Bird Feeders, Bath & Bird HoUse #ad",c:"Electronics",e:"🔌",n:"40% off with code 5D98V26D",dt:"Dec 5",r:1796518819442,l:"https://www.amazon.com/dp/B0HGMZZNTY",img:"img/B0HGMZZNTY.jpg"},
 {t:"3-in-1 Purses Hobo Crossbody Bag Set",c:"Home",e:"🏠",n:"50% off with code 2Z8VWDN3",dt:"Dec 5",r:1796518819442,l:"https://www.amazon.com/dp/B0GHMPD8R6",img:"img/B0GHMPD8R6.jpg"},
 {t:"7-in-1 Visual ADHD Timer for Kids with Chore Chart Board #ad",c:"Kids",e:"🎨",n:"50% off with code JFFEUOAM",dt:"Dec 5",r:1796518819442,l:"https://www.amazon.com/dp/B0GWJ5NPDQ",img:"img/B0GWJ5NPDQ.jpg"},
 {t:"Cute Christmas squishies perfect for stocking stuffers! #ad",c:"Home",e:"🎄",n:"50% off with code PPAFGDLY",dt:"Dec 5",r:1796517019451,l:"https://www.amazon.com/dp/B0HPZXSDXM",img:"img/B0HPZXSDXM.jpg"},
