@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Car Detailing Brush Sets",c:"Auto",e:"🚗",n:"Use code NOJ8ANTJ",dt:"Dec 6",r:1796576419610,l:"https://www.amazon.com/dp/B0GWDNVCQ8",img:"img/B0GWDNVCQ8.jpg"},
 {t:"FUNNYB&G Horse Racing Board Games",c:"Home",e:"🏠",n:"40% off with code GAG8Y26K",dt:"Dec 6",r:1796574619653,l:"https://www.amazon.com/dp/B0DFPVZY9V",img:"img/B0DFPVZY9V.jpg"},
 {t:"The Children’s Place Girls’ Basic Denim Jacket",c:"Kids",e:"🎨",dt:"Dec 6",r:1796574619653,l:"https://www.amazon.com/dp/B078GZV9JM",img:"img/B078GZV9JM.jpg"},
 {t:"Apple Magic MoUse - White Multi-Touch Surface",c:"Home",e:"🏠",dt:"Dec 6",r:1796574619653,l:"https://www.amazon.com/dp/B0DL72PK1P",img:"img/B0DL72PK1P.jpg"},
