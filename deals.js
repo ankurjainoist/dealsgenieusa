@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dinosaur Stunt Car",c:"Auto",e:"🚗",n:"50% off with code U8MFWB0U",dt:"Dec 6",r:1796587219640,l:"https://www.amazon.com/dp/B0H8N7DWCZ",img:"img/B0H8N7DWCZ.jpg"},
 {t:"SupeDesk Adjustable Tablet Pillow Stands",c:"Home",e:"🏠",n:"Use code XH4CDUX1",dt:"Dec 6",r:1796587219640,l:"https://www.amazon.com/dp/B0CMTM8MSV",img:"img/B0CMTM8MSV.jpg"},
 {t:"Dinosaur Kids Camera Kids Microscope Portable Rechargeable",c:"Electronics",e:"🔌",n:"Use code 808AR6D8",dt:"Dec 6",r:1796587219640,l:"https://www.amazon.com/dp/B0HFMB2J1L",img:"img/B0HFMB2J1L.jpg"},
 {t:"Sixthgu 10000mAh Power Banks",c:"Home",e:"🏠",n:"50% off with code FIE82AAX",dt:"Dec 6",r:1796585419522,l:"https://www.amazon.com/dp/B0HHNCFTQF",img:"img/B0HHNCFTQF.jpg"},
