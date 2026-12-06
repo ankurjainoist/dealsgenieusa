@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Village HoUses",c:"Home",e:"🎄",n:"Use code GFQVYCID",dt:"Dec 6",r:1796599819672,l:"https://www.amazon.com/dp/B0H7MFHJ5K",img:"img/B0H7MFHJ5K.jpg"},
 {t:"Military Smart Watches for Men",c:"Electronics",e:"🔌",n:"Use code 88Y6NTH1",dt:"Dec 6",r:1796598019723,l:"https://www.amazon.com/dp/B0HKSNGG7S",img:"img/B0HKSNGG7S.jpg"},
 {t:"PlayPop 8 AI Active Play System for Kids & Families, Motion Gaming Console for TV, Controller-Free",c:"Toys",e:"🧸",dt:"Dec 6",r:1796598019723,l:"https://www.amazon.com/dp/B0H7J947SV",img:"img/B0H7J947SV.jpg"},
 {t:"Electric Food Warming Mats",c:"Home",e:"🏠",n:"50% off with code M3MT526D",dt:"Dec 6",r:1796598019723,l:"https://www.amazon.com/dp/B0HDTQ79ZK",img:"img/B0HDTQ79ZK.jpg"},
