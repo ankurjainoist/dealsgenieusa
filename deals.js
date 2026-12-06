@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Disney Mickey MoUse Sweatshirt Sets",c:"Fashion",e:"👗",dt:"Dec 6",r:1796547619590,l:"https://www.amazon.com/dp/B08WRH5FNJ",img:"img/B08WRH5FNJ.jpg"},
 {t:"Crock-Pot Slow Cookers (7-Quart)",c:"Home",e:"🏠",dt:"Dec 6",r:1796545819660,l:"https://www.amazon.com/dp/B003OAJGJO",img:"img/B003OAJGJO.jpg"},
 {t:"Everlast Elite 2 Boxing Gloves",c:"Fashion",e:"👗",dt:"Dec 6",r:1796545819660,l:"https://www.amazon.com/dp/B0CKSPSYPV",img:"img/B0CKSPSYPV.jpg"},
 {t:"Locachy Oversized Henley Sweatshirts",c:"Fashion",e:"👗",dt:"Dec 6",r:1796545819660,l:"https://www.amazon.com/dp/B0FSCTBTNP",img:"img/B0FSCTBTNP.jpg"},
