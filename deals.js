@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Apple AirTag (2nd Generation) - 4 Pack: Tracker for Keychain, Wallet, and More; Locator with Sound; Simple",c:"Home",e:"🏠",dt:"Dec 5",r:1796527819485,l:"https://www.amazon.com/dp/B0GJTXVN9Z",img:"img/B0GJTXVN9Z.jpg"},
 {t:"Gesture Sensing RC Stunt Cars",c:"Auto",e:"🚗",n:"Use code LYUP4G4J",dt:"Dec 5",r:1796526019451,l:"https://www.amazon.com/dp/B0FWKFV1KV",img:"img/B0FWKFV1KV.jpg"},
 {t:"Wireless Remote Control Outlets",c:"Home",e:"🏠",n:"50% off with code UT8L675D",dt:"Dec 5",r:1796526019451,l:"https://www.amazon.com/dp/B0FKTFGMXF",img:"img/B0FKTFGMXF.jpg"},
 {t:"Kids Golf Sets",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Dec 5",r:1796526019451,l:"https://www.amazon.com/dp/B0H6FW8W4W",img:"img/B0H6FW8W4W.jpg"},
