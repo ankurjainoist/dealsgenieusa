@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Miula Cordless Hand Massagers (White)",c:"Health",e:"💊",n:"50% off with code VQ5KDPSC",dt:"Dec 6",r:1796562019470,l:"https://www.amazon.com/dp/B0GS1KQY3R",img:"img/B0GS1KQY3R.jpg"},
 {t:"Portable Bottle Warmers",c:"Kitchen",e:"🍳",n:"Use code 70VZYCUC",dt:"Dec 6",r:1796562019470,l:"https://www.amazon.com/dp/B0HK87MQHX",img:"img/B0HK87MQHX.jpg"},
 {t:"Epoxy Resin Polishing Kits",c:"Home",e:"🏠",n:"Use code GJN3WCI1",dt:"Dec 6",r:1796562019470,l:"https://www.amazon.com/dp/B0FPX8GS5N",img:"img/B0FPX8GS5N.jpg"},
 {t:"Organic Freeze Dried Strawberries",c:"Home",e:"🏠",n:"50% off with code Y39U6MOO",dt:"Dec 6",r:1796562019470,l:"https://www.amazon.com/dp/B0GVYCNPHZ",img:"img/B0GVYCNPHZ.jpg"},
