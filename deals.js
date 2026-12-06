@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Heated Dog Bed Medium Sized Dog, Heated Pet Bed Waterproof Cover, Medium Orthopedic Dog Sofa Bed Memory Foam",c:"Pets",e:"🐾",dt:"Dec 5",r:1796522419518,l:"https://www.amazon.com/dp/B0GMDCJN73",img:"img/B0GMDCJN73.jpg"},
 {t:"Gold Initial Bracelets",c:"Fashion",e:"👗",n:"42% off with code 0KQBYGX2",dt:"Dec 5",r:1796522419518,l:"https://www.amazon.com/dp/B0FHKTMNHG",img:"img/B0FHKTMNHG.jpg"},
 {t:"24K Gold Under Eye Patches 30 Pairs",c:"Home",e:"🏠",n:"50% off with code TO1MN4YQ",dt:"Dec 5",r:1796522419518,l:"https://www.amazon.com/dp/B0B1ZF9DZH",img:"img/B0B1ZF9DZH.jpg"},
 {t:"Dual Voltage Travel Hair Dryer SET",c:"Beauty",e:"💄",n:"42% off with code Z1HZFKWO",dt:"Dec 5",r:1796520619681,l:"https://www.amazon.com/dp/B0HD7D46VR",img:"img/B0HD7D46VR.jpg"},
