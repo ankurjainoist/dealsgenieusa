@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cologne Organizers for Men",c:"Home",e:"🏠",n:"50% off with code RU67S497",dt:"Dec 6",r:1796549419514,l:"https://www.amazon.com/dp/B0GG5DX61B",img:"img/B0GG5DX61B.jpg"},
 {t:"Pataday Once Daily Extra-Strength Relief Allergy Eye DROPS, 2.5 ml, 2 Pack",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796547619590,l:"https://www.amazon.com/dp/B08NYZWXN5",img:"img/B08NYZWXN5.jpg"},
 {t:"Kismee Egg Night Lights",c:"Home",e:"🏠",n:"40% off with code 46X4XPWN",dt:"Dec 6",r:1796547619590,l:"https://www.amazon.com/dp/B0H2LYVWLG",img:"img/B0H2LYVWLG.jpg"},
 {t:"Red Light Therapy for Eyes, 3 Minutes Red Light Eye Mask",c:"Beauty",e:"💄",dt:"Dec 6",r:1796547619590,l:"https://www.amazon.com/dp/B0FJWYTGKM",img:"img/B0FJWYTGKM.jpg"},
