@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Carters Casual Canvas Shoes",c:"Fashion",e:"👗",dt:"Dec 6",r:1796592619692,l:"https://www.amazon.com/dp/B0793C7K3G",img:"img/B0793C7K3G.jpg"},
 {t:"Splatter Shooting Targets",c:"Home",e:"🏠",n:"50% off with code 9NJ8JLBL",dt:"Dec 6",r:1796590819589,l:"https://www.amazon.com/dp/B0H37P9674",img:"img/B0H37P9674.jpg"},
 {t:"Scalloped Solid Pink Rugs 8x10",c:"Home",e:"🏠",n:"43% off with code 7CNGMLDF",dt:"Dec 6",r:1796590819589,l:"https://www.amazon.com/dp/B0HFHNWDTL",img:"img/B0HFHNWDTL.jpg"},
 {t:"Trendy Queen Lounge Sets",c:"Home",e:"🏠",dt:"Dec 6",r:1796590819589,l:"https://www.amazon.com/dp/B0H74QL653",img:"img/B0H74QL653.jpg"},
