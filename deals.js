@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cwwcraft Christmas Greeting Cards",c:"Home",e:"🎄",n:"50% off with code 1S1BHIF4",dt:"Dec 6",r:1796554819431,l:"https://www.amazon.com/dp/B0HRTMX7ZN",img:"img/B0HRTMX7ZN.jpg"},
 {t:"Size 6-12 months",c:"Home",e:"🏠",dt:"Dec 6",r:1796553019729,l:"https://www.amazon.com/dp/B0CHZPGBX2",img:"img/B0CHZPGBX2.jpg"},
 {t:"IdeaBeam Window Security Cameras",c:"Electronics",e:"🔌",n:"50% off with code CFUN070K",dt:"Dec 6",r:1796553019729,l:"https://www.amazon.com/dp/B0H3CMDY4H",img:"img/B0H3CMDY4H.jpg"},
 {t:"GobiDex Magnetic Tiles Farm Animals Toys for Boys Girls Age 3+ Years Old",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 6",r:1796553019729,l:"https://www.amazon.com/dp/B0FNK3WZPT",img:"img/B0FNK3WZPT.jpg"},
