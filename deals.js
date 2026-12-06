@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Apple Magic MoUse - White Multi-Touch Surface",c:"Home",e:"🏠",dt:"Dec 6",r:1796574619653,l:"https://www.amazon.com/dp/B0DL72PK1P",img:"img/B0DL72PK1P.jpg"},
 {t:"Wegear 30W Fast Chargers",c:"Electronics",e:"🔌",n:"Use code XR3KI4J8",dt:"Dec 6",r:1796574619653,l:"https://www.amazon.com/dp/B0G6DMGJ5T",img:"img/B0G6DMGJ5T.jpg"},
 {t:"Shark PowerDetect Upright Vacuum with Powered Lift-Away, AZ4002AMZ",c:"Home",e:"🏠",dt:"Dec 6",r:1796572819538,l:"https://www.amazon.com/dp/B0H3M8R6M7",img:"img/B0H3M8R6M7.jpg"},
 {t:"30A PWM Solar Charge Controllers",c:"Home",e:"🏠",n:"50% off with code OUZLXG8D",dt:"Dec 6",r:1796572819538,l:"https://www.amazon.com/dp/B0HFSBX1QC",img:"img/B0HFSBX1QC.jpg"},
