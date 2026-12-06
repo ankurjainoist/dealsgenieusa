@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WET DRY Electric Razor",c:"Home",e:"🏠",n:"43% off with code M6EE9OMP",dt:"Dec 5",r:1796520619681,l:"https://www.amazon.com/dp/B0GZP3Z1ZH",img:"img/B0GZP3Z1ZH.jpg"},
 {t:"Bumble Bee Chunk Light Tuna in Water, 2.5 oz Pouch (Pack of 12)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 5",r:1796520619681,l:"https://www.amazon.com/dp/B00374WK4U",img:"img/B00374WK4U.jpg"},
 {t:"2in1 Adjustable Cooling Pillows",c:"Home",e:"🏠",n:"Use code MP0GZE7I",dt:"Dec 5",r:1796518819442,l:"https://www.amazon.com/dp/B0HR86K17L",img:"img/B0HR86K17L.jpg"},
 {t:"Free AI Smart Solar Bird Camera for Bird Feeders, Bath & Bird HoUse #ad",c:"Electronics",e:"🔌",n:"40% off with code 5D98V26D",dt:"Dec 5",r:1796518819442,l:"https://www.amazon.com/dp/B0HGMZZNTY",img:"img/B0HGMZZNTY.jpg"},
