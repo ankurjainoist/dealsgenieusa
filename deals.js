@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"First Aid Beauty KP Bump Eraser Body Scrub, 10% AHA Body Exfoliator",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796551219807,l:"https://www.amazon.com/dp/B0GSX5TMMJ",img:"img/B0GSX5TMMJ.jpg"},
 {t:"hand2mind Unicorn BubblePlush Yoga Ball Buddy, Ages 3+",c:"Home",e:"🏠",dt:"Dec 6",r:1796549539891,l:"https://www.amazon.com/dp/B0GF3MMBJX",img:"img/B0GF3MMBJX.jpg"},
 {t:"Degree Men UltraClear Antiperspirant Deodorant, 4 Count, 2.7 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796549532932,l:"https://www.amazon.com/dp/B072J2ZBPY",img:"img/B072J2ZBPY.jpg"},
 {t:"BEAR Real Fruit Snack Rolls - Gluten Free, Vegan, and Non-GMO - Variety Pack (Strawberry, Raspberry",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 6",r:1796549419514,l:"https://www.amazon.com/dp/B0FKQFJJ81",img:"img/B0FKQFJJ81.jpg"},
