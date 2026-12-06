@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"250 LED C6 Christmas Lights",c:"Home",e:"🎄",n:"40% off with code QS7C5J5F",dt:"Dec 6",r:1796556619408,l:"https://www.amazon.com/dp/B0FF9H5YR7",img:"img/B0FF9H5YR7.jpg"},
 {t:"Carltec 2K Astronaut Security Cameras",c:"Electronics",e:"🔌",n:"Use code 63MBNXIP",dt:"Dec 6",r:1796554819431,l:"https://www.amazon.com/dp/B0H4J953TW",img:"img/B0H4J953TW.jpg"},
 {t:"Hello Kitty Sanrio Microwave Heating Pad for Neck Shoulder Back Pain Relief Cold Therapy Kuromi Cinnamoroll",c:"Health",e:"💊",dt:"Dec 6",r:1796554819431,l:"https://www.amazon.com/dp/B0F9MRVCM7",img:"img/B0F9MRVCM7.jpg"},
 {t:"Arovine Cordless Car Vacuums",c:"Auto",e:"🚗",n:"Use code TOPDEAL",dt:"Dec 6",r:1796554819431,l:"https://www.amazon.com/dp/B0GV2D9Q93",img:"img/B0GV2D9Q93.jpg"},
