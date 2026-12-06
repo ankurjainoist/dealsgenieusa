@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Limited Edition, Spider-Man Stand for Amazon Echo Dot (4th & 5th Generations). Device Sold Separately",c:"Home",e:"🏠",dt:"Dec 6",r:1796585419522,l:"https://www.amazon.com/dp/B0D5NQJM3S",img:"img/B0D5NQJM3S.jpg"},
 {t:"AI Translation Earbuds (Black)",c:"Electronics",e:"🔌",n:"Use code 5OS04E8E",dt:"Dec 6",r:1796583620051,l:"https://www.amazon.com/dp/B0HSVVJXZT",img:"img/B0HSVVJXZT.jpg"},
 {t:"Christmas Chenille Knit Throw Blankets",c:"Home",e:"🎄",n:"Use code YBOWDS95",dt:"Dec 6",r:1796583620051,l:"https://www.amazon.com/dp/B0HK3K3M4D",img:"img/B0HK3K3M4D.jpg"},
 {t:"Red Light Knee Massagers",c:"Health",e:"💊",n:"Use code YCXTKVT4",dt:"Dec 6",r:1796581819585,l:"https://www.amazon.com/dp/B0HHLWFHGZ",img:"img/B0HHLWFHGZ.jpg"},
