@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Cookie Gift Boxes",c:"Home",e:"🎄",dt:"Dec 6",r:1796535019386,l:"https://www.amazon.com/dp/B0HB4FZZVZ",img:"img/B0HB4FZZVZ.jpg"},
 {t:"Snowman Christmas Party Supplies",c:"Home",e:"🎄",n:"Use code 42L2T5HV",dt:"Dec 6",r:1796535019386,l:"https://www.amazon.com/dp/B0FMF7PF86",img:"img/B0FMF7PF86.jpg"},
 {t:"Saw Palmetto Prostate Supplements",c:"Tools",e:"🔧",n:"Use code PEZR6GDE",dt:"Dec 6",r:1796533219793,l:"https://www.amazon.com/dp/B0FYMNYLJQ",img:"img/B0FYMNYLJQ.jpg"},
 {t:"NIIMBOT B21 Pro Label Makers",c:"Home",e:"🏠",n:"Use code YTEEFUJI",dt:"Dec 6",r:1796533219793,l:"https://www.amazon.com/dp/B0F6N52WD7",img:"img/B0F6N52WD7.jpg"},
