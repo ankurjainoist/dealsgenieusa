@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Karaoke Machines for Kids",c:"Kids",e:"🎨",n:"Use code RWDSIG4G",dt:"Dec 6",r:1796599819672,l:"https://www.amazon.com/dp/B0CPTYVK8M",img:"img/B0CPTYVK8M.jpg"},
 {t:"BioSilk Silk Therapy Original, Leave-In Hair Treatment, 5.64 Oz",c:"Beauty",e:"💄",dt:"Dec 6",r:1796599819672,l:"https://www.amazon.com/dp/B001797W40",img:"img/B001797W40.jpg"},
 {t:"Christmas Village HoUses",c:"Home",e:"🎄",n:"Use code GFQVYCID",dt:"Dec 6",r:1796599819672,l:"https://www.amazon.com/dp/B0H7MFHJ5K",img:"img/B0H7MFHJ5K.jpg"},
 {t:"Military Smart Watches for Men",c:"Electronics",e:"🔌",n:"Use code 88Y6NTH1",dt:"Dec 6",r:1796598019723,l:"https://www.amazon.com/dp/B0HKSNGG7S",img:"img/B0HKSNGG7S.jpg"},
