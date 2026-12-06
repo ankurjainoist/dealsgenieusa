@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wireless Remote Control Outlets",c:"Home",e:"🏠",n:"50% off with code UT8L675D",dt:"Dec 5",r:1796526019451,l:"https://www.amazon.com/dp/B0FKTFGMXF",img:"img/B0FKTFGMXF.jpg"},
 {t:"Kids Golf Sets",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Dec 5",r:1796526019451,l:"https://www.amazon.com/dp/B0H6FW8W4W",img:"img/B0H6FW8W4W.jpg"},
 {t:"Just Ice Tea Tea Orgl Bl Org 16 fl oz (Pack of 6) – Just Ice Tea – Iced Tea Ice Tea – Black Tea Peach Tea",c:"Grocery",e:"🛒",dt:"Dec 5",r:1796524219750,l:"https://www.amazon.com/dp/B0GZ5R64TM",img:"img/B0GZ5R64TM.jpg"},
 {t:"Lighted Christmas Wreaths",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 5",r:1796524219750,l:"https://www.amazon.com/dp/B0HM71C3RX",img:"img/B0HM71C3RX.jpg"},
