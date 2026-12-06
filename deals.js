@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"32 in Acacia Charcuterie Boards",c:"Home",e:"🏠",n:"Use code X9FY7SK4",dt:"Dec 6",r:1796581819585,l:"https://www.amazon.com/dp/B0FMK36CKY",img:"img/B0FMK36CKY.jpg"},
 {t:"JEDOUBAL AI Voice Recorders",c:"Home",e:"🏠",n:"Use code JVVF5V7W",dt:"Dec 6",r:1796581819585,l:"https://www.amazon.com/dp/B0H2HGJYD5",img:"img/B0H2HGJYD5.jpg"},
 {t:"3 Way Mirror for Self Hair Cutting,360 Haircuts Men for Barber Use Tools,to See Back of Head,Tri Fold Mirror",c:"Tools",e:"🔧",dt:"Dec 6",r:1796580019457,l:"https://www.amazon.com/dp/B09FPJ3DLB",img:"img/B09FPJ3DLB.jpg"},
 {t:"Fruit of the Loom Boys Tag Free Cotton Briefs Underwear (Assorted Colors)",c:"Fashion",e:"👗",dt:"Dec 6",r:1796580019457,l:"https://www.amazon.com/dp/B00GIIISYS",img:"img/B00GIIISYS.jpg"},
