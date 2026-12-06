@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ice Scrapers with Ergonomic Grip",c:"Home",e:"🏠",n:"Use code OUGEL8OE",dt:"Dec 5",r:1796531419673,l:"https://www.amazon.com/dp/B0HMD22WMM",img:"img/B0HMD22WMM.jpg"},
 {t:"SwaddleMe by Ingenuity Soothe & Vibe – Portable Sound Machine & Soother for Baby, White",c:"Baby",e:"👶",dt:"Dec 5",r:1796531419673,l:"https://www.amazon.com/dp/B0BSLTXXWQ",img:"img/B0BSLTXXWQ.jpg"},
 {t:"Automatic Cat Feeders with Camera",c:"Pets",e:"🐾",n:"Use code ZBIQZFS0",dt:"Dec 5",r:1796531419673,l:"https://www.amazon.com/dp/B0FVSSWKBB",img:"img/B0FVSSWKBB.jpg"},
 {t:"KPop Demon Hunters Soundtrack from the Netflix Film",c:"Home",e:"🏠",dt:"Dec 5",r:1796529619482,l:"https://www.amazon.com/dp/B0FFTRGLGG",img:"img/B0FFTRGLGG.jpg"},
