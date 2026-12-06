@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hello Kitty Sanrio Microwave Heating Pad for Neck Shoulder Back Pain Relief Cold Therapy Kuromi Cinnamoroll",c:"Health",e:"💊",dt:"Dec 6",r:1796554819431,l:"https://www.amazon.com/dp/B0F9MRVCM7",img:"img/B0F9MRVCM7.jpg"},
 {t:"Arovine Cordless Car Vacuums",c:"Auto",e:"🚗",n:"Use code TOPDEAL",dt:"Dec 6",r:1796554819431,l:"https://www.amazon.com/dp/B0GV2D9Q93",img:"img/B0GV2D9Q93.jpg"},
 {t:"Cwwcraft Christmas Greeting Cards",c:"Home",e:"🎄",n:"50% off with code 1S1BHIF4",dt:"Dec 6",r:1796554819431,l:"https://www.amazon.com/dp/B0HRTMX7ZN",img:"img/B0HRTMX7ZN.jpg"},
 {t:"Size 6-12 months",c:"Home",e:"🏠",dt:"Dec 6",r:1796553019729,l:"https://www.amazon.com/dp/B0CHZPGBX2",img:"img/B0CHZPGBX2.jpg"},
