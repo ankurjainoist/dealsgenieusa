@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fruit of the Loom Boys Tag Free Cotton Briefs Underwear (Assorted Colors)",c:"Fashion",e:"👗",dt:"Dec 6",r:1796580019457,l:"https://www.amazon.com/dp/B00GIIISYS",img:"img/B00GIIISYS.jpg"},
 {t:"Cutter & Buck Mens Virtue Eco Qrtr Zip",c:"Fashion",e:"👗",dt:"Dec 6",r:1796580019457,l:"https://www.amazon.com/dp/B0BNLXXQVD",img:"img/B0BNLXXQVD.jpg"},
 {t:"Electric Heated Towel Rack for Bathroom #ad",c:"Home",e:"🏠",n:"50% off with code 5FJTP21T",dt:"Dec 6",r:1796578219642,l:"https://www.amazon.com/dp/B0HGY77LGR",img:"img/B0HGY77LGR.jpg"},
 {t:"PM290C Portable Sticker Printers",c:"Home",e:"🏠",n:"Use code NKQUS699",dt:"Dec 6",r:1796578219642,l:"https://www.amazon.com/dp/B0FJ76RSN5",img:"img/B0FJ76RSN5.jpg"},
