@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wellever Red Light Therapy Masks",c:"Beauty",e:"💄",n:"Use code Z2S7YAOU",dt:"Dec 6",r:1796560219745,l:"https://www.amazon.com/dp/B0FL26VZZ3",img:"img/B0FL26VZZ3.jpg"},
 {t:"AUTOMET Womens Color Block Long Sleeve Shirts Oversized Crewneck Casual Top",c:"Fashion",e:"👗",dt:"Dec 6",r:1796560219745,l:"https://www.amazon.com/dp/B0H4LYYZ81",img:"img/B0H4LYYZ81.jpg"},
 {t:"33ft Icicle Lights for Outside, Red White and Green Christmas Lights Outdoor Indoor, 400 LED Twinkle String",c:"Home",e:"🎄",dt:"Dec 6",r:1796558419549,l:"https://www.amazon.com/dp/B0D6BLNNQZ",img:"img/B0D6BLNNQZ.jpg"},
 {t:"Pentel Mattehop Gel Pens, Original + Cheerful Colors Box Set, (1.0mm), Bold Line, 14 Assorted Colors",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 6",r:1796558419549,l:"https://www.amazon.com/dp/B0D9VVNJVT",img:"img/B0D9VVNJVT.jpg"},
