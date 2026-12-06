@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Takeya Motivational Water Bottles (32oz)",c:"Kitchen",e:"🍳",dt:"Dec 6",r:1796592619692,l:"https://www.amazon.com/dp/B0BXTRGWHV",img:"img/B0BXTRGWHV.jpg"},
 {t:"Fleece Throw Blankets",c:"Home",e:"🏠",n:"Use code PGHCO8UG",dt:"Dec 6",r:1796592619692,l:"https://www.amazon.com/dp/B0GZNV77DV",img:"img/B0GZNV77DV.jpg"},
 {t:"Carters Casual Canvas Shoes",c:"Fashion",e:"👗",dt:"Dec 6",r:1796592619692,l:"https://www.amazon.com/dp/B0793C7K3G",img:"img/B0793C7K3G.jpg"},
 {t:"Splatter Shooting Targets",c:"Home",e:"🏠",n:"50% off with code 9NJ8JLBL",dt:"Dec 6",r:1796590819589,l:"https://www.amazon.com/dp/B0H37P9674",img:"img/B0H37P9674.jpg"},
