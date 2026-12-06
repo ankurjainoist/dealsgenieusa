@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dinosaur Kids Camera Kids Microscope Portable Rechargeable",c:"Electronics",e:"🔌",n:"Use code 808AR6D8",dt:"Dec 6",r:1796587219640,l:"https://www.amazon.com/dp/B0HFMB2J1L",img:"img/B0HFMB2J1L.jpg"},
 {t:"Sixthgu 10000mAh Power Banks",c:"Home",e:"🏠",n:"50% off with code FIE82AAX",dt:"Dec 6",r:1796585419522,l:"https://www.amazon.com/dp/B0HHNCFTQF",img:"img/B0HHNCFTQF.jpg"},
 {t:"YETI Rambler Travel Bottles",c:"Kitchen",e:"🍳",dt:"Dec 6",r:1796585419522,l:"https://www.amazon.com/dp/B0H9ML1BGS",img:"img/B0H9ML1BGS.jpg"},
 {t:"Limited Edition, Spider-Man Stand for Amazon Echo Dot (4th & 5th Generations). Device Sold Separately",c:"Home",e:"🏠",dt:"Dec 6",r:1796585419522,l:"https://www.amazon.com/dp/B0D5NQJM3S",img:"img/B0D5NQJM3S.jpg"},
