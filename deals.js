@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HiLIFE Portable Handheld Steamers",c:"Home",e:"🏠",n:"Use code ULGT5SKO",dt:"Dec 6",r:1796544019491,l:"https://www.amazon.com/dp/B0GFNBBBJX",img:"img/B0GFNBBBJX.jpg"},
 {t:"Guess Womens Lavonta",c:"Fashion",e:"👗",dt:"Dec 6",r:1796544019491,l:"https://www.amazon.com/dp/B0DP3GB36X",img:"img/B0DP3GB36X.jpg"},
 {t:"Fur Lined Memory Foam Clogs",c:"Home",e:"🏠",n:"Use code UUBWO2R8",dt:"Dec 6",r:1796544019491,l:"https://www.amazon.com/dp/B08HLG7KML",img:"img/B08HLG7KML.jpg"},
 {t:"Mushroom Coffee that Tastes Great with Adaptogens & Nootropics – 30 Serv",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 6",r:1796542219653,l:"https://www.amazon.com/dp/B0FQP8H71L",img:"img/B0FQP8H71L.jpg"},
