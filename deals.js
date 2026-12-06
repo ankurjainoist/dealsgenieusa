@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kids Golf Sets",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Dec 5",r:1796526019451,l:"https://www.amazon.com/dp/B0H6FW8W4W",img:"img/B0H6FW8W4W.jpg"},
 {t:"Just Ice Tea Tea Orgl Bl Org 16 fl oz (Pack of 6) – Just Ice Tea – Iced Tea Ice Tea – Black Tea Peach Tea",c:"Grocery",e:"🛒",dt:"Dec 5",r:1796524219750,l:"https://www.amazon.com/dp/B0GZ5R64TM",img:"img/B0GZ5R64TM.jpg"},
 {t:"Lighted Christmas Wreaths",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 5",r:1796524219750,l:"https://www.amazon.com/dp/B0HM71C3RX",img:"img/B0HM71C3RX.jpg"},
 {t:"DeWalt Jump Starters with Air Inflator",c:"Home",e:"🏠",dt:"Dec 5",r:1796524219750,l:"https://www.amazon.com/dp/B0CLX19L28",img:"img/B0CLX19L28.jpg"},
