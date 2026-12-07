@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Interactive Cat Toys (3-in-1)",c:"Pets",e:"🐾",n:"50% off with code C5CHPN0W",dt:"Dec 7",r:1796666419499,l:"https://www.amazon.com/dp/B0GWHYRXT7",img:"img/B0GWHYRXT7.jpg"},
 {t:"5K Digital Cameras (64MP)",c:"Electronics",e:"🔌",n:"Use code VOX8UK06",dt:"Dec 7",r:1796666419499,l:"https://www.amazon.com/dp/B0HGQPFNVC",img:"img/B0HGQPFNVC.jpg"},
 {t:"Biometric Time Clock Systems",c:"Home",e:"🏠",n:"50% off with code UG7L8D2F",dt:"Dec 7",r:1796664619576,l:"https://www.amazon.com/dp/B0HMB5VSMW",img:"img/B0HMB5VSMW.jpg"},
 {t:"Octarga Aluminum Loading Ramps",c:"Home",e:"🏠",n:"Use code PB7LCBWV",dt:"Dec 7",r:1796664619576,l:"https://www.amazon.com/dp/B0H35R7XM1",img:"img/B0H35R7XM1.jpg"},
