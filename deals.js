@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hulkman Alpha85 Smart Portable Jump Starter, 2000A Battery Booster Pack with LED Display, Flashlight, 74Wh",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796628619491,l:"https://www.amazon.com/dp/B08M41FX48",img:"img/B08M41FX48.jpg"},
 {t:"Bear Baby Food Makers",c:"Baby",e:"👶",n:"Use code LDIG5FIM",dt:"Dec 7",r:1796628619491,l:"https://www.amazon.com/dp/B0FM3WJS52",img:"img/B0FM3WJS52.jpg"},
 {t:"HOME GROWN 8 Herb Garden Kit, Indoor Growing Kit, Gardening Gifts for Women",c:"Fashion",e:"👗",dt:"Dec 7",r:1796628619491,l:"https://www.amazon.com/dp/B08KRPB8JM",img:"img/B08KRPB8JM.jpg"},
 {t:"Audio-Technica AT-LP60X-BK Fully Automatic Belt-Drive Stereo Turntable, Black, Hi-Fidelity, Plays 33-1/3 and",c:"Toys",e:"🧸",dt:"Dec 7",r:1796628619491,l:"https://www.amazon.com/dp/B07N3XJ66N",img:"img/B07N3XJ66N.jpg"},
