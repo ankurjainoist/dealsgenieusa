@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GobiDex 8PCS Magnetic Figures, Creatures of Block World Toys Pack",c:"Toys",e:"🧸",dt:"Dec 7",r:1796634019468,l:"https://www.amazon.com/dp/B0FFSY3YS5",img:"img/B0FFSY3YS5.jpg"},
 {t:"Eight Saints Daydreamer Soothing Anti Aging Face Moisturizer, Fast Absorbing Oil Free Face Lotion With",c:"Beauty",e:"💄",dt:"Dec 7",r:1796632219694,l:"https://www.amazon.com/dp/B08YS48VXM",img:"img/B08YS48VXM.jpg"},
 {t:"Amazon Biz accounts",c:"Home",e:"🏠",dt:"Dec 7",r:1796632219694,l:"https://www.amazon.com/dp/B0GXTTXCQC",img:"img/B0GXTTXCQC.jpg"},
 {t:"Red Light Therapy Face Masks",c:"Beauty",e:"💄",n:"61% off with code C3Q9WNBZ",dt:"Dec 7",r:1796632219694,l:"https://www.amazon.com/dp/B0FYCZYTHP",img:"img/B0FYCZYTHP.jpg"},
