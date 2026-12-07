@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Multicolor C9 LED Christmas Bulbs",c:"Home",e:"🎄",n:"50% off with code JU8Y4M5O",dt:"Dec 7",r:1796668219647,l:"https://www.amazon.com/dp/B0HCNJQR4Q",img:"img/B0HCNJQR4Q.jpg"},
 {t:"Mens Baggy Sweatpants",c:"Fashion",e:"👗",n:"Use code 8FABIBQ7",dt:"Dec 7",r:1796668219647,l:"https://www.amazon.com/dp/B0HTFQ76NK",img:"img/B0HTFQ76NK.jpg"},
 {t:"Cuisinart Stainless Steel Butter Wheel Grill and Griddle Tool, CBW-201B",c:"Tools",e:"🔧",dt:"Dec 7",r:1796666419499,l:"https://www.amazon.com/dp/B07M6ZVKJR",img:"img/B07M6ZVKJR.jpg"},
 {t:"Interactive Cat Toys (3-in-1)",c:"Pets",e:"🐾",n:"50% off with code C5CHPN0W",dt:"Dec 7",r:1796666419499,l:"https://www.amazon.com/dp/B0GWHYRXT7",img:"img/B0GWHYRXT7.jpg"},
