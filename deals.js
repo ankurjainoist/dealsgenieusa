@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Super Mario Galaxy Movie – 9-Inch Yoshi Egg Playset with 1.5” Yoshi and Exclusive Fire Mario Action",c:"Toys",e:"🧸",dt:"Dec 7",r:1796635819500,l:"https://www.amazon.com/dp/B07KWVWX6L",img:"img/B07KWVWX6L.jpg"},
 {t:"Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796634019468,l:"https://www.amazon.com/dp/B0D635QLDY",img:"img/B0D635QLDY.jpg"},
 {t:"Shark FlexStyle, Air Multi-Styler & Drying System, Coanda, Black, HD440BK",c:"Home",e:"🏠",dt:"Dec 7",r:1796634019468,l:"https://www.amazon.com/dp/B0B9ZMZ65C",img:"img/B0B9ZMZ65C.jpg"},
 {t:"CRAFTSMAN V20 Cordless Electric Pruner, Pruning Shears for Gardening, 2 Ah Battery and Charger Included",c:"Tools",e:"🔧",dt:"Dec 7",r:1796634019468,l:"https://www.amazon.com/dp/B09VD26DVJ",img:"img/B09VD26DVJ.jpg"},
