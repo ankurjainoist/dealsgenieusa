@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toolant Magnetic Drill Bit Extensions",c:"Tools",e:"🔧",n:"Use code XKKEMK2J",dt:"Dec 7",r:1796648419524,l:"https://www.amazon.com/dp/B0FCF8RN1S",img:"img/B0FCF8RN1S.jpg"},
 {t:"Mnslnda Tesla USB Fast Charging Hubs",c:"Home",e:"🏠",n:"Use code TSLUS1204",dt:"Dec 7",r:1796646619664,l:"https://www.amazon.com/dp/B0HDM2RKK7",img:"img/B0HDM2RKK7.jpg"},
 {t:"LED Magnifying Glasses with Stands",c:"Home",e:"🏠",n:"50% off with code C6MBQGV4",dt:"Dec 7",r:1796646619664,l:"https://www.amazon.com/dp/B0GS9JJ9VY",img:"img/B0GS9JJ9VY.jpg"},
 {t:"PUQIANNA Firming Neck Creams",c:"Beauty",e:"💄",n:"Use code 2S9XPNNY",dt:"Dec 7",r:1796646619664,l:"https://www.amazon.com/dp/B0GB82V5QS",img:"img/B0GB82V5QS.jpg"},
