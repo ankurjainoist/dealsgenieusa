@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HOTO Rechargeable Camping Lanterns",c:"Home",e:"🏠",n:"52% off with code 136K862F",dt:"Dec 7",r:1796636950240,l:"https://www.amazon.com/dp/B0BCFMTQV5",img:"img/B0BCFMTQV5.jpg"},
 {t:"Anti-Vibration Washing Machine Pads",c:"Home",e:"🏠",n:"50% off with code ANTIPAD60OFF",dt:"Dec 7",r:1796636946576,l:"https://www.amazon.com/dp/B0HFN92QQF",img:"img/B0HFN92QQF.jpg"},
 {t:"LaView Security Cameras 4pcs, Home Security Camera Indoor 1080P, Wi-Fi Cameras Wired for Pet, Motion",c:"Pets",e:"🐾",dt:"Dec 7",r:1796636941014,l:"https://www.amazon.com/dp/B08JCS7QKL",img:"img/B08JCS7QKL.jpg"},
 {t:"Imagimake Mapology USA & World Map Puzzle, Learn Countries, Flags, Capitals",c:"Toys",e:"🧸",dt:"Dec 7",r:1796635819500,l:"https://www.amazon.com/dp/B08FRJQ9J1",img:"img/B08FRJQ9J1.jpg"},
