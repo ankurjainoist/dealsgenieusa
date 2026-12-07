@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Elf on the Shelf Harry Potter Sets",c:"Home",e:"🏠",dt:"Dec 7",r:1796662819670,l:"https://www.amazon.com/dp/B0GMKYSBQY",img:"img/B0GMKYSBQY.jpg"},
 {t:"Extra Long Collapsible Wagon Heavy Duty #ad",c:"Home",e:"🏠",n:"53% off with code TKCHT8CT",dt:"Dec 7",r:1796661019676,l:"https://www.amazon.com/dp/B0D4Q84PDC",img:"img/B0D4Q84PDC.jpg"},
 {t:"Folding Double Decker Wagon Heavy Duty #ad",c:"Home",e:"🏠",n:"53% off with code Q0ET5JC5",dt:"Dec 7",r:1796661019676,l:"https://www.amazon.com/dp/B0D4PTZZ81",img:"img/B0D4PTZZ81.jpg"},
 {t:"ACLIP Rechargeable EDC CLIP on Flashlight #ad",c:"Home",e:"🏠",n:"50% off with code 8TUD28AM",dt:"Dec 7",r:1796661019676,l:"https://www.amazon.com/dp/B0HDN2XJTZ",img:"img/B0HDN2XJTZ.jpg"},
