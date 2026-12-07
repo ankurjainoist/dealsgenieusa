@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Face Massager Rollers",c:"Health",e:"💊",n:"Use code HYTH0GX0",dt:"Dec 7",r:1796655619716,l:"https://www.amazon.com/dp/B0H7T7744P",img:"img/B0H7T7744P.jpg"},
 {t:"Cotton Baby Lounger Covers",c:"Baby",e:"👶",n:"Use code GNFA8WZR",dt:"Dec 7",r:1796655619716,l:"https://www.amazon.com/dp/B0HHWK6GZQ",img:"img/B0HHWK6GZQ.jpg"},
 {t:"SULIFEEL Rainbow Unicorn Inline Skates",c:"Home",e:"🏠",n:"40% off with code W5LXGD38",dt:"Dec 7",r:1796655619716,l:"https://www.amazon.com/dp/B0FC5M2SWT",img:"img/B0FC5M2SWT.jpg"},
 {t:"Great Boy Handheld Game Consoles",c:"Home",e:"🏠",n:"Use code UY8QFIME",dt:"Dec 7",r:1796655619716,l:"https://www.amazon.com/dp/B0FZTMR5KR",img:"img/B0FZTMR5KR.jpg"},
