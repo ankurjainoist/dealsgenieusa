@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pandora Band of Hearts Rings",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 7",r:1796662819670,l:"https://www.amazon.com/dp/B0C4RH8WTX",img:"img/B0C4RH8WTX.jpg"},
 {t:"Cetaphil Cracked Skin Repair Lotions",c:"Beauty",e:"💄",dt:"Dec 7",r:1796662819670,l:"https://www.amazon.com/dp/B093VRHLP5",img:"img/B093VRHLP5.jpg"},
 {t:"Elf on the Shelf Harry Potter Sets",c:"Home",e:"🏠",dt:"Dec 7",r:1796662819670,l:"https://www.amazon.com/dp/B0GMKYSBQY",img:"img/B0GMKYSBQY.jpg"},
 {t:"Extra Long Collapsible Wagon Heavy Duty #ad",c:"Home",e:"🏠",n:"53% off with code TKCHT8CT",dt:"Dec 7",r:1796661019676,l:"https://www.amazon.com/dp/B0D4Q84PDC",img:"img/B0D4Q84PDC.jpg"},
