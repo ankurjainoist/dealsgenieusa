@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"iBaby Smart Baby Monitors",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 6",r:1796617819491,l:"https://www.amazon.com/dp/B0FPWXKVTM",img:"img/B0FPWXKVTM.jpg"},
 {t:"4 Seater Wagon Stroller, Premium Stroller Wagon for 4 Kids, Foldable All-Terrain Wagon for Kids with Canopy",c:"Kids",e:"🎨",n:"45% off with code LBW2SY7Z",dt:"Dec 6",r:1796617819491,l:"https://www.amazon.com/dp/B0H1SD91TV",img:"img/B0H1SD91TV.jpg"},
 {t:"Mens Quarter Zip Pullover Sweatshirt",c:"Fashion",e:"👗",dt:"Dec 6",r:1796616019383,l:"https://www.amazon.com/dp/B0H5QK5181",img:"img/B0H5QK5181.jpg"},
 {t:"Velvet Christmas Ornaments (Dark Brown)",c:"Home",e:"🎄",n:"Use code IKQ4WU2C",dt:"Dec 6",r:1796616019383,l:"https://www.amazon.com/dp/B0FNKH9ZKP",img:"img/B0FNKH9ZKP.jpg"},
