@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ninja Belgian Waffle Makers",c:"Home",e:"🏠",dt:"Dec 6",r:1796616019383,l:"https://www.amazon.com/dp/B0B358VDZJ",img:"img/B0B358VDZJ.jpg"},
 {t:"Christmas Drawstring Gift Bags",c:"Home",e:"🎄",n:"42% off with code EMNQ5RVL",dt:"Dec 6",r:1796614219387,l:"https://www.amazon.com/dp/B0B5WKFW3K",img:"img/B0B5WKFW3K.jpg"},
 {t:"Folding Desks for Small Spaces",c:"Home",e:"🏠",dt:"Dec 6",r:1796614219387,l:"https://www.amazon.com/dp/B0HQHFTKHC",img:"img/B0HQHFTKHC.jpg"},
 {t:"WynWerth Retractable Ratchet Straps",c:"Home",e:"🏠",n:"45% off with code O244730N",dt:"Dec 6",r:1796614219387,l:"https://www.amazon.com/dp/B0H4Q6SVB6",img:"img/B0H4Q6SVB6.jpg"},
