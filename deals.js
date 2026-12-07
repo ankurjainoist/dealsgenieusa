@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ecozy Nugget Ice Makers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796644819471,l:"https://www.amazon.com/dp/B0F38G4SYV",img:"img/B0F38G4SYV.jpg"},
 {t:"Amazon Basics 65W Fast Charging USB-C Nano GaN Wall Charger, 1-Port PD 3.1 for Laptops, Tablets, Phones, White",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796644819471,l:"https://www.amazon.com/dp/B0DCZG33ZJ",img:"img/B0DCZG33ZJ.jpg"},
 {t:"Chuckle & Roar Giant Floor Puzzles",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 7",r:1796643019552,l:"https://www.amazon.com/dp/B0FTGQ4NYD",img:"img/B0FTGQ4NYD.jpg"},
 {t:"Garmin Speed Sensor 2, Bike Sensor to Monitor Speed, Black",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796643019552,l:"https://www.amazon.com/dp/B0DRWF6YRV",img:"img/B0DRWF6YRV.jpg"},
