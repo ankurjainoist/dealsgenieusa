@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Puma ST Runner Shoes",c:"Fashion",e:"👗",dt:"Dec 7",r:1796686219584,l:"https://www.amazon.com/dp/B0DG651G31",img:"img/B0DG651G31.jpg"},
 {t:"Sony INZONE H9 Wireless Over-Ear Noise Cancelling Gaming Headset, Black",c:"Home",e:"🏠",dt:"Dec 7",r:1796684419692,l:"https://www.amazon.com/dp/B0CJH3DJ36",img:"img/B0CJH3DJ36.jpg"},
 {t:"TENSPEED Portable Thermal Printers",c:"Home",e:"🏠",n:"40% off with code T7N0VRHL",dt:"Dec 7",r:1796684419692,l:"https://www.amazon.com/dp/B0H4PZB1SJ",img:"img/B0H4PZB1SJ.jpg"},
 {t:"Hydration Running Vests",c:"Home",e:"🏠",n:"Use code SEPY3EOW",dt:"Dec 7",r:1796684419692,l:"https://www.amazon.com/dp/B0HB8SJ5QV",img:"img/B0HB8SJ5QV.jpg"},
