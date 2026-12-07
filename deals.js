@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pacifica Body Mist Gift Set Strawberry Cream, Vanilla Whip & Amber Cocoa",c:"Beauty",e:"💄",dt:"Dec 7",r:1796621419635,l:"https://www.amazon.com/dp/B0HS81Y73Q",img:"img/B0HS81Y73Q.jpg"},
 {t:"X3 Wireless Gaming Headsets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796621419635,l:"https://www.amazon.com/dp/B0HF85BP2L",img:"img/B0HF85BP2L.jpg"},
 {t:"Phomemo Bluetooth Shipping Label Printers",c:"Electronics",e:"🔌",n:"Use code NYG3Q42U",dt:"Dec 7",r:1796619619643,l:"https://www.amazon.com/dp/B0GYPRBZ43",img:"img/B0GYPRBZ43.jpg"},
 {t:"TRULY SOFT Weston Stripe Brown 3 Piece King Quilt Set",c:"Home",e:"🏠",dt:"Dec 7",r:1796619619643,l:"https://www.amazon.com/dp/B0H2LVVDBT",img:"img/B0H2LVVDBT.jpg"},
