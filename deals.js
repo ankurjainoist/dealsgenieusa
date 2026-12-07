@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LaView Security Cameras 4pcs, Home Security Camera Indoor 1080P, Wi-Fi Cameras Wired for Pet, Motion",c:"Pets",e:"🐾",dt:"Dec 7",r:1796636941014,l:"https://www.amazon.com/dp/B08JCS7QKL",img:"img/B08JCS7QKL.jpg"},
 {t:"Imagimake Mapology USA & World Map Puzzle, Learn Countries, Flags, Capitals",c:"Toys",e:"🧸",dt:"Dec 7",r:1796635819500,l:"https://www.amazon.com/dp/B08FRJQ9J1",img:"img/B08FRJQ9J1.jpg"},
 {t:"Bright Starts Disney Baby Finding Nemo Sea of Activities Baby Activity Center Jumper with Interactive Toys",c:"Baby",e:"👶",dt:"Dec 7",r:1796635819500,l:"https://www.amazon.com/dp/B0153QBFJ0",img:"img/B0153QBFJ0.jpg"},
 {t:"Melissa & Doug PAW Patrol Wooden 4-in-1 Magnetic Wand Maze Board - FSC Certified",c:"Home",e:"🏠",dt:"Dec 7",r:1796635819500,l:"https://www.amazon.com/dp/B09RZ38XBK",img:"img/B09RZ38XBK.jpg"},
