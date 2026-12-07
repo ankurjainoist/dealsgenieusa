@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Yoofoss Baby Sleep Sacks",c:"Baby",e:"👶",n:"Use code 0TF9IDW3",dt:"Dec 7",r:1796652019578,l:"https://www.amazon.com/dp/B0HJ4HRB2X",img:"img/B0HJ4HRB2X.jpg"},
 {t:"GOOLOO F7 Jump Starters",c:"Home",e:"🏠",n:"43% off with code L362020S",dt:"Dec 7",r:1796652019578,l:"https://www.amazon.com/dp/B0HCV5CVN7",img:"img/B0HCV5CVN7.jpg"},
 {t:"Reinforced Palm Motorcycle Gloves",c:"Fashion",e:"👗",n:"Use code R0Q19O6A",dt:"Dec 7",r:1796652019578,l:"https://www.amazon.com/dp/B0HTJLV1HW",img:"img/B0HTJLV1HW.jpg"},
 {t:"Kynovire Coffee Metal Tin Signs",c:"Kitchen",e:"🍳",n:"Use code FBCS1205",dt:"Dec 7",r:1796650219644,l:"https://www.amazon.com/dp/B0H6B1H1W3",img:"img/B0H6B1H1W3.jpg"},
