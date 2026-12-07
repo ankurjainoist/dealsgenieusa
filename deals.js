@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Just for these RC cars #ad",c:"Auto",e:"🚗",dt:"Dec 7",r:1796659219675,l:"https://www.amazon.com/dp/B0HCHSCDR2",img:"img/B0HCHSCDR2.jpg"},
 {t:"Hot Hands Disposable Hand Warmers",c:"Home",e:"🏠",n:"Use code PMLEIY5F",dt:"Dec 7",r:1796659219675,l:"https://www.amazon.com/dp/B0HFZG18XZ",img:"img/B0HFZG18XZ.jpg"},
 {t:"57 Piece Hex Bit Socket Set for 18.99 #ad",c:"Home",e:"🏠",dt:"Dec 7",r:1796659219675,l:"https://www.amazon.com/dp/B0GF26MJTJ",img:"img/B0GF26MJTJ.jpg"},
 {t:"Extendable C9 Christmas Lights",c:"Home",e:"🎄",n:"Use code BYE79MI3",dt:"Dec 7",r:1796657419652,l:"https://www.amazon.com/dp/B0H698WSYX",img:"img/B0H698WSYX.jpg"},
