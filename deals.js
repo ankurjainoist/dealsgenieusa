@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Red Light Therapy for Face Mask",c:"Beauty",e:"💄",n:"Use code O4NI27ZM",dt:"Dec 7",r:1796686219584,l:"https://www.amazon.com/dp/B0GK8M4SQ2",img:"img/B0GK8M4SQ2.jpg"},
 {t:"Puma ST Runner Shoes",c:"Fashion",e:"👗",dt:"Dec 7",r:1796686219584,l:"https://www.amazon.com/dp/B0DG651G31",img:"img/B0DG651G31.jpg"},
 {t:"Sony INZONE H9 Wireless Over-Ear Noise Cancelling Gaming Headset, Black",c:"Home",e:"🏠",dt:"Dec 7",r:1796684419692,l:"https://www.amazon.com/dp/B0CJH3DJ36",img:"img/B0CJH3DJ36.jpg"},
 {t:"TENSPEED Portable Thermal Printers",c:"Home",e:"🏠",n:"40% off with code T7N0VRHL",dt:"Dec 7",r:1796684419692,l:"https://www.amazon.com/dp/B0H4PZB1SJ",img:"img/B0H4PZB1SJ.jpg"},
