@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"RunZero Snow Brush & Ice Scrapers",c:"Home",e:"🏠",n:"50% off with code 0IBZVU4F",dt:"Dec 7",r:1796679019638,l:"https://www.amazon.com/dp/B0HBRN64WC",img:"img/B0HBRN64WC.jpg"},
 {t:"Cholula Hot Sauce Variety Pack, Product of Mexico, Gift Set Includes Six 5 Fl Oz Signature Cholula Hot Sauces",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796679019638,l:"https://www.amazon.com/dp/B07FTTWDJS",img:"img/B07FTTWDJS.jpg"},
 {t:"LifeTree Muslin Swaddle Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796679019638,l:"https://www.amazon.com/dp/B09Y8SNJ15",img:"img/B09Y8SNJ15.jpg"},
 {t:"Sunrise Alarm Clock Sleep Aids",c:"Home",e:"🏠",n:"Use code 4MV1YH5B",dt:"Dec 7",r:1796677219653,l:"https://www.amazon.com/dp/B0GSVS1D1Z",img:"img/B0GSVS1D1Z.jpg"},
