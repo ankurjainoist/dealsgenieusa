@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Chuckle & Roar Giant Floor Puzzles",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 7",r:1796643019552,l:"https://www.amazon.com/dp/B0FTGQ4NYD",img:"img/B0FTGQ4NYD.jpg"},
 {t:"Garmin Speed Sensor 2, Bike Sensor to Monitor Speed, Black",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796643019552,l:"https://www.amazon.com/dp/B0DRWF6YRV",img:"img/B0DRWF6YRV.jpg"},
 {t:"JIAJIACIMI Bathroom Vanity Lights",c:"Home",e:"🏠",n:"Use code TUVYAJ8F",dt:"Dec 7",r:1796643019552,l:"https://www.amazon.com/dp/B0GKWJGGH9",img:"img/B0GKWJGGH9.jpg"},
 {t:"Winter Windshield Frost Covers",c:"Auto",e:"🚗",n:"50% off with code HGHCTO7F",dt:"Dec 7",r:1796641219585,l:"https://www.amazon.com/dp/B0HTNJSHJQ",img:"img/B0HTNJSHJQ.jpg"},
