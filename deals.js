@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Motorcycle Half Helmets",c:"Home",e:"🏠",n:"Use code DHDOH9VE",dt:"Dec 7",r:1796682619536,l:"https://www.amazon.com/dp/B0G4MJ268Y",img:"img/B0G4MJ268Y.jpg"},
 {t:"Thanksgiving Turkey Dishwasher Magnets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796682619536,l:"https://www.amazon.com/dp/B0FH4WZRY5",img:"img/B0FH4WZRY5.jpg"},
 {t:"Natures Bounty Biotin Hair Skin and Nails Vitamins, 120 Softgels",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 7",r:1796682619536,l:"https://www.amazon.com/dp/B009SZXM4E",img:"img/B009SZXM4E.jpg"},
 {t:"LINGDU V630 Dash Cams",c:"Home",e:"🏠",n:"50% off with code NDIINLLF",dt:"Dec 7",r:1796682619536,l:"https://www.amazon.com/dp/B0DKP1VY2W",img:"img/B0DKP1VY2W.jpg"},
