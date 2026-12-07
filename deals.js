@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"7-Piece Kitchen Knife Sets",c:"Kitchen",e:"🍳",n:"50% off with code 692O5DLR",dt:"Dec 7",r:1796636960810,l:"https://www.amazon.com/dp/B0FDWWLQJM",img:"img/B0FDWWLQJM.jpg"},
 {t:"Aoyosic Planet Crystal Ball Night Lights",c:"Home",e:"🏠",n:"40% off with code 73BU1EUS",dt:"Dec 7",r:1796636953647,l:"https://www.amazon.com/dp/B0D3WG815Q",img:"img/B0D3WG815Q.jpg"},
 {t:"HOTO Rechargeable Camping Lanterns",c:"Home",e:"🏠",n:"52% off with code 136K862F",dt:"Dec 7",r:1796636950240,l:"https://www.amazon.com/dp/B0BCFMTQV5",img:"img/B0BCFMTQV5.jpg"},
 {t:"Anti-Vibration Washing Machine Pads",c:"Home",e:"🏠",n:"50% off with code ANTIPAD60OFF",dt:"Dec 7",r:1796636946576,l:"https://www.amazon.com/dp/B0HFN92QQF",img:"img/B0HFN92QQF.jpg"},
