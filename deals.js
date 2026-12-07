@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cordless Electric Leaf Blowers",c:"Home",e:"🏠",n:"40% off with code PSZZ1CU5",dt:"Dec 7",r:1796675419738,l:"https://www.amazon.com/dp/B0HM36HHPR",img:"img/B0HM36HHPR.jpg"},
 {t:"National Tree Company 4ft Pre-Lit Flocked Downswept Christmas Forestree",c:"Home",e:"🎄",dt:"Dec 7",r:1796675419738,l:"https://www.amazon.com/dp/B00MVADPJK",img:"img/B00MVADPJK.jpg"},
 {t:"National Tree Company 4.5ft Pre-Lit Downswept Douglas Fir Christmas Tree",c:"Home",e:"🎄",dt:"Dec 7",r:1796675419738,l:"https://www.amazon.com/dp/B002Y1R3JY",img:"img/B002Y1R3JY.jpg"},
 {t:"AZO Vaginal Boric Acid Suppositories for Women, 600mg, 30 Count",c:"Fashion",e:"👗",dt:"Dec 7",r:1796673619660,l:"https://www.amazon.com/dp/B098JYL6FV",img:"img/B098JYL6FV.jpg"},
