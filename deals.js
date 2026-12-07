@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Beach Outfits",c:"Fashion",e:"👗",dt:"Dec 6",r:1796607019446,l:"https://www.amazon.com/dp/B0G6JMCRP5",img:"img/B0G6JMCRP5.jpg"},
 {t:"McCormick Pure Vanilla Extract, No Corn Syrup, Gluten Free, 16 fl oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796607019446,l:"https://www.amazon.com/dp/B005MIWPGC",img:"img/B005MIWPGC.jpg"},
 {t:"Rotary Cheese Graters (Black)",c:"Home",e:"🏠",n:"Use code E9XI5AED",dt:"Dec 6",r:1796607019446,l:"https://www.amazon.com/dp/B0G5DHK8BZ",img:"img/B0G5DHK8BZ.jpg"},
 {t:"Glow-in-the-Dark Rock Painting Kits",c:"Home",e:"🏠",dt:"Dec 6",r:1796607019446,l:"https://www.amazon.com/dp/B0BRNY9HZB",img:"img/B0BRNY9HZB.jpg"},
