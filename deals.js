@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Magnetic Building Blocks",c:"Toys",e:"🧸",n:"50% off with code K54OGBD0",dt:"Dec 7",r:1796619619643,l:"https://www.amazon.com/dp/B0BRB33JQN",img:"img/B0BRB33JQN.jpg"},
 {t:"CCCEI Pack of 2 Modular Power Tools Organizer, Drills and Battery Storage Wall Mount, Garage Shop",c:"Tools",e:"🔧",dt:"Dec 7",r:1796619619643,l:"https://www.amazon.com/dp/B0GVQGJJD3",img:"img/B0GVQGJJD3.jpg"},
 {t:"COLD PRESS JUICER SET",c:"Home",e:"🏠",n:"64% off with code 2XVKMX0R",dt:"Dec 6",r:1796617819491,l:"https://www.amazon.com/dp/B0G2W8Q2MZ",img:"img/B0G2W8Q2MZ.jpg"},
 {t:"iBaby Smart Baby Monitors",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 6",r:1796617819491,l:"https://www.amazon.com/dp/B0FPWXKVTM",img:"img/B0FPWXKVTM.jpg"},
