@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Shark FlexStyle, Air Multi-Styler & Drying System, Coanda, Black, HD440BK",c:"Home",e:"🏠",dt:"Dec 7",r:1796634019468,l:"https://www.amazon.com/dp/B0B9ZMZ65C",img:"img/B0B9ZMZ65C.jpg"},
 {t:"CRAFTSMAN V20 Cordless Electric Pruner, Pruning Shears for Gardening, 2 Ah Battery and Charger Included",c:"Tools",e:"🔧",dt:"Dec 7",r:1796634019468,l:"https://www.amazon.com/dp/B09VD26DVJ",img:"img/B09VD26DVJ.jpg"},
 {t:"GobiDex 8PCS Magnetic Figures, Creatures of Block World Toys Pack",c:"Toys",e:"🧸",dt:"Dec 7",r:1796634019468,l:"https://www.amazon.com/dp/B0FFSY3YS5",img:"img/B0FFSY3YS5.jpg"},
 {t:"Eight Saints Daydreamer Soothing Anti Aging Face Moisturizer, Fast Absorbing Oil Free Face Lotion With",c:"Beauty",e:"💄",dt:"Dec 7",r:1796632219694,l:"https://www.amazon.com/dp/B08YS48VXM",img:"img/B08YS48VXM.jpg"},
