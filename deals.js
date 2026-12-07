@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rainfall Shower Head Sets",c:"Home",e:"🏠",n:"Use code RKNRY63L",dt:"Dec 7",r:1796653819688,l:"https://www.amazon.com/dp/B0GYDPL9CJ",img:"img/B0GYDPL9CJ.jpg"},
 {t:"12 Port USB-C Charging Stations",c:"Home",e:"🏠",n:"Use code 400WHN0Y",dt:"Dec 7",r:1796652019578,l:"https://www.amazon.com/dp/B0CS6B2ZMP",img:"img/B0CS6B2ZMP.jpg"},
 {t:"Yoofoss Baby Sleep Sacks",c:"Baby",e:"👶",n:"Use code 0TF9IDW3",dt:"Dec 7",r:1796652019578,l:"https://www.amazon.com/dp/B0HJ4HRB2X",img:"img/B0HJ4HRB2X.jpg"},
 {t:"GOOLOO F7 Jump Starters",c:"Home",e:"🏠",n:"43% off with code L362020S",dt:"Dec 7",r:1796652019578,l:"https://www.amazon.com/dp/B0HCV5CVN7",img:"img/B0HCV5CVN7.jpg"},
