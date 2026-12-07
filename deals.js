@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ergonomic Office Chair Cushions",c:"Home",e:"🏠",n:"Use code OPHE9BS5",dt:"Dec 6",r:1796608819639,l:"https://www.amazon.com/dp/B0H75T7DZN",img:"img/B0H75T7DZN.jpg"},
 {t:"Scalloped Kitchen Rugs",c:"Kitchen",e:"🍳",n:"Use code D37VMI98",dt:"Dec 6",r:1796608819639,l:"https://www.amazon.com/dp/B0GHV6CVS3",img:"img/B0GHV6CVS3.jpg"},
 {t:"Womens Beach Outfits",c:"Fashion",e:"👗",dt:"Dec 6",r:1796607019446,l:"https://www.amazon.com/dp/B0G6JMCRP5",img:"img/B0G6JMCRP5.jpg"},
 {t:"McCormick Pure Vanilla Extract, No Corn Syrup, Gluten Free, 16 fl oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796607019446,l:"https://www.amazon.com/dp/B005MIWPGC",img:"img/B005MIWPGC.jpg"},
