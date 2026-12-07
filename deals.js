@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"FUJIFILM X Half Mirrorless Camera - Charcoal Silver",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796677219653,l:"https://www.amazon.com/dp/B0F9D321HT",img:"img/B0F9D321HT.jpg"},
 {t:"Neck and Shoulder Massagers with Heat",c:"Health",e:"💊",n:"Use code O5T09TJF",dt:"Dec 7",r:1796677219653,l:"https://www.amazon.com/dp/B0GXJZZMP3",img:"img/B0GXJZZMP3.jpg"},
 {t:"Cordless Electric Leaf Blowers",c:"Home",e:"🏠",n:"40% off with code PSZZ1CU5",dt:"Dec 7",r:1796675419738,l:"https://www.amazon.com/dp/B0HM36HHPR",img:"img/B0HM36HHPR.jpg"},
 {t:"National Tree Company 4ft Pre-Lit Flocked Downswept Christmas Forestree",c:"Home",e:"🎄",dt:"Dec 7",r:1796675419738,l:"https://www.amazon.com/dp/B00MVADPJK",img:"img/B00MVADPJK.jpg"},
