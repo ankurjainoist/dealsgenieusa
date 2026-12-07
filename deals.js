@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Aero Bear Ice Therapy Machines",c:"Health",e:"💊",n:"50% off with code U5YXV4CB",dt:"Dec 7",r:1796625019672,l:"https://www.amazon.com/dp/B0FY2HXCJX",img:"img/B0FY2HXCJX.jpg"},
 {t:"Honest Beauty Hydrogel Deep Hydration Hyaluronic Acid Serum, 1 fl oz",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 7",r:1796625019672,l:"https://www.amazon.com/dp/B09KL9SV91",img:"img/B09KL9SV91.jpg"},
 {t:"Mint Memory Foam MoUse Pads",c:"Home",e:"🏠",n:"Use code WI4XJWP3",dt:"Dec 7",r:1796623219394,l:"https://www.amazon.com/dp/B0HTSQ8SS1",img:"img/B0HTSQ8SS1.jpg"},
 {t:"NBA 2K27 - PlayStation 5",c:"Games",e:"🎮",dt:"Dec 7",r:1796623219394,l:"https://www.amazon.com/dp/B0H9Z71PJK",img:"img/B0H9Z71PJK.jpg"},
