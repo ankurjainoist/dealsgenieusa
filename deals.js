@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Xbox Rechargeable Battery Packs",c:"Games",e:"🎮",dt:"Dec 7",r:1796653819688,l:"https://www.amazon.com/dp/B0BPBCJ8G4",img:"img/B0BPBCJ8G4.jpg"},
 {t:"Organic Freeze Dried Strawberries",c:"Home",e:"🏠",n:"50% off with code MPIAWN5O",dt:"Dec 7",r:1796653819688,l:"https://www.amazon.com/dp/B0GVYBPN6W",img:"img/B0GVYBPN6W.jpg"},
 {t:"Rainfall Shower Head Sets",c:"Home",e:"🏠",n:"Use code RKNRY63L",dt:"Dec 7",r:1796653819688,l:"https://www.amazon.com/dp/B0GYDPL9CJ",img:"img/B0GYDPL9CJ.jpg"},
 {t:"12 Port USB-C Charging Stations",c:"Home",e:"🏠",n:"Use code 400WHN0Y",dt:"Dec 7",r:1796652019578,l:"https://www.amazon.com/dp/B0CS6B2ZMP",img:"img/B0CS6B2ZMP.jpg"},
