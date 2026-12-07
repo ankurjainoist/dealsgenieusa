@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Folding Double Decker Wagon Heavy Duty #ad",c:"Home",e:"🏠",n:"53% off with code Q0ET5JC5",dt:"Dec 7",r:1796661019676,l:"https://www.amazon.com/dp/B0D4PTZZ81",img:"img/B0D4PTZZ81.jpg"},
 {t:"ACLIP Rechargeable EDC CLIP on Flashlight #ad",c:"Home",e:"🏠",n:"50% off with code 8TUD28AM",dt:"Dec 7",r:1796661019676,l:"https://www.amazon.com/dp/B0HDN2XJTZ",img:"img/B0HDN2XJTZ.jpg"},
 {t:"DooGooCoo Snow Brush & Ice Scrapers",c:"Home",e:"🏠",n:"Use code GWVXEIJR",dt:"Dec 7",r:1796661019676,l:"https://www.amazon.com/dp/B0HBXDX2RW",img:"img/B0HBXDX2RW.jpg"},
 {t:"Just for these RC cars #ad",c:"Auto",e:"🚗",dt:"Dec 7",r:1796659219675,l:"https://www.amazon.com/dp/B0HCHSCDR2",img:"img/B0HCHSCDR2.jpg"},
