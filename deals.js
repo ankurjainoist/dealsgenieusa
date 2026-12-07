@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"B2prity Womens One Piece Swimdress Swimsuit Tummy Control Swim Dress Slimming Modest Bathing Suit Color Block",c:"Fashion",e:"👗",dt:"Dec 7",r:1796639419643,l:"https://www.amazon.com/dp/B0F2476NT4",img:"img/B0F2476NT4.jpg"},
 {t:"SEEQ Clear Protein Powder - Strawberry Lemonade - 35 Servings - 22g Clear Whey Protein Isolate - Zero Sugar -",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796637619697,l:"https://www.amazon.com/dp/B0GYQ8FWMP",img:"img/B0GYQ8FWMP.jpg"},
 {t:"Tommee Tippee Wide Latch Anti-Colic Newborn Bottle, Clear, 13 Piece Set",c:"Kitchen",e:"🍳",dt:"Dec 7",r:1796637619697,l:"https://www.amazon.com/dp/B0CQMHBV3R",img:"img/B0CQMHBV3R.jpg"},
 {t:"7-Piece Kitchen Knife Sets",c:"Kitchen",e:"🍳",n:"50% off with code 692O5DLR",dt:"Dec 7",r:1796636960810,l:"https://www.amazon.com/dp/B0FDWWLQJM",img:"img/B0FDWWLQJM.jpg"},
