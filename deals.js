@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kabibin Travel Laptop Backpacks",c:"Electronics",e:"🔌",n:"Use code 28VLNZAE",dt:"Dec 7",r:1796650219644,l:"https://www.amazon.com/dp/B0GVK37QXG",img:"img/B0GVK37QXG.jpg"},
 {t:"Wegear 30W USB-C Wall Chargers",c:"Electronics",e:"🔌",n:"Use code KZJEVX77",dt:"Dec 7",r:1796650219644,l:"https://www.amazon.com/dp/B0FH4XF4D8",img:"img/B0FH4XF4D8.jpg"},
 {t:"CaLefort Beverage Refrigerators (15 in)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796648419524,l:"https://www.amazon.com/dp/B0GYNZ7C44",img:"img/B0GYNZ7C44.jpg"},
 {t:"WillingHeart Rocket Ship Play Tents",c:"Toys",e:"🧸",n:"Use code HF28J5G0",dt:"Dec 7",r:1796648419524,l:"https://www.amazon.com/dp/B0DBHRZQMT",img:"img/B0DBHRZQMT.jpg"},
