@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nike Men’s Revolution 8 Road Running Shoes",c:"Fashion",e:"👗",dt:"Dec 6",r:1796601619594,l:"https://www.amazon.com/dp/B0DPHTWLLX",img:"img/B0DPHTWLLX.jpg"},
 {t:"Ficerd Quarter Zip Sweatshirts 2 Pack",c:"Fashion",e:"👗",dt:"Dec 6",r:1796601619594,l:"https://www.amazon.com/dp/B0H3N62PGG",img:"img/B0H3N62PGG.jpg"},
 {t:"Multicolor Christmas Light Strings",c:"Home",e:"🎄",n:"Use code X82D3LIE",dt:"Dec 6",r:1796601619594,l:"https://www.amazon.com/dp/B0H3PR36KQ",img:"img/B0H3PR36KQ.jpg"},
 {t:"Montessori Farm Electric Trains",c:"Home",e:"🏠",n:"43% off with code 2A81SYXD",dt:"Dec 6",r:1796601619594,l:"https://www.amazon.com/dp/B0FD3GXVZY",img:"img/B0FD3GXVZY.jpg"},
