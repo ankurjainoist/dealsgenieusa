@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Washable Area Rugs",c:"Home",e:"🏠",n:"50% off with code L9ZT7P1Y",dt:"Dec 6",r:1796610619621,l:"https://www.amazon.com/dp/B0HFZQD158",img:"img/B0HFZQD158.jpg"},
 {t:"Ninja Air Fryer Pros",c:"Kitchen",e:"🍳",dt:"Dec 6",r:1796610619621,l:"https://www.amazon.com/dp/B0CSZ7WBYW",img:"img/B0CSZ7WBYW.jpg"},
 {t:"Derma B Daily Moisture Body Oils",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796610619621,l:"https://www.amazon.com/dp/B07C38DN2Z",img:"img/B07C38DN2Z.jpg"},
 {t:"Petglad Waterproof Dog Winter Coats",c:"Pets",e:"🐾",n:"50% off with code 9DUNZO8U",dt:"Dec 6",r:1796610619621,l:"https://www.amazon.com/dp/B0FHKRHVGN",img:"img/B0FHKRHVGN.jpg"},
