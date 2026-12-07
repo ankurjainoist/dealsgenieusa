@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Leaf Liquid Plant Fertilizers",c:"Home",e:"🏠",n:"50% off with code 4I4YHEX3",dt:"Dec 7",r:1796626819914,l:"https://www.amazon.com/dp/B0H2DD2ST4",img:"img/B0H2DD2ST4.jpg"},
 {t:"Toner Kingdom Brother Printer Toners",c:"Home",e:"🏠",n:"Use code 6BW7Y2R7",dt:"Dec 7",r:1796626819914,l:"https://www.amazon.com/dp/B0H6ZNP4MR",img:"img/B0H6ZNP4MR.jpg"},
 {t:"DALSTRONG 8 Inch Chef Knives",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796626819914,l:"https://www.amazon.com/dp/B0CQPJTVFV",img:"img/B0CQPJTVFV.jpg"},
 {t:"Steel Tongue Drums (White)",c:"Home",e:"🏠",n:"50% off with code YX2A3T08",dt:"Dec 7",r:1796626819914,l:"https://www.amazon.com/dp/B0H1SQD6FB",img:"img/B0H1SQD6FB.jpg"},
