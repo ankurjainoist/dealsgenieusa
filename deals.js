@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kids Instant Print Cameras (Pink)",c:"Electronics",e:"🔌",n:"40% off with code V8BUNUSP",dt:"Dec 7",r:1796623219394,l:"https://www.amazon.com/dp/B0FMJVRDVC",img:"img/B0FMJVRDVC.jpg"},
 {t:"Eamefia Windshield Snow Covers",c:"Auto",e:"🚗",n:"Use code HZAIKM0Y",dt:"Dec 7",r:1796621419635,l:"https://www.amazon.com/dp/B0HT18FCLL",img:"img/B0HT18FCLL.jpg"},
 {t:"Cat Crack Catnip, Zoomie-Inducing Cat Nip, 100% Natural North American Made",c:"Pets",e:"🐾",dt:"Dec 7",r:1796621419635,l:"https://www.amazon.com/dp/B01N30MZJX",img:"img/B01N30MZJX.jpg"},
 {t:"Pacifica Body Mist Gift Set Strawberry Cream, Vanilla Whip & Amber Cocoa",c:"Beauty",e:"💄",dt:"Dec 7",r:1796621419635,l:"https://www.amazon.com/dp/B0HS81Y73Q",img:"img/B0HS81Y73Q.jpg"},
