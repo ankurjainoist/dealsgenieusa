@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Robot Vacuum and Mop",c:"Home",e:"🏠",n:"82% off with code QR8Z67BR",dt:"Dec 6",r:1796612419590,l:"https://www.amazon.com/dp/B0H3WNXCPW",img:"img/B0H3WNXCPW.jpg"},
 {t:"Handheld Portable Clothes Steamers",c:"Home",e:"🏠",n:"Use code PAWIB9FQ",dt:"Dec 6",r:1796612419590,l:"https://www.amazon.com/dp/B0HB9ZF4CW",img:"img/B0HB9ZF4CW.jpg"},
 {t:"Andrew Marc Womens Emerson Velvet Trim Belted Puffer Coat",c:"Fashion",e:"👗",dt:"Dec 6",r:1796612419590,l:"https://www.amazon.com/dp/B0HFHVCLMV",img:"img/B0HFHVCLMV.jpg"},
 {t:"Lighted Christmas Penguin Decorations",c:"Home",e:"🎄",n:"Use code CV87QKVD",dt:"Dec 6",r:1796612419590,l:"https://www.amazon.com/dp/B0FN7R47L1",img:"img/B0FN7R47L1.jpg"},
