@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Phomemo Bluetooth Shipping Label Printers",c:"Electronics",e:"🔌",n:"Use code NYG3Q42U",dt:"Dec 7",r:1796619619643,l:"https://www.amazon.com/dp/B0GYPRBZ43",img:"img/B0GYPRBZ43.jpg"},
 {t:"TRULY SOFT Weston Stripe Brown 3 Piece King Quilt Set",c:"Home",e:"🏠",dt:"Dec 7",r:1796619619643,l:"https://www.amazon.com/dp/B0H2LVVDBT",img:"img/B0H2LVVDBT.jpg"},
 {t:"Magnetic Building Blocks",c:"Toys",e:"🧸",n:"50% off with code K54OGBD0",dt:"Dec 7",r:1796619619643,l:"https://www.amazon.com/dp/B0BRB33JQN",img:"img/B0BRB33JQN.jpg"},
 {t:"CCCEI Pack of 2 Modular Power Tools Organizer, Drills and Battery Storage Wall Mount, Garage Shop",c:"Tools",e:"🔧",dt:"Dec 7",r:1796619619643,l:"https://www.amazon.com/dp/B0GVQGJJD3",img:"img/B0GVQGJJD3.jpg"},
