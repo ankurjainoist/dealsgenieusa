@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bright Starts Disney Baby Finding Nemo Sea of Activities Baby Activity Center Jumper with Interactive Toys",c:"Baby",e:"👶",dt:"Dec 7",r:1796635819500,l:"https://www.amazon.com/dp/B0153QBFJ0",img:"img/B0153QBFJ0.jpg"},
 {t:"Melissa & Doug PAW Patrol Wooden 4-in-1 Magnetic Wand Maze Board - FSC Certified",c:"Home",e:"🏠",dt:"Dec 7",r:1796635819500,l:"https://www.amazon.com/dp/B09RZ38XBK",img:"img/B09RZ38XBK.jpg"},
 {t:"The Super Mario Galaxy Movie – 9-Inch Yoshi Egg Playset with 1.5” Yoshi and Exclusive Fire Mario Action",c:"Toys",e:"🧸",dt:"Dec 7",r:1796635819500,l:"https://www.amazon.com/dp/B07KWVWX6L",img:"img/B07KWVWX6L.jpg"},
 {t:"Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796634019468,l:"https://www.amazon.com/dp/B0D635QLDY",img:"img/B0D635QLDY.jpg"},
