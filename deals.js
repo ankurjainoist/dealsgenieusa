@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rain Jacket",c:"Home",e:"🏠",n:"40% off with code PGS1MD8V",dt:"Dec 6",r:1796605219451,l:"https://www.amazon.com/dp/B0CF456N31",img:"img/B0CF456N31.jpg"},
 {t:"iBaby i20 Smart Baby Monitors",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 6",r:1796603419598,l:"https://www.amazon.com/dp/B0F7KGDQKK",img:"img/B0F7KGDQKK.jpg"},
 {t:"WORKPRO Cordless Tire Inflators",c:"Auto",e:"🚗",n:"Use code S0L5ZXZI",dt:"Dec 6",r:1796603419598,l:"https://www.amazon.com/dp/B0FNW4D2HF",img:"img/B0FNW4D2HF.jpg"},
 {t:"Nike Men’s Revolution 8 Road Running Shoes",c:"Fashion",e:"👗",dt:"Dec 6",r:1796601619594,l:"https://www.amazon.com/dp/B0DPHTWLLX",img:"img/B0DPHTWLLX.jpg"},
