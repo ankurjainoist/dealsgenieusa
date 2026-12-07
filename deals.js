@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"StorageWorks Wooden Hangers",c:"Home",e:"🏠",n:"Use code XI07QKP9",dt:"Dec 7",r:1796641219585,l:"https://www.amazon.com/dp/B0GQL8R9BD",img:"img/B0GQL8R9BD.jpg"},
 {t:"12pcs Cold White Mini LED Spot Lights, 6000K Under Cabinet Lights, Mini Spotlights Display Light for Painting",c:"Home",e:"🏠",dt:"Dec 7",r:1796639419643,l:"https://www.amazon.com/dp/B0CTSDF2YR",img:"img/B0CTSDF2YR.jpg"},
 {t:"Washable Pee Pads & Puppy Blankets",c:"Pets",e:"🐾",n:"50% off with code UQY9MCTW",dt:"Dec 7",r:1796639419643,l:"https://www.amazon.com/dp/B0HB4KV5Q9",img:"img/B0HB4KV5Q9.jpg"},
 {t:"Yxbhhym-Black and White Wall Art Zen Décor Canvas Print Daisy Poster Painting Flower Stone Picture Meditation",c:"Kids",e:"🎨",dt:"Dec 7",r:1796639419643,l:"https://www.amazon.com/dp/B0C2HC2KKK",img:"img/B0C2HC2KKK.jpg"},
