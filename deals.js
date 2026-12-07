@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AZO Vaginal Boric Acid Suppositories for Women, 600mg, 30 Count",c:"Fashion",e:"👗",dt:"Dec 7",r:1796673619660,l:"https://www.amazon.com/dp/B098JYL6FV",img:"img/B098JYL6FV.jpg"},
 {t:"Heavy Duty Garage Organizers",c:"Home",e:"🏠",n:"Use code FF3EH5Q6",dt:"Dec 7",r:1796673619660,l:"https://www.amazon.com/dp/B0D3HQVSV5",img:"img/B0D3HQVSV5.jpg"},
 {t:"Kitsure Toy Storage Organizer, 61.7 inW, 16 Bins, White",c:"Toys",e:"🧸",n:"Use code TOYORG50",dt:"Dec 7",r:1796673619660,l:"https://www.amazon.com/dp/B0H8P9W5YX",img:"img/B0H8P9W5YX.jpg"},
 {t:"BEAUTE DE PROVENCE Honeysuckle Scented Body Oil for Women, Face & Hair",c:"Beauty",e:"💄",dt:"Dec 7",r:1796673619660,l:"https://www.amazon.com/dp/B07JH7DD1H",img:"img/B07JH7DD1H.jpg"},
