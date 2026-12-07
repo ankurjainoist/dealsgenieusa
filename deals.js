@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kynovire Coffee Metal Tin Signs",c:"Kitchen",e:"🍳",n:"Use code FBCS1205",dt:"Dec 7",r:1796650219644,l:"https://www.amazon.com/dp/B0H6B1H1W3",img:"img/B0H6B1H1W3.jpg"},
 {t:"PADOOR Non-Slip Stair Treads",c:"Home",e:"🏠",n:"50% off with code HRVQSIF4",dt:"Dec 7",r:1796650219644,l:"https://www.amazon.com/dp/B0FBGHZYY7",img:"img/B0FBGHZYY7.jpg"},
 {t:"Kabibin Travel Laptop Backpacks",c:"Electronics",e:"🔌",n:"Use code 28VLNZAE",dt:"Dec 7",r:1796650219644,l:"https://www.amazon.com/dp/B0GVK37QXG",img:"img/B0GVK37QXG.jpg"},
 {t:"Wegear 30W USB-C Wall Chargers",c:"Electronics",e:"🔌",n:"Use code KZJEVX77",dt:"Dec 7",r:1796650219644,l:"https://www.amazon.com/dp/B0FH4XF4D8",img:"img/B0FH4XF4D8.jpg"},
