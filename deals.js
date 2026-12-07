@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Derma B Daily Moisture Body Oils",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 6",r:1796610619621,l:"https://www.amazon.com/dp/B07C38DN2Z",img:"img/B07C38DN2Z.jpg"},
 {t:"Petglad Waterproof Dog Winter Coats",c:"Pets",e:"🐾",n:"50% off with code 9DUNZO8U",dt:"Dec 6",r:1796610619621,l:"https://www.amazon.com/dp/B0FHKRHVGN",img:"img/B0FHKRHVGN.jpg"},
 {t:"Home Organization Storage Sets",c:"Home",e:"🏠",n:"Use code BV22OSKQ",dt:"Dec 6",r:1796608819639,l:"https://www.amazon.com/dp/B0H3LRXM25",img:"img/B0H3LRXM25.jpg"},
 {t:"CVLIFE Rifle Slings with Shell Holders",c:"Home",e:"🏠",n:"Use code PTP3QO8B",dt:"Dec 6",r:1796608819639,l:"https://www.amazon.com/dp/B0GS9KD5F2",img:"img/B0GS9KD5F2.jpg"},
