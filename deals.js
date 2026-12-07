@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LifeTree Muslin Swaddle Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796679019638,l:"https://www.amazon.com/dp/B09Y8SNJ15",img:"img/B09Y8SNJ15.jpg"},
 {t:"Sunrise Alarm Clock Sleep Aids",c:"Home",e:"🏠",n:"Use code 4MV1YH5B",dt:"Dec 7",r:1796677219653,l:"https://www.amazon.com/dp/B0GSVS1D1Z",img:"img/B0GSVS1D1Z.jpg"},
 {t:"FUJIFILM X Half Mirrorless Camera - Charcoal Silver",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796677219653,l:"https://www.amazon.com/dp/B0F9D321HT",img:"img/B0F9D321HT.jpg"},
 {t:"Neck and Shoulder Massagers with Heat",c:"Health",e:"💊",n:"Use code O5T09TJF",dt:"Dec 7",r:1796677219653,l:"https://www.amazon.com/dp/B0GXJZZMP3",img:"img/B0GXJZZMP3.jpg"},
