@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SULIFEEL Rainbow Unicorn Inline Skates",c:"Home",e:"🏠",n:"40% off with code W5LXGD38",dt:"Dec 7",r:1796655619716,l:"https://www.amazon.com/dp/B0FC5M2SWT",img:"img/B0FC5M2SWT.jpg"},
 {t:"Great Boy Handheld Game Consoles",c:"Home",e:"🏠",n:"Use code UY8QFIME",dt:"Dec 7",r:1796655619716,l:"https://www.amazon.com/dp/B0FZTMR5KR",img:"img/B0FZTMR5KR.jpg"},
 {t:"Xbox Rechargeable Battery Packs",c:"Games",e:"🎮",dt:"Dec 7",r:1796653819688,l:"https://www.amazon.com/dp/B0BPBCJ8G4",img:"img/B0BPBCJ8G4.jpg"},
 {t:"Organic Freeze Dried Strawberries",c:"Home",e:"🏠",n:"50% off with code MPIAWN5O",dt:"Dec 7",r:1796653819688,l:"https://www.amazon.com/dp/B0GVYBPN6W",img:"img/B0GVYBPN6W.jpg"},
