@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"RC Drone Quadcopter Drones with 360 Degree Flip, 90 Degree Surround Flight",c:"Home",e:"🏠",n:"50% off with code 1126EXQF",dt:"Dec 7",r:1796680819639,l:"https://www.amazon.com/dp/B0HTDX5L4R",img:"img/B0HTDX5L4R.jpg"},
 {t:"22 in 1 Montessori Activity Cube",c:"Home",e:"🏠",n:"43% off with code 8C61HR19",dt:"Dec 7",r:1796680819639,l:"https://www.amazon.com/dp/B0FSXJZTQ1",img:"img/B0FSXJZTQ1.jpg"},
 {t:"6 Pack Christmas Diamond Painting Kit",c:"Home",e:"🎄",n:"50% off with code LSDDJJ4U",dt:"Dec 7",r:1796680819639,l:"https://www.amazon.com/dp/B0HCNRMR4Y",img:"img/B0HCNRMR4Y.jpg"},
 {t:"RunZero Snow Brush & Ice Scrapers",c:"Home",e:"🏠",n:"50% off with code 0IBZVU4F",dt:"Dec 7",r:1796679019638,l:"https://www.amazon.com/dp/B0HBRN64WC",img:"img/B0HBRN64WC.jpg"},
