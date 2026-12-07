@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LED Magnifying Glasses with Stands",c:"Home",e:"🏠",n:"50% off with code C6MBQGV4",dt:"Dec 7",r:1796646619664,l:"https://www.amazon.com/dp/B0GS9JJ9VY",img:"img/B0GS9JJ9VY.jpg"},
 {t:"PUQIANNA Firming Neck Creams",c:"Beauty",e:"💄",n:"Use code 2S9XPNNY",dt:"Dec 7",r:1796646619664,l:"https://www.amazon.com/dp/B0GB82V5QS",img:"img/B0GB82V5QS.jpg"},
 {t:"Soeos Himalayan Pink Salt 80 oz (5 lb), Fine Grain Kosher Salt for Cooking",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 7",r:1796646619664,l:"https://www.amazon.com/dp/B0GR6P4W55",img:"img/B0GR6P4W55.jpg"},
 {t:"Finish Quantum Dishwasher Pods, Dish Detergent, Fresh Scent, 100ct",c:"Grocery",e:"🛒",n:"Subscribe & Save available",dt:"Dec 7",r:1796644819471,l:"https://www.amazon.com/dp/B0GR6M1Q5C",img:"img/B0GR6M1Q5C.jpg"},
