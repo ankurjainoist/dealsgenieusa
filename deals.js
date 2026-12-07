@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Extendable C9 Christmas Lights",c:"Home",e:"🎄",n:"Use code BYE79MI3",dt:"Dec 7",r:1796657419652,l:"https://www.amazon.com/dp/B0H698WSYX",img:"img/B0H698WSYX.jpg"},
 {t:"Swarovski Annual Edition Ornament 2026",c:"Home",e:"🏠",dt:"Dec 7",r:1796657419652,l:"https://www.amazon.com/dp/B09XK1KFYV",img:"img/B09XK1KFYV.jpg"},
 {t:"Honda CR-V Phone Mounts",c:"Home",e:"🏠",n:"Use code C531QJJ1",dt:"Dec 7",r:1796657419652,l:"https://www.amazon.com/dp/B0F8QCW6SG",img:"img/B0F8QCW6SG.jpg"},
 {t:"Heavy Duty Moving Bags 6 Pack - Extra Thick 180GSM Waterproof Storage Totes - Strong Zipper & Wrap-Around",c:"Fashion",e:"👗",dt:"Dec 7",r:1796657419652,l:"https://www.amazon.com/dp/B0CM3B11YN",img:"img/B0CM3B11YN.jpg"},
