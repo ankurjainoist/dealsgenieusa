@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MGGMOKAY Leather Driving Gloves",c:"Fashion",e:"👗",dt:"Dec 7",r:1796671819723,l:"https://www.amazon.com/dp/B08DL1P89Z",img:"img/B08DL1P89Z.jpg"},
 {t:"The Children’s Place Baby and Kids’ Sibling Matching Christmas Pajama Sets, Cotton",c:"Baby",e:"🎄",dt:"Dec 7",r:1796670019730,l:"https://www.amazon.com/dp/B0HC8BV749",img:"img/B0HC8BV749.jpg"},
 {t:"Funko POP! & Buddy: Supergirl with Puppy Krypto",c:"Pets",e:"🐾",dt:"Dec 7",r:1796670019730,l:"https://www.amazon.com/dp/B0FPN14YWR",img:"img/B0FPN14YWR.jpg"},
 {t:"Silicone Stove Gap Covers",c:"Home",e:"🏠",n:"50% off with code KJ3LLI2T",dt:"Dec 7",r:1796670019730,l:"https://www.amazon.com/dp/B08S718HLF",img:"img/B08S718HLF.jpg"},
