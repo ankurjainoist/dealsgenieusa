@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Velvet Christmas Ornaments (Dark Brown)",c:"Home",e:"🎄",n:"Use code IKQ4WU2C",dt:"Dec 6",r:1796616019383,l:"https://www.amazon.com/dp/B0FNKH9ZKP",img:"img/B0FNKH9ZKP.jpg"},
 {t:"Beilastarx Glass Baby Bottles",c:"Baby",e:"👶",n:"Coupon: 40% off",dt:"Dec 6",r:1796616019383,l:"https://www.amazon.com/dp/B0DR8G7655",img:"img/B0DR8G7655.jpg"},
 {t:"Ninja Belgian Waffle Makers",c:"Home",e:"🏠",dt:"Dec 6",r:1796616019383,l:"https://www.amazon.com/dp/B0B358VDZJ",img:"img/B0B358VDZJ.jpg"},
 {t:"Christmas Drawstring Gift Bags",c:"Home",e:"🎄",n:"42% off with code EMNQ5RVL",dt:"Dec 6",r:1796614219387,l:"https://www.amazon.com/dp/B0B5WKFW3K",img:"img/B0B5WKFW3K.jpg"},
