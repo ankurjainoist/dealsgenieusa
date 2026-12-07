@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Miss Mouths Messy Eater Stain Treater Spray, Baby Stain Remover, 16 fl oz",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 7",r:1796630419444,l:"https://www.amazon.com/dp/B0BVXQQNBB",img:"img/B0BVXQQNBB.jpg"},
 {t:"SimplyFun Dreaming Dragon - A Game for Kids Based on Steady Hands, Concentration, and A Little Luck - 2 to 4",c:"Kids",e:"🎨",dt:"Dec 7",r:1796630419444,l:"https://www.amazon.com/dp/B0CFG64F1D",img:"img/B0CFG64F1D.jpg"},
 {t:"Libbey 12-Piece Stemless Wine Glass Party Set",c:"Home",e:"🏠",dt:"Dec 7",r:1796630419444,l:"https://www.amazon.com/dp/B00KIG3QVG",img:"img/B00KIG3QVG.jpg"},
 {t:"Hulkman Alpha85 Smart Portable Jump Starter, 2000A Battery Booster Pack with LED Display, Flashlight, 74Wh",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796628619491,l:"https://www.amazon.com/dp/B08M41FX48",img:"img/B08M41FX48.jpg"},
