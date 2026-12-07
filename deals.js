@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HOME GROWN 8 Herb Garden Kit, Indoor Growing Kit, Gardening Gifts for Women",c:"Fashion",e:"👗",dt:"Dec 7",r:1796628619491,l:"https://www.amazon.com/dp/B08KRPB8JM",img:"img/B08KRPB8JM.jpg"},
 {t:"Audio-Technica AT-LP60X-BK Fully Automatic Belt-Drive Stereo Turntable, Black, Hi-Fidelity, Plays 33-1/3 and",c:"Toys",e:"🧸",dt:"Dec 7",r:1796628619491,l:"https://www.amazon.com/dp/B07N3XJ66N",img:"img/B07N3XJ66N.jpg"},
 {t:"Leaf Liquid Plant Fertilizers",c:"Home",e:"🏠",n:"50% off with code 4I4YHEX3",dt:"Dec 7",r:1796626819914,l:"https://www.amazon.com/dp/B0H2DD2ST4",img:"img/B0H2DD2ST4.jpg"},
 {t:"Toner Kingdom Brother Printer Toners",c:"Home",e:"🏠",n:"Use code 6BW7Y2R7",dt:"Dec 7",r:1796626819914,l:"https://www.amazon.com/dp/B0H6ZNP4MR",img:"img/B0H6ZNP4MR.jpg"},
