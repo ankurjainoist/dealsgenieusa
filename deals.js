@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hydration Running Vests",c:"Home",e:"🏠",n:"Use code SEPY3EOW",dt:"Dec 7",r:1796684419692,l:"https://www.amazon.com/dp/B0HB8SJ5QV",img:"img/B0HB8SJ5QV.jpg"},
 {t:"Childrens Place Quarter Zip Sweaters",c:"Fashion",e:"👗",dt:"Dec 7",r:1796684419692,l:"https://www.amazon.com/dp/B0HC7VR3M2",img:"img/B0HC7VR3M2.jpg"},
 {t:"Motorcycle Half Helmets",c:"Home",e:"🏠",n:"Use code DHDOH9VE",dt:"Dec 7",r:1796682619536,l:"https://www.amazon.com/dp/B0G4MJ268Y",img:"img/B0G4MJ268Y.jpg"},
 {t:"Thanksgiving Turkey Dishwasher Magnets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796682619536,l:"https://www.amazon.com/dp/B0FH4WZRY5",img:"img/B0FH4WZRY5.jpg"},
