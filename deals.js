@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Funko POP! & Buddy: Supergirl with Puppy Krypto",c:"Pets",e:"🐾",dt:"Dec 7",r:1796670019730,l:"https://www.amazon.com/dp/B0FPN14YWR",img:"img/B0FPN14YWR.jpg"},
 {t:"Silicone Stove Gap Covers",c:"Home",e:"🏠",n:"50% off with code KJ3LLI2T",dt:"Dec 7",r:1796670019730,l:"https://www.amazon.com/dp/B08S718HLF",img:"img/B08S718HLF.jpg"},
 {t:"Ferrero Collection Assorted Chocolate Candy Gift Box, 24 Ct, 9.1 oz",c:"Grocery",e:"🛒",dt:"Dec 7",r:1796668219647,l:"https://www.amazon.com/dp/B01BDI89SW",img:"img/B01BDI89SW.jpg"},
 {t:"Multicolor C9 LED Christmas Bulbs",c:"Home",e:"🎄",n:"50% off with code JU8Y4M5O",dt:"Dec 7",r:1796668219647,l:"https://www.amazon.com/dp/B0HCNJQR4Q",img:"img/B0HCNJQR4Q.jpg"},
