@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"12pcs Cold White Mini LED Spot Lights, 6000K Under Cabinet Lights, Mini Spotlights Display Light for Painting",c:"Home",e:"🏠",dt:"Dec 7",r:1796639419643,l:"https://www.amazon.com/dp/B0CTSDF2YR",img:"img/B0CTSDF2YR.jpg"},
 {t:"Washable Pee Pads & Puppy Blankets",c:"Pets",e:"🐾",n:"50% off with code UQY9MCTW",dt:"Dec 7",r:1796639419643,l:"https://www.amazon.com/dp/B0HB4KV5Q9",img:"img/B0HB4KV5Q9.jpg"},
 {t:"Yxbhhym-Black and White Wall Art Zen Décor Canvas Print Daisy Poster Painting Flower Stone Picture Meditation",c:"Kids",e:"🎨",dt:"Dec 7",r:1796639419643,l:"https://www.amazon.com/dp/B0C2HC2KKK",img:"img/B0C2HC2KKK.jpg"},
 {t:"B2prity Womens One Piece Swimdress Swimsuit Tummy Control Swim Dress Slimming Modest Bathing Suit Color Block",c:"Fashion",e:"👗",dt:"Dec 7",r:1796639419643,l:"https://www.amazon.com/dp/B0F2476NT4",img:"img/B0F2476NT4.jpg"},
