@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LED Shop Light Tubes",c:"Home",e:"🏠",n:"Use code F4TMZNP9",dt:"Dec 8",r:1796731219507,l:"https://www.amazon.com/dp/B0FT83D6ND",img:"img/B0FT83D6ND.jpg"},
 {t:"Learning Resources Rainbow Reactions Preschool Science Lab",c:"Home",e:"🏠",dt:"Dec 8",r:1796731219507,l:"https://www.amazon.com/dp/B0C1TLFCKR",img:"img/B0C1TLFCKR.jpg"},
 {t:"Miracle Heart Magnetic iPhone Cases",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 8",r:1796731219507,l:"https://www.amazon.com/dp/B0FXM8QLGZ",img:"img/B0FXM8QLGZ.jpg"},
 {t:"Odoland Ski Boot Backpacks",c:"Home",e:"🏠",n:"Use code 7267974I",dt:"Dec 8",r:1796731219507,l:"https://www.amazon.com/dp/B0FMQVQKB9",img:"img/B0FMQVQKB9.jpg"},
