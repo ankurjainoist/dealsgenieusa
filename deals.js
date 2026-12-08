@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sony INZONE Buds Wireless Noise Cancelling Gaming Earbuds, Glass Purple",c:"Electronics",e:"🔌",dt:"Dec 8",r:1796711419540,l:"https://www.amazon.com/dp/B0GT6GXC7H",img:"img/B0GT6GXC7H.jpg"},
 {t:"SYLVOX 15.6 Inch Smart TVs",c:"Electronics",e:"🔌",n:"Use code SYLVOXKTW199",dt:"Dec 8",r:1796711419540,l:"https://www.amazon.com/dp/B0BP7TRGY4",img:"img/B0BP7TRGY4.jpg"},
 {t:"Maxi Dress",c:"Fashion",e:"👗",n:"59% off with code 3LY4NV9C",dt:"Dec 8",r:1796711419540,l:"https://www.amazon.com/dp/B0F59S2GWS",img:"img/B0F59S2GWS.jpg"},
 {t:"Stainless Steel Dog Collars",c:"Pets",e:"🐾",n:"45% off with code LTUH3B4D",dt:"Dec 8",r:1796711419540,l:"https://www.amazon.com/dp/B0BN6NF1G1",img:"img/B0BN6NF1G1.jpg"},
