@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Avodvo Insulated Coffee Mugs",c:"Kitchen",e:"🍳",n:"Use code 9Z095EZC",dt:"Dec 7",r:1796704219635,l:"https://www.amazon.com/dp/B0FGXRCRRM",img:"img/B0FGXRCRRM.jpg"},
 {t:"DEWALT 192 Pcs. Mechanics Tool Set, 1/2, 1/4, 3/8 Socket Set, SAE and Metric Socket Wrench Set, Hard Shell",c:"Tools",e:"🔧",dt:"Dec 7",r:1796704219635,l:"https://www.amazon.com/dp/B01BHJE0J4",img:"img/B01BHJE0J4.jpg"},
 {t:"Rolling Teacher Tote Bag",c:"Fashion",e:"👗",n:"50% off with code 5PGRUEM7 (works on Beige White))",dt:"Dec 7",r:1796704219635,l:"https://www.amazon.com/dp/B0GYR8YD2G",img:"img/B0GYR8YD2G.jpg"},
 {t:"Gifthope Christmas Cookie Boxes",c:"Home",e:"🎄",n:"50% off with code E7HTVDAK",dt:"Dec 7",r:1796702419678,l:"https://www.amazon.com/dp/B0HFZJY81S",img:"img/B0HFZJY81S.jpg"},
