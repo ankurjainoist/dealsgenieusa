@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LSKINBATH Keratin Collagen Hair Masks",c:"Beauty",e:"💄",n:"40% off with code K8R22KHE",dt:"Dec 8",r:1796769019635,l:"https://www.amazon.com/dp/B0F548BWQL",img:"img/B0F548BWQL.jpg"},
 {t:"Onforu Solar Security Lights",c:"Home",e:"🏠",n:"Use code TF9ASULL",dt:"Dec 8",r:1796767219530,l:"https://www.amazon.com/dp/B0DFVYLWZT",img:"img/B0DFVYLWZT.jpg"},
 {t:"Gabby’s DollhoUse Fairylandia, Cakey Cat & Luli-Loo Rings 2-Pack Set",c:"Pets",e:"🐾",dt:"Dec 8",r:1796767219530,l:"https://www.amazon.com/dp/B0GGTSYPD5",img:"img/B0GGTSYPD5.jpg"},
 {t:"Christmas Elf Animatronic Plush Dolls",c:"Toys",e:"🎄",n:"Use code N8I83MP0",dt:"Dec 8",r:1796767219530,l:"https://www.amazon.com/dp/B0GKFFPSXK",img:"img/B0GKFFPSXK.jpg"},
