@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Amadaw Ford F150 Windshield Sun Shades",c:"Auto",e:"🚗",n:"80% off with code QMOHXL7W",dt:"Dec 8",r:1796729419445,l:"https://www.amazon.com/dp/B0H3L26R5X",img:"img/B0H3L26R5X.jpg"},
 {t:"Majestys Secret Pheromax Perfumes",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 8",r:1796729419445,l:"https://www.amazon.com/dp/B0D7BLKQDX",img:"img/B0D7BLKQDX.jpg"},
 {t:"OIASKET Woven Storage Baskets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796729419445,l:"https://www.amazon.com/dp/B0FQ2C62VC",img:"img/B0FQ2C62VC.jpg"},
 {t:"Toy Chois Leaf Blowers",c:"Toys",e:"🧸",n:"Use code COOT0DV3",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B07TWFYG5W",img:"img/B07TWFYG5W.jpg"},
