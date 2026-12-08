@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MIICASA Silicone Feeding Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796733019401,l:"https://www.amazon.com/dp/B0DFXTLJ9P",img:"img/B0DFXTLJ9P.jpg"},
 {t:"MUCAR VO6 Diagnostic Scanners",c:"Home",e:"🏠",n:"Use code MUCARVO6SD",dt:"Dec 8",r:1796733019401,l:"https://www.amazon.com/dp/B0CJ33NYSL",img:"img/B0CJ33NYSL.jpg"},
 {t:"ACORUS Flavor Confetti Tea Assortments",c:"Grocery",e:"🛒",n:"Clip the 50% coupon",dt:"Dec 8",r:1796733019401,l:"https://www.amazon.com/dp/B0BCGHJNQ7",img:"img/B0BCGHJNQ7.jpg"},
 {t:"LED Shop Light Tubes",c:"Home",e:"🏠",n:"Use code F4TMZNP9",dt:"Dec 8",r:1796731219507,l:"https://www.amazon.com/dp/B0FT83D6ND",img:"img/B0FT83D6ND.jpg"},
