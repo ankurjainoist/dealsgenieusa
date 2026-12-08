@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Witcaremed Smart Body Scales",c:"Electronics",e:"🔌",n:"Use code Z7LXQMLU",dt:"Dec 8",r:1796761819702,l:"https://www.amazon.com/dp/B0GD6G69XQ",img:"img/B0GD6G69XQ.jpg"},
 {t:"STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz, Flowstate 3-Position Lid, Cup Holder Compatible",c:"Home",e:"🏠",dt:"Dec 8",r:1796760020137,l:"https://www.amazon.com/dp/B0CP9YB3Q4",img:"img/B0CP9YB3Q4.jpg"},
 {t:"Calvin Klein Saige Triple Compartment Satchel, Java, One Size",c:"Home",e:"🏠",dt:"Dec 8",r:1796760020137,l:"https://www.amazon.com/dp/B0GRD2DBRH",img:"img/B0GRD2DBRH.jpg"},
 {t:"NICEPAPA Flip-Top Baby Bottles",c:"Baby",e:"👶",n:"Use code BEIBEIL50",dt:"Dec 8",r:1796760020137,l:"https://www.amazon.com/dp/B0H3V6BTFN",img:"img/B0H3V6BTFN.jpg"},
