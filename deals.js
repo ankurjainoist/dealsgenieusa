@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"11 PCS Christmas Village Set, Lighted Ceramic HoUses, Gold",c:"Home",e:"🎄",n:"50% off with code JXSJJBCO",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0HS9PPLVJ",img:"img/B0HS9PPLVJ.jpg"},
 {t:"4-Pack 8-Inch All Purpose Scissors for School & Office Supplies",c:"Home",e:"🏠",n:"40% off with code LUMUVJX3",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0H87WGNBM",img:"img/B0H87WGNBM.jpg"},
 {t:"Electric Conical Burr Coffee Grinder, Espresso,Anti-static,0.1s Timer",c:"Kitchen",e:"🍳",n:"43% off with code I740Q90W",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0H82PGV8W",img:"img/B0H82PGV8W.jpg"},
 {t:"Microdermabrasion Machine Pro",c:"Home",e:"🏠",n:"50% off with code SM7PSHBU",dt:"Dec 8",r:1796769019635,l:"https://www.amazon.com/dp/B0CCV6F6M1"},
