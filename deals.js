@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Magic Kit for Kids, Magician Costume, Hat, Wand, Beginner Magic Tricks Set",c:"Kids",e:"🎨",n:"30% off with code V0CZKROV",dt:"Dec 8",r:1796756419738,l:"https://www.amazon.com/dp/B0FPLQN2MB",img:"img/B0FPLQN2MB.jpg"},
 {t:"MYDAYS Inflatable Seat Cushions",c:"Home",e:"🏠",n:"Use code 112L1B1X",dt:"Dec 8",r:1796756419738,l:"https://www.amazon.com/dp/B0F9WN161P",img:"img/B0F9WN161P.jpg"},
 {t:"Sound & Light Baby Toy",c:"Baby",e:"👶",n:"50% off with code 50DPH49C",dt:"Dec 8",r:1796756419738,l:"https://www.amazon.com/dp/B0HFN9BHFN",img:"img/B0HFN9BHFN.jpg"},
 {t:"reliefRX Heating Pads",c:"Home",e:"🏠",n:"Use code HV19KXEH",dt:"Dec 8",r:1796754620075,l:"https://www.amazon.com/dp/B0GBSVH131",img:"img/B0GBSVH131.jpg"},
