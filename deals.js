@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3Pack Hydrating Hand Sanitizer",c:"Home",e:"🏠",n:"50% off with code CQASMFTK",dt:"Dec 8",r:1796765419669,l:"https://www.amazon.com/dp/B0HNW6DD5C",img:"img/B0HNW6DD5C.jpg"},
 {t:"Kitsch Argan Oil Shampoo for Hair Growth – Hydrating Hair Care – 12.3 oz",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 8",r:1796765419669,l:"https://www.amazon.com/dp/B0FWDTWVYG",img:"img/B0FWDTWVYG.jpg"},
 {t:"Bird Feeding Station Kit Bird Feeder Pole Wild Bird Feeder Kit with Squirrel Baffle and Suet Cage",c:"Home",e:"🏠",n:"40% off with code B5X3PNBL",dt:"Dec 8",r:1796765419669,l:"https://www.amazon.com/dp/B0BML97VVM",img:"img/B0BML97VVM.jpg"},
 {t:"Mini Axolotl Plush Toys",c:"Toys",e:"🧸",n:"Use code PMJPSC7T",dt:"Dec 8",r:1796763619895,l:"https://www.amazon.com/dp/B0H97DCMZF",img:"img/B0H97DCMZF.jpg"},
