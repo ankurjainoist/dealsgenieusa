@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Monster Hunter Stories 3: Twisted Reflection - Nintendo Switch 2",c:"Games",e:"🎮",dt:"Dec 8",r:1796709619423,l:"https://www.amazon.com/dp/B0FYR759TB",img:"img/B0FYR759TB.jpg"},
 {t:"Rociy Wireless Selfie Monitor Screens",c:"Electronics",e:"🔌",n:"40% off with code D9AHWTOB",dt:"Dec 8",r:1796709619423,l:"https://www.amazon.com/dp/B0H6WWMCFK",img:"img/B0H6WWMCFK.jpg"},
 {t:"Momcozy Baby Play Mats",c:"Baby",e:"👶",n:"Use code MCOZY2KF",dt:"Dec 8",r:1796709619423,l:"https://www.amazon.com/dp/B0F4X7DQBR",img:"img/B0F4X7DQBR.jpg"},
 {t:"Womens Oversized Jean Jacket",c:"Fashion",e:"👗",n:"50% off with code WKHZ2000",dt:"Dec 8",r:1796709619423,l:"https://www.amazon.com/dp/B0H6PD46LX",img:"img/B0H6PD46LX.jpg"},
