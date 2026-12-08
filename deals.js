@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"15” Clear Floating Shelves for Wall, 3 Pack Display Ledges",c:"Home",e:"🏠",dt:"Dec 8",r:1796754620075,l:"https://www.amazon.com/dp/B0G6Y34K6C",img:"img/B0G6Y34K6C.jpg"},
 {t:"Ergonomic Foot Rests with Massage Rollers",c:"Home",e:"🏠",n:"50% off with code EQFRVXT7",dt:"Dec 8",r:1796754620075,l:"https://www.amazon.com/dp/B0HSHHCWJB",img:"img/B0HSHHCWJB.jpg"},
 {t:"UGG womens Elea Spotted Slip-on",c:"Fashion",e:"👗",dt:"Dec 8",r:1796754620075,l:"https://www.amazon.com/dp/B0G3KT26YN",img:"img/B0G3KT26YN.jpg"},
 {t:"ComiComi Couch Covers for Dogs",c:"Pets",e:"🐾",n:"40% off with code 9ERFZBDR",dt:"Dec 8",r:1796752819702,l:"https://www.amazon.com/dp/B0H35ZXCDL",img:"img/B0H35ZXCDL.jpg"},
