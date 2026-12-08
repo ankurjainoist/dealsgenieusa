@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"4G Cellular Trail Cameras",c:"Electronics",e:"🔌",n:"Use code I99RQV8W",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B0FS6RXFGL",img:"img/B0FS6RXFGL.jpg"},
 {t:"NoeiiT Rechargeable Wall Sconces",c:"Home",e:"🏠",n:"45% off with code 3IGKCJEJ",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B0FM33CZJD",img:"img/B0FM33CZJD.jpg"},
 {t:"Freshcut Paper Advent Calendars",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 8",r:1796725819646,l:"https://www.amazon.com/dp/B0FDNRDNNK",img:"img/B0FDNRDNNK.jpg"},
 {t:"Dearfoams Womens Moritz Mountain Energy Return Technology Bootie",c:"Fashion",e:"👗",dt:"Dec 8",r:1796725819646,l:"https://www.amazon.com/dp/B0CFWCBHRQ",img:"img/B0CFWCBHRQ.jpg"},
