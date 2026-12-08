@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"OIASKET Woven Storage Baskets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796729419445,l:"https://www.amazon.com/dp/B0FQ2C62VC",img:"img/B0FQ2C62VC.jpg"},
 {t:"Toy Chois Leaf Blowers",c:"Toys",e:"🧸",n:"Use code COOT0DV3",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B07TWFYG5W",img:"img/B07TWFYG5W.jpg"},
 {t:"KernLite Boho Wall Sconces",c:"Home",e:"🏠",n:"Use code 5FYF0XN4",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B0FP1983MZ",img:"img/B0FP1983MZ.jpg"},
 {t:"4G Cellular Trail Cameras",c:"Electronics",e:"🔌",n:"Use code I99RQV8W",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B0FS6RXFGL",img:"img/B0FS6RXFGL.jpg"},
