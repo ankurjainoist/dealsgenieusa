@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TheraGun Therabody Prime 6th Gen Deep Tissue Massage Gun, Navy",c:"Home",e:"🏠",dt:"Dec 8",r:1796720419644,l:"https://www.amazon.com/dp/B0H78D8R9Q",img:"img/B0H78D8R9Q.jpg"},
 {t:"KitchenAid 5-Blade Fruit and Vegetable Spiralizer Attachment, KSM1APC",c:"Tools",e:"🔧",dt:"Dec 8",r:1796720419644,l:"https://www.amazon.com/dp/B00XPRRHYW",img:"img/B00XPRRHYW.jpg"},
 {t:"Reebok Womens Ankle Socks 6 Pack Soft Stretch Cushioned Athletic Socks",c:"Fashion",e:"👗",dt:"Dec 8",r:1796720419644,l:"https://www.amazon.com/dp/B0FCYT4VQC",img:"img/B0FCYT4VQC.jpg"},
 {t:"Hot Tools Black Gold Ionic 11/4 Inch Flat Iron",c:"Tools",e:"🔧",dt:"Dec 8",r:1796718619577,l:"https://www.amazon.com/dp/B07KSQZ4MR",img:"img/B07KSQZ4MR.jpg"},
