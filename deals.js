@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Car Jump Starters with Air Compressor",c:"Auto",e:"🚗",n:"Use code F6BF4465",dt:"Dec 7",r:1796693419435,l:"https://www.amazon.com/dp/B0GYRSF44T",img:"img/B0GYRSF44T.jpg"},
 {t:"Truly Beauty Unicorn Fruit Skin Brightening Deodorant, Aluminum-Free",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796693419435,l:"https://www.amazon.com/dp/B0DBZYFHY2",img:"img/B0DBZYFHY2.jpg"},
 {t:"Christmas Gift Boxes with Lids",c:"Home",e:"🎄",n:"40% off with code P4KM2CPA",dt:"Dec 7",r:1796693419435,l:"https://www.amazon.com/dp/B08DKQHQDT",img:"img/B08DKQHQDT.jpg"},
 {t:"Jamies Hive to Table - Honey Gift Set - Hot, Lemon and Cinnamon Flavored Honey Variety Pack, 36 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796693419435,l:"https://www.amazon.com/dp/B0DJRVPJTH",img:"img/B0DJRVPJTH.jpg"},
