@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NoeiiT Rechargeable Wall Sconces",c:"Home",e:"🏠",n:"45% off with code 3IGKCJEJ",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B0FM33CZJD",img:"img/B0FM33CZJD.jpg"},
 {t:"Freshcut Paper Advent Calendars",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 8",r:1796725819646,l:"https://www.amazon.com/dp/B0FDNRDNNK",img:"img/B0FDNRDNNK.jpg"},
 {t:"Dearfoams Womens Moritz Mountain Energy Return Technology Bootie",c:"Fashion",e:"👗",dt:"Dec 8",r:1796725819646,l:"https://www.amazon.com/dp/B0CFWCBHRQ",img:"img/B0CFWCBHRQ.jpg"},
 {t:"Pamo Babe Pack and Play Portable Crib Baby Playpen Foldable Playard for Infant Toddler with Mattress Pad",c:"Baby",e:"👶",dt:"Dec 8",r:1796725819646,l:"https://www.amazon.com/dp/B09ZDQ3C2Y",img:"img/B09ZDQ3C2Y.jpg"},
