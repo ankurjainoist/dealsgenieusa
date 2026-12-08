@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NEXHOME PRO Duvet Cover Set California King Linen Feel 100% Washed Cotton",c:"Home",e:"🏠",dt:"Dec 8",r:1796716819912,l:"https://www.amazon.com/dp/B0GCCR95CG",img:"img/B0GCCR95CG.jpg"},
 {t:"JBL Charge 6 Portable Speakers",c:"Electronics",e:"🔌",dt:"Dec 8",r:1796716819912,l:"https://www.amazon.com/dp/B0DN35M7S9",img:"img/B0DN35M7S9.jpg"},
 {t:"Mini Flocked Christmas Trees",c:"Home",e:"🎄",n:"Use code 43GFHC0M",dt:"Dec 8",r:1796716819912,l:"https://www.amazon.com/dp/B0C99KXNZT",img:"img/B0C99KXNZT.jpg"},
 {t:"SKLZ Pitching Machine, Improve Your Swing, Ideal for Baseball & Softball Drills, Develops Hitting Power and",c:"Tools",e:"🔧",dt:"Dec 8",r:1796716819912,l:"https://www.amazon.com/dp/B0047YO5O2",img:"img/B0047YO5O2.jpg"},
