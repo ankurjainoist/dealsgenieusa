@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"roborock F25 Ultra Steam Wet Dry Vacuum Mop, 356°F Steam, 187°F Hot Water",c:"Home",e:"🏠",dt:"Dec 8",r:1796722219630,l:"https://www.amazon.com/dp/B0FHHRXJ56",img:"img/B0FHHRXJ56.jpg"},
 {t:"Shark FlexStyle, Air Multi-Styler & Drying System, Black Cherry, HD457CR",c:"Home",e:"🏠",dt:"Dec 8",r:1796722219630,l:"https://www.amazon.com/dp/B0FDT1WVVK",img:"img/B0FDT1WVVK.jpg"},
 {t:"UGREEN 1080P Webcams",c:"Home",e:"🏠",n:"40% off with code GBTYPGSW",dt:"Dec 8",r:1796722219630,l:"https://www.amazon.com/dp/B0C76ZD7KV",img:"img/B0C76ZD7KV.jpg"},
 {t:"Grande Cosmetics GrandeHAIR Full Boost Shampoo & Conditioner - Sulfate-Free with Niacinamide, Biotin & Rice",c:"Beauty",e:"💄",dt:"Dec 8",r:1796720419644,l:"https://www.amazon.com/dp/B0CPKKGTZ7",img:"img/B0CPKKGTZ7.jpg"},
