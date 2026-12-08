@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Chicago Metallic 4-Piece Toaster Oven Bakeware Set",c:"Home",e:"🏠",dt:"Dec 8",r:1796742019699,l:"https://www.amazon.com/dp/B0001WPNA4",img:"img/B0001WPNA4.jpg"},
 {t:"AILIHEN Kids Bluetooth Headphones",c:"Electronics",e:"🔌",n:"Use code K13WPUOT",dt:"Dec 8",r:1796742019699,l:"https://www.amazon.com/dp/B0H5K8J8VN",img:"img/B0H5K8J8VN.jpg"},
 {t:"Mocowind Portable Nail Drills",c:"Tools",e:"🔧",n:"43% off with code J8X79E57",dt:"Dec 8",r:1796742019699,l:"https://www.amazon.com/dp/B0B3T5BD2K",img:"img/B0B3T5BD2K.jpg"},
 {t:"Lamicall MagSafe Tripod Stands",c:"Home",e:"🏠",n:"Use code LAMSTTP07",dt:"Dec 8",r:1796742019699,l:"https://www.amazon.com/dp/B0FLD92XLB",img:"img/B0FLD92XLB.jpg"},
