@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Jeostarky Brother TN920XL Toner Cartridges",c:"Home",e:"🏠",n:"Use code JRJVDS8U",dt:"Dec 8",r:1796713219533,l:"https://www.amazon.com/dp/B0H371KRKN",img:"img/B0H371KRKN.jpg"},
 {t:"Red Light Therapy Panels",c:"Health",e:"💊",n:"40% off with code 7YGD6UJJ",dt:"Dec 8",r:1796713219533,l:"https://www.amazon.com/dp/B0FVKRY2DD",img:"img/B0FVKRY2DD.jpg"},
 {t:"Sony INZONE Buds Wireless Noise Cancelling Gaming Earbuds, Glass Purple",c:"Electronics",e:"🔌",dt:"Dec 8",r:1796711419540,l:"https://www.amazon.com/dp/B0GT6GXC7H",img:"img/B0GT6GXC7H.jpg"},
 {t:"SYLVOX 15.6 Inch Smart TVs",c:"Electronics",e:"🔌",n:"Use code SYLVOXKTW199",dt:"Dec 8",r:1796711419540,l:"https://www.amazon.com/dp/B0BP7TRGY4",img:"img/B0BP7TRGY4.jpg"},
