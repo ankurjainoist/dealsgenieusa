@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Gift Boxes with Lids",c:"Home",e:"🎄",n:"40% off with code P4KM2CPA",dt:"Dec 7",r:1796693419435,l:"https://www.amazon.com/dp/B08DKQHQDT",img:"img/B08DKQHQDT.jpg"},
 {t:"Jamies Hive to Table - Honey Gift Set - Hot, Lemon and Cinnamon Flavored Honey Variety Pack, 36 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796693419435,l:"https://www.amazon.com/dp/B0DJRVPJTH",img:"img/B0DJRVPJTH.jpg"},
 {t:"Farberware 15-Piece Kitchen Knife Set, High-Carbon Stainless Steel Blades with Wood Block, Steak Knives",c:"Tools",e:"🔧",dt:"Dec 7",r:1796691619498,l:"https://www.amazon.com/dp/B007RWD11Y",img:"img/B007RWD11Y.jpg"},
 {t:"Flexispot 4-Cube Bookshelves",c:"Home",e:"🏠",n:"Use code FSBOOKSHELF",dt:"Dec 7",r:1796691619498,l:"https://www.amazon.com/dp/B0HC2MGM27",img:"img/B0HC2MGM27.jpg"},
