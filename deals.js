@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SKLZ Hitting Stick Batting Swing Trainer for Baseball and Softball, One-on-One Coaching Tool for Ball",c:"Tools",e:"🔧",dt:"Dec 7",r:1796704219635,l:"https://www.amazon.com/dp/B09SVP525S",img:"img/B09SVP525S.jpg"},
 {t:"Avodvo Insulated Coffee Mugs",c:"Kitchen",e:"🍳",n:"Use code 9Z095EZC",dt:"Dec 7",r:1796704219635,l:"https://www.amazon.com/dp/B0FGXRCRRM",img:"img/B0FGXRCRRM.jpg"},
 {t:"DEWALT 192 Pcs. Mechanics Tool Set, 1/2, 1/4, 3/8 Socket Set, SAE and Metric Socket Wrench Set, Hard Shell",c:"Tools",e:"🔧",dt:"Dec 7",r:1796704219635,l:"https://www.amazon.com/dp/B01BHJE0J4",img:"img/B01BHJE0J4.jpg"},
 {t:"Rolling Teacher Tote Bag",c:"Fashion",e:"👗",n:"50% off with code 5PGRUEM7 (works on Beige White))",dt:"Dec 7",r:1796704219635,l:"https://www.amazon.com/dp/B0GYR8YD2G",img:"img/B0GYR8YD2G.jpg"},
