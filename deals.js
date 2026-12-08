@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Flexispot 4-Cube Bookshelves",c:"Home",e:"🏠",n:"Use code FSBOOKSHELF",dt:"Dec 7",r:1796691619498,l:"https://www.amazon.com/dp/B0HC2MGM27",img:"img/B0HC2MGM27.jpg"},
 {t:"Christmas Hurricane Glass Candle Holder Sets",c:"Home",e:"🎄",n:"50% off with code 2B9TNC8B",dt:"Dec 7",r:1796691619498,l:"https://www.amazon.com/dp/B0HGLQCBPB",img:"img/B0HGLQCBPB.jpg"},
 {t:"1.1 Gallon Glass Food Storage Containers",c:"Home",e:"🏠",n:"30% off with code XCATIEMY",dt:"Dec 7",r:1796689819618,l:"https://www.amazon.com/dp/B0H8L4DPWZ",img:"img/B0H8L4DPWZ.jpg"},
 {t:"Sennheiser HD 599 Open-Back Wired Audiophile Headphones, Ivory",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796688019435,l:"https://www.amazon.com/dp/B01L1IICR2",img:"img/B01L1IICR2.jpg"},
