@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Clear Stadium Crossbody Bags",c:"Home",e:"🏠",n:"Use code 6231369S",dt:"Dec 7",r:1796697019384,l:"https://www.amazon.com/dp/B0H59Z4K3P",img:"img/B0H59Z4K3P.jpg"},
 {t:"Simply Asia Japanese Style Udon Noodles, 14 oz (Pack of 6)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796695219695,l:"https://www.amazon.com/dp/B0723BKMNQ"},
 {t:"Wonovate Karaoke Machines",c:"Home",e:"🏠",n:"Use code P4N8QUOJ",dt:"Dec 7",r:1796695219695,l:"https://www.amazon.com/dp/B0GSG14XWH",img:"img/B0GSG14XWH.jpg"},
 {t:"Foldable Pet Playpens",c:"Pets",e:"🐾",n:"50% off with code OF4IB4LI",dt:"Dec 7",r:1796695219695,l:"https://www.amazon.com/dp/B0FMDWNR4X",img:"img/B0FMDWNR4X.jpg"},
