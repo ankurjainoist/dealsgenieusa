@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Liene PixCut S1 Inspire Kit - All-in-One Color Sticker Printer & Cutting Machine, Thermal",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 8",r:1796707819720,l:"https://www.amazon.com/dp/B0GR9XDQRJ",img:"img/B0GR9XDQRJ.jpg"},
 {t:"Girls 2 Piece Dress Set",c:"Fashion",e:"👗",n:"40% off with code BB0CAS6L",dt:"Dec 8",r:1796707819720,l:"https://www.amazon.com/dp/B0FPG5CNCG",img:"img/B0FPG5CNCG.jpg"},
 {t:"TZ Stellar X2 Large Diaphragm Cardioid Condenser XLR Microphone",c:"Home",e:"🏠",dt:"Dec 8",r:1796706019487,l:"https://www.amazon.com/dp/B07ZVHBFNJ",img:"img/B07ZVHBFNJ.jpg"},
 {t:"DREO Tower Fan for Bedroom, 28ft/s Velocity, Ultra Quiet Fan, 8 Speeds",c:"Home",e:"🏠",dt:"Dec 8",r:1796706019487,l:"https://www.amazon.com/dp/B0BT7LPSBY",img:"img/B0BT7LPSBY.jpg"},
