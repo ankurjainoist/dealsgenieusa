@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rolling Teacher Tote Bag",c:"Fashion",e:"👗",n:"50% off with code 5PGRUEM7 (works on Beige White))",dt:"Dec 7",r:1796704219635,l:"https://www.amazon.com/dp/B0GYR8YD2G",img:"img/B0GYR8YD2G.jpg"},
 {t:"Gifthope Christmas Cookie Boxes",c:"Home",e:"🎄",n:"50% off with code E7HTVDAK",dt:"Dec 7",r:1796702419678,l:"https://www.amazon.com/dp/B0HFZJY81S",img:"img/B0HFZJY81S.jpg"},
 {t:"Versace Blue Jeans for Men Eau de Toilette Spray, 2.5 Ounce/75 ml",c:"Fashion",e:"👗",dt:"Dec 7",r:1796702419678,l:"https://www.amazon.com/dp/B07666NDHK",img:"img/B07666NDHK.jpg"},
 {t:"Rolling Cart With 8 Drawers",c:"Home",e:"🏠",n:"32% off with code ALYWW9GV",dt:"Dec 7",r:1796702419678,l:"https://www.amazon.com/dp/B0GVYGDX4V",img:"img/B0GVYGDX4V.jpg"},
