@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Elf Animatronic Plush Dolls",c:"Toys",e:"🎄",n:"Use code N8I83MP0",dt:"Dec 8",r:1796767219530,l:"https://www.amazon.com/dp/B0GKFFPSXK",img:"img/B0GKFFPSXK.jpg"},
 {t:"Christmas Cedar Garlands",c:"Home",e:"🎄",dt:"Dec 8",r:1796767219530,l:"https://www.amazon.com/dp/B0DXL1V577",img:"img/B0DXL1V577.jpg"},
 {t:"Pet Air Purifier for Home Large Room Up to 2240 Ft² in 1 Hr",c:"Pets",e:"🐾",n:"55% off with code PVL1W8T2",dt:"Dec 8",r:1796765419669,l:"https://www.amazon.com/dp/B0GYPD639L",img:"img/B0GYPD639L.jpg"},
 {t:"3Pack Hydrating Hand Sanitizer",c:"Home",e:"🏠",n:"50% off with code CQASMFTK",dt:"Dec 8",r:1796765419669,l:"https://www.amazon.com/dp/B0HNW6DD5C",img:"img/B0HNW6DD5C.jpg"},
