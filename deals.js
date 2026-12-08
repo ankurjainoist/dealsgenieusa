@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Crawling Crab Baby Toys",c:"Baby",e:"👶",n:"Use code NNJDD44C",dt:"Dec 8",r:1796740219694,l:"https://www.amazon.com/dp/B0GWR2ZF6B",img:"img/B0GWR2ZF6B.jpg"},
 {t:"Feiyueno Christmas Embroidery Kits",c:"Home",e:"🎄",n:"50% off with code NLPMYXA6",dt:"Dec 8",r:1796740219694,l:"https://www.amazon.com/dp/B0HJPRTBH5",img:"img/B0HJPRTBH5.jpg"},
 {t:"Stainless Steel Snack Boxes",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 8",r:1796738419510,l:"https://www.amazon.com/dp/B0HDCKC12N",img:"img/B0HDCKC12N.jpg"},
 {t:"Educational Insights Hot Dots Numberblocks 11-20 Kindergarten Math Workbook",c:"Home",e:"🏠",dt:"Dec 8",r:1796738419510,l:"https://www.amazon.com/dp/B0BXB6XL3D",img:"img/B0BXB6XL3D.jpg"},
