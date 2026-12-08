@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TZ Stellar X2 Large Diaphragm Cardioid Condenser XLR Microphone",c:"Home",e:"🏠",dt:"Dec 8",r:1796706019487,l:"https://www.amazon.com/dp/B07ZVHBFNJ",img:"img/B07ZVHBFNJ.jpg"},
 {t:"DREO Tower Fan for Bedroom, 28ft/s Velocity, Ultra Quiet Fan, 8 Speeds",c:"Home",e:"🏠",dt:"Dec 8",r:1796706019487,l:"https://www.amazon.com/dp/B0BT7LPSBY",img:"img/B0BT7LPSBY.jpg"},
 {t:"Hapbear High Density Yoga Mats",c:"Home",e:"🏠",n:"40% off with code KT2S06UJ",dt:"Dec 8",r:1796706019487,l:"https://www.amazon.com/dp/B0FFBBPVGW",img:"img/B0FFBBPVGW.jpg"},
 {t:"SKLZ Hitting Stick Batting Swing Trainer for Baseball and Softball, One-on-One Coaching Tool for Ball",c:"Tools",e:"🔧",dt:"Dec 7",r:1796704219635,l:"https://www.amazon.com/dp/B09SVP525S",img:"img/B09SVP525S.jpg"},
