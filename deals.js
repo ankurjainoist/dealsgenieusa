@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toy Chois Leaf Blowers",c:"Toys",e:"🧸",n:"Use code COOT0DV3",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B07TWFYG5W",img:"img/B07TWFYG5W.jpg"},
 {t:"KernLite Boho Wall Sconces",c:"Home",e:"🏠",n:"Use code 5FYF0XN4",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B0FP1983MZ",img:"img/B0FP1983MZ.jpg"},
 {t:"4G Cellular Trail Cameras",c:"Electronics",e:"🔌",n:"Use code I99RQV8W",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B0FS6RXFGL",img:"img/B0FS6RXFGL.jpg"},
 {t:"NoeiiT Rechargeable Wall Sconces",c:"Home",e:"🏠",n:"45% off with code 3IGKCJEJ",dt:"Dec 8",r:1796727619572,l:"https://www.amazon.com/dp/B0FM33CZJD",img:"img/B0FM33CZJD.jpg"},
