@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"1.1 Gallon Glass Food Storage Containers",c:"Home",e:"🏠",n:"30% off with code XCATIEMY",dt:"Dec 7",r:1796689819618,l:"https://www.amazon.com/dp/B0H8L4DPWZ",img:"img/B0H8L4DPWZ.jpg"},
 {t:"Sennheiser HD 599 Open-Back Wired Audiophile Headphones, Ivory",c:"Electronics",e:"🔌",dt:"Dec 7",r:1796688019435,l:"https://www.amazon.com/dp/B01L1IICR2",img:"img/B01L1IICR2.jpg"},
 {t:"Orthopedic Memory Foam Wedge Pillows",c:"Home",e:"🏠",n:"Use code R86EQ4LA",dt:"Dec 7",r:1796688019435,l:"https://www.amazon.com/dp/B0GY3MF364",img:"img/B0GY3MF364.jpg"},
 {t:"Resident Evil 3 - PlayStation 5",c:"Games",e:"🎮",dt:"Dec 7",r:1796688019435,l:"https://www.amazon.com/dp/B0DKWQ5WSZ",img:"img/B0DKWQ5WSZ.jpg"},
