@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Calvin Klein Saige Triple Compartment Satchel, Java, One Size",c:"Home",e:"🏠",dt:"Dec 8",r:1796760020137,l:"https://www.amazon.com/dp/B0GRD2DBRH",img:"img/B0GRD2DBRH.jpg"},
 {t:"NICEPAPA Flip-Top Baby Bottles",c:"Baby",e:"👶",n:"Use code BEIBEIL50",dt:"Dec 8",r:1796760020137,l:"https://www.amazon.com/dp/B0H3V6BTFN",img:"img/B0H3V6BTFN.jpg"},
 {t:"Amazon Essentials Disney, Marvel, Star Wars Boys and Toddlers’ Polar Fleece Full-Zip Mock Winter Outerwear",c:"Baby",e:"👶",dt:"Dec 8",r:1796760020137,l:"https://www.amazon.com/dp/B09R4XGQWG",img:"img/B09R4XGQWG.jpg"},
 {t:"1:14 RC Car - 50+ KPH High Speed 4WD 2.4GHz Remote Control Monster Truck",c:"Auto",e:"🚗",n:"35% off with code LWCPA1P9",dt:"Dec 8",r:1796758219542,l:"https://www.amazon.com/dp/B0HDPG7GFY",img:"img/B0HDPG7GFY.jpg"},
