@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Car Battery Jump Starters",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 8",r:1796749219486,l:"https://www.amazon.com/dp/B0GH5NHLP6",img:"img/B0GH5NHLP6.jpg"},
 {t:"Prettygarden Argyle Cardigans",c:"Home",e:"🏠",n:"Use code K30F9YYJ",dt:"Dec 8",r:1796749219486,l:"https://www.amazon.com/dp/B0GXB7QPLZ",img:"img/B0GXB7QPLZ.jpg"},
 {t:"Belle Poque Cropped Wool Cardigans",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796749219486,l:"https://www.amazon.com/dp/B0H9LYWP76",img:"img/B0H9LYWP76.jpg"},
 {t:"Magnetic Tile Building Blocks",c:"Toys",e:"🧸",n:"Use code CDUINF0F",dt:"Dec 8",r:1796749219486,l:"https://www.amazon.com/dp/B0G4LN6BYP",img:"img/B0G4LN6BYP.jpg"},
