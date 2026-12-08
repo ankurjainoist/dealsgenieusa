@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mocowind Portable Nail Drills",c:"Tools",e:"🔧",n:"43% off with code J8X79E57",dt:"Dec 8",r:1796742019699,l:"https://www.amazon.com/dp/B0B3T5BD2K",img:"img/B0B3T5BD2K.jpg"},
 {t:"Lamicall MagSafe Tripod Stands",c:"Home",e:"🏠",n:"Use code LAMSTTP07",dt:"Dec 8",r:1796742019699,l:"https://www.amazon.com/dp/B0FLD92XLB",img:"img/B0FLD92XLB.jpg"},
 {t:"MUPEAK Cordless Pressure Washers",c:"Home",e:"🏠",n:"Use code 6NWKG4FU",dt:"Dec 8",r:1796740219694,l:"https://www.amazon.com/dp/B0HJW2JRS8",img:"img/B0HJW2JRS8.jpg"},
 {t:"Holikme Mop Broom Holder Wall Mount Metal Pantry Organization and Storage Garden Kitchen Tool Organizer Wall",c:"Tools",e:"🔧",dt:"Dec 8",r:1796740219694,l:"https://www.amazon.com/dp/B0872XDMZS",img:"img/B0872XDMZS.jpg"},
