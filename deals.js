@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ComiComi Couch Covers for Dogs",c:"Pets",e:"🐾",n:"40% off with code 9ERFZBDR",dt:"Dec 8",r:1796752819702,l:"https://www.amazon.com/dp/B0H35ZXCDL",img:"img/B0H35ZXCDL.jpg"},
 {t:"CLIP-On Earbuds #ad",c:"Electronics",e:"🔌",n:"78% off with code 047ZT7FA",dt:"Dec 8",r:1796751019652,l:"https://www.amazon.com/dp/B0HQN9W5GG",img:"img/B0HQN9W5GG.jpg"},
 {t:"Babys bedtime essentials deserve a little love! This two-pack of ANYEDDE swaddle sleep sacks is a sweet",c:"Baby",e:"👶",n:"50% off with code QVYCNYIU",dt:"Dec 8",r:1796751019652,l:"https://www.amazon.com/dp/B0FC5C8B8Z",img:"img/B0FC5C8B8Z.jpg"},
 {t:"BTFBM Tracksuits",c:"Home",e:"🏠",dt:"Dec 8",r:1796751019652,l:"https://www.amazon.com/dp/B0H7C412JG",img:"img/B0H7C412JG.jpg"},
