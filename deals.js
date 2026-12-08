@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Garmin Forerunner 165, Running Smartwatch, 43mm, Black",c:"Home",e:"🏠",dt:"Dec 8",r:1796718619577,l:"https://www.amazon.com/dp/B0CT3SGHXL",img:"img/B0CT3SGHXL.jpg"},
 {t:"Litheli Electric Snow Shovel Cordless 20V, Lightweight Battery Powered Snow Blower with 4.0Ah Battery, Easy",c:"Electronics",e:"🔌",dt:"Dec 8",r:1796718619577,l:"https://www.amazon.com/dp/B0FS6FCR8G",img:"img/B0FS6FCR8G.jpg"},
 {t:"No Touch Forehead Thermometers",c:"Home",e:"🏠",n:"40% off with code X7IUASPK",dt:"Dec 8",r:1796718619577,l:"https://www.amazon.com/dp/B0CM2W2M42",img:"img/B0CM2W2M42.jpg"},
 {t:"NEXHOME PRO Duvet Cover Set California King Linen Feel 100% Washed Cotton",c:"Home",e:"🏠",dt:"Dec 8",r:1796716819912,l:"https://www.amazon.com/dp/B0GCCR95CG",img:"img/B0GCCR95CG.jpg"},
