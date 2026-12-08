@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"msi MAG 27C6FA 27-inch 1920 x 1080 (FHD), Rapid VA, Gaming Monitor 180Hz, AMD FreeSync, 0.5ms, HDMI",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 8",r:1796715019655,l:"https://www.amazon.com/dp/B0H1DQ3QH5",img:"img/B0H1DQ3QH5.jpg"},
 {t:"Alpine Corporation 48 in Mirror Waterfall Fountain, LED Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796715019655,l:"https://www.amazon.com/dp/B0FT7DWWDD",img:"img/B0FT7DWWDD.jpg"},
 {t:"360 Rotating Desk Cat Beds",c:"Pets",e:"🐾",n:"50% off with code CATBED88",dt:"Dec 8",r:1796715019655,l:"https://www.amazon.com/dp/B0GXB4TDGD",img:"img/B0GXB4TDGD.jpg"},
 {t:"CVLIFE Rubber Rifle Slings",c:"Home",e:"🏠",n:"50% off with code LDTC5BWU",dt:"Dec 8",r:1796713219533,l:"https://www.amazon.com/dp/B0FXX7W543",img:"img/B0FXX7W543.jpg"},
