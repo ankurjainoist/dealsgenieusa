@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Babys bedtime essentials deserve a little love! This two-pack of ANYEDDE swaddle sleep sacks is a sweet",c:"Baby",e:"👶",n:"50% off with code QVYCNYIU",dt:"Dec 8",r:1796751019652,l:"https://www.amazon.com/dp/B0FC5C8B8Z",img:"img/B0FC5C8B8Z.jpg"},
 {t:"BTFBM Tracksuits",c:"Home",e:"🏠",dt:"Dec 8",r:1796751019652,l:"https://www.amazon.com/dp/B0H7C412JG",img:"img/B0H7C412JG.jpg"},
 {t:"Car Battery Jump Starters",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 8",r:1796749219486,l:"https://www.amazon.com/dp/B0GH5NHLP6",img:"img/B0GH5NHLP6.jpg"},
 {t:"Prettygarden Argyle Cardigans",c:"Home",e:"🏠",n:"Use code K30F9YYJ",dt:"Dec 8",r:1796749219486,l:"https://www.amazon.com/dp/B0GXB7QPLZ",img:"img/B0GXB7QPLZ.jpg"},
