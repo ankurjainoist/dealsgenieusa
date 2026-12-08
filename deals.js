@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wonovate Karaoke Machines",c:"Home",e:"🏠",n:"Use code P4N8QUOJ",dt:"Dec 7",r:1796695219695,l:"https://www.amazon.com/dp/B0GSG14XWH",img:"img/B0GSG14XWH.jpg"},
 {t:"Foldable Pet Playpens",c:"Pets",e:"🐾",n:"50% off with code OF4IB4LI",dt:"Dec 7",r:1796695219695,l:"https://www.amazon.com/dp/B0FMDWNR4X",img:"img/B0FMDWNR4X.jpg"},
 {t:"yoyoto Handheld Car Vacuums",c:"Auto",e:"🚗",n:"45% off with code UPI7PE2G",dt:"Dec 7",r:1796695219695,l:"https://www.amazon.com/dp/B0HSRCM4FR",img:"img/B0HSRCM4FR.jpg"},
 {t:"Car Jump Starters with Air Compressor",c:"Auto",e:"🚗",n:"Use code F6BF4465",dt:"Dec 7",r:1796693419435,l:"https://www.amazon.com/dp/B0GYRSF44T",img:"img/B0GYRSF44T.jpg"},
