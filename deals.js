@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ZenToes Moisturizing Heel Socks, Stocking Stuffers for Women",c:"Fashion",e:"👗",dt:"Dec 8",r:1796772619717,l:"https://www.amazon.com/dp/B0727VSVJK",img:"img/B0727VSVJK.jpg"},
 {t:"Music Boxing Machine for Kids & Adults - Wall Punching Pad with Lighting, 9-Speed Bluetooth Boxing Game with",c:"Electronics",e:"🔌",n:"50% off with code H6CR8RK8",dt:"Dec 8",r:1796772619717,l:"https://www.amazon.com/dp/B0HV5B79Q2",img:"img/B0HV5B79Q2.jpg"},
 {t:"Lovinland Christmas Cookie Boxes",c:"Home",e:"🎄",n:"41% off with code FDPJVH39",dt:"Dec 8",r:1796772619717,l:"https://www.amazon.com/dp/B09GXXMYWF",img:"img/B09GXXMYWF.jpg"},
 {t:"Wireless Indoor Security Cameras",c:"Electronics",e:"🔌",n:"Use code INSEETECHINC",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0FDJLSD83",img:"img/B0FDJLSD83.jpg"},
