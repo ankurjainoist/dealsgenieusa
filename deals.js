@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Reebok Womens Ankle Socks 6 Pack Soft Stretch Cushioned Athletic Socks",c:"Fashion",e:"👗",dt:"Dec 8",r:1796720419644,l:"https://www.amazon.com/dp/B0FCYT4VQC",img:"img/B0FCYT4VQC.jpg"},
 {t:"Hot Tools Black Gold Ionic 11/4 Inch Flat Iron",c:"Tools",e:"🔧",dt:"Dec 8",r:1796718619577,l:"https://www.amazon.com/dp/B07KSQZ4MR",img:"img/B07KSQZ4MR.jpg"},
 {t:"Garmin Forerunner 165, Running Smartwatch, 43mm, Black",c:"Home",e:"🏠",dt:"Dec 8",r:1796718619577,l:"https://www.amazon.com/dp/B0CT3SGHXL",img:"img/B0CT3SGHXL.jpg"},
 {t:"Litheli Electric Snow Shovel Cordless 20V, Lightweight Battery Powered Snow Blower with 4.0Ah Battery, Easy",c:"Electronics",e:"🔌",dt:"Dec 8",r:1796718619577,l:"https://www.amazon.com/dp/B0FS6FCR8G",img:"img/B0FS6FCR8G.jpg"},
