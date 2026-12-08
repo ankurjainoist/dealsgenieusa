@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pamo Babe Pack and Play Portable Crib Baby Playpen Foldable Playard for Infant Toddler with Mattress Pad",c:"Baby",e:"👶",dt:"Dec 8",r:1796725819646,l:"https://www.amazon.com/dp/B09ZDQ3C2Y",img:"img/B09ZDQ3C2Y.jpg"},
 {t:"Blue Buffalo Life Protection Formula Chicken Puppy Dry Dog Food, 15 lb",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 8",r:1796725819646,l:"https://www.amazon.com/dp/B0009YWKU0",img:"img/B0009YWKU0.jpg"},
 {t:"Elvie Stride 2 Hospital-Grade, App-Controlled Double Breast Pump - Hands-Free, Wearable, Ultra-Quiet &",c:"Home",e:"🏠",dt:"Dec 8",r:1796724019584,l:"https://www.amazon.com/dp/B0D7N4PRCH",img:"img/B0D7N4PRCH.jpg"},
 {t:"Educational Insights Phonics Bean Bags",c:"Home",e:"🏠",dt:"Dec 8",r:1796724019584,l:"https://www.amazon.com/dp/B00005NN6P",img:"img/B00005NN6P.jpg"},
