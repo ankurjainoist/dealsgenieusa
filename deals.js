@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Gotoly Tummy Control Shapewears",c:"Home",e:"🏠",dt:"Dec 7",r:1796700619396,l:"https://www.amazon.com/dp/B0FPMGPP5S",img:"img/B0FPMGPP5S.jpg"},
 {t:"2 Pack Artificial Norfolk Pine Christmas Tree",c:"Home",e:"🎄",n:"50% off with code TMBN92XO",dt:"Dec 7",r:1796700619396,l:"https://www.amazon.com/dp/B0HGB1QHFR",img:"img/B0HGB1QHFR.jpg"},
 {t:"Adjustable Play Kitchens",c:"Kitchen",e:"🍳",dt:"Dec 7",r:1796700619396,l:"https://www.amazon.com/dp/B0G6CW6CSD",img:"img/B0G6CW6CSD.jpg"},
 {t:"M&MS Peanut Candy Variety Packs",c:"Grocery",e:"🛒",dt:"Dec 7",r:1796700619396,l:"https://www.amazon.com/dp/B0CFZ9R78X",img:"img/B0CFZ9R78X.jpg"},
