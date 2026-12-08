@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Spinning Whiskey Glasses",c:"Home",e:"🏠",n:"Use code QCWCDP2T",dt:"Dec 8",r:1796745619697,l:"https://www.amazon.com/dp/B0HJZDWX5M",img:"img/B0HJZDWX5M.jpg"},
 {t:"Stanley Jr. Toy Drills",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 8",r:1796745619697,l:"https://www.amazon.com/dp/B0DKYP9G4Z",img:"img/B0DKYP9G4Z.jpg"},
 {t:"Glass Water Pitchers",c:"Home",e:"🏠",n:"Use code E4FAZL2E",dt:"Dec 8",r:1796745619697,l:"https://www.amazon.com/dp/B0FR33MR9D",img:"img/B0FR33MR9D.jpg"},
 {t:"Christmas Tree Canvas Wall Arts",c:"Kids",e:"🎄",n:"Clip the coupon",dt:"Dec 8",r:1796745619697,l:"https://www.amazon.com/dp/B0FJB5LCVH",img:"img/B0FJB5LCVH.jpg"},
