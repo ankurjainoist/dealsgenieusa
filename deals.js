@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Blink Wired Doorbell 2K+ (newest model) — Head-to-Toe 2K video doorbell, continuous hardwired power, pair",c:"Home",e:"🏠",dt:"Dec 8",r:1796743819529,l:"https://www.amazon.com/dp/B0G62LKVGT",img:"img/B0G62LKVGT.jpg"},
 {t:"Jump Starter with Air Compressors",c:"Home",e:"🏠",n:"Use code F6BF3989",dt:"Dec 8",r:1796743819529,l:"https://www.amazon.com/dp/B0FT86WLZ5",img:"img/B0FT86WLZ5.jpg"},
 {t:"Blink Wired Doorbell 2K+ (all-new) and Outdoor 2K+ (newest model) — 2K video, enhanced audio. Sync Module",c:"Home",e:"🏠",dt:"Dec 8",r:1796743819529,l:"https://www.amazon.com/dp/B0GNTJ7FGB",img:"img/B0GNTJ7FGB.jpg"},
 {t:"Chicago Metallic 4-Piece Toaster Oven Bakeware Set",c:"Home",e:"🏠",dt:"Dec 8",r:1796742019699,l:"https://www.amazon.com/dp/B0001WPNA4",img:"img/B0001WPNA4.jpg"},
