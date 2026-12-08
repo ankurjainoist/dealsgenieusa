@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Oversized Jean Jacket",c:"Fashion",e:"👗",n:"50% off with code WKHZ2000",dt:"Dec 8",r:1796709619423,l:"https://www.amazon.com/dp/B0H6PD46LX",img:"img/B0H6PD46LX.jpg"},
 {t:"Homienly Wheat Straw Dinnerware Sets",c:"Home",e:"🏠",n:"Use code WQF29OB7",dt:"Dec 8",r:1796707819720,l:"https://www.amazon.com/dp/B0BX9S4WPK",img:"img/B0BX9S4WPK.jpg"},
 {t:"Girls Sweatsuit Hoodie and Sweatpants",c:"Fashion",e:"👗",n:"50% off with code 225TB3K6",dt:"Dec 8",r:1796707819720,l:"https://www.amazon.com/dp/B0H9M1K1M2",img:"img/B0H9M1K1M2.jpg"},
 {t:"Liene PixCut S1 Inspire Kit - All-in-One Color Sticker Printer & Cutting Machine, Thermal",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 8",r:1796707819720,l:"https://www.amazon.com/dp/B0GR9XDQRJ",img:"img/B0GR9XDQRJ.jpg"},
