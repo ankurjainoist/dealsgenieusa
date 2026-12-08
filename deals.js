@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Collagen Dog Hip & Joint Supplements",c:"Pets",e:"🐾",n:"Clip the 50% coupon",dt:"Dec 8",r:1796747419472,l:"https://www.amazon.com/dp/B0HQN9D25T",img:"img/B0HQN9D25T.jpg"},
 {t:"eKids Bluey Bluetooth Headphones for Kids",c:"Electronics",e:"🔌",dt:"Dec 8",r:1796747419472,l:"https://www.amazon.com/dp/B0C6N1NLB2",img:"img/B0C6N1NLB2.jpg"},
 {t:"UAKKYV Remote Control Drift Racing Cars",c:"Auto",e:"🚗",n:"Use code UKLAWJ23",dt:"Dec 8",r:1796747419472,l:"https://www.amazon.com/dp/B0GWQY6ZFZ",img:"img/B0GWQY6ZFZ.jpg"},
 {t:"Cordless Leaf Blowers (650CFM)",c:"Home",e:"🏠",n:"50% off with code 5F5I15UU",dt:"Dec 8",r:1796747419472,l:"https://www.amazon.com/dp/B0H2S1K789",img:"img/B0H2S1K789.jpg"},
