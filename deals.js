@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MUPEAK Cordless Pressure Washers",c:"Home",e:"🏠",n:"Use code 6NWKG4FU",dt:"Dec 8",r:1796740219694,l:"https://www.amazon.com/dp/B0HJW2JRS8",img:"img/B0HJW2JRS8.jpg"},
 {t:"Holikme Mop Broom Holder Wall Mount Metal Pantry Organization and Storage Garden Kitchen Tool Organizer Wall",c:"Tools",e:"🔧",dt:"Dec 8",r:1796740219694,l:"https://www.amazon.com/dp/B0872XDMZS",img:"img/B0872XDMZS.jpg"},
 {t:"Crawling Crab Baby Toys",c:"Baby",e:"👶",n:"Use code NNJDD44C",dt:"Dec 8",r:1796740219694,l:"https://www.amazon.com/dp/B0GWR2ZF6B",img:"img/B0GWR2ZF6B.jpg"},
 {t:"Feiyueno Christmas Embroidery Kits",c:"Home",e:"🎄",n:"50% off with code NLPMYXA6",dt:"Dec 8",r:1796740219694,l:"https://www.amazon.com/dp/B0HJPRTBH5",img:"img/B0HJPRTBH5.jpg"},
