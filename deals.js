@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"M&MS Peanut Candy Variety Packs",c:"Grocery",e:"🛒",dt:"Dec 7",r:1796700619396,l:"https://www.amazon.com/dp/B0CFZ9R78X",img:"img/B0CFZ9R78X.jpg"},
 {t:"Permanent Outdoor Lights for HoUse, 49ft Christmas RGB+IC Lights",c:"Home",e:"🎄",dt:"Dec 7",r:1796698819391,l:"https://www.amazon.com/dp/B0HDJCZ2JW",img:"img/B0HDJCZ2JW.jpg"},
 {t:"Ninja ProChef Wireless Thermometers",c:"Home",e:"🏠",dt:"Dec 7",r:1796698819391,l:"https://www.amazon.com/dp/B0D83T953N",img:"img/B0D83T953N.jpg"},
 {t:"Golf Advent Calendar 2026 for Men Adults,24 Days Christmas Countdown Calendar with Golf Balls,Tees, Ball",c:"Home",e:"🎄",dt:"Dec 7",r:1796698819391,l:"https://www.amazon.com/dp/B0FPFV6QDZ",img:"img/B0FPFV6QDZ.jpg"},
