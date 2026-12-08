@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LEGO Minecraft The Warden Encounter 21274",c:"Toys",e:"🧸",dt:"Dec 8",r:1796758219542,l:"https://www.amazon.com/dp/B0DRW63X1Z",img:"img/B0DRW63X1Z.jpg"},
 {t:"Beaded Keychain Making Kit",c:"Home",e:"🏠",n:"37% off with code UDWC8HP9",dt:"Dec 8",r:1796758219542,l:"https://www.amazon.com/dp/B0FG7LVS3M",img:"img/B0FG7LVS3M.jpg"},
 {t:"Kids Video Walkie Talkies",c:"Kids",e:"🎨",n:"Use code E9NUEBZM",dt:"Dec 8",r:1796758219542,l:"https://www.amazon.com/dp/B0GF7MFBSX",img:"img/B0GF7MFBSX.jpg"},
 {t:"Water Marbling Paint SET",c:"Home",e:"🏠",n:"40% off with code 71T65MWD",dt:"Dec 8",r:1796756419738,l:"https://www.amazon.com/dp/B091TVHTD3",img:"img/B091TVHTD3.jpg"},
