@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ninja CrushBOSS 2-in-1 Blender & Tumbler, 1850PW, Mocha",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796736619432,l:"https://www.amazon.com/dp/B0H2K3Y4N7",img:"img/B0H2K3Y4N7.jpg"},
 {t:"Sulifeel Adjustable Quad Roller Skates",c:"Home",e:"🏠",n:"40% off with code 8LAAKKGR",dt:"Dec 8",r:1796736619432,l:"https://www.amazon.com/dp/B0GVH864SL",img:"img/B0GVH864SL.jpg"},
 {t:"Cordless Portable Washers (Dewalt 20V)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796734819579,l:"https://www.amazon.com/dp/B0HK47MWV8",img:"img/B0HK47MWV8.jpg"},
 {t:"BodyRestore Heated Eye Mask Warm Compress for Dry Eyes - Variety 5 Pack",c:"Beauty",e:"💄",dt:"Dec 8",r:1796734819579,l:"https://www.amazon.com/dp/B0DM2PZ1B8",img:"img/B0DM2PZ1B8.jpg"},
