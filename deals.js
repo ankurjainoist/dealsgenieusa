@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Artpreti Golf Scorecard Holder & Yardage Book Cover - Funny Golf Scorecard Book, Golf Accessories for Golfers",c:"Home",e:"🏠",dt:"Dec 8",r:1796763619895,l:"https://www.amazon.com/dp/B0G2L36BPP",img:"img/B0G2L36BPP.jpg"},
 {t:"Esgreen Rechargeable High Lumen Flashlights",c:"Home",e:"🏠",n:"Use code TDJ3OG47",dt:"Dec 8",r:1796763619895,l:"https://www.amazon.com/dp/B0CLM9BX4G",img:"img/B0CLM9BX4G.jpg"},
 {t:"Electric Ear Wax Removal Kits",c:"Home",e:"🏠",n:"63% off with code KG1UE4IO",dt:"Dec 8",r:1796763619895,l:"https://www.amazon.com/dp/B0H3T42HGS",img:"img/B0H3T42HGS.jpg"},
 {t:"Combo Electrotherapy Device",c:"Home",e:"🏠",n:"59% off with code 2TCEL2JQ",dt:"Dec 8",r:1796761819702,l:"https://www.amazon.com/dp/B0H6M5GYS7",img:"img/B0H6M5GYS7.jpg"},
