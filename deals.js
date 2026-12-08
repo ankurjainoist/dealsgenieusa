@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Flocked Christmas Trees",c:"Home",e:"🎄",n:"Use code 43GFHC0M",dt:"Dec 8",r:1796716819912,l:"https://www.amazon.com/dp/B0C99KXNZT",img:"img/B0C99KXNZT.jpg"},
 {t:"SKLZ Pitching Machine, Improve Your Swing, Ideal for Baseball & Softball Drills, Develops Hitting Power and",c:"Tools",e:"🔧",dt:"Dec 8",r:1796716819912,l:"https://www.amazon.com/dp/B0047YO5O2",img:"img/B0047YO5O2.jpg"},
 {t:"Womens Heart Print Sweaters",c:"Fashion",e:"👗",n:"Use code R5EMKPUG",dt:"Dec 8",r:1796715019655,l:"https://www.amazon.com/dp/B0G584166Q",img:"img/B0G584166Q.jpg"},
 {t:"msi MAG 27C6FA 27-inch 1920 x 1080 (FHD), Rapid VA, Gaming Monitor 180Hz, AMD FreeSync, 0.5ms, HDMI",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 8",r:1796715019655,l:"https://www.amazon.com/dp/B0H1DQ3QH5",img:"img/B0H1DQ3QH5.jpg"},
