@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Resident Evil 3 - PlayStation 5",c:"Games",e:"🎮",dt:"Dec 7",r:1796688019435,l:"https://www.amazon.com/dp/B0DKWQ5WSZ",img:"img/B0DKWQ5WSZ.jpg"},
 {t:"Under Armour Womens Project Rock Sportstyle Tank Top",c:"Fashion",e:"👗",dt:"Dec 7",r:1796686219584,l:"https://www.amazon.com/dp/B0CMDFGGVV",img:"img/B0CMDFGGVV.jpg"},
 {t:"Heated Electric Blankets",c:"Home",e:"🏠",n:"Use code RS632IUA",dt:"Dec 7",r:1796686219584,l:"https://www.amazon.com/dp/B0HD73JPJ2",img:"img/B0HD73JPJ2.jpg"},
 {t:"Red Light Therapy for Face Mask",c:"Beauty",e:"💄",n:"Use code O4NI27ZM",dt:"Dec 7",r:1796686219584,l:"https://www.amazon.com/dp/B0GK8M4SQ2",img:"img/B0GK8M4SQ2.jpg"},
