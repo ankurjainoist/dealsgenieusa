@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Golf Advent Calendar 2026 for Men Adults,24 Days Christmas Countdown Calendar with Golf Balls,Tees, Ball",c:"Home",e:"🎄",dt:"Dec 7",r:1796698819391,l:"https://www.amazon.com/dp/B0FPFV6QDZ",img:"img/B0FPFV6QDZ.jpg"},
 {t:"Versace Eros Colognes",c:"Home",e:"🏠",dt:"Dec 7",r:1796697019384,l:"https://www.amazon.com/dp/B00B4TR3KG",img:"img/B00B4TR3KG.jpg"},
 {t:"TOMS Monica Pumps",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 7",r:1796697019384,l:"https://www.amazon.com/dp/B0777B2689",img:"img/B0777B2689.jpg"},
 {t:"Clear Stadium Crossbody Bags",c:"Home",e:"🏠",n:"Use code 6231369S",dt:"Dec 7",r:1796697019384,l:"https://www.amazon.com/dp/B0H59Z4K3P",img:"img/B0H59Z4K3P.jpg"},
