@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Oversized Cozy Wearable Blanket Hoodie For Kids",c:"Fashion",e:"👗",n:"46% off with code 934BYNKP",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0D3TYRPKF",img:"img/B0D3TYRPKF.jpg"},
 {t:"Gesture Sensing Remote Control Car Drift RC Stunt",c:"Auto",e:"🚗",n:"46% off with code Z3ASTXW7",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0CC5MZJN4",img:"img/B0CC5MZJN4.jpg"},
 {t:"LEGO Christmas Table Decoration 40743",c:"Toys",e:"🎄",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0DRW88QG9",img:"img/B0DRW88QG9.jpg"},
 {t:"PULITUO 20V Cordless Drill Kits (Pink)",c:"Tools",e:"🔧",n:"Use code 1AA2DAGC",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0GR5YCD8D",img:"img/B0GR5YCD8D.jpg"},
