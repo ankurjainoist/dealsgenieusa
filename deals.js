@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Baby Bilingual Musical Elephant Stuffed Animals Toys, Infant Early Learning Toy with Light-Up Music & Crinkle",c:"Baby",e:"👶",n:"50% off with code V6F6X5DC",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0DBLW27T2",img:"img/B0DBLW27T2.jpg"},
 {t:"Heating Pad for Neck and Shoulders and Back",c:"Home",e:"🏠",n:"50% off with code DBMP39AF",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B0HQ3Y68VH",img:"img/B0HQ3Y68VH.jpg"},
 {t:"Moving Target Set with Floating Target, 2 Popper Air Toy Guns, 18 Foam Balls",c:"Toys",e:"🧸",n:"40% off with code INJAI51R",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B093KMSXH3",img:"img/B093KMSXH3.jpg"},
 {t:"Dinosaur Headlamp for Kids Flashlight T-Rex LED Headlights",c:"Kids",e:"🎨",n:"50% off with code 1Z4E25H3",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B0DRSSNCY7",img:"img/B0DRSSNCY7.jpg"},
