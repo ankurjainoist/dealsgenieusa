@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Keep trying to add this!",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B00U2EM3VS",img:"img/B00U2EM3VS.jpg"},
 {t:"Luxury Ruched Velvet Quilt Set, Queen Size, Stormy Blue",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0C334L48L",img:"img/B0C334L48L.jpg"},
 {t:"Zulay Kitchen 5 QT Enameled Cast Iron Dutch Oven Pot with Lid, Black",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0DTJL72YY",img:"img/B0DTJL72YY.jpg"},
 {t:"Original Stationery Ice Cream Slime Kit for Girls Toys, DIY Cherry-Scented Slime Making Set with 31 Pieces",c:"Beauty",e:"💄",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B084DPVZSW",img:"img/B084DPVZSW.jpg"},
