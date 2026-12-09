@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mattress Vacuum Cleaner, Bed Vacuum with 18Kpa Suction & 253.7nm UV-C Light",c:"Home",e:"🏠",n:"60% off with code UO0SJ094",dt:"Dec 9",r:1796817619632,l:"https://www.amazon.com/dp/B0HPK9SXQ6",img:"img/B0HPK9SXQ6.jpg"},
 {t:"SEESII Heat Guns",c:"Home",e:"🏠",n:"Use code SVEGP9TG",dt:"Dec 9",r:1796817619632,l:"https://www.amazon.com/dp/B0H3KY79XC",img:"img/B0H3KY79XC.jpg"},
 {t:"MagSafe 25W Wireless Charger for Apple Magnetic Fast Charging Pad, 2pk, White",c:"Electronics",e:"🔌",n:"49% off with code 1C4QLXLZ",dt:"Dec 9",r:1796817619632,l:"https://www.amazon.com/dp/B0GGPBR4YP",img:"img/B0GGPBR4YP.jpg"},
 {t:"MSXTTLY Magnetic Car Chargers",c:"Auto",e:"🚗",n:"Use code MS1203",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0H7HH57YS",img:"img/B0H7HH57YS.jpg"},
