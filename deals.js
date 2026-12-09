@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kitsch Dry Brushing Body Brush for Lymphatic Drainage",c:"Home",e:"🏠",dt:"Dec 9",r:1796853619851,l:"https://www.amazon.com/dp/B09RYLXT1D",img:"img/B09RYLXT1D.jpg"},
 {t:"Disney Mickey MoUse Christmas Fleece Pullover Hoodie & Jogger",c:"Fashion",e:"🎄",dt:"Dec 9",r:1796853619851,l:"https://www.amazon.com/dp/B0D23S3M6J",img:"img/B0D23S3M6J.jpg"},
 {t:"Peach & Lily Glass Skin Kits (All-in-One Beauty Routine) Skincare Gift Sets",c:"Beauty",e:"💄",dt:"Dec 9",r:1796853619851,l:"https://www.amazon.com/dp/B0BKQ451Z6",img:"img/B0BKQ451Z6.jpg"},
 {t:"Gold Speckles - Glitter Freckle Makeup Patches - Shimmering Faux Freckles & Body Glitter",c:"Beauty",e:"💄",dt:"Dec 9",r:1796853619851,l:"https://www.amazon.com/dp/B0D1D9YTS1",img:"img/B0D1D9YTS1.jpg"},
