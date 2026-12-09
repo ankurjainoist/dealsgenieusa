@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bedtime Adventures Interactive Story Challenges",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B0BMRYGPJL",img:"img/B0BMRYGPJL.jpg"},
 {t:"Wooden Toddler Activity Tables",c:"Baby",e:"👶",n:"Use code QQPWVEDX",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B0HKJFBKKM",img:"img/B0HKJFBKKM.jpg"},
 {t:"Ocean Spray White Grapefruit Juices",c:"Grocery",e:"🛒",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B087BWYL6M",img:"img/B087BWYL6M.jpg"},
 {t:"Red Light Therapy Masks",c:"Beauty",e:"💄",n:"50% off with code 8UFZ8YLY",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B0HFWGQLLN",img:"img/B0HFWGQLLN.jpg"},
