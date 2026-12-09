@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SEESII Heat Guns",c:"Home",e:"🏠",n:"Use code SVEGP9TG",dt:"Dec 9",r:1796817619632,l:"https://www.amazon.com/dp/B0H3KY79XC",img:"img/B0H3KY79XC.jpg"},
 {t:"MagSafe 25W Wireless Charger for Apple Magnetic Fast Charging Pad, 2pk, White",c:"Electronics",e:"🔌",n:"49% off with code 1C4QLXLZ",dt:"Dec 9",r:1796817619632,l:"https://www.amazon.com/dp/B0GGPBR4YP",img:"img/B0GGPBR4YP.jpg"},
 {t:"MSXTTLY Magnetic Car Chargers",c:"Auto",e:"🚗",n:"Use code MS1203",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0H7HH57YS",img:"img/B0H7HH57YS.jpg"},
 {t:"4.5 inH Mini Lighted Ceramic Christmas Trees Set of 4 or 6",c:"Home",e:"🎄",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0H4QWJK92",img:"img/B0H4QWJK92.jpg"},
