@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MSXTTLY Magnetic Car Chargers",c:"Auto",e:"🚗",n:"Use code MS1203",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0H7HH57YS",img:"img/B0H7HH57YS.jpg"},
 {t:"4.5 inH Mini Lighted Ceramic Christmas Trees Set of 4 or 6",c:"Home",e:"🎄",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0H4QWJK92",img:"img/B0H4QWJK92.jpg"},
 {t:"Whimzees Variety Value Box Large NET WT 29.6 OZ (14 pieces)",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B01GX9A9SO",img:"img/B01GX9A9SO.jpg"},
 {t:"Remote Control Dinosaur & Shark RC Cars Toy, Snake Game Toys For Kids 4-12",c:"Auto",e:"🚗",n:"50% off with code 7Q4R9ZGF",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0HK36QN31",img:"img/B0HK36QN31.jpg"},
