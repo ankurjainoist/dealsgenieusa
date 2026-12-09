@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ZAFUL Men 1/4 Zipper Ethnic Aztec Fleece Unisex Winter Sweatshirt Tops 2026",c:"Fashion",e:"👗",dt:"Dec 8",r:1796776219554,l:"https://www.amazon.com/dp/B0CBMVQ5PS",img:"img/B0CBMVQ5PS.jpg"},
 {t:"Lavazza Espresso Ground Coffee, Medium Roast, 100% Arabica, 8 oz Tin (Pack of 6)",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B07FD68XG7",img:"img/B07FD68XG7.jpg"},
 {t:"Konnwei 12V Car Battery Testers",c:"Auto",e:"🚗",n:"Use code 1LYQP8M2",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B08MPXGSGN",img:"img/B08MPXGSGN.jpg"},
 {t:"Waterproof TPU Shower Curtain Liner, Washable Fabric Shower Curtain for Bathroom",c:"Home",e:"🏠",n:"40% off with code HG1O996B",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B0H7BPC9D5",img:"img/B0H7BPC9D5.jpg"},
