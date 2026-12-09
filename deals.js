@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Polarized Wraparound Cycling Glasses, UV380 Sports Sunglasses for Men & Women",c:"Fashion",e:"👗",n:"50% off with code 4N6YLQJ4",dt:"Dec 9",r:1796821219642,l:"https://www.amazon.com/dp/B0HHD81HSW",img:"img/B0HHD81HSW.jpg"},
 {t:"DeLonghi 51mm Espresso Accessories Kits",c:"Home",e:"🏠",n:"40% off with code RNF5FGPI",dt:"Dec 9",r:1796821219642,l:"https://www.amazon.com/dp/B0GGBG8K94",img:"img/B0GGBG8K94.jpg"},
 {t:"Pickleball Paddle Thermoformed Carbon Fiber",c:"Home",e:"🏠",n:"47% off with code 4HM0O1WV",dt:"Dec 9",r:1796821219642,l:"https://www.amazon.com/dp/B0H4PYY8VL",img:"img/B0H4PYY8VL.jpg"},
 {t:"Extra Large Heat Surface Electric Warming Mat for Food, 3-in-1 Food Warmers",c:"Home",e:"🏠",n:"45% off with code 2S0IW1TO",dt:"Dec 9",r:1796819419419,l:"https://www.amazon.com/dp/B0HDCBPTPN",img:"img/B0HDCBPTPN.jpg"},
