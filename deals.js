@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PULITUO 20V Cordless Drill Kits (Pink)",c:"Tools",e:"🔧",n:"Use code 1AA2DAGC",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0GR5YCD8D",img:"img/B0GR5YCD8D.jpg"},
 {t:"CVLIFE Shooting Rest Bags",c:"Home",e:"🏠",n:"Use code KUG650EZ",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0C49W8TNT",img:"img/B0C49W8TNT.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0DM6VVC88",img:"img/B0DM6VVC88.jpg"},
 {t:"BXRBXR Bath Sheets Sets",c:"Home",e:"🏠",n:"Use code 84PAB3EG",dt:"Dec 9",r:1796828419820,l:"https://www.amazon.com/dp/B0FQPJKJ8N",img:"img/B0FQPJKJ8N.jpg"},
