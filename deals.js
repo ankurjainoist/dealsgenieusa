@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Propane Heaters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B0HCST4RXS",img:"img/B0HCST4RXS.jpg"},
 {t:"Christmas Graphic T-Shirts",c:"Home",e:"🎄",n:"Use code ODCTHHW9",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B0HD5MRX6F",img:"img/B0HD5MRX6F.jpg"},
 {t:"Amy&Benton 1000pcs Party Favors for Kids 3-12,Bulk Assorted Toys for Prizes",c:"Toys",e:"🧸",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B072MDT1HT",img:"img/B072MDT1HT.jpg"},
 {t:"YETI Rambler Jr. 12 oz Kids Bottle, with Straw Cap",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0H1SVK1F2",img:"img/B0H1SVK1F2.jpg"},
