@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bible Cover Case for Women Large Bible Cover Bag Quilted Bible Carrying Case for Girls Bible Study Supplies",c:"Fashion",e:"👗",n:"Use code BNCBSVCV",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B0GJ59M2DX",img:"img/B0GJ59M2DX.jpg"},
 {t:"NTONPOWER 1080J Surge Protector Power Strip Tower",c:"Electronics",e:"🔌",n:"Use code URM8YBZU",dt:"Dec 9",r:1796855419783,l:"https://www.amazon.com/dp/B0CN8J5W1W",img:"img/B0CN8J5W1W.jpg"},
 {t:"LEVAO Womens Tummy Control Underwear 4 Pack",c:"Fashion",e:"👗",n:"Use code FMHZLDZW",dt:"Dec 9",r:1796855419783,l:"https://www.amazon.com/dp/B0GHMWNFN9",img:"img/B0GHMWNFN9.jpg"},
 {t:"Womens Cotton Linen Pants Wide Leg Casual Pull On TroUsers",c:"Fashion",e:"👗",n:"20% off with code N5Z2W5WW",dt:"Dec 9",r:1796855419783,l:"https://www.amazon.com/dp/B0GHVL7ZJJ",img:"img/B0GHVL7ZJJ.jpg"},
