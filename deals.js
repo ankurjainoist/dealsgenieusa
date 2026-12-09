@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PPeen Bible Covers (Blue Gingham)",c:"Home",e:"🏠",n:"Use code BNCBSVCV",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B0G424YSW1",img:"img/B0G424YSW1.jpg"},
 {t:"Learning Resources Primary Science Deluxe Lab Set",c:"Home",e:"🏠",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B0BQ8ML1CF",img:"img/B0BQ8ML1CF.jpg"},
 {t:"Rechargeable Tactical Flashlights",c:"Home",e:"🏠",n:"42% off with code PET620TS",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B0D5LPCBS4",img:"img/B0D5LPCBS4.jpg"},
 {t:"Shapiro MD Hair Growth Experts Natural Hair Kit for Thicker Looking Hair",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B08K2Y5P2P",img:"img/B08K2Y5P2P.jpg"},
