@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Women Slippers Two-Tone HoUse Slippers for Woman with Arch Support",c:"Fashion",e:"👗",n:"Use code KMUMA5GS",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B0H331BQDT",img:"img/B0H331BQDT.jpg"},
 {t:"Pokemon Battle Figure 8 Pack - Six 2-Inch and Two 3-Inch Battle Ready Figures including Pikachu",c:"Home",e:"🏠",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B07HYWQDSP",img:"img/B07HYWQDSP.jpg"},
 {t:"Crocs Unisex Child Classic Graphic Clog",c:"Home",e:"🏠",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B0FD632LK3",img:"img/B0FD632LK3.jpg"},
 {t:"Diaper Bag Backpacks",c:"Baby",e:"👶",n:"Use code 2P6AUWRS",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B0GWDGKNYL",img:"img/B0GWDGKNYL.jpg"},
