@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"4-Piece Wicker Storage Baskets for Organizing",c:"Home",e:"🏠",n:"Use code DY7LOB01",dt:"Dec 8",r:1796781619628,l:"https://www.amazon.com/dp/B0H5JJC418",img:"img/B0H5JJC418.jpg"},
 {t:"Candle Warmer Lamp with Timer - Electric Adjustable Candle Lamp Warmer",c:"Home",e:"🏠",n:"Use code 0WV7R1DW",dt:"Dec 8",r:1796781619628,l:"https://www.amazon.com/dp/B0BVYYFRRD",img:"img/B0BVYYFRRD.jpg"},
 {t:"Jetson Light Rider M 16” Wheels Kids’ Light-up Unisex Bike",c:"Kids",e:"🎨",dt:"Dec 8",r:1796781619628,l:"https://www.amazon.com/dp/B0BXV6N594",img:"img/B0BXV6N594.jpg"},
 {t:"DIY Bookmark Making Kit, 20 Acrylic Blanks with 40 Floral Sticker Sheets",c:"Home",e:"🏠",n:"Use code SGZ39S8T",dt:"Dec 8",r:1796781619628,l:"https://www.amazon.com/dp/B0H3W8YHG9",img:"img/B0H3W8YHG9.jpg"},
