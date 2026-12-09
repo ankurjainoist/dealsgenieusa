@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Yeego 30-Inch Beverage Refrigerators",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 9",r:1796819419419,l:"https://www.amazon.com/dp/B0GHXMBDD6",img:"img/B0GHXMBDD6.jpg"},
 {t:"Warming Mat for Food 36 inx16 in, 9 Temp 12 Hour, Child Lock, Up to 248°F",c:"Home",e:"🏠",n:"50% off with code U49RHFV0",dt:"Dec 9",r:1796819419419,l:"https://www.amazon.com/dp/B0HG1RDR6T",img:"img/B0HG1RDR6T.jpg"},
 {t:"Mattress Vacuum Cleaner, Bed Vacuum with 18Kpa Suction & 253.7nm UV-C Light",c:"Home",e:"🏠",n:"60% off with code UO0SJ094",dt:"Dec 9",r:1796817619632,l:"https://www.amazon.com/dp/B0HPK9SXQ6",img:"img/B0HPK9SXQ6.jpg"},
 {t:"SEESII Heat Guns",c:"Home",e:"🏠",n:"Use code SVEGP9TG",dt:"Dec 9",r:1796817619632,l:"https://www.amazon.com/dp/B0H3KY79XC",img:"img/B0H3KY79XC.jpg"},
