@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Air Tracker Smart Tags for Android & iOS 4 Pack, Removable Battery",c:"Electronics",e:"🔌",n:"60% off with code BYSGK434",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0GJJBYML4",img:"img/B0GJJBYML4.jpg"},
 {t:"Hisine Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Clip the 50% coupon",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0DHDFJ1JR",img:"img/B0DHDFJ1JR.jpg"},
 {t:"Tulvend Artificial Pine Branches",c:"Home",e:"🏠",n:"Use code N7W2TZ77",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0FBLHKGHD",img:"img/B0FBLHKGHD.jpg"},
 {t:"Cordless Electric Nail Drill Professional, 35000RPM, Orange",c:"Tools",e:"🔧",n:"75% off with code RBEPGWCX",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0HKFD1VHV",img:"img/B0HKFD1VHV.jpg"},
