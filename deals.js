@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LUseta Coconut Oil Purple Shampoo & Conditioner Set for Blonde & Gray Hair",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 9",r:1796810419843,l:"https://www.amazon.com/dp/B07CSPRKWV",img:"img/B07CSPRKWV.jpg"},
 {t:"BioSilk Volumizing Therapy Texturizing Powder, 0.5 Oz",c:"Health",e:"💊",dt:"Dec 9",r:1796810419843,l:"https://www.amazon.com/dp/B00FNON4JC",img:"img/B00FNON4JC.jpg"},
 {t:"Valentino Born in Roma Donna Eau de Parfum - Floral Ambery Womens Perfume.",c:"Beauty",e:"💄",dt:"Dec 9",r:1796810419843,l:"https://www.amazon.com/dp/B07YCM8R3V",img:"img/B07YCM8R3V.jpg"},
 {t:"JOYBUBBA Portable Bottle Warmers",c:"Kitchen",e:"🍳",n:"Clip the 50% coupon",dt:"Dec 9",r:1796808620214,l:"https://www.amazon.com/dp/B0H5W2QMVB",img:"img/B0H5W2QMVB.jpg"},
