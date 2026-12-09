@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Zesty Paws Dog Calming DiffUser, Dog Calming Pheromones DiffUser Kit",c:"Pets",e:"🐾",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0H4RQHDVM",img:"img/B0H4RQHDVM.jpg"},
 {t:"Dinosaur Talking Pen",c:"Home",e:"🏠",n:"50% off with code M27S1301",dt:"Dec 9",r:1796841019788,l:"https://www.amazon.com/dp/B0F4KBYVX1",img:"img/B0F4KBYVX1.jpg"},
 {t:"Spider Wall Climbing Car Toys",c:"Auto",e:"🚗",n:"40% off with code M42DIY8I",dt:"Dec 9",r:1796841019788,l:"https://www.amazon.com/dp/B0HJCDP9DX",img:"img/B0HJCDP9DX.jpg"},
 {t:"Magnetic Rechargeable LED Work Lights",c:"Home",e:"🏠",n:"Use code BJBGB4QB",dt:"Dec 9",r:1796841019788,l:"https://www.amazon.com/dp/B0H8XTJGGP",img:"img/B0H8XTJGGP.jpg"},
