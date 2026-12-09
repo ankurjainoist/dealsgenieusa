@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HEYDUDE Youth Wally Holiday Disneys Mickey Slip On, Red Plaid Slipper",c:"Fashion",e:"👗",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0GRK28YLJ",img:"img/B0GRK28YLJ.jpg"},
 {t:"Dofira Acacia Wood Cake Stands",c:"Home",e:"🏠",n:"Use code 31O72710",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0HJCNJ5QR",img:"img/B0HJCNJ5QR.jpg"},
 {t:"Bella 10-in-1 MultiCookers",c:"Home",e:"🏠",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0G4T4NXMW",img:"img/B0G4T4NXMW.jpg"},
 {t:"Toddler Nap Mat Sets",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 8",r:1796783419533,l:"https://www.amazon.com/dp/B0DJM3FJTY",img:"img/B0DJM3FJTY.jpg"},
