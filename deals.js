@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Steam Cleaner Set",c:"Home",e:"🏠",n:"40% off with code CG5GEUWE",dt:"Dec 9",r:1796844619714,l:"https://www.amazon.com/dp/B0FR4NZN55",img:"img/B0FR4NZN55.jpg"},
 {t:"Santa Christmas Baby Girl Rompers",c:"Baby",e:"🎄",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0DBZRWRX7",img:"img/B0DBZRWRX7.jpg"},
 {t:"Bamboo Suction Plate Bowl Sets",c:"Home",e:"🏠",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0F74PNZS2",img:"img/B0F74PNZS2.jpg"},
 {t:"Megatek Video Baby Monitors",c:"Baby",e:"👶",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0FDGNSDQN",img:"img/B0FDGNSDQN.jpg"},
