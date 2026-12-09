@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"dbsono Stocking Stuffers for Teens, Teen Boy Gifts, Portable Speaker, Black",c:"Electronics",e:"🔌",dt:"Dec 9",r:1796828419820,l:"https://www.amazon.com/dp/B0FK49NPXQ",img:"img/B0FK49NPXQ.jpg"},
 {t:"Electric Leaf Blower",c:"Home",e:"🏠",n:"30% off with code A37586QE",dt:"Dec 9",r:1796828419820,l:"https://www.amazon.com/dp/B0H5KCJ164",img:"img/B0H5KCJ164.jpg"},
 {t:"Winter Snow Garage Door Cover Backdrop Christmas Pine Tree Woodland Forest Deer Winter Holiday Garage Door",c:"Home",e:"🎄",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0DNDRC3M1",img:"img/B0DNDRC3M1.jpg"},
 {t:"Heated Cat HoUse for Outside,Weatherproof Insulated hoUses",c:"Pets",e:"🐾",n:"20% off with code O87GN7KN",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0HHDYL7HT",img:"img/B0HHDYL7HT.jpg"},
