@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Shoe Storage Bench",c:"Home",e:"🏠",n:"50% off with code ISYHK863",dt:"Dec 9",r:1796837419445,l:"https://www.amazon.com/dp/B0HTF42NDV",img:"img/B0HTF42NDV.jpg"},
 {t:"LISEN Phone Holders",c:"Home",e:"🏠",n:"Use code D8OOCHBO",dt:"Dec 9",r:1796835619924,l:"https://www.amazon.com/dp/B0FM3DW5B7",img:"img/B0FM3DW5B7.jpg"},
 {t:"Lenny & Larry’S The Complete Cookie, Peanut Butter, 4-Ounce Cookies (Pack of 12)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 9",r:1796835619924,l:"https://www.amazon.com/dp/B004IJK6YO",img:"img/B004IJK6YO.jpg"},
 {t:"Alpaca Wool Thermal Hiking Socks",c:"Home",e:"🏠",n:"Use code EUEV8IFO",dt:"Dec 9",r:1796835619924,l:"https://www.amazon.com/dp/B0HJ59X1HG",img:"img/B0HJ59X1HG.jpg"},
