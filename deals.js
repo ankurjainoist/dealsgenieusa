@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Crocs Unisex Child Classic Graphic Clog",c:"Home",e:"🏠",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B0FD632LK3",img:"img/B0FD632LK3.jpg"},
 {t:"Diaper Bag Backpacks",c:"Baby",e:"👶",n:"Use code 2P6AUWRS",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B0GWDGKNYL",img:"img/B0GWDGKNYL.jpg"},
 {t:"Sticky Soccer Toss Game Set for Kids 3‑12",c:"Kids",e:"🎨",n:"Use code LNT4R9NF",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B0CMD3LF1V",img:"img/B0CMD3LF1V.jpg"},
 {t:"Womens Ugly Christmas Sweater - Sweaters for Women",c:"Fashion",e:"🎄",dt:"Dec 9",r:1796848219737,l:"https://www.amazon.com/dp/B07G8RK4LF",img:"img/B07G8RK4LF.jpg"},
