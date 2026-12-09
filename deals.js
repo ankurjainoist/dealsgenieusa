@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ergonomic Cervical Neck Pillows",c:"Home",e:"🏠",n:"Use code HMH392P9",dt:"Dec 9",r:1796799619785,l:"https://www.amazon.com/dp/B0GX96HD1Q",img:"img/B0GX96HD1Q.jpg"},
 {t:"Arrtx Alcohol Markers",c:"Kids",e:"🎨",n:"40% off with code DEALSEEK40",dt:"Dec 9",r:1796797819530,l:"https://www.amazon.com/dp/B08GPKRLWM",img:"img/B08GPKRLWM.jpg"},
 {t:"Fayayuan 24 Pack Extra Large Christmas Gift Bags, Reusable Tote Bags with Handle Non-Woven Christmas Bags for",c:"Fashion",e:"🎄",dt:"Dec 9",r:1796797819530,l:"https://www.amazon.com/dp/B0FHVQYLC2",img:"img/B0FHVQYLC2.jpg"},
 {t:"Lemme Purr Vaginal Probiotic Gummies for Women, 30-Day Supply",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 9",r:1796797819530,l:"https://www.amazon.com/dp/B0BSMJJX3K",img:"img/B0BSMJJX3K.jpg"},
