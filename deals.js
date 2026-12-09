@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Landscape Abstract Wall Arts",c:"Kids",e:"🎨",n:"Clip the 40% coupon",dt:"Dec 9",r:1796801419640,l:"https://www.amazon.com/dp/B0FZJW75WF",img:"img/B0FZJW75WF.jpg"},
 {t:"Electric Baby Swings",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 9",r:1796801419640,l:"https://www.amazon.com/dp/B0GZZDKKGY",img:"img/B0GZZDKKGY.jpg"},
 {t:"Wavytalk Red Light Therapy Mask for Face, ELLE Best Skin Care Tool 2026",c:"Tools",e:"🔧",dt:"Dec 9",r:1796801419640,l:"https://www.amazon.com/dp/B0FSDMPGCW",img:"img/B0FSDMPGCW.jpg"},
 {t:"HyperX CloudX Stinger 2 Core Wired Gaming Headset for Xbox",c:"Games",e:"🎮",dt:"Dec 9",r:1796799619785,l:"https://www.amazon.com/dp/B0BDGTM1DP",img:"img/B0BDGTM1DP.jpg"},
