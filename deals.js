@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Zulay Kitchen 5 QT Enameled Cast Iron Dutch Oven Pot with Lid, Black",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0DTJL72YY",img:"img/B0DTJL72YY.jpg"},
 {t:"Original Stationery Ice Cream Slime Kit for Girls Toys, DIY Cherry-Scented Slime Making Set with 31 Pieces",c:"Beauty",e:"💄",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B084DPVZSW",img:"img/B084DPVZSW.jpg"},
 {t:"Ratchet Belts for Men Leather Trim to Fit 13/8“ Gift Boxed",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0CZNZB175",img:"img/B0CZNZB175.jpg"},
 {t:"Liunkeng Unicorn Train Sets",c:"Home",e:"🏠",n:"Use code AELFC1N9",dt:"Dec 8",r:1796776219554,l:"https://www.amazon.com/dp/B0HDP9RB6H",img:"img/B0HDP9RB6H.jpg"},
