@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Gold Speckles - Glitter Freckle Makeup Patches - Shimmering Faux Freckles & Body Glitter",c:"Beauty",e:"💄",dt:"Dec 9",r:1796853619851,l:"https://www.amazon.com/dp/B0D1D9YTS1",img:"img/B0D1D9YTS1.jpg"},
 {t:"Melissa & Doug Wooden Railway 130-Piece Train Set",c:"Home",e:"🏠",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B07QXM2V9Y",img:"img/B07QXM2V9Y.jpg"},
 {t:"HomeHacks 2 Pack Large Laundry Baskets, Laundry Hampers Bags (Grey 75Lx2)",c:"Home",e:"🏠",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B09KT67BL1",img:"img/B09KT67BL1.jpg"},
 {t:"Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief",c:"Home",e:"🏠",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B07D5DN269",img:"img/B07D5DN269.jpg"},
