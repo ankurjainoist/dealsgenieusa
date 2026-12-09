@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"2 Pack Rubber Boot Set",c:"Home",e:"🏠",n:"40% off with code 4EML8FYJ",dt:"Dec 9",r:1796846419920,l:"https://www.amazon.com/dp/B0DWFHG7VG",img:"img/B0DWFHG7VG.jpg"},
 {t:"Handheld Steam Cleaner",c:"Home",e:"🏠",n:"45% off with code SFC2JLJA",dt:"Dec 9",r:1796844619714,l:"https://www.amazon.com/dp/B0GVYMMQMT",img:"img/B0GVYMMQMT.jpg"},
 {t:"Digital Cameras FHD 1080P (Pink)",c:"Electronics",e:"🔌",n:"Use code JHMRZQI2",dt:"Dec 9",r:1796844619714,l:"https://www.amazon.com/dp/B0BN3SZRRC",img:"img/B0BN3SZRRC.jpg"},
 {t:"Only",c:"Home",e:"🏠",dt:"Dec 9",r:1796844619714,l:"https://www.amazon.com/dp/B09HBWPS1B",img:"img/B09HBWPS1B.jpg"},
