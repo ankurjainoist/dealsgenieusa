@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Whimzees Variety Value Box Large NET WT 29.6 OZ (14 pieces)",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B01GX9A9SO",img:"img/B01GX9A9SO.jpg"},
 {t:"Remote Control Dinosaur & Shark RC Cars Toy, Snake Game Toys For Kids 4-12",c:"Auto",e:"🚗",n:"50% off with code 7Q4R9ZGF",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0HK36QN31",img:"img/B0HK36QN31.jpg"},
 {t:"Newborn Baby Winter Snowsuit, Bear Fleece Footie Romper, 0-12M",c:"Baby",e:"👶",n:"50% off with code 5GEL0812",dt:"Dec 9",r:1796814019815,l:"https://www.amazon.com/dp/B0DJNC34ZT",img:"img/B0DJNC34ZT.jpg"},
 {t:"Baby Girl Overalls Set with Long Sleeve Top",c:"Baby",e:"👶",n:"50% off with code N6GS8OJ0",dt:"Dec 9",r:1796814019815,l:"https://www.amazon.com/dp/B0H5PGB6K5",img:"img/B0H5PGB6K5.jpg"},
