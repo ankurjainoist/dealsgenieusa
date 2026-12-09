@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Girls Clothes Long Sleeve Top Cargo Pants 2ps Fall Outfits 8-16 Years",c:"Fashion",e:"👗",n:"50% off with code KHH3DSE5",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0H6JVXX9L",img:"img/B0H6JVXX9L.jpg"},
 {t:"Womens Sleeveless Jumpsuits",c:"Fashion",e:"👗",n:"50% off with code AW5YQPB0",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0HDBP8Y1Y",img:"img/B0HDBP8Y1Y.jpg"},
 {t:"2 Piece Sets for Women Summer Wide Leg Pants Matching Lounge Set",c:"Fashion",e:"👗",n:"63% off with code WRQEJZYZ",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0G7RNLV9L",img:"img/B0G7RNLV9L.jpg"},
 {t:"LUseta Coconut Oil Purple Shampoo & Conditioner Set for Blonde & Gray Hair",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 9",r:1796810419843,l:"https://www.amazon.com/dp/B07CSPRKWV",img:"img/B07CSPRKWV.jpg"},
