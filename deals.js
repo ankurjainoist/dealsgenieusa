@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dinosaur Headlamp for Kids Flashlight T-Rex LED Headlights",c:"Kids",e:"🎨",n:"50% off with code 1Z4E25H3",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B0DRSSNCY7",img:"img/B0DRSSNCY7.jpg"},
 {t:"Dogcheer Waterproof Winter Dog Coats",c:"Pets",e:"🐾",n:"50% off with code WVSFDZE6",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B0FQJ5N1W2",img:"img/B0FQJ5N1W2.jpg"},
 {t:"2pk Christmas Reed DiffUser Set with 12 Reed Sticks (6.76 FL OZ)",c:"Home",e:"🎄",n:"45% off with code 259KL59V",dt:"Dec 9",r:1796821219642,l:"https://www.amazon.com/dp/B0FMFG8FC1",img:"img/B0FMFG8FC1.jpg"},
 {t:"Polarized Wraparound Cycling Glasses, UV380 Sports Sunglasses for Men & Women",c:"Fashion",e:"👗",n:"50% off with code 4N6YLQJ4",dt:"Dec 9",r:1796821219642,l:"https://www.amazon.com/dp/B0HHD81HSW",img:"img/B0HHD81HSW.jpg"},
