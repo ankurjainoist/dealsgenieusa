@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Winter Snow Garage Door Cover Backdrop Christmas Pine Tree Woodland Forest Deer Winter Holiday Garage Door",c:"Home",e:"🎄",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0DNDRC3M1",img:"img/B0DNDRC3M1.jpg"},
 {t:"Heated Cat HoUse for Outside,Weatherproof Insulated hoUses",c:"Pets",e:"🐾",n:"20% off with code O87GN7KN",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0HHDYL7HT",img:"img/B0HHDYL7HT.jpg"},
 {t:"Horse Hair Toothbrush, 4 Pack Non Plastic Bamboo Toothbrushes",c:"Beauty",e:"💄",n:"50% off with code ET5912IL",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0GTRBT8NM",img:"img/B0GTRBT8NM.jpg"},
 {t:"Air Tracker Smart Tags for Android & iOS 4 Pack, Removable Battery",c:"Electronics",e:"🔌",n:"60% off with code BYSGK434",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0GJJBYML4",img:"img/B0GJJBYML4.jpg"},
