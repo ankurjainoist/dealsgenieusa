@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ratchet Belts for Men Leather Trim to Fit 13/8“ Gift Boxed",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0CZNZB175",img:"img/B0CZNZB175.jpg"},
 {t:"Liunkeng Unicorn Train Sets",c:"Home",e:"🏠",n:"Use code AELFC1N9",dt:"Dec 8",r:1796776219554,l:"https://www.amazon.com/dp/B0HDP9RB6H",img:"img/B0HDP9RB6H.jpg"},
 {t:"Non-Slip Cutting Board Set – Kitchen Essentials with Easy Grip Handle for Meat, Veggies, and Fruits, 4",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796776219554,l:"https://www.amazon.com/dp/B0D5D6HKBB",img:"img/B0D5D6HKBB.jpg"},
 {t:"ZAFUL Men 1/4 Zipper Ethnic Aztec Fleece Unisex Winter Sweatshirt Tops 2026",c:"Fashion",e:"👗",dt:"Dec 8",r:1796776219554,l:"https://www.amazon.com/dp/B0CBMVQ5PS",img:"img/B0CBMVQ5PS.jpg"},
