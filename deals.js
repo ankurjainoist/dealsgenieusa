@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LEGO Christmas Table Decoration 40743",c:"Toys",e:"🎄",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0DRW88QG9",img:"img/B0DRW88QG9.jpg"},
 {t:"PULITUO 20V Cordless Drill Kits (Pink)",c:"Tools",e:"🔧",n:"Use code 1AA2DAGC",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0GR5YCD8D",img:"img/B0GR5YCD8D.jpg"},
 {t:"CVLIFE Shooting Rest Bags",c:"Home",e:"🏠",n:"Use code KUG650EZ",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0C49W8TNT",img:"img/B0C49W8TNT.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0DM6VVC88",img:"img/B0DM6VVC88.jpg"},
