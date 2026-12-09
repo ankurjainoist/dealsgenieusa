@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toddler Nap Mat Sets",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 8",r:1796783419533,l:"https://www.amazon.com/dp/B0DJM3FJTY",img:"img/B0DJM3FJTY.jpg"},
 {t:"Solar Street Lights (4-Pack)",c:"Home",e:"🏠",n:"Use code LNQVZGGH",dt:"Dec 8",r:1796783419533,l:"https://www.amazon.com/dp/B0F3J4H6KV",img:"img/B0F3J4H6KV.jpg"},
 {t:"Gag Gift Sets",c:"Home",e:"🏠",dt:"Dec 8",r:1796783419533,l:"https://www.amazon.com/dp/B0HJ6HX66V",img:"img/B0HJ6HX66V.jpg"},
 {t:"Airheads Sour Mini Candy Bars, Taffy Variety Pack, 5 lb Bag",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 8",r:1796781619628,l:"https://www.amazon.com/dp/B0D92Y2QB9",img:"img/B0D92Y2QB9.jpg"},
