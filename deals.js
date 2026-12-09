@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Horse Hair Toothbrush, 4 Pack Non Plastic Bamboo Toothbrushes",c:"Beauty",e:"💄",n:"50% off with code ET5912IL",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0GTRBT8NM",img:"img/B0GTRBT8NM.jpg"},
 {t:"Air Tracker Smart Tags for Android & iOS 4 Pack, Removable Battery",c:"Electronics",e:"🔌",n:"60% off with code BYSGK434",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0GJJBYML4",img:"img/B0GJJBYML4.jpg"},
 {t:"Hisine Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Clip the 50% coupon",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0DHDFJ1JR",img:"img/B0DHDFJ1JR.jpg"},
 {t:"Tulvend Artificial Pine Branches",c:"Home",e:"🏠",n:"Use code N7W2TZ77",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0FBLHKGHD",img:"img/B0FBLHKGHD.jpg"},
