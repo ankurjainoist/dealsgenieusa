@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Waterproof TPU Shower Curtain Liner, Washable Fabric Shower Curtain for Bathroom",c:"Home",e:"🏠",n:"40% off with code HG1O996B",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B0H7BPC9D5",img:"img/B0H7BPC9D5.jpg"},
 {t:"6 ft Extendable Duster Kit with 30 Refills for Swiffer Duster",c:"Home",e:"🏠",n:"45% off with code S54FJU41",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B0H93PGCTR",img:"img/B0H93PGCTR.jpg"},
 {t:"bayfree Lip Tint Stain Set, 3 PCS Lip & Cheek Tint Lightweight Non-sticky",c:"Home",e:"🏠",dt:"Dec 8",r:1796772619717,l:"https://www.amazon.com/dp/B0BYD8WDV1",img:"img/B0BYD8WDV1.jpg"},
 {t:"ZenToes Moisturizing Heel Socks, Stocking Stuffers for Women",c:"Fashion",e:"👗",dt:"Dec 8",r:1796772619717,l:"https://www.amazon.com/dp/B0727VSVJK",img:"img/B0727VSVJK.jpg"},
