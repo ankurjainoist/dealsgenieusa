@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Size Medium",c:"Home",e:"🏠",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0C8KJJPKF",img:"img/B0C8KJJPKF.jpg"},
 {t:"ECOVACS DEEBOT T90 MAX Plus Robot Vacuum with OZMO Roller 3.0, 40000Pa",c:"Home",e:"🏠",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0HCVF3P83",img:"img/B0HCVF3P83.jpg"},
 {t:"Magic Grooved Writing Practice Books",c:"Home",e:"🏠",n:"50% off with code 6DVTWC0C",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0H9S6HJT5",img:"img/B0H9S6HJT5.jpg"},
 {t:"UGG Hedi King Size Sheets Set, Luxury Cooling Sheets, 4-Piece, Pink",c:"Home",e:"🏠",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0CDHYNGJ6",img:"img/B0CDHYNGJ6.jpg"},
