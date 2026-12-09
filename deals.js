@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pickleball Paddle Thermoformed Carbon Fiber",c:"Home",e:"🏠",n:"47% off with code 4HM0O1WV",dt:"Dec 9",r:1796821219642,l:"https://www.amazon.com/dp/B0H4PYY8VL",img:"img/B0H4PYY8VL.jpg"},
 {t:"Extra Large Heat Surface Electric Warming Mat for Food, 3-in-1 Food Warmers",c:"Home",e:"🏠",n:"45% off with code 2S0IW1TO",dt:"Dec 9",r:1796819419419,l:"https://www.amazon.com/dp/B0HDCBPTPN",img:"img/B0HDCBPTPN.jpg"},
 {t:"Yeego 30-Inch Beverage Refrigerators",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 9",r:1796819419419,l:"https://www.amazon.com/dp/B0GHXMBDD6",img:"img/B0GHXMBDD6.jpg"},
 {t:"Warming Mat for Food 36 inx16 in, 9 Temp 12 Hour, Child Lock, Up to 248°F",c:"Home",e:"🏠",n:"50% off with code U49RHFV0",dt:"Dec 9",r:1796819419419,l:"https://www.amazon.com/dp/B0HG1RDR6T",img:"img/B0HG1RDR6T.jpg"},
