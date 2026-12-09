@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Digital Cameras FHD 1080P (Pink)",c:"Electronics",e:"🔌",n:"Use code JHMRZQI2",dt:"Dec 9",r:1796844619714,l:"https://www.amazon.com/dp/B0BN3SZRRC",img:"img/B0BN3SZRRC.jpg"},
 {t:"Only",c:"Home",e:"🏠",dt:"Dec 9",r:1796844619714,l:"https://www.amazon.com/dp/B09HBWPS1B",img:"img/B09HBWPS1B.jpg"},
 {t:"Steam Cleaner Set",c:"Home",e:"🏠",n:"40% off with code CG5GEUWE",dt:"Dec 9",r:1796844619714,l:"https://www.amazon.com/dp/B0FR4NZN55",img:"img/B0FR4NZN55.jpg"},
 {t:"Santa Christmas Baby Girl Rompers",c:"Baby",e:"🎄",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0DBZRWRX7",img:"img/B0DBZRWRX7.jpg"},
