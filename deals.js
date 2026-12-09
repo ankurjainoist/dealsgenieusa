@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HomeHacks 2 Pack Large Laundry Baskets, Laundry Hampers Bags (Grey 75Lx2)",c:"Home",e:"🏠",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B09KT67BL1",img:"img/B09KT67BL1.jpg"},
 {t:"Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief",c:"Home",e:"🏠",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B07D5DN269",img:"img/B07D5DN269.jpg"},
 {t:"Women Slippers Two-Tone HoUse Slippers for Woman with Arch Support",c:"Fashion",e:"👗",n:"Use code KMUMA5GS",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B0H331BQDT",img:"img/B0H331BQDT.jpg"},
 {t:"Pokemon Battle Figure 8 Pack - Six 2-Inch and Two 3-Inch Battle Ready Figures including Pikachu",c:"Home",e:"🏠",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B07HYWQDSP",img:"img/B07HYWQDSP.jpg"},
