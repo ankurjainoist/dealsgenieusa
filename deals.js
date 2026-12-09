@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bright Christmas Crewneck Sweatshirt",c:"Fashion",e:"🎄",n:"50% off with code V8L5SNRK",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0HC6TGV8P",img:"img/B0HC6TGV8P.jpg"},
 {t:"Omerai Cooling Sheet Sets",c:"Home",e:"🏠",n:"Use code UO57PWFY",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0FX8HJWX2",img:"img/B0FX8HJWX2.jpg"},
 {t:"Casual Wide Leg Rompers",c:"Home",e:"🏠",n:"50% off with code EWH3ZG5E",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0HDBL1CMR",img:"img/B0HDBL1CMR.jpg"},
 {t:"6-Layer Cotton Muslin Blanket",c:"Home",e:"🏠",n:"50% off with code MEH8DFVY",dt:"Dec 8",r:1796790619523,l:"https://www.amazon.com/dp/B0DFYFJSVQ",img:"img/B0DFYFJSVQ.jpg"},
