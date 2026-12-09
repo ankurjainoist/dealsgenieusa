@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"RFID Blocking Slim Wallets",c:"Home",e:"🏠",n:"Use code 7YU4UK2Q",dt:"Dec 9",r:1796833819429,l:"https://www.amazon.com/dp/B0GYDLM5TV",img:"img/B0GYDLM5TV.jpg"},
 {t:"Rainbow LED Drawing Boards",c:"Home",e:"🏠",dt:"Dec 9",r:1796833819429,l:"https://www.amazon.com/dp/B0HDS14KCM",img:"img/B0HDS14KCM.jpg"},
 {t:"Huuger 4824 Standing Desk with Drawers Power",c:"Home",e:"🏠",n:"50% off with code 9T6BG5MK",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0HM6FZGG8",img:"img/B0HM6FZGG8.jpg"},
 {t:"Monopoly Panini Prizm: FIFA World Cup Trading Cards Booster Box, Current Stars and Legends, 2+ Players, Ages",c:"Home",e:"🏠",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0FHL12F97",img:"img/B0FHL12F97.jpg"},
