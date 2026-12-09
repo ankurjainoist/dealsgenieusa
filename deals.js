@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"BAOZKIPS Christmas Diamond Painting Kits",c:"Home",e:"🎄",n:"40% off with code 94ZQZ89X",dt:"Dec 9",r:1796806819406,l:"https://www.amazon.com/dp/B0HDZ6XRSM",img:"img/B0HDZ6XRSM.jpg"},
 {t:"Note Pro AI Voice Recorder, AI Meeting Recorder and Note Taker",c:"Home",e:"🏠",dt:"Dec 9",r:1796806819406,l:"https://www.amazon.com/dp/B0G1XQ3H4H",img:"img/B0G1XQ3H4H.jpg"},
 {t:"eos Vanilla Cashmere Holiday Gift Set, Body Lotion Mini + Lip Butter Duo",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 9",r:1796805019676,l:"https://www.amazon.com/dp/B0CWRFQCWF",img:"img/B0CWRFQCWF.jpg"},
 {t:"Corsair Vengeance LPX DDR4 RAM 16GB (2x8GB) 3200MHz CL16-18-18-361.35V Intel AMD Desktop Computer Memory -",c:"Home",e:"🏠",dt:"Dec 9",r:1796805019676,l:"https://www.amazon.com/dp/B0143UM4TC",img:"img/B0143UM4TC.jpg"},
