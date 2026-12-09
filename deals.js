@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Corsair Vengeance LPX DDR4 RAM 16GB (2x8GB) 3200MHz CL16-18-18-361.35V Intel AMD Desktop Computer Memory -",c:"Home",e:"🏠",dt:"Dec 9",r:1796805019676,l:"https://www.amazon.com/dp/B0143UM4TC",img:"img/B0143UM4TC.jpg"},
 {t:"Adidas Adipure Shift Running Shoes",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 9",r:1796805019676,l:"https://www.amazon.com/dp/B0F9PYC792",img:"img/B0F9PYC792.jpg"},
 {t:"Size Medium",c:"Home",e:"🏠",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0C8KJJPKF",img:"img/B0C8KJJPKF.jpg"},
 {t:"ECOVACS DEEBOT T90 MAX Plus Robot Vacuum with OZMO Roller 3.0, 40000Pa",c:"Home",e:"🏠",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0HCVF3P83",img:"img/B0HCVF3P83.jpg"},
