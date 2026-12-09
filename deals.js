@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Crystala Samsung Refrigerator Water Filters",c:"Home",e:"🏠",n:"26% off with code KPONCFFT",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B076JDY2GX",img:"img/B076JDY2GX.jpg"},
 {t:"Fnnoral Christmas Tree Wind Chimes",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B0CHRDHHXW",img:"img/B0CHRDHHXW.jpg"},
 {t:"Bible Cover Case for Women Large Bible Cover Bag Quilted Bible Carrying Case for Girls Bible Study Supplies",c:"Fashion",e:"👗",n:"Use code BNCBSVCV",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B0GJ59M2DX",img:"img/B0GJ59M2DX.jpg"},
 {t:"NTONPOWER 1080J Surge Protector Power Strip Tower",c:"Electronics",e:"🔌",n:"Use code URM8YBZU",dt:"Dec 9",r:1796855419783,l:"https://www.amazon.com/dp/B0CN8J5W1W",img:"img/B0CN8J5W1W.jpg"},
