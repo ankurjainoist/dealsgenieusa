@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"IKEEPFIT Neck Massagers with Heat",c:"Health",e:"💊",n:"57% off with code 8PBR3QLK",dt:"Dec 9",r:1796839219524,l:"https://www.amazon.com/dp/B0GY8GNDHG",img:"img/B0GY8GNDHG.jpg"},
 {t:"AISEELY Ionic Hair Dryers",c:"Beauty",e:"💄",n:"Use code KMIS8O73",dt:"Dec 9",r:1796839219524,l:"https://www.amazon.com/dp/B0H4VRBR5P",img:"img/B0H4VRBR5P.jpg"},
 {t:"90PCS Dinosaur Electric Train Set",c:"Home",e:"🏠",n:"27% off with code 0IB0NBNW",dt:"Dec 9",r:1796839219524,l:"https://www.amazon.com/dp/B0HCNKJW7H",img:"img/B0HCNKJW7H.jpg"},
 {t:"Christmas Heated Blanket",c:"Home",e:"🎄",n:"50% off with code 4M5NV8H8",dt:"Dec 9",r:1796837419445,l:"https://www.amazon.com/dp/B0HFSKDN4B",img:"img/B0HFSKDN4B.jpg"},
