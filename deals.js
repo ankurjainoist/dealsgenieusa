@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Side Sleeper Pillows",c:"Home",e:"🏠",n:"Use code 3Z5JZ1LQ",dt:"Dec 8",r:1796790619523,l:"https://www.amazon.com/dp/B0HKN4XYVD",img:"img/B0HKN4XYVD.jpg"},
 {t:"Tiejiajiang Solar Flamingo Statues",c:"Home",e:"🏠",n:"Coupon: 50% off",dt:"Dec 8",r:1796790619523,l:"https://www.amazon.com/dp/B0CNXJQMX3",img:"img/B0CNXJQMX3.jpg"},
 {t:"15 Piece Knife Block Set",c:"Kitchen",e:"🍳",n:"Use code NNGG83HW",dt:"Dec 8",r:1796788819491,l:"https://www.amazon.com/dp/B0HMLTPJSB",img:"img/B0HMLTPJSB.jpg"},
 {t:"Wooden Baby Playpens",c:"Baby",e:"👶",n:"Use code WXPR5GSV",dt:"Dec 8",r:1796788819491,l:"https://www.amazon.com/dp/B0GK6B2XF4",img:"img/B0GK6B2XF4.jpg"},
