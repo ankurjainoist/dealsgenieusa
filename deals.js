@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"EZVALO Wireless Wall Sconces (White)",c:"Home",e:"🏠",n:"Use code 7XPLQ5AY",dt:"Dec 9",r:1796848219737,l:"https://www.amazon.com/dp/B0G441LYGT",img:"img/B0G441LYGT.jpg"},
 {t:"Levis Womens Faux Leather Motocross Racer Jacket (Standard and Plus)",c:"Fashion",e:"👗",dt:"Dec 9",r:1796848219737,l:"https://www.amazon.com/dp/B01MQYLP1U",img:"img/B01MQYLP1U.jpg"},
 {t:"33Pcs Velvet Christmas Bows",c:"Home",e:"🎄",n:"50% off with code FDKSCP42",dt:"Dec 9",r:1796846419920,l:"https://www.amazon.com/dp/B0HGXLGBYK",img:"img/B0HGXLGBYK.jpg"},
 {t:"JBL Tune 730BT (2026): Wireless Over-Ear Headphones Bluetooth 6.0 (Black",c:"Electronics",e:"🔌",dt:"Dec 9",r:1796846419920,l:"https://www.amazon.com/dp/B0GMTNSFR3",img:"img/B0GMTNSFR3.jpg"},
