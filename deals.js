@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"UGG Hedi King Size Sheets Set, Luxury Cooling Sheets, 4-Piece, Pink",c:"Home",e:"🏠",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0CDHYNGJ6",img:"img/B0CDHYNGJ6.jpg"},
 {t:"Educational Insights Design & Drill See-Through Creative Workshop",c:"Tools",e:"🔧",dt:"Dec 9",r:1796801419640,l:"https://www.amazon.com/dp/B076B9R1TY",img:"img/B076B9R1TY.jpg"},
 {t:"Landscape Abstract Wall Arts",c:"Kids",e:"🎨",n:"Clip the 40% coupon",dt:"Dec 9",r:1796801419640,l:"https://www.amazon.com/dp/B0FZJW75WF",img:"img/B0FZJW75WF.jpg"},
 {t:"Electric Baby Swings",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 9",r:1796801419640,l:"https://www.amazon.com/dp/B0GZZDKKGY",img:"img/B0GZZDKKGY.jpg"},
