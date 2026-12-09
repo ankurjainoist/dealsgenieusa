@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Puffer Vest Quilted Winter Hoodies Cap Sleeveless Jacket",c:"Fashion",e:"👗",n:"Use code BTNOP294",dt:"Dec 8",r:1796779819573,l:"https://www.amazon.com/dp/B0HGFV9K7H",img:"img/B0HGFV9K7H.jpg"},
 {t:"Comfy Cubs Swaddle Blankets with Zipper",c:"Home",e:"🏠",dt:"Dec 8",r:1796779819573,l:"https://www.amazon.com/dp/B0BLHZG175",img:"img/B0BLHZG175.jpg"},
 {t:"Keep trying to add this!",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B00U2EM3VS",img:"img/B00U2EM3VS.jpg"},
 {t:"Luxury Ruched Velvet Quilt Set, Queen Size, Stormy Blue",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0C334L48L",img:"img/B0C334L48L.jpg"},
