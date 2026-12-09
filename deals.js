@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Shapiro MD Hair Growth Experts Natural Hair Kit for Thicker Looking Hair",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B08K2Y5P2P",img:"img/B08K2Y5P2P.jpg"},
 {t:"Calvin Klein Mens 6 Pack Cushioned Low Cut Tab No Show Socks",c:"Fashion",e:"👗",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B0BTQY5BB7",img:"img/B0BTQY5BB7.jpg"},
 {t:"Nmoiss Windshield Snow Covers",c:"Auto",e:"🚗",n:"Use code OA5AY5EZ",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B0FVKY68CY",img:"img/B0FVKY68CY.jpg"},
 {t:"SpaceAid 4 Pack Bed Sheet Organizers and Storage, Foldable Organizer for Linen Closet, Sheets Set Folder",c:"Home",e:"🏠",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B0C9QBRQB4",img:"img/B0C9QBRQB4.jpg"},
