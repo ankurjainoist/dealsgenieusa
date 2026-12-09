@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"DIY Bookmark Making Kit, 20 Acrylic Blanks with 40 Floral Sticker Sheets",c:"Home",e:"🏠",n:"Use code SGZ39S8T",dt:"Dec 8",r:1796781619628,l:"https://www.amazon.com/dp/B0H3W8YHG9",img:"img/B0H3W8YHG9.jpg"},
 {t:"Mini Face Waxing Kit for Women, Facial Waxing Kit for Hair Removal",c:"Beauty",e:"💄",n:"Use code VN18HLX1",dt:"Dec 8",r:1796779819573,l:"https://www.amazon.com/dp/B0G3V16WCL",img:"img/B0G3V16WCL.jpg"},
 {t:"Disney Minnie MoUse Fashion Dolls",c:"Toys",e:"🧸",dt:"Dec 8",r:1796779819573,l:"https://www.amazon.com/dp/B0FW8LHV9B",img:"img/B0FW8LHV9B.jpg"},
 {t:"8 Pcs Red & White Candy Cane",c:"Grocery",e:"🛒",n:"45% off with code UG2P69Q1",dt:"Dec 8",r:1796779819573,l:"https://www.amazon.com/dp/B0HDJ84QNG",img:"img/B0HDJ84QNG.jpg"},
