@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Plush Dog Stuffed Animal Set, 4-Piece Puppy Family Plush Toys",c:"Pets",e:"🐾",dt:"Dec 10",r:1796905819627,l:"https://www.amazon.com/dp/B0F5LS923X",img:"img/B0F5LS923X.jpg"},
 {t:"Nostalgia Portable Heated Lunch Box – 2.5-Cup Stainless Steel Food Warmer – Detachable Cord, Leak-Proof Lid",c:"Home",e:"🏠",dt:"Dec 10",r:1796904019689,l:"https://www.amazon.com/dp/B0FPSS8YX3",img:"img/B0FPSS8YX3.jpg"},
 {t:"Heated Rechargeable Socks",c:"Home",e:"🏠",n:"Use code VX3I6FEB",dt:"Dec 10",r:1796904019689,l:"https://www.amazon.com/dp/B0H41LCTYT",img:"img/B0H41LCTYT.jpg"},
 {t:"U2 Vinyl",c:"Home",e:"🏠",dt:"Dec 10",r:1796904019689,l:"https://www.amazon.com/dp/B0015HZAKW",img:"img/B0015HZAKW.jpg"},
