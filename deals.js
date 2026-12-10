@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"43 in Grabber Reacher Tool for Seniors 2 Pack",c:"Tools",e:"🔧",n:"41% off with code OQUYVAGS",dt:"Dec 10",r:1796914819782,l:"https://www.amazon.com/dp/B0FX4X3HPR",img:"img/B0FX4X3HPR.jpg"},
 {t:"Zero Gravity Chairs Set of 2, Patio Adjustable Recliners, Black",c:"Home",e:"🏠",n:"50% off with code YY9ASU5S (works on Standard of Dark Gray and Black)",dt:"Dec 10",r:1796913019733,l:"https://www.amazon.com/dp/B0HJ7J1MH7",img:"img/B0HJ7J1MH7.jpg"},
 {t:"Broom Holder Wall Mount with Shelf, Broom and Mop Organizer Wall Hanging",c:"Home",e:"🏠",n:"48% off with code 7G9K62FV",dt:"Dec 10",r:1796913019733,l:"https://www.amazon.com/dp/B0H1WK97CV",img:"img/B0H1WK97CV.jpg"},
 {t:"Robot Vacuum and Mop Combo Self Emptying, 23,000Pa, 120-Day, M5 Pro",c:"Home",e:"🏠",n:"45% off with code ZHQDOMN5 (works on Black)",dt:"Dec 10",r:1796913019733,l:"https://www.amazon.com/dp/B0G4RK6QZX",img:"img/B0G4RK6QZX.jpg"},
