@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sattiyrch Digital Calipers",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 10",r:1796902219593,l:"https://www.amazon.com/dp/B07DC3XFYW",img:"img/B07DC3XFYW.jpg"},
 {t:"Anolon X Hybrid Nonstick Induction Saute Pan With Lid, 3.5 Quart - Charcoal Gray",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796902219593,l:"https://www.amazon.com/dp/B0C3YL4YFD",img:"img/B0C3YL4YFD.jpg"},
 {t:"Teddy Bear Fridge Magnets",c:"Home",e:"🏠",n:"50% off with code 2MN4UBWU",dt:"Dec 10",r:1796902219593,l:"https://www.amazon.com/dp/B0G3LV9N4G",img:"img/B0G3LV9N4G.jpg"},
 {t:"Stasher Reusable Silicone Food Storage Bag, Stand-Up Mid, Clear, 56 oz",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 10",r:1796900419620,l:"https://www.amazon.com/dp/B07RCP7WCH",img:"img/B07RCP7WCH.jpg"},
