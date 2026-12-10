@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dual-Line Dental Flossers (340 Count)",c:"Home",e:"🏠",n:"Use code 7JHF8SHD",dt:"Dec 10",r:1796934619663,l:"https://www.amazon.com/dp/B0GJPPBST2",img:"img/B0GJPPBST2.jpg"},
 {t:"Smart Cupping Sets",c:"Electronics",e:"🔌",n:"Use code ZDC69PXR",dt:"Dec 10",r:1796932819492,l:"https://www.amazon.com/dp/B0HR9K8DYB",img:"img/B0HR9K8DYB.jpg"},
 {t:"10 Inch Damascus Serrated Bread Knife",c:"Kitchen",e:"🍳",n:"50% off with code H8YOVI1H",dt:"Dec 10",r:1796932819492,l:"https://www.amazon.com/dp/B0DDCLK6HK",img:"img/B0DDCLK6HK.jpg"},
 {t:"Survival Kit",c:"Home",e:"🏠",n:"Use code R6KWCYE7",dt:"Dec 10",r:1796932819492,l:"https://www.amazon.com/dp/B0DBYNFBNB",img:"img/B0DBYNFBNB.jpg"},
