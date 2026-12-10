@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Shahidas Yellow Polypropylene Ropes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796943619800,l:"https://www.amazon.com/dp/B0H4G9FTC9",img:"img/B0H4G9FTC9.jpg"},
 {t:"Bag Charm for Women Purse Charms for Handbags",c:"Fashion",e:"👗",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0GR9Q6CKK",img:"img/B0GR9Q6CKK.jpg"},
 {t:"Ufimcit Compression Knee Sleeves",c:"Health",e:"💊",n:"Clip the 50% coupon",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0GR98PZ4S",img:"img/B0GR98PZ4S.jpg"},
 {t:"Toddler Floor Bed, No Assembly Needed, Super Soft Foam Kids Floor Bed",c:"Baby",e:"👶",n:"30% off with code WAXROQVG",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0FJRWR16M",img:"img/B0FJRWR16M.jpg"},
