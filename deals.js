@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pringles Potato Crisps Chips, Lunch Snacks(12 Cans)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 10",r:1796922019475,l:"https://www.amazon.com/dp/B000Y2WPKC",img:"img/B000Y2WPKC.jpg"},
 {t:"Electric Warming Mats (6-Pack)",c:"Home",e:"🏠",n:"Use code YKHORLQC",dt:"Dec 10",r:1796922019475,l:"https://www.amazon.com/dp/B0HKFTFQZG",img:"img/B0HKFTFQZG.jpg"},
 {t:"Goldfish Cheddar Cheese Crackers, 27.3 Oz Carton (Pack of 2)",c:"Home",e:"🏠",dt:"Dec 10",r:1796922019475,l:"https://www.amazon.com/dp/B0D2R4B4JG",img:"img/B0D2R4B4JG.jpg"},
 {t:"Smart Watch for Women,1.85HD Screen,Alexa Built-in compatible iOS/Android",c:"Electronics",e:"🔌",n:"52% off with code RDW14FW8",dt:"Dec 10",r:1796920219510,l:"https://www.amazon.com/dp/B0HGXM9LQ7",img:"img/B0HGXM9LQ7.jpg"},
