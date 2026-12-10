@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini ANC Sleep Earbuds",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0HNNJVWQ2",img:"img/B0HNNJVWQ2.jpg"},
 {t:"T-Shirt Midi Tank Dress",c:"Fashion",e:"👗",n:"48% off with code B3T8817Y",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0FTM83CSD",img:"img/B0FTM83CSD.jpg"},
 {t:"LED Christmas String Lights",c:"Home",e:"🎄",n:"Use code IP3FKRW0",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0FMHRK248",img:"img/B0FMHRK248.jpg"},
 {t:"Lightweight Floral Dress",c:"Fashion",e:"👗",n:"59% off with code 55OR4SRW",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B09MFJ563B",img:"img/B09MFJ563B.jpg"},
