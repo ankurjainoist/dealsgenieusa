@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SPTA Car Detailing Brush Kit - 6 Pack, Auto Boar Hair Detail Brush Set Automotive Interior Exterior No",c:"Auto",e:"🚗",dt:"Dec 10",r:1796900419620,l:"https://www.amazon.com/dp/B0CW1QC2C6",img:"img/B0CW1QC2C6.jpg"},
 {t:"Melissa & Doug Disney Sleeping Beauty and Snow White Wooden Dress-Up Dolls",c:"Fashion",e:"👗",dt:"Dec 10",r:1796898619681,l:"https://www.amazon.com/dp/B00P2SKZCI",img:"img/B00P2SKZCI.jpg"},
 {t:"Muslin Baby Bibs (6-Pack)",c:"Baby",e:"👶",n:"40% off with code M4RFXMP6",dt:"Dec 10",r:1796898619681,l:"https://www.amazon.com/dp/B0F8VV5YSY",img:"img/B0F8VV5YSY.jpg"},
 {t:"JanSport 26L Cross Town Plus Backpack, Pasta Party",c:"Home",e:"🏠",dt:"Dec 10",r:1796898619681,l:"https://www.amazon.com/dp/B0FLF49GQ3",img:"img/B0FLF49GQ3.jpg"},
