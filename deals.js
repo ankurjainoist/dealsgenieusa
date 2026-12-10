@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Women Jumpsuits Sexy V Neck Tank One Piece Bodysuit Shapewear",c:"Fashion",e:"👗",n:"Use code UJSHVKSW3",dt:"Dec 10",r:1796929219665,l:"https://www.amazon.com/dp/B0GQS8BYMZ",img:"img/B0GQS8BYMZ.jpg"},
 {t:"You can now send a singing gift card through Amazon",c:"Home",e:"🏠",dt:"Dec 10",r:1796929219665,l:"https://www.amazon.com/dp/B0HC6GY1TV",img:"img/B0HC6GY1TV.jpg"},
 {t:"Portable Wifi Hotspot",c:"Electronics",e:"🔌",n:"50% off with code Q05R6N3R",dt:"Dec 10",r:1796927419547,l:"https://www.amazon.com/dp/B0HM39XFBJ",img:"img/B0HM39XFBJ.jpg"},
 {t:"6 Pcs Flocked Christmas Finial Ornaments",c:"Home",e:"🎄",n:"50% off with code EJJK2TT5",dt:"Dec 10",r:1796927419547,l:"https://www.amazon.com/dp/B01CRPJRP4",img:"img/B01CRPJRP4.jpg"},
