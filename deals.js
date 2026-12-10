@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"medicube Eye Serum with Deep Reviving Peptide for Fine Lines & Aging Care",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796891419726,l:"https://www.amazon.com/dp/B09C19CGPF",img:"img/B09C19CGPF.jpg"},
 {t:"Amazon biz accounts",c:"Home",e:"🏠",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0DM6B34Q6",img:"img/B0DM6B34Q6.jpg"},
 {t:"TECKNET Rechargeable Bluetooth Mice",c:"Electronics",e:"🔌",n:"50% off with code RG1NNVSQ",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0FF4XF8P3",img:"img/B0FF4XF8P3.jpg"},
 {t:"Ingenuity Keep Cozy 3-in-1 Grow with Me Vibrating Baby Bouncer, Seat & Infant to Toddler Rocker, Vibrations &",c:"Baby",e:"👶",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B08PDPK1JS",img:"img/B08PDPK1JS.jpg"},
