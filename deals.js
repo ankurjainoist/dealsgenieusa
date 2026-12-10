@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Inflatable Travel Seat Cushions",c:"Home",e:"🏠",n:"Use code QE74G7ZB",dt:"Dec 10",r:1796886019742,l:"https://www.amazon.com/dp/B0H695X2CP",img:"img/B0H695X2CP.jpg"},
 {t:"Ski Goggles Anti-fog Mirror",c:"Home",e:"🏠",n:"50% off with code NJNGQNJ9",dt:"Dec 10",r:1796884219733,l:"https://www.amazon.com/dp/B09CYQJNTD",img:"img/B09CYQJNTD.jpg"},
 {t:"Kids Rain Boots, Waterproof Boots with Adjustable Drawstring",c:"Kids",e:"🎨",dt:"Dec 10",r:1796884219733,l:"https://www.amazon.com/dp/B0FZSGCYM9",img:"img/B0FZSGCYM9.jpg"},
 {t:"LISEN MagSafe Car Mount Chargers",c:"Auto",e:"🚗",n:"Use code 88IZ5TON",dt:"Dec 10",r:1796884219733,l:"https://www.amazon.com/dp/B0GCMLX11M",img:"img/B0GCMLX11M.jpg"},
