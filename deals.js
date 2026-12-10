@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PEKTACO Cat Water Fountains",c:"Pets",e:"🐾",n:"42% off with code 4JM5G1WB",dt:"Dec 10",r:1796882419447,l:"https://www.amazon.com/dp/B0H1WZJ2X8",img:"img/B0H1WZJ2X8.jpg"},
 {t:"Hills Science Diet Adult 1-6 Dry Cat Food",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 10",r:1796882419447,l:"https://www.amazon.com/dp/B000084DWM",img:"img/B000084DWM.jpg"},
 {t:"Martha: The Cookbook: 100 Favorite Recipes, with Lessons and Stories from My Kitchen",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796882419447,l:"https://www.amazon.com/dp/0593139208",img:"img/0593139208.jpg"},
 {t:"Ateroll Cool Mist Humidifiers",c:"Home",e:"🏠",n:"Use code S333RL77",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B0HDB3NFYB",img:"img/B0HDB3NFYB.jpg"},
