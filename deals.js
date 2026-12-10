@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"check all",c:"Home",e:"🏠",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0C15L53SR",img:"img/B0C15L53SR.jpg"},
 {t:"The Beard Club Derma Roller and Biotin Beard Balm Bundle - Mens Grooming Kit with 540 Titanium Microneedle",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0HC89RRJ5"},
 {t:"Ukey Steam Hair Straighteners (Pink)",c:"Beauty",e:"💄",n:"50% off with code 7C6YMXPL",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0H7R47M3J",img:"img/B0H7R47M3J.jpg"},
 {t:"ASETY Damascus Chef Knives",c:"Home",e:"🏠",n:"Use code WHSFB39A",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0F8VWBZV5",img:"img/B0F8VWBZV5.jpg"},
