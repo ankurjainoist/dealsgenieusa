@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SKLZ Bashhhketball Pro Silent Basketball – Official Size 7, 29.5 in Indoor Foam Training Ball, Quiet Dribbling",c:"Home",e:"🏠",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B0FTP1NTGZ",img:"img/B0FTP1NTGZ.jpg"},
 {t:"Physicians CHOICE Womens Probiotic 50 Billion CFU, Digestive Health, 30ct",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B07B8BSGPL",img:"img/B07B8BSGPL.jpg"},
 {t:"MARYRUTHS Organic Elderberry Liquid DROPS for Adults & Kids, Immunity, 1oz",c:"Kids",e:"🎨",dt:"Dec 10",r:1796891419726,l:"https://www.amazon.com/dp/B07P3H2VH1",img:"img/B07P3H2VH1.jpg"},
 {t:"Sensodyne Extra Whitening Cool Mint Toothpaste - 4 Ounces, Pack of 4",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796891419726,l:"https://www.amazon.com/dp/B0DDCRRBX2",img:"img/B0DDCRRBX2.jpg"},
