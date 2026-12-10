@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dual-Motor Electric Utility Wagon 330 Lbs 600W Power Foldable Cart",c:"Home",e:"🏠",n:"49% off with code HM9KRGTQ (works on P7+-jet Black)",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B0HDTL23J7",img:"img/B0HDTL23J7.jpg"},
 {t:"Gosemai Insulin Cooler Travel Cases",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B0CLC8YF6F",img:"img/B0CLC8YF6F.jpg"},
 {t:"ZSIMC Adjustable Laptop Stands (Silver)",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B096RCTXBQ",img:"img/B096RCTXBQ.jpg"},
 {t:"ELCUPA Hair Tool Travel Cases",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 10",r:1796907619633,l:"https://www.amazon.com/dp/B0D5PZW893",img:"img/B0D5PZW893.jpg"},
