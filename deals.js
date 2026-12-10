@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hills Science Diet Adult 1-6 Dry Cat Food",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 10",r:1796882419447,l:"https://www.amazon.com/dp/B000084DWM",img:"img/B000084DWM.jpg"},
 {t:"Martha: The Cookbook: 100 Favorite Recipes, with Lessons and Stories from My Kitchen",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796882419447,l:"https://www.amazon.com/dp/0593139208",img:"img/0593139208.jpg"},
 {t:"Ateroll Cool Mist Humidifiers",c:"Home",e:"🏠",n:"Use code S333RL77",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B0HDB3NFYB",img:"img/B0HDB3NFYB.jpg"},
 {t:"Cricut Foil Transfer Kit - for Cricut Maker & Explore Machines",c:"Home",e:"🏠",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B08H4VH8VY",img:"img/B08H4VH8VY.jpg"},
