@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JolyWell Night Lights for Kids",c:"Kids",e:"🎨",n:"Use code D4FWVBF3",dt:"Dec 10",r:1796916619662,l:"https://www.amazon.com/dp/B097YP171M",img:"img/B097YP171M.jpg"},
 {t:"Joyreal Wooden Montessori Toys",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 10",r:1796914819782,l:"https://www.amazon.com/dp/B0GJRZ6YRC",img:"img/B0GJRZ6YRC.jpg"},
 {t:"Self Warming Cat Bed, Reversible Cooling Mat for Dogs and Cats, 1.5 in Medium",c:"Pets",e:"🐾",n:"40% off with code VBE3MPNI",dt:"Dec 10",r:1796914819782,l:"https://www.amazon.com/dp/B0HJ8BPQSV",img:"img/B0HJ8BPQSV.jpg"},
 {t:"Stadium Seats with Back Support 1PACK Adjustable Bleacher Chairs Bleacher Seat with Cup Holder, Carry Handle",c:"Home",e:"🏠",n:"50% off with code 84W0888K (works on all options)",dt:"Dec 10",r:1796914819782,l:"https://www.amazon.com/dp/B0HRTMHXMR",img:"img/B0HRTMHXMR.jpg"},
