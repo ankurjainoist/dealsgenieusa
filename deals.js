@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Big RED Heavy Duty ATV Trailer Steel Dump Cart: Yard Garden Trailer for Lawn Mower, Tractor, Garden Waste -",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0DK46N3Z9",img:"img/B0DK46N3Z9.jpg"},
 {t:"+ bonus gift",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0D8W1YVBX"},
 {t:"WORX Cordless Snow Shovel, 40V 12 in Snow Blower, WG460",c:"Home",e:"🏠",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B0DKXGNTSM",img:"img/B0DKXGNTSM.jpg"},
 {t:"Elizabeth Arden Eight Hour Cream Skin Protectant, All Purpose Beauty Salve, Moisturizing Balm for Body",c:"Beauty",e:"💄",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B00375L8SI",img:"img/B00375L8SI.jpg"},
