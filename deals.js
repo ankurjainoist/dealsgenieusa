@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toddler Floor Bed, No Assembly Needed, Super Soft Foam Kids Floor Bed",c:"Baby",e:"👶",n:"30% off with code WAXROQVG",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0FJRWR16M",img:"img/B0FJRWR16M.jpg"},
 {t:"AstroAI P10 Jump Starters",c:"Home",e:"🏠",n:"Use code ZC79ZCOF",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0F6N88NHD",img:"img/B0F6N88NHD.jpg"},
 {t:"Trigowalt Kids Handheld Microscopes",c:"Kids",e:"🎨",n:"Use code XQHORFSP",dt:"Dec 10",r:1796940019668,l:"https://www.amazon.com/dp/B0GCK5RS34",img:"img/B0GCK5RS34.jpg"},
 {t:"4Pack 20 inch Premium Mahjong Racks & Pushers, Non-Slip Design",c:"Home",e:"🏠",n:"50% off with code PTES0TB9",dt:"Dec 10",r:1796940019668,l:"https://www.amazon.com/dp/B0HD6NMHTS",img:"img/B0HD6NMHTS.jpg"},
