@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Solar String Lights (Rainbow-Colored)",c:"Home",e:"🏠",n:"50% off with code VKX7CJSX",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B0D761H2Q8",img:"img/B0D761H2Q8.jpg"},
 {t:"YOEYOU Red Light Therapy Masks",c:"Beauty",e:"💄",n:"50% off with code HGDLJRB0",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0DHXBM16J",img:"img/B0DHXBM16J.jpg"},
 {t:"PPSU Anti-Colic Baby Bottles",c:"Baby",e:"👶",n:"Use code 495W4XOP",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0H6SFNMCN",img:"img/B0H6SFNMCN.jpg"},
 {t:"Add 1 of each",c:"Home",e:"🏠",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0BHVBVRYY"},
