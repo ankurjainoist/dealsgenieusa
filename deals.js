@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Muslin Baby Bibs (6-Pack)",c:"Baby",e:"👶",n:"40% off with code M4RFXMP6",dt:"Dec 10",r:1796898619681,l:"https://www.amazon.com/dp/B0F8VV5YSY",img:"img/B0F8VV5YSY.jpg"},
 {t:"JanSport 26L Cross Town Plus Backpack, Pasta Party",c:"Home",e:"🏠",dt:"Dec 10",r:1796898619681,l:"https://www.amazon.com/dp/B0FLF49GQ3",img:"img/B0FLF49GQ3.jpg"},
 {t:"Bluetooth Speaker White Elephant Gifts: Induction Phone Stand Black",c:"Electronics",e:"🔌",dt:"Dec 10",r:1796896819839,l:"https://www.amazon.com/dp/B0BZPKVYW1",img:"img/B0BZPKVYW1.jpg"},
 {t:"Farberware 22-Piece Kitchen Knife Block Set, High Carbon Stainless Steel",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796896819839,l:"https://www.amazon.com/dp/B01DB285NW",img:"img/B01DB285NW.jpg"},
