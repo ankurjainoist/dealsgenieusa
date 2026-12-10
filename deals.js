@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GTPLAYER Gaming Chairs (Pearl White)",c:"Home",e:"🏠",dt:"Dec 10",r:1796945419470,l:"https://www.amazon.com/dp/B0FVXRZJ12",img:"img/B0FVXRZJ12.jpg"},
 {t:"Waist Trainer for Women Corset Shapewear Postpartum Belly Band",c:"Fashion",e:"👗",dt:"Dec 10",r:1796945419470,l:"https://www.amazon.com/dp/B0G5XCQ69J",img:"img/B0G5XCQ69J.jpg"},
 {t:"Joiedomi Christmas Candy Cane Pathway Lights",c:"Grocery",e:"🎄",n:"Clip the coupon",dt:"Dec 10",r:1796945419470,l:"https://www.amazon.com/dp/B07XSL26WP",img:"img/B07XSL26WP.jpg"},
 {t:"Amy&Benton Heart Glasses Party Favors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796943619800,l:"https://www.amazon.com/dp/B0FZBPY9WN",img:"img/B0FZBPY9WN.jpg"},
