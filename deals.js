@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"YOEYOU Red Light Therapy Masks",c:"Beauty",e:"💄",n:"50% off with code HGDLJRB0",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0DHXBM16J",img:"img/B0DHXBM16J.jpg"},
 {t:"PPSU Anti-Colic Baby Bottles",c:"Baby",e:"👶",n:"Use code 495W4XOP",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0H6SFNMCN",img:"img/B0H6SFNMCN.jpg"},
 {t:"Add 1 of each",c:"Home",e:"🏠",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0BHVBVRYY"},
 {t:"Extendable Snow Brushes & Ice Scrapers",c:"Home",e:"🏠",n:"Use code UDVPTLBJ",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0FMRD8Q98",img:"img/B0FMRD8Q98.jpg"},
