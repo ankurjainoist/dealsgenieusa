@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Contigo SnapSeal Stainless Steel Water Bottle, 20oz",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796905819627,l:"https://www.amazon.com/dp/B0GH8PG9Y9",img:"img/B0GH8PG9Y9.jpg"},
 {t:"Tile Lock Scrabble Board Game, Board Holds Tiles in Place, Game for 2-4 Players",c:"Home",e:"🏠",dt:"Dec 10",r:1796905819627,l:"https://www.amazon.com/dp/1223063151",img:"img/1223063151.jpg"},
 {t:"Plush Dog Stuffed Animal Set, 4-Piece Puppy Family Plush Toys",c:"Pets",e:"🐾",dt:"Dec 10",r:1796905819627,l:"https://www.amazon.com/dp/B0F5LS923X",img:"img/B0F5LS923X.jpg"},
 {t:"Nostalgia Portable Heated Lunch Box – 2.5-Cup Stainless Steel Food Warmer – Detachable Cord, Leak-Proof Lid",c:"Home",e:"🏠",dt:"Dec 10",r:1796904019689,l:"https://www.amazon.com/dp/B0FPSS8YX3",img:"img/B0FPSS8YX3.jpg"},
