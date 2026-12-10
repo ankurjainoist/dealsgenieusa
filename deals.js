@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ateroll Cool Mist Humidifiers",c:"Home",e:"🏠",n:"Use code S333RL77",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B0HDB3NFYB",img:"img/B0HDB3NFYB.jpg"},
 {t:"Cricut Foil Transfer Kit - for Cricut Maker & Explore Machines",c:"Home",e:"🏠",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B08H4VH8VY",img:"img/B08H4VH8VY.jpg"},
 {t:"Solar String Lights (Rainbow-Colored)",c:"Home",e:"🏠",n:"50% off with code VKX7CJSX",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B0D761H2Q8",img:"img/B0D761H2Q8.jpg"},
 {t:"YOEYOU Red Light Therapy Masks",c:"Beauty",e:"💄",n:"50% off with code HGDLJRB0",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0DHXBM16J",img:"img/B0DHXBM16J.jpg"},
