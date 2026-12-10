@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ghirardelli Chocolate Gift Tower by Wine Country Gift-Baskets Gift for Families College Students Appreciation",c:"Grocery",e:"🛒",dt:"Dec 10",r:1796918419453,l:"https://www.amazon.com/dp/B0GHCJ2SN4",img:"img/B0GHCJ2SN4.jpg"},
 {t:"Learning Resources Pretend & Play Teaching ATM Bank",c:"Toys",e:"🧸",dt:"Dec 10",r:1796916619662,l:"https://www.amazon.com/dp/B01MXV4IFQ",img:"img/B01MXV4IFQ.jpg"},
 {t:"IPL Laser Hair Removal Devices",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796916619662,l:"https://www.amazon.com/dp/B0D92BBTZR",img:"img/B0D92BBTZR.jpg"},
 {t:"Magnetic Dryer Vent Couplings",c:"Home",e:"🏠",n:"50% off with code D7KHGIVI",dt:"Dec 10",r:1796916619662,l:"https://www.amazon.com/dp/B0DRRYM7GL",img:"img/B0DRRYM7GL.jpg"},
