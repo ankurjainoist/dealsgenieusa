@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wow! Stuff Disney Stitch Puppetronic by RealFX, Looks, Feels & Sounds Real!, Disneys Lilo & Stitch, Over 100",c:"Home",e:"🏠",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B0CY5N7XDW",img:"img/B0CY5N7XDW.jpg"},
 {t:"OMOTON Privacy Screen Protectors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B0G2RZF7H2",img:"img/B0G2RZF7H2.jpg"},
 {t:"Skirt Sets 2 Piece",c:"Home",e:"🏠",n:"50% off with code 3K4BK7TO",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B0HGFRL28X",img:"img/B0HGFRL28X.jpg"},
 {t:"5-Tier Wooden Kids Bookshelves",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Dec 9",r:1796873419723,l:"https://www.amazon.com/dp/B0GY3YTYV9",img:"img/B0GY3YTYV9.jpg"},
