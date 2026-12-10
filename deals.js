@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sports Ball Slippers, Warm HoUse Shoes for Little to Big Kids",c:"Fashion",e:"👗",n:"40% off with code 2TU38W81",dt:"Dec 10",r:1796940019668,l:"https://www.amazon.com/dp/B0FF4JRSVW",img:"img/B0FF4JRSVW.jpg"},
 {t:"Womens Collared Sweaters lightweight sweater V Neck Polo Pullover",c:"Fashion",e:"👗",n:"60% off with code Y9TFMXZE",dt:"Dec 10",r:1796938219834,l:"https://www.amazon.com/dp/B0HKRYMV8R",img:"img/B0HKRYMV8R.jpg"},
 {t:"V Neck Sweaters Womens Denim Collared Knit",c:"Fashion",e:"👗",n:"55% off with code Q7YVBU09",dt:"Dec 10",r:1796938219834,l:"https://www.amazon.com/dp/B0HPFJQKRP",img:"img/B0HPFJQKRP.jpg"},
 {t:"Womens 3D Floral Sweaters Long Sleeve Crewneck Pullover",c:"Fashion",e:"👗",n:"50% off with code 0PB3KLV7",dt:"Dec 10",r:1796938219834,l:"https://www.amazon.com/dp/B0GY83C6YR",img:"img/B0GY83C6YR.jpg"},
