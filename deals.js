@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Add 1 of each",c:"Home",e:"🏠",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0BHVBVRYY"},
 {t:"Extendable Snow Brushes & Ice Scrapers",c:"Home",e:"🏠",n:"Use code UDVPTLBJ",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0FMRD8Q98",img:"img/B0FMRD8Q98.jpg"},
 {t:"Lounge Sets for Women 2 Piece Teacher Outfits Airport Travel Outfit",c:"Fashion",e:"👗",n:"50% off with code JYH5A2K8",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0HDZ1F8FY",img:"img/B0HDZ1F8FY.jpg"},
 {t:"Mini ANC Sleep Earbuds",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0HNNJVWQ2",img:"img/B0HNNJVWQ2.jpg"},
