@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Music Boxing Machines",c:"Home",e:"🏠",n:"45% off with code 9MFL238S",dt:"Dec 10",r:1796913019733,l:"https://www.amazon.com/dp/B0DCZ1KQJY",img:"img/B0DCZ1KQJY.jpg"},
 {t:"Bimiti Sound Dampening Blankets",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0GR4SFCM7",img:"img/B0GR4SFCM7.jpg"},
 {t:"3 in 1 Triple Fusion Back Massager with Heat, Vibration & Airbag Stretch",c:"Health",e:"💊",n:"64% off with code 6LKWRL2L (works on Starry Sky)",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0HTSXD6PW",img:"img/B0HTSXD6PW.jpg"},
 {t:"4X4 High-Speed RC Monster Trucks",c:"Auto",e:"🚗",n:"Use code S2ZVDV5X",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0FJRGK374",img:"img/B0FJRGK374.jpg"},
