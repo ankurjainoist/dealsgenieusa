@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Robot Vacuum and Mop Combo Self Emptying, 23,000Pa, 120-Day, M5 Pro",c:"Home",e:"🏠",n:"45% off with code ZHQDOMN5 (works on Black)",dt:"Dec 10",r:1796913019733,l:"https://www.amazon.com/dp/B0G4RK6QZX",img:"img/B0G4RK6QZX.jpg"},
 {t:"Music Boxing Machines",c:"Home",e:"🏠",n:"45% off with code 9MFL238S",dt:"Dec 10",r:1796913019733,l:"https://www.amazon.com/dp/B0DCZ1KQJY",img:"img/B0DCZ1KQJY.jpg"},
 {t:"Bimiti Sound Dampening Blankets",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0GR4SFCM7",img:"img/B0GR4SFCM7.jpg"},
 {t:"3 in 1 Triple Fusion Back Massager with Heat, Vibration & Airbag Stretch",c:"Health",e:"💊",n:"64% off with code 6LKWRL2L (works on Starry Sky)",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0HTSXD6PW",img:"img/B0HTSXD6PW.jpg"},
