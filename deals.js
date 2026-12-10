@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TECKNET Rechargeable Bluetooth Mice",c:"Electronics",e:"🔌",n:"50% off with code RG1NNVSQ",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0FF4XF8P3",img:"img/B0FF4XF8P3.jpg"},
 {t:"Ingenuity Keep Cozy 3-in-1 Grow with Me Vibrating Baby Bouncer, Seat & Infant to Toddler Rocker, Vibrations &",c:"Baby",e:"👶",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B08PDPK1JS",img:"img/B08PDPK1JS.jpg"},
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0C15L53SR",img:"img/B0C15L53SR.jpg"},
 {t:"The Beard Club Derma Roller and Biotin Beard Balm Bundle - Mens Grooming Kit with 540 Titanium Microneedle",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0HC89RRJ5"},
