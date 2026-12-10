@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"4Pack 20 inch Premium Mahjong Racks & Pushers, Non-Slip Design",c:"Home",e:"🏠",n:"50% off with code PTES0TB9",dt:"Dec 10",r:1796940019668,l:"https://www.amazon.com/dp/B0HD6NMHTS",img:"img/B0HD6NMHTS.jpg"},
 {t:"Double 12 Mexican Train Dominoes Set in Carry Case",c:"Home",e:"🏠",n:"35% off with code N6VOIU35",dt:"Dec 10",r:1796940019668,l:"https://www.amazon.com/dp/B0D128VLKW",img:"img/B0D128VLKW.jpg"},
 {t:"Sports Ball Slippers, Warm HoUse Shoes for Little to Big Kids",c:"Fashion",e:"👗",n:"40% off with code 2TU38W81",dt:"Dec 10",r:1796940019668,l:"https://www.amazon.com/dp/B0FF4JRSVW",img:"img/B0FF4JRSVW.jpg"},
 {t:"Womens Collared Sweaters lightweight sweater V Neck Polo Pullover",c:"Fashion",e:"👗",n:"60% off with code Y9TFMXZE",dt:"Dec 10",r:1796938219834,l:"https://www.amazon.com/dp/B0HKRYMV8R",img:"img/B0HKRYMV8R.jpg"},
