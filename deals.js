@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Troispot Weighted Vests (20LB)",c:"Home",e:"🏠",n:"50% off with code KY46RGIQ",dt:"Dec 9",r:1796864419714,l:"https://www.amazon.com/dp/B0FQPDZPYJ",img:"img/B0FQPDZPYJ.jpg"},
 {t:"Ferrero Rocher Chocolate Candy, Hazelnut Milk Chocolates, 24 Ct, 10.6 oz",c:"Grocery",e:"🛒",dt:"Dec 9",r:1796864419714,l:"https://www.amazon.com/dp/B002Y1Z80U",img:"img/B002Y1Z80U.jpg"},
 {t:"Dotorydesign Stackable Kitchen Cabinet Organizers",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 9",r:1796862619906,l:"https://www.amazon.com/dp/B08L872Y3M",img:"img/B08L872Y3M.jpg"},
 {t:"Jordan’s Skinny Mixes White Chocolate Coffee Syrup, 25.4 fl oz",c:"Grocery",e:"🛒",dt:"Dec 9",r:1796862619906,l:"https://www.amazon.com/dp/B093XC21RC",img:"img/B093XC21RC.jpg"},
