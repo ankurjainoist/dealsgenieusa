@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"19pcs Red Christmas Table Runner Set",c:"Home",e:"🎄",n:"50% off with code KHC9XO1Y",dt:"Dec 10",r:1796923819670,l:"https://www.amazon.com/dp/B0HFLW1VYT",img:"img/B0HFLW1VYT.jpg"},
 {t:"Ultra Absorbent Bath Rug Sets",c:"Home",e:"🏠",n:"Use code 9R7TKZGS",dt:"Dec 10",r:1796923819670,l:"https://www.amazon.com/dp/B0GYPFM851",img:"img/B0GYPFM851.jpg"},
 {t:"Steamer for Clothes",c:"Home",e:"🏠",n:"50% off with code U3O5MYDK",dt:"Dec 10",r:1796923819670,l:"https://www.amazon.com/dp/B0GKP29MLK",img:"img/B0GKP29MLK.jpg"},
 {t:"COSLUS Water Dental Flossers",c:"Home",e:"🏠",n:"Use code 3LUX4XLX",dt:"Dec 10",r:1796923819670,l:"https://www.amazon.com/dp/B0D1FZGZ6M",img:"img/B0D1FZGZ6M.jpg"},
