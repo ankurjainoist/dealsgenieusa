@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini 4K WiFi Projectors",c:"Electronics",e:"🔌",n:"50% off with code M4X8K4HQ",dt:"Dec 10",r:1796900419620,l:"https://www.amazon.com/dp/B0GCD7FSXJ",img:"img/B0GCD7FSXJ.jpg"},
 {t:"Logitech M196 MoUse",c:"Home",e:"🏠",dt:"Dec 10",r:1796900419620,l:"https://www.amazon.com/dp/B0DN4TXT9S",img:"img/B0DN4TXT9S.jpg"},
 {t:"SPTA Car Detailing Brush Kit - 6 Pack, Auto Boar Hair Detail Brush Set Automotive Interior Exterior No",c:"Auto",e:"🚗",dt:"Dec 10",r:1796900419620,l:"https://www.amazon.com/dp/B0CW1QC2C6",img:"img/B0CW1QC2C6.jpg"},
 {t:"Melissa & Doug Disney Sleeping Beauty and Snow White Wooden Dress-Up Dolls",c:"Fashion",e:"👗",dt:"Dec 10",r:1796898619681,l:"https://www.amazon.com/dp/B00P2SKZCI",img:"img/B00P2SKZCI.jpg"},
