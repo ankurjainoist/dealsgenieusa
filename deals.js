@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Gosemai Insulin Cooler Travel Cases",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B0CLC8YF6F",img:"img/B0CLC8YF6F.jpg"},
 {t:"ZSIMC Adjustable Laptop Stands (Silver)",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B096RCTXBQ",img:"img/B096RCTXBQ.jpg"},
 {t:"ELCUPA Hair Tool Travel Cases",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 10",r:1796907619633,l:"https://www.amazon.com/dp/B0D5PZW893",img:"img/B0D5PZW893.jpg"},
 {t:"National Geographic Rock Collection with 200 Gemstones and Minerals",c:"Home",e:"🏠",dt:"Dec 10",r:1796907619633,l:"https://www.amazon.com/dp/B07TNNCSJD",img:"img/B07TNNCSJD.jpg"},
