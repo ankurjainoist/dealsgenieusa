@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Melissa & Doug Wooden Doctor Play Centers",c:"Toys",e:"🧸",dt:"Dec 9",r:1796869819424,l:"https://www.amazon.com/dp/B07TYQZPNP",img:"img/B07TYQZPNP.jpg"},
 {t:"UGG Tasman Mules",c:"Home",e:"🏠",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0F85LGFGJ",img:"img/B0F85LGFGJ.jpg"},
 {t:"Smart Health Tracker Rings",c:"Electronics",e:"🔌",n:"50% off with code W974Q8BC",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0GNK13LGK",img:"img/B0GNK13LGK.jpg"},
 {t:"Little bety Boys Christmas Reindeer Pajamas Toddlers Cotton Long Sleeve",c:"Baby",e:"🎄",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0D6KDTK26",img:"img/B0D6KDTK26.jpg"},
