@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Orgain Kids 8g Grass-Fed Dairy Protein Powder, Vanilla Bean Ice Cream, 1lb",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796896819839,l:"https://www.amazon.com/dp/B0C34B1X69",img:"img/B0C34B1X69.jpg"},
 {t:"Learning Resources Gears RoverGears",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0714NGKTD",img:"img/B0714NGKTD.jpg"},
 {t:"Aokudoni Waterfall Christmas Lights",c:"Home",e:"🎄",n:"50% off with code 09UOI0MR",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0B7BFXYG7",img:"img/B0B7BFXYG7.jpg"},
 {t:"Big RED Heavy Duty ATV Trailer Steel Dump Cart: Yard Garden Trailer for Lawn Mower, Tractor, Garden Waste -",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0DK46N3Z9",img:"img/B0DK46N3Z9.jpg"},
