@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Large Food Warming Mats",c:"Home",e:"🏠",n:"50% off with code 4F2E0DXK",dt:"Dec 9",r:1796869819424,l:"https://www.amazon.com/dp/B0HJ28RJZ2",img:"img/B0HJ28RJZ2.jpg"},
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code 482VLL4C",dt:"Dec 9",r:1796869819424,l:"https://www.amazon.com/dp/B0HMZTSTZQ",img:"img/B0HMZTSTZQ.jpg"},
 {t:"Melissa & Doug Wooden Doctor Play Centers",c:"Toys",e:"🧸",dt:"Dec 9",r:1796869819424,l:"https://www.amazon.com/dp/B07TYQZPNP",img:"img/B07TYQZPNP.jpg"},
 {t:"UGG Tasman Mules",c:"Home",e:"🏠",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0F85LGFGJ",img:"img/B0F85LGFGJ.jpg"},
