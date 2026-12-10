@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Upfirst Flower Fairy Birthday Banners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796918419453,l:"https://www.amazon.com/dp/B0FHV4VBBJ",img:"img/B0FHV4VBBJ.jpg"},
 {t:"Terrasil Diabetic Foot Ulcer Creams",c:"Beauty",e:"💄",n:"Clip the 40% coupon",dt:"Dec 10",r:1796918419453,l:"https://www.amazon.com/dp/B0FH5RQ36F",img:"img/B0FH5RQ36F.jpg"},
 {t:"Phyoneer Mini Electric Screwdrivers (25-in-1)",c:"Tools",e:"🔧",n:"Use code FFYP5VIA",dt:"Dec 10",r:1796918419453,l:"https://www.amazon.com/dp/B0GZ2FYP4R",img:"img/B0GZ2FYP4R.jpg"},
 {t:"Ghirardelli Chocolate Gift Tower by Wine Country Gift-Baskets Gift for Families College Students Appreciation",c:"Grocery",e:"🛒",dt:"Dec 10",r:1796918419453,l:"https://www.amazon.com/dp/B0GHCJ2SN4",img:"img/B0GHCJ2SN4.jpg"},
