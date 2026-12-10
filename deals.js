@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Smart Watch for Women,1.85HD Screen,Alexa Built-in compatible iOS/Android",c:"Electronics",e:"🔌",n:"52% off with code RDW14FW8",dt:"Dec 10",r:1796920219510,l:"https://www.amazon.com/dp/B0HGXM9LQ7",img:"img/B0HGXM9LQ7.jpg"},
 {t:"Nuliie S32 Wearable Breast Pump Hands-Free",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796920219510,l:"https://www.amazon.com/dp/B0CGN7LJVH",img:"img/B0CGN7LJVH.jpg"},
 {t:"Car Toys for Toddlers, Dump Truck Toy with 1 Self-Lifting Bed",c:"Baby",e:"👶",n:"Use code EX7DWQIR",dt:"Dec 10",r:1796920219510,l:"https://www.amazon.com/dp/B0FDVRNYGH",img:"img/B0FDVRNYGH.jpg"},
 {t:"Upfirst Flower Fairy Birthday Banners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796918419453,l:"https://www.amazon.com/dp/B0FHV4VBBJ",img:"img/B0FHV4VBBJ.jpg"},
