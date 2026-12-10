@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MARYRUTHS Organic Elderberry Liquid DROPS for Adults & Kids, Immunity, 1oz",c:"Kids",e:"🎨",dt:"Dec 10",r:1796891419726,l:"https://www.amazon.com/dp/B07P3H2VH1",img:"img/B07P3H2VH1.jpg"},
 {t:"Sensodyne Extra Whitening Cool Mint Toothpaste - 4 Ounces, Pack of 4",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796891419726,l:"https://www.amazon.com/dp/B0DDCRRBX2",img:"img/B0DDCRRBX2.jpg"},
 {t:"Pacifica Tahitian Gardenia Perfume Spray 1oz – Tropical Floral Fragrance with Gardenia Bloom, Jasmine & Sweet",c:"Beauty",e:"💄",dt:"Dec 10",r:1796891419726,l:"https://www.amazon.com/dp/B001C53IFQ",img:"img/B001C53IFQ.jpg"},
 {t:"medicube Eye Serum with Deep Reviving Peptide for Fine Lines & Aging Care",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796891419726,l:"https://www.amazon.com/dp/B09C19CGPF",img:"img/B09C19CGPF.jpg"},
