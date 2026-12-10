@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Little bety Boys Christmas Reindeer Pajamas Toddlers Cotton Long Sleeve",c:"Baby",e:"🎄",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0D6KDTK26",img:"img/B0D6KDTK26.jpg"},
 {t:"Baby Diaper Caddy Organizers",c:"Baby",e:"👶",n:"Use code JRN07R5W",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0GYC5MQPX",img:"img/B0GYC5MQPX.jpg"},
 {t:"The Beard Club Pro Beard Trimmer for Men - Professional Men’s Hair Trimmer for Barbers - Electric Cordless",c:"Beauty",e:"💄",dt:"Dec 9",r:1796866219669,l:"https://www.amazon.com/dp/B0GGNWNXM1",img:"img/B0GGNWNXM1.jpg"},
 {t:"Sonic Dermaplaning Razors for Women",c:"Fashion",e:"👗",n:"Clip the 50% coupon",dt:"Dec 9",r:1796866219669,l:"https://www.amazon.com/dp/B0H451DS9L",img:"img/B0H451DS9L.jpg"},
