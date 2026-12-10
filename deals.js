@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"10 Inch Damascus Serrated Bread Knife",c:"Kitchen",e:"🍳",n:"50% off with code H8YOVI1H",dt:"Dec 10",r:1796932819492,l:"https://www.amazon.com/dp/B0DDCLK6HK",img:"img/B0DDCLK6HK.jpg"},
 {t:"Survival Kit",c:"Home",e:"🏠",n:"Use code R6KWCYE7",dt:"Dec 10",r:1796932819492,l:"https://www.amazon.com/dp/B0DBYNFBNB",img:"img/B0DBYNFBNB.jpg"},
 {t:"Littlearth NFL Cincinnati Bengals Wallets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796931020396,l:"https://www.amazon.com/dp/B01E56RXRC",img:"img/B01E56RXRC.jpg"},
 {t:"Christmas Lollipop Pathway Lights",c:"Home",e:"🎄",n:"Use code CLK3CCA6",dt:"Dec 10",r:1796931020396,l:"https://www.amazon.com/dp/B0H32RXMKD",img:"img/B0H32RXMKD.jpg"},
