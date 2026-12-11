@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"STANLEY Heritage Classic Vacuum 1.1 qt Bottle with Handle, Hammertone Green",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B000FZX93K",img:"img/B000FZX93K.jpg"},
 {t:"4 Pcs Velvet Christmas Stockings, Bow Embroidery, Burgundy,Green",c:"Home",e:"🎄",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0HDTJ3V9R",img:"img/B0HDTJ3V9R.jpg"},
 {t:"HOLYOO Breastmilk Coolers",c:"Home",e:"🏠",n:"50% off with code H231X5QI",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0H3V3SYV1",img:"img/B0H3V3SYV1.jpg"},
 {t:"Top Loader Binder 9 Pocket, Card Binder Holds 360 Cards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0H94VWLGX",img:"img/B0H94VWLGX.jpg"},
