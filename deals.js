@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Marble Coffee Tables (White)",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0H4R3QF7Y",img:"img/B0H4R3QF7Y.jpg"},
 {t:"3 Tier Rolling Storage Carts",c:"Home",e:"🏠",n:"Use code XO4HBSAE",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0HSXJTTTM",img:"img/B0HSXJTTTM.jpg"},
 {t:"PRETTYGARDEN Knit Button Cardigans",c:"Home",e:"🏠",n:"Use code 5T1YRJG0",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0H5PNTTNH",img:"img/B0H5PNTTNH.jpg"},
 {t:"Mefirt Over-the-Door Shoe Organizers",c:"Home",e:"🏠",n:"Use code 4NKJKCW1",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0DWX1LZSZ",img:"img/B0DWX1LZSZ.jpg"},
