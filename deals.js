@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"48 Pcs Velvet Christmas Ball Ornament Set for Xmas Tree Decor, Cream Yellow",c:"Beauty",e:"🎄",dt:"Dec 11",r:1796985019580,l:"https://www.amazon.com/dp/B0FN37HXVH",img:"img/B0FN37HXVH.jpg"},
 {t:"Keenstone Warming Mats (Dual Zone)",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 11",r:1796985019580,l:"https://www.amazon.com/dp/B0HD11TJXP",img:"img/B0HD11TJXP.jpg"},
 {t:"Truly Beauty Coco Cloud Deodorant, Aluminum-Free for Sensitive Skin",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B0DC11QDQC",img:"img/B0DC11QDQC.jpg"},
 {t:"Neakasa Magic 1 Vacuum Steamer with Recycled Steam, 2-Year Protection Plan",c:"Home",e:"🏠",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B0DKFL1T33",img:"img/B0DKFL1T33.jpg"},
