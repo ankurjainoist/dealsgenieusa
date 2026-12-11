@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kids Smartphone Toys (Pink)",c:"Toys",e:"🧸",n:"40% off with code Y3816KE5",dt:"Dec 11",r:1797026419463,l:"https://www.amazon.com/dp/B0F8NB1J6T",img:"img/B0F8NB1J6T.jpg"},
 {t:"Lenny & Larrys Protein Pretzels",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797026419463,l:"https://www.amazon.com/dp/B0FR51G6XY",img:"img/B0FR51G6XY.jpg"},
 {t:"Marble Coffee Tables (White)",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0H4R3QF7Y",img:"img/B0H4R3QF7Y.jpg"},
 {t:"3 Tier Rolling Storage Carts",c:"Home",e:"🏠",n:"Use code XO4HBSAE",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0HSXJTTTM",img:"img/B0HSXJTTTM.jpg"},
