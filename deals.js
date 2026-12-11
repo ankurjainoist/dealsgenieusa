@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stainless Steel Dog Water Bowls",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 10",r:1796961619784,l:"https://www.amazon.com/dp/B0GMG77Z6Y",img:"img/B0GMG77Z6Y.jpg"},
 {t:"Steam Oil Hair Straightener Brush #ad",c:"Beauty",e:"💄",n:"60% off with code DHQQR1BT",dt:"Dec 10",r:1796959819577,l:"https://www.amazon.com/dp/B0HG9Q6R1Y",img:"img/B0HG9Q6R1Y.jpg"},
 {t:"Travel Toiletry Bag #ad",c:"Home",e:"🏠",n:"40% off with code FA6I9ZCI",dt:"Dec 10",r:1796959819577,l:"https://www.amazon.com/dp/B0HKN4H6B4",img:"img/B0HKN4H6B4.jpg"},
 {t:"Bamboo Body Pillowcase #ad",c:"Home",e:"🏠",n:"50% off with code CGF0JXBV",dt:"Dec 10",r:1796959819577,l:"https://www.amazon.com/dp/B0HG9DJDBZ",img:"img/B0HG9DJDBZ.jpg"},
