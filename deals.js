@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Roadbox Mens Ugly Christmas Sweater - Funny Long Sleeve Crew Neck Pullover for Women Holiday Sweatshirts",c:"Fashion",e:"🎄",dt:"Dec 10",r:1796956219629,l:"https://www.amazon.com/dp/B0DB8HQKZ1",img:"img/B0DB8HQKZ1.jpg"},
 {t:"IMPRESA Coffee Machine Descaler Tablets",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 10",r:1796954419491,l:"https://www.amazon.com/dp/B0HFKVJ9XP",img:"img/B0HFKVJ9XP.jpg"},
 {t:"Renergy Ear Wax Removal Kits",c:"Home",e:"🏠",n:"Use code 8AZ35OFF",dt:"Dec 10",r:1796954419491,l:"https://www.amazon.com/dp/B0HSBFXFRL",img:"img/B0HSBFXFRL.jpg"},
 {t:"Christmas Balloon Arch Garland Kits",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 10",r:1796954419491,l:"https://www.amazon.com/dp/B0FLHKHP3Q",img:"img/B0FLHKHP3Q.jpg"},
