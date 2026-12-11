@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dorai Home Stone Kitchen Sink Caddy - Diatomaceous Earth Sink Tray with Stainless Steel Feet, Water-Absorbing",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0GPXLV6KM",img:"img/B0GPXLV6KM.jpg"},
 {t:"SKLZ Hit-A-Way Batting Swing Trainer for Baseball and Softball",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0000ATXQI",img:"img/B0000ATXQI.jpg"},
 {t:"POSCA PC-1M Water-Based Acrylic Paint Markers, Extra Fine Tip, 21 Count",c:"Kids",e:"🎨",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B071DHGPBP",img:"img/B071DHGPBP.jpg"},
 {t:"ACKIMA 37 in Magnetic Phone Tripods",c:"Home",e:"🏠",n:"40% off with code J65OQWJW",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0FRD6B539",img:"img/B0FRD6B539.jpg"},
