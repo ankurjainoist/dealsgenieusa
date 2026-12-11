@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"+ bonus gift",c:"Home",e:"🏠",dt:"Dec 11",r:1796979619538,l:"https://www.amazon.com/dp/B0CV3ZJ2PN"},
 {t:"Nabisco Cookies & Crackers Variety Pack, 5 Flavors, 50 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 11",r:1796979619538,l:"https://www.amazon.com/dp/B08F364J7J",img:"img/B08F364J7J.jpg"},
 {t:"Disney Wow! Stuff Hawaiian Chatty Stitch Puppetronic Animatronic Puppet",c:"Home",e:"🏠",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0H1N8CSQH",img:"img/B0H1N8CSQH.jpg"},
 {t:"WIFTREY Black 12x12 Picture Frame Set of 18, Multi Photo Frames 12 by 12 Bulk for Wall Hanging or Tabletop",c:"Home",e:"🏠",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0FNRDK394",img:"img/B0FNRDK394.jpg"},
