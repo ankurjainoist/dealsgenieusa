@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"COSOUL Compact Body Hair Trimmers",c:"Beauty",e:"💄",n:"Coupon: 40% off",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0G58ZVR6B",img:"img/B0G58ZVR6B.jpg"},
 {t:"Air Tracker Tags (4-Pack)",c:"Home",e:"🏠",n:"50% off with code MABBVYCA",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0GCMFJLLR",img:"img/B0GCMFJLLR.jpg"},
 {t:"BTFBM Fall Fashion Faux Suede Jacket Women Winter Clothing",c:"Fashion",e:"👗",n:"Use code 30JF7N4U",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B0FQ5SNM2L",img:"img/B0FQ5SNM2L.jpg"},
 {t:"Kodiak Power Cakes Chocolate Chip Pancake & Waffle Mix, High Protein, 6pk",c:"Grocery",e:"🛒",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B07F44C5GG",img:"img/B07F44C5GG.jpg"},
