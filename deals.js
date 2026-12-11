@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cooksir 24 Inch Electric Cooktops",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796988619690,l:"https://www.amazon.com/dp/B0BFL5DDDS",img:"img/B0BFL5DDDS.jpg"},
 {t:"Montessori Wooden Sensory Busy Boards",c:"Home",e:"🏠",n:"Use code K5ACC0IC",dt:"Dec 11",r:1796986819554,l:"https://www.amazon.com/dp/B0H4Y12HTR",img:"img/B0H4Y12HTR.jpg"},
 {t:"ATFIXM Magnetic LED Work Lights",c:"Home",e:"🏠",n:"40% off with code HFBDK77V",dt:"Dec 11",r:1796986819554,l:"https://www.amazon.com/dp/B0HC4BKHGN",img:"img/B0HC4BKHGN.jpg"},
 {t:"Guiqulai Porch Goose Holiday Outfits",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 11",r:1796985019580,l:"https://www.amazon.com/dp/B0H6CZZCT4",img:"img/B0H6CZZCT4.jpg"},
