@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lighted Travel Makeup Mirror",c:"Beauty",e:"💄",n:"43% off with code 3ZE0YN76",dt:"Dec 10",r:1796963419835,l:"https://www.amazon.com/dp/B0H1WJK97J",img:"img/B0H1WJK97J.jpg"},
 {t:"Hobo Bag for Women",c:"Fashion",e:"👗",n:"50% off with code LQNBS5LZ",dt:"Dec 10",r:1796961619784,l:"https://www.amazon.com/dp/B0HNJHZ9YV",img:"img/B0HNJHZ9YV.jpg"},
 {t:"Kids Light Up Golf Sets",c:"Kids",e:"🎨",n:"Use code KLD6G5RC",dt:"Dec 10",r:1796961619784,l:"https://www.amazon.com/dp/B0GYCYYQ2B",img:"img/B0GYCYYQ2B.jpg"},
 {t:"Small Tote Bag",c:"Fashion",e:"👗",n:"30% off with code QUHE1O68",dt:"Dec 10",r:1796961619784,l:"https://www.amazon.com/dp/B0C5R143MQ",img:"img/B0C5R143MQ.jpg"},
