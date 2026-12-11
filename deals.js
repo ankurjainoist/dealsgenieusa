@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Disney Wow! Stuff Hawaiian Chatty Stitch Puppetronic Animatronic Puppet",c:"Home",e:"🏠",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0H1N8CSQH",img:"img/B0H1N8CSQH.jpg"},
 {t:"WIFTREY Black 12x12 Picture Frame Set of 18, Multi Photo Frames 12 by 12 Bulk for Wall Hanging or Tabletop",c:"Home",e:"🏠",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0FNRDK394",img:"img/B0FNRDK394.jpg"},
 {t:"3D Ocean Animal Foam Painting Kits",c:"Home",e:"🏠",n:"40% off with code 0WN27G6N",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0GTLK7C71",img:"img/B0GTLK7C71.jpg"},
 {t:"hello Unicorn Aluminum Free Deodorant for Women and Men, 2.6 oz (2 Pack)",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0BLFNXMJ9",img:"img/B0BLFNXMJ9.jpg"},
