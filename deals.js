@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vibration Plate Exercise Machines",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0GKZJT13P",img:"img/B0GKZJT13P.jpg"},
 {t:"AGITVPS Inflatable Baby Seats",c:"Baby",e:"👶",n:"40% off with code S27LU2IK",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0D31FP5J6",img:"img/B0D31FP5J6.jpg"},
 {t:"Dishwasher Top Rack Adjuster Kits",c:"Home",e:"🏠",n:"50% off with code R2B5J9YN",dt:"Dec 11",r:1796988619690,l:"https://www.amazon.com/dp/B0HKRDRVT1",img:"img/B0HKRDRVT1.jpg"},
 {t:"SAFEMATE Car Battery Jump Starters",c:"Auto",e:"🚗",n:"Use code 7E68DPG5",dt:"Dec 11",r:1796988619690,l:"https://www.amazon.com/dp/B0DH3Z8Z68",img:"img/B0DH3Z8Z68.jpg"},
