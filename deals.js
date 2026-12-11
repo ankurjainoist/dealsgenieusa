@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Story of Seasons: Grand Bazaar Games",c:"Home",e:"🏠",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B0F2PPWWMX",img:"img/B0F2PPWWMX.jpg"},
 {t:"Smart Outdoor Christmas Trees",c:"Electronics",e:"🎄",n:"Use code WFUO9FN6",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B0DJX8P6JQ",img:"img/B0DJX8P6JQ.jpg"},
 {t:"McCormick Cinnamon Sticks",c:"Home",e:"🏠",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B001PQOAN6",img:"img/B001PQOAN6.jpg"},
 {t:"Pink Magnetic Dart Boards",c:"Home",e:"🏠",n:"Use code T2O7I5L8",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0DXCTBH7J",img:"img/B0DXCTBH7J.jpg"},
