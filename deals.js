@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Beef Tallow Hydrating Balms",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796992219418,l:"https://www.amazon.com/dp/B0FZLXWX29",img:"img/B0FZLXWX29.jpg"},
 {t:"Frida Electric NoseFrida Nasal Aspirator for Baby & Toddler, Essential",c:"Baby",e:"👶",dt:"Dec 11",r:1796992219418,l:"https://www.amazon.com/dp/B0DSCJW89Z",img:"img/B0DSCJW89Z.jpg"},
 {t:"FAMIKYA Hair Mascara Wax Sticks",c:"Beauty",e:"💄",n:"45% off with code 74V62D70",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0GTVNV8JL",img:"img/B0GTVNV8JL.jpg"},
 {t:"Vibration Plate Exercise Machines",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0GKZJT13P",img:"img/B0GKZJT13P.jpg"},
