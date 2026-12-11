@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"hello Unicorn Aluminum Free Deodorant for Women and Men, 2.6 oz (2 Pack)",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0BLFNXMJ9",img:"img/B0BLFNXMJ9.jpg"},
 {t:"Ms. Rachel My First Learning Farm with Songs, Phrases & Animal Figures",c:"Home",e:"🏠",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B0GH2DHSFH",img:"img/B0GH2DHSFH.jpg"},
 {t:"Inscape Data Christmas Dog Santa Hats",c:"Pets",e:"🎄",n:"40% off with code QWYUV6YR",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B08K9B4HPG",img:"img/B08K9B4HPG.jpg"},
 {t:"Permanent Outdoor Lights for HoUse, 99ft Smart RGB Christmas Lights",c:"Electronics",e:"🎄",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B0HMMR9SNG",img:"img/B0HMMR9SNG.jpg"},
