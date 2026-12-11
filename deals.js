@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Goodies Strawberry PB&J Poppers, Soft Baked Kids Snack Bars, 24 Bars",c:"Grocery",e:"🛒",n:"Subscribe & Save available",dt:"Dec 11",r:1796994019470,l:"https://www.amazon.com/dp/B0GV4X3NLV",img:"img/B0GV4X3NLV.jpg"},
 {t:"Columbia Mens Steens Mountain Full Zip 2.0",c:"Fashion",e:"👗",dt:"Dec 11",r:1796994019470,l:"https://www.amazon.com/dp/B09KMJ9BLD",img:"img/B09KMJ9BLD.jpg"},
 {t:"SmartBones Twist Sticks Rawhide-Free Dog Treats, Peanut Butter, 50 Count",c:"Pets",e:"🐾",dt:"Dec 11",r:1796994019470,l:"https://www.amazon.com/dp/B0787JNJTX",img:"img/B0787JNJTX.jpg"},
 {t:"REFRESHD Freeze Dried Sour Candies",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 11",r:1796992219418,l:"https://www.amazon.com/dp/B0HJ92RRBM",img:"img/B0HJ92RRBM.jpg"},
