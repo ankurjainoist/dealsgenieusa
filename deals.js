@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Navobary NAC Supplements 600mg",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 11",r:1796974219570,l:"https://www.amazon.com/dp/B0H5K5XM69",img:"img/B0H5K5XM69.jpg"},
 {t:"medicube Jelly Mist Serum with PDRN Collagen, Glow Facial Mist, 3.38 fl.oz",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 11",r:1796974219570,l:"https://www.amazon.com/dp/B0FPPKK2Z5",img:"img/B0FPPKK2Z5.jpg"},
 {t:"hahaland Montessori Toys 18 Month Old Girl Gifts, Wooden Toddler Toys 2-3",c:"Baby",e:"👶",n:"Use code HAHAWOOD",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0GSVB7B5C",img:"img/B0GSVB7B5C.jpg"},
 {t:"Mens Moccasin Slippers Memory Foam Fuzzy Cozy HoUse Shoes for Men",c:"Fashion",e:"👗",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0FHHD65D8",img:"img/B0FHHD65D8.jpg"},
