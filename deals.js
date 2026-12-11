@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kodiak Power Cakes Chocolate Chip Pancake & Waffle Mix, High Protein, 6pk",c:"Grocery",e:"🛒",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B07F44C5GG",img:"img/B07F44C5GG.jpg"},
 {t:"Womens Collared Sweaters",c:"Fashion",e:"👗",n:"40% off with code Y9TFMXZE",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B0HKS37MH8",img:"img/B0HKS37MH8.jpg"},
 {t:"Add 2 & CLIP coupon",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B019QROV9S",img:"img/B019QROV9S.jpg"},
 {t:"Whimsical Christmas Tree",c:"Home",e:"🎄",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B0HV2XZFGX",img:"img/B0HV2XZFGX.jpg"},
