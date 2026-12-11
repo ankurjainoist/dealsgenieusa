@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"McCormick Cinnamon Sticks",c:"Home",e:"🏠",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B001PQOAN6",img:"img/B001PQOAN6.jpg"},
 {t:"Pink Magnetic Dart Boards",c:"Home",e:"🏠",n:"Use code T2O7I5L8",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0DXCTBH7J",img:"img/B0DXCTBH7J.jpg"},
 {t:"Mini Sticker Printers",c:"Home",e:"🏠",n:"Use code HGKT38MN",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0HT4CCVBD",img:"img/B0HT4CCVBD.jpg"},
 {t:"Sweepulire Handheld Garment Steamers",c:"Home",e:"🏠",n:"Use code 8A75H7GS",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0HQMW9H7X",img:"img/B0HQMW9H7X.jpg"},
