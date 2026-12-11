@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"EUDELE Adhesive Shower Caddies",c:"Home",e:"🏠",n:"Use code YBURTE2A",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0BLSCY6PR",img:"img/B0BLSCY6PR.jpg"},
 {t:"Bluetooth Beanie Hat",c:"Electronics",e:"🔌",n:"54% off with code V5L8EB3Y",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B07L3BWW5W",img:"img/B07L3BWW5W.jpg"},
 {t:"Brightown Velvet Christmas Ball Ornaments",c:"Home",e:"🎄",n:"Use code AY55ACKD",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0H5Q85LCC",img:"img/B0H5Q85LCC.jpg"},
 {t:"Crayola Brush Tip Acrylic Paint Markers, 10ct, Adult Coloring Marker Set",c:"Kids",e:"🎨",dt:"Dec 10",r:1796963419835,l:"https://www.amazon.com/dp/B0GM1TMGHS",img:"img/B0GM1TMGHS.jpg"},
