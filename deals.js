@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Whimsical Christmas Tree",c:"Home",e:"🎄",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B0HV2XZFGX",img:"img/B0HV2XZFGX.jpg"},
 {t:"Harimau Embroidery Starter Kits",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B0H2TLHDKX",img:"img/B0H2TLHDKX.jpg"},
 {t:"Clear Plastic Storage Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0HJQF3RM9",img:"img/B0HJQF3RM9.jpg"},
 {t:"EUDELE Adhesive Shower Caddies",c:"Home",e:"🏠",n:"Use code YBURTE2A",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0BLSCY6PR",img:"img/B0BLSCY6PR.jpg"},
