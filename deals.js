@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ravensburger CreArt Christmas Paint by Numbers Kit for Adults -12023024 - Painting Arts and Crafts for Ages",c:"Kids",e:"🎄",dt:"Dec 11",r:1797031819736,l:"https://www.amazon.com/dp/B0F2GQZKMQ",img:"img/B0F2GQZKMQ.jpg"},
 {t:"Paw Patrol Rewards Box Gift Pack with 11 Toy Figures and Stickers",c:"Toys",e:"🧸",dt:"Dec 11",r:1797030020021,l:"https://www.amazon.com/dp/B0DTBY1VJY",img:"img/B0DTBY1VJY.jpg"},
 {t:"JDZ Ear Wax Removal, Electric Safe & Effective Ear Cleaner",c:"Home",e:"🏠",n:"Use code Y7MLWSEC",dt:"Dec 11",r:1797030020021,l:"https://www.amazon.com/dp/B0H3P84TFT",img:"img/B0H3P84TFT.jpg"},
 {t:"LIKIMIO Nesting Coffee Tables Set of 2, 23.6 in Small Round Tables, Walnut",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797028219611,l:"https://www.amazon.com/dp/B0GN92K89V",img:"img/B0GN92K89V.jpg"},
