@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Inscape Data Christmas Dog Santa Hats",c:"Pets",e:"🎄",n:"40% off with code QWYUV6YR",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B08K9B4HPG",img:"img/B08K9B4HPG.jpg"},
 {t:"Permanent Outdoor Lights for HoUse, 99ft Smart RGB Christmas Lights",c:"Electronics",e:"🎄",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B0HMMR9SNG",img:"img/B0HMMR9SNG.jpg"},
 {t:"Navobary NAC Supplements 600mg",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 11",r:1796974219570,l:"https://www.amazon.com/dp/B0H5K5XM69",img:"img/B0H5K5XM69.jpg"},
 {t:"medicube Jelly Mist Serum with PDRN Collagen, Glow Facial Mist, 3.38 fl.oz",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 11",r:1796974219570,l:"https://www.amazon.com/dp/B0FPPKK2Z5",img:"img/B0FPPKK2Z5.jpg"},
