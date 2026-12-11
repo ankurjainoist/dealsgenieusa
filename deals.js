@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Sticker Printers",c:"Home",e:"🏠",n:"Use code HGKT38MN",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0HT4CCVBD",img:"img/B0HT4CCVBD.jpg"},
 {t:"Sweepulire Handheld Garment Steamers",c:"Home",e:"🏠",n:"Use code 8A75H7GS",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0HQMW9H7X",img:"img/B0HQMW9H7X.jpg"},
 {t:"STANLEY Heritage Classic Vacuum 1.1 qt Bottle with Handle, Hammertone Green",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B000FZX93K",img:"img/B000FZX93K.jpg"},
 {t:"4 Pcs Velvet Christmas Stockings, Bow Embroidery, Burgundy,Green",c:"Home",e:"🎄",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0HDTJ3V9R",img:"img/B0HDTJ3V9R.jpg"},
