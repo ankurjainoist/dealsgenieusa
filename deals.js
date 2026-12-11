@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CRAFTZONE Magnetic Pickup Tools",c:"Tools",e:"🔧",n:"Use code T99ZULBE",dt:"Dec 11",r:1797001219556,l:"https://www.amazon.com/dp/B0BXDDK15Q",img:"img/B0BXDDK15Q.jpg"},
 {t:"Potion Kit for Kids, 24 DIY Wizard Potion Bottles Making Craft Set",c:"Kitchen",e:"🍳",n:"40% off with code 4LH0R9ZN",dt:"Dec 11",r:1797001219556,l:"https://www.amazon.com/dp/B0H9RWN69V",img:"img/B0H9RWN69V.jpg"},
 {t:"IPL Laser Hair Removal Devices",c:"Beauty",e:"💄",n:"Use code JMPVMAR0",dt:"Dec 11",r:1796999419435,l:"https://www.amazon.com/dp/B0FV2WQ2CM",img:"img/B0FV2WQ2CM.jpg"},
 {t:"BJPKPK 20oz Coffee Tumbler with Lid & Straw, Insulated Stainless Steel Mug",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1796999419435,l:"https://www.amazon.com/dp/B096RTD281",img:"img/B096RTD281.jpg"},
