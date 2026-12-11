@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Squishmallows Original 8in Capybara and Jam FlipAMallows – Official Jazwares Flippable Plush (Little)",c:"Home",e:"🏠",dt:"Dec 11",r:1797004819414,l:"https://www.amazon.com/dp/B0DK7X95CY",img:"img/B0DK7X95CY.jpg"},
 {t:"ShineJack Electric Suction Cup Lifters",c:"Home",e:"🏠",n:"40% off with code HOPH256H",dt:"Dec 11",r:1797003019743,l:"https://www.amazon.com/dp/B0F9WFMPVK",img:"img/B0F9WFMPVK.jpg"},
 {t:"Stainless Steel Air Fryer Racks",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 11",r:1797003019743,l:"https://www.amazon.com/dp/B0H1WR5NCH",img:"img/B0H1WR5NCH.jpg"},
 {t:"Acer Wireless Gaming Headsets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797003019743,l:"https://www.amazon.com/dp/B0HF7MGHQB",img:"img/B0HF7MGHQB.jpg"},
