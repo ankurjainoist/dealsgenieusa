@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JDZ Ear Wax Removal, Electric Safe & Effective Ear Cleaner",c:"Home",e:"🏠",n:"Use code Y7MLWSEC",dt:"Dec 11",r:1797030020021,l:"https://www.amazon.com/dp/B0H3P84TFT",img:"img/B0H3P84TFT.jpg"},
 {t:"LIKIMIO Nesting Coffee Tables Set of 2, 23.6 in Small Round Tables, Walnut",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797028219611,l:"https://www.amazon.com/dp/B0GN92K89V",img:"img/B0GN92K89V.jpg"},
 {t:"Leonadavi Weekly Planner Pads",c:"Home",e:"🏠",n:"Use code YINWDSCS",dt:"Dec 11",r:1797028219611,l:"https://www.amazon.com/dp/B0HM73XDBY",img:"img/B0HM73XDBY.jpg"},
 {t:"STANLEY District Pulse Mug, 16 oz, Rouge Plaid",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797028219611,l:"https://www.amazon.com/dp/B0HJBHVX1C",img:"img/B0HJBHVX1C.jpg"},
