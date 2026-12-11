@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mens Moccasin Slippers Memory Foam Fuzzy Cozy HoUse Shoes for Men",c:"Fashion",e:"👗",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0FHHD65D8",img:"img/B0FHHD65D8.jpg"},
 {t:"12PCS Christmas Ball Ornaments, Rustic Christmas Tree Decorations",c:"Home",e:"🎄",n:"Use code 4IAIKOFO",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0HJNVV11N",img:"img/B0HJNVV11N.jpg"},
 {t:"Dong Cheng Brushless Impact Wrenches",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0DCBHQJW3",img:"img/B0DCBHQJW3.jpg"},
 {t:"Julep Its Balm Moisturizing Lip Crayon 2PC Set, Vintage Mauve, Brandy Wine",c:"Kids",e:"🎨",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0H76DV92Y",img:"img/B0H76DV92Y.jpg"},
