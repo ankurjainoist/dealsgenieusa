@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Athlefit Knee High Boots (Brown)",c:"Home",e:"🏠",n:"45% off with code KPANM326",dt:"Dec 10",r:1796952619693,l:"https://www.amazon.com/dp/B0GSDNRPPB",img:"img/B0GSDNRPPB.jpg"},
 {t:"Sunco LED Emergency Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796950819658,l:"https://www.amazon.com/dp/B0DJHHRW85",img:"img/B0DJHHRW85.jpg"},
 {t:"Little Red Sleigh: A Heartwarming Christmas Book For Children (Little Heroes, Big Hearts)",c:"Kids",e:"🎄",dt:"Dec 10",r:1796950819658,l:"https://www.amazon.com/dp/1728223555",img:"img/1728223555.jpg"},
 {t:"Wasabi-O Red Chili Wasabi Sauces",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 10",r:1796950819658,l:"https://www.amazon.com/dp/B0FKC3QBRN",img:"img/B0FKC3QBRN.jpg"},
