@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GE Dryer Timer Control Knobs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797010219544,l:"https://www.amazon.com/dp/B0HFJ9Z6JP",img:"img/B0HFJ9Z6JP.jpg"},
 {t:"Victrola Quincy - 6-in-1 Bluetooth Record Player - Espresso",c:"Electronics",e:"🔌",dt:"Dec 11",r:1797010219544,l:"https://www.amazon.com/dp/B06XHVDF6R",img:"img/B06XHVDF6R.jpg"},
 {t:"LETONDA 66ft Security Camera Cables",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 11",r:1797010219544,l:"https://www.amazon.com/dp/B0FP4QCS39",img:"img/B0FP4QCS39.jpg"},
 {t:"Nutcracker Christmas Tree Decorations",c:"Home",e:"🎄",n:"Use code YQ7ZO8Z1",dt:"Dec 11",r:1797008419530,l:"https://www.amazon.com/dp/B0H3KJ47YF",img:"img/B0H3KJ47YF.jpg"},
