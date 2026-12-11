@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Birthday Gifts for Women, Heated Blanket Gift Basket, Pink",c:"Fashion",e:"👗",n:"Use code GMA3OPXU",dt:"Dec 11",r:1797017419731,l:"https://www.amazon.com/dp/B0H6LD7ZL4",img:"img/B0H6LD7ZL4.jpg"},
 {t:"Women’s Fall Winter Quilted Ankle Boots – Warm Fleece Lined Winter Booties Combat Boots For Snow and Rain",c:"Fashion",e:"👗",dt:"Dec 11",r:1797017419731,l:"https://www.amazon.com/dp/B09ZBM4TFJ",img:"img/B09ZBM4TFJ.jpg"},
 {t:"LeapFrog Cuddle and Learn Koalas Soft Interactive Baby Toy",c:"Baby",e:"👶",dt:"Dec 11",r:1797017419731,l:"https://www.amazon.com/dp/B0GRB2QJS3",img:"img/B0GRB2QJS3.jpg"},
 {t:"2 Pack Solar Street Light",c:"Home",e:"🏠",n:"50% off with code EG6X461Q",dt:"Dec 11",r:1797015619450,l:"https://www.amazon.com/dp/B0H7RSTK7Q",img:"img/B0H7RSTK7Q.jpg"},
