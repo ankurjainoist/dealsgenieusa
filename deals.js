@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Punvoe Trail Cameras (2-Pack)",c:"Electronics",e:"🔌",n:"Use code E8HMZ9LP",dt:"Dec 11",r:1797015619450,l:"https://www.amazon.com/dp/B0HF73NWWQ",img:"img/B0HF73NWWQ.jpg"},
 {t:"12 PCS Clear and White Christmas Ball",c:"Home",e:"🎄",n:"50% off with code JUNXMAS40D",dt:"Dec 11",r:1797015619450,l:"https://www.amazon.com/dp/B0CJ57HPMC",img:"img/B0CJ57HPMC.jpg"},
 {t:"Toddler Potty Training Seat: 2- in-1 with 8 Height Levels Anti-Slip",c:"Baby",e:"👶",n:"27% off with code 67RDK1TK",dt:"Dec 11",r:1797013819521,l:"https://www.amazon.com/dp/B0H3L1P294",img:"img/B0H3L1P294.jpg"},
 {t:"Toothbrush Sanitizer Holder",c:"Home",e:"🏠",n:"30% off with code XH9OROKZ",dt:"Dec 11",r:1797013819521,l:"https://www.amazon.com/dp/B0FQNH3D1C",img:"img/B0FQNH3D1C.jpg"},
