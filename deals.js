@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"4 Pcs Velvet Christmas Stockings, Bow Embroidery, Burgundy,Green",c:"Home",e:"🎄",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0HDTJ3V9R",img:"img/B0HDTJ3V9R.jpg"},
 {t:"HOLYOO Breastmilk Coolers",c:"Home",e:"🏠",n:"50% off with code H231X5QI",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0H3V3SYV1",img:"img/B0H3V3SYV1.jpg"},
 {t:"Top Loader Binder 9 Pocket, Card Binder Holds 360 Cards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0H94VWLGX",img:"img/B0H94VWLGX.jpg"},
 {t:"Slim Storage Cart 3 Tier,Bathroom Organizer Rolling Utility,Mobile Shelving Unit Slide Out for Office",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797017419731,l:"https://www.amazon.com/dp/B09F6JPYSY",img:"img/B09F6JPYSY.jpg"},
