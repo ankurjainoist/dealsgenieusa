@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"McAfee Total Protection 2027 Antivirus Software for 5 Devices, Auto-Renews",c:"Home",e:"🏠",dt:"Dec 10",r:1796958019503,l:"https://www.amazon.com/dp/B0BB2GF9WW",img:"img/B0BB2GF9WW.jpg"},
 {t:"Magnetic Tool Belt Adjustable Tool Pouch #ad",c:"Tools",e:"🔧",n:"45% off with code J42AR0XC",dt:"Dec 10",r:1796958019503,l:"https://www.amazon.com/dp/B0H4VTBX1P",img:"img/B0H4VTBX1P.jpg"},
 {t:"Christmas Tree Picks & Sprays",c:"Home",e:"🎄",dt:"Dec 10",r:1796956219629,l:"https://www.amazon.com/dp/B0FC662F4W",img:"img/B0FC662F4W.jpg"},
 {t:"Apple Watch SE (2nd Gen) [GPS 40mm] Smartwatch with Starlight",c:"Electronics",e:"🔌",dt:"Dec 10",r:1796956219629,l:"https://www.amazon.com/dp/B0DGJ73CFS",img:"img/B0DGJ73CFS.jpg"},
