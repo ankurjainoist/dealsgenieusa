@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Truly Beauty Coco Cloud Deodorant, Aluminum-Free for Sensitive Skin",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B0DC11QDQC",img:"img/B0DC11QDQC.jpg"},
 {t:"Neakasa Magic 1 Vacuum Steamer with Recycled Steam, 2-Year Protection Plan",c:"Home",e:"🏠",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B0DKFL1T33",img:"img/B0DKFL1T33.jpg"},
 {t:"Frida Mom C-Section Recovery Must Have Kit for Labor, Delivery & Postpartum",c:"Home",e:"🏠",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B09SMRJFXP",img:"img/B09SMRJFXP.jpg"},
 {t:"Dorai Home Stone Kitchen Sink Caddy - Diatomaceous Earth Sink Tray with Stainless Steel Feet, Water-Absorbing",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0GPXLV6KM",img:"img/B0GPXLV6KM.jpg"},
