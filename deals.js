@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nikimotorsport Power Window Switches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796949019696,l:"https://www.amazon.com/dp/B0F4MFFQ4Q",img:"img/B0F4MFFQ4Q.jpg"},
 {t:"9FT Realistic Cedar Christmas Garlands",c:"Home",e:"🎄",n:"Use code 4FDHCY1I",dt:"Dec 10",r:1796947219655,l:"https://www.amazon.com/dp/B0HSSLZH2Y",img:"img/B0HSSLZH2Y.jpg"},
 {t:"Pumice Stone Toilet Bowl Cleaners (8-Pack)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796947219655,l:"https://www.amazon.com/dp/B0GJ489RZ8",img:"img/B0GJ489RZ8.jpg"},
 {t:"HI-CHEW Banana Sticks, 15-Pack, Unique Fun Soft & Chewy Taffy Candy, 1.76oz Each - Made with Immensely Juicy",c:"Grocery",e:"🛒",dt:"Dec 10",r:1796947219655,l:"https://www.amazon.com/dp/B07JRBZWG5",img:"img/B07JRBZWG5.jpg"},
