@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ATFIXM Magnetic LED Work Lights",c:"Home",e:"🏠",n:"40% off with code HFBDK77V",dt:"Dec 11",r:1796986819554,l:"https://www.amazon.com/dp/B0HC4BKHGN",img:"img/B0HC4BKHGN.jpg"},
 {t:"Guiqulai Porch Goose Holiday Outfits",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 11",r:1796985019580,l:"https://www.amazon.com/dp/B0H6CZZCT4",img:"img/B0H6CZZCT4.jpg"},
 {t:"48 Pcs Velvet Christmas Ball Ornament Set for Xmas Tree Decor, Cream Yellow",c:"Beauty",e:"🎄",dt:"Dec 11",r:1796985019580,l:"https://www.amazon.com/dp/B0FN37HXVH",img:"img/B0FN37HXVH.jpg"},
 {t:"Keenstone Warming Mats (Dual Zone)",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 11",r:1796985019580,l:"https://www.amazon.com/dp/B0HD11TJXP",img:"img/B0HD11TJXP.jpg"},
