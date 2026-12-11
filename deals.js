@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Winter Puffer Coat Hooded Long Warm Down Jacket",c:"Fashion",e:"👗",n:"58% off with code MDT4DWGQ",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B0HHSGZ4NM",img:"img/B0HHSGZ4NM.jpg"},
 {t:"Mens Softshell Fleece Lined Jacket Lightweight Hooded",c:"Fashion",e:"👗",n:"44% off with code VM7L9B2F",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B0HF7341YN",img:"img/B0HF7341YN.jpg"},
 {t:"Womens Softshell Jacket Fleece Lined Waterproof Hooded Rain Coat",c:"Fashion",e:"👗",n:"42% off with code D8JGCFUA",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B0HDSC8CM9",img:"img/B0HDSC8CM9.jpg"},
 {t:"Mens Athletic Running Shorts Zipper Pockets 9 in/7 in/5 Workout Gym",c:"Fashion",e:"👗",n:"58% off with code LNWL7OMD",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B09XQVCZ8B",img:"img/B09XQVCZ8B.jpg"},
