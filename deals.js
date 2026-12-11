@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dong Cheng Brushless Impact Wrenches",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0DCBHQJW3",img:"img/B0DCBHQJW3.jpg"},
 {t:"Julep Its Balm Moisturizing Lip Crayon 2PC Set, Vintage Mauve, Brandy Wine",c:"Kids",e:"🎨",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0H76DV92Y",img:"img/B0H76DV92Y.jpg"},
 {t:"E33R Ear Wax Removal Kits",c:"Home",e:"🏠",n:"Use code MINIXTEC",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0HKCZWDYM",img:"img/B0HKCZWDYM.jpg"},
 {t:"COSOUL Compact Body Hair Trimmers",c:"Beauty",e:"💄",n:"Coupon: 40% off",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0G58ZVR6B",img:"img/B0G58ZVR6B.jpg"},
