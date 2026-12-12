@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Childrens Place baby boys Button Long Sleeve Top and Pants Snug Fit 100% Cotton 2 Piece Pajama Set",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B0C2686BJY",img:"img/B0C2686BJY.jpg"},
 {t:"The ChildrenS Place Baby-Boys And Toddler Basic Long Sleeve Tee",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B08HMJ9JXV",img:"img/B08HMJ9JXV.jpg"},
 {t:"Toddler Girls Winter Coat Lightweight Hooded Jacket Size 1-5T",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B0H9WW2NCT",img:"img/B0H9WW2NCT.jpg"},
 {t:"GlocUsent LED Rechargeable Book Lights",c:"Home",e:"🏠",n:"44% off with code VVOUGY7R",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0FL2B8R8R",img:"img/B0FL2B8R8R.jpg"},
