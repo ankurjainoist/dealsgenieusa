@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hasbro Candy Land Board Games",c:"Grocery",e:"🛒",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B00000DMF5",img:"img/B00000DMF5.jpg"},
 {t:"BSIRI Wooden Tic Tac Toe Games",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B084RCCDXK",img:"img/B084RCCDXK.jpg"},
 {t:"LUXICE Bath Tub Water Filters",c:"Home",e:"🏠",n:"50% off with code WPMZ7EKH",dt:"Dec 11",r:1797037219597,l:"https://www.amazon.com/dp/B0H5NMNVG7",img:"img/B0H5NMNVG7.jpg"},
 {t:"YILLOG Pickleball Paddle Sets",c:"Home",e:"🏠",n:"Use code YH6K3HDA",dt:"Dec 11",r:1797037219597,l:"https://www.amazon.com/dp/B0C1NYLYXJ",img:"img/B0C1NYLYXJ.jpg"},
