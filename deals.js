@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dachshund Dog Christmas Decoration",c:"Pets",e:"🎄",n:"50% off with code QE3CKOQC",dt:"Dec 12",r:1797084019576,l:"https://www.amazon.com/dp/B0HF4X81CL",img:"img/B0HF4X81CL.jpg"},
 {t:"Fisher-Price Imaginext DC Super Friends Toy Batgirl Hero Hideout Playset with 2 Figures & 5 Accessories",c:"Toys",e:"🧸",dt:"Dec 12",r:1797084019576,l:"https://www.amazon.com/dp/B0CSDZF74G",img:"img/B0CSDZF74G.jpg"},
 {t:"Permanent Outdoor Lights",c:"Home",e:"🏠",n:"Use code 1OS2XWVB",dt:"Dec 12",r:1797084019576,l:"https://www.amazon.com/dp/B0HF9BFZXR",img:"img/B0HF9BFZXR.jpg"},
 {t:"ZWILLING Sorrento 8-pc Double-Wall Glass Latte Cup Set",c:"Home",e:"🏠",dt:"Dec 12",r:1797082219481,l:"https://www.amazon.com/dp/B014RQY43Q",img:"img/B014RQY43Q.jpg"},
