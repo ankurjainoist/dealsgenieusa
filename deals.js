@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fast iPhone Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0HD72RG81",img:"img/B0HD72RG81.jpg"},
 {t:"eufy Permanent Outdoor Lights E22, 100ft with 60 Triple-LED Lights",c:"Home",e:"🏠",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0FD3PBJQ5",img:"img/B0FD3PBJQ5.jpg"},
 {t:"VAVA Color-Changing Night Lights",c:"Home",e:"🏠",n:"Use code A4XCP53Z",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0HSP9J5SS",img:"img/B0HSP9J5SS.jpg"},
 {t:"Sonic Basketball Arcade Games",c:"Home",e:"🏠",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0GT6RRX7R",img:"img/B0GT6RRX7R.jpg"},
