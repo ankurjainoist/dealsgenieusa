@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LISEN Magnetic Phone Holders",c:"Home",e:"🏠",n:"Use code V47ZOXNJ",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0FFSNWGX5",img:"img/B0FFSNWGX5.jpg"},
 {t:"Mini Kids Karaoke Machines",c:"Kids",e:"🎨",n:"Use code 3OU63KTG",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0DQKYWVP9",img:"img/B0DQKYWVP9.jpg"},
 {t:"LAURA GELLER Cold Cream Makeup Removing Cleanser",c:"Beauty",e:"💄",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0F9BCRQDJ",img:"img/B0F9BCRQDJ.jpg"},
 {t:"LAURA GELLER NEW YORK Chromatic Water Lip Tint, Holographic Lip Color, Water-Based Formula to Hydrate Dry",c:"Home",e:"🏠",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0CTFFKBYN",img:"img/B0CTFFKBYN.jpg"},
