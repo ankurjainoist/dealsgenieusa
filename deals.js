@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Malacasa Ceramic Dog Bowls",c:"Pets",e:"🐾",n:"50% off with code TARA50DEC1",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0F8MDWFYX",img:"img/B0F8MDWFYX.jpg"},
 {t:"Alizeal Christmas Novelty Tie Sets",c:"Home",e:"🎄",n:"50% off with code HC5P0E9B",dt:"Dec 12",r:1797062419416,l:"https://www.amazon.com/dp/B0FPKPMYWR",img:"img/B0FPKPMYWR.jpg"},
 {t:"Dr. Groot Hair Thickening Shampoo, Korean Hair Care with Biotin, Rosemary Oil to Help Volumize Thinning",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 12",r:1797062419416,l:"https://www.amazon.com/dp/B0CGSLVL8T",img:"img/B0CGSLVL8T.jpg"},
 {t:"Dr. Groot Miracle in Shower Moisturizing Treatment for Hair Thinning",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 12",r:1797062419416,l:"https://www.amazon.com/dp/B0CGS2D8J8",img:"img/B0CGS2D8J8.jpg"},
