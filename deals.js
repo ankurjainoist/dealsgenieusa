@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"11.4 in 7 Solar Light Jesus Statue Outdoor Decor, Religious Blessed Father Statue with LED Light",c:"Home",e:"🏠",n:"40% off with code B76NCOEU",dt:"Dec 12",r:1797085819500,l:"https://www.amazon.com/dp/B0H15LLJF8",img:"img/B0H15LLJF8.jpg"},
 {t:"I DEW CARE Tap Secret Mattifying Dry Shampoo Powder - Refill Set",c:"Beauty",e:"💄",dt:"Dec 12",r:1797084019576,l:"https://www.amazon.com/dp/B0FJQTFV1V",img:"img/B0FJQTFV1V.jpg"},
 {t:"Dachshund Dog Christmas Decoration",c:"Pets",e:"🎄",n:"50% off with code QE3CKOQC",dt:"Dec 12",r:1797084019576,l:"https://www.amazon.com/dp/B0HF4X81CL",img:"img/B0HF4X81CL.jpg"},
 {t:"Fisher-Price Imaginext DC Super Friends Toy Batgirl Hero Hideout Playset with 2 Figures & 5 Accessories",c:"Toys",e:"🧸",dt:"Dec 12",r:1797084019576,l:"https://www.amazon.com/dp/B0CSDZF74G",img:"img/B0CSDZF74G.jpg"},
