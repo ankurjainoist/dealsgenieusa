@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code T1CI30MJ",dt:"Dec 11",r:1797035419453,l:"https://www.amazon.com/dp/B0GLXR6V3B",img:"img/B0GLXR6V3B.jpg"},
 {t:"INTEX Pink Paradise Boat Float : Inflatable Pool Float – Perfect for Pool Parties – 2 Cup Holders – 220",c:"Home",e:"🏠",dt:"Dec 11",r:1797033619538,l:"https://www.amazon.com/dp/B0DCM1LX3L",img:"img/B0DCM1LX3L.jpg"},
 {t:"The Children’s Place Mommy and Me Matching Christmas Pajamas",c:"Kids",e:"🎄",dt:"Dec 11",r:1797033619538,l:"https://www.amazon.com/dp/B0HC8FV8G2",img:"img/B0HC8FV8G2.jpg"},
 {t:"Amazon Essentials x Sofia Grainge Unisex Babies’ Long Sleeve Cotton Ruffle Collar Bodysuit, Snap Closure",c:"Home",e:"🏠",dt:"Dec 11",r:1797033619538,l:"https://www.amazon.com/dp/B0FFJNRGN5",img:"img/B0FFJNRGN5.jpg"},
