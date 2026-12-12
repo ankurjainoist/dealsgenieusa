@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tea Forte Loose Leaf Tea Samplers",c:"Grocery",e:"🛒",dt:"Dec 12",r:1797098419613,l:"https://www.amazon.com/dp/B0GMY9VXDQ",img:"img/B0GMY9VXDQ.jpg"},
 {t:"SODI Wireless Charging Stations",c:"Home",e:"🏠",n:"Use code UV9ZSIAM",dt:"Dec 12",r:1797098419613,l:"https://www.amazon.com/dp/B0G41TR79V",img:"img/B0G41TR79V.jpg"},
 {t:"Cat Toys Kitten Interactive Cat Toys for Indoor Cats Assortments 3 Way Hole Cat Tunnel",c:"Pets",e:"🐾",n:"40% off with code 50ZLO0KS",dt:"Dec 12",r:1797096619391,l:"https://www.amazon.com/dp/B0FVS5F4RK",img:"img/B0FVS5F4RK.jpg"},
 {t:"Farm Animal Matching Toy for Toddlers, Interactive Montessori Learning Toy",c:"Baby",e:"👶",n:"40% off with code EHSBL1TK",dt:"Dec 12",r:1797096619391,l:"https://www.amazon.com/dp/B0H4TFGBQX",img:"img/B0H4TFGBQX.jpg"},
