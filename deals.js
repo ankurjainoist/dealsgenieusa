@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Baby Shower Blocks, Wooden Decorating Kit for Party Activities",c:"Baby",e:"👶",n:"50% off with code ZS0XZHSD",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0HK31XVZR",img:"img/B0HK31XVZR.jpg"},
 {t:"Initial Little Girls Purse with Adjustable Shoulder Straps",c:"Home",e:"🏠",n:"50% off with code MGFEAZUG",dt:"Dec 12",r:1797085819500,l:"https://www.amazon.com/dp/B0H7LQ8BYK",img:"img/B0H7LQ8BYK.jpg"},
 {t:"Heated Double Camping Chair",c:"Home",e:"🏠",n:"50% off with code 7DBAT82I",dt:"Dec 12",r:1797085819500,l:"https://www.amazon.com/dp/B0G1BFB2YJ",img:"img/B0G1BFB2YJ.jpg"},
 {t:"11.4 in 7 Solar Light Jesus Statue Outdoor Decor, Religious Blessed Father Statue with LED Light",c:"Home",e:"🏠",n:"40% off with code B76NCOEU",dt:"Dec 12",r:1797085819500,l:"https://www.amazon.com/dp/B0H15LLJF8",img:"img/B0H15LLJF8.jpg"},
