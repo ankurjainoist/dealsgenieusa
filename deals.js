@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VTOMAN VL3 Jump Starters",c:"Home",e:"🏠",n:"Use code UY4QIK09",dt:"Dec 12",r:1797076819626,l:"https://www.amazon.com/dp/B0G442G6QZ",img:"img/B0G442G6QZ.jpg"},
 {t:"BEMIGO Christmas Swag Valances Poinsettia Kitchen Decor Curtain Red White Rod Pocket Washable Window Curtains",c:"Kitchen",e:"🎄",dt:"Dec 12",r:1797075019476,l:"https://www.amazon.com/dp/B0CLXLRPKQ",img:"img/B0CLXLRPKQ.jpg"},
 {t:"JanSport Right Pack Backpack - Durable Daypack with Padded 15 in Laptop Sleeve, Spacious Main Compartment &",c:"Electronics",e:"🔌",dt:"Dec 12",r:1797075019476,l:"https://www.amazon.com/dp/B0D1LLGW6C",img:"img/B0D1LLGW6C.jpg"},
 {t:"LED Christmas Net Lights (2-Pack)",c:"Home",e:"🎄",n:"Use code 1R60Y9YH",dt:"Dec 12",r:1797075019476,l:"https://www.amazon.com/dp/B0H1C8G82K",img:"img/B0H1C8G82K.jpg"},
