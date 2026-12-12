@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"hand2mind Calming Moments Projector, Mindfulness Tools, Ages 3+",c:"Tools",e:"🔧",dt:"Dec 11",r:1797037219597,l:"https://www.amazon.com/dp/B0FJPNSWBP",img:"img/B0FJPNSWBP.jpg"},
 {t:"Chico Chicory Coffee Subscribestitutes",c:"Kitchen",e:"🍳",n:"Coupon: 50% off",dt:"Dec 11",r:1797037219597,l:"https://www.amazon.com/dp/B0G48PJPW5",img:"img/B0G48PJPW5.jpg"},
 {t:"Creativity for Kids Sand Art Snowman Kit, Frosty Friend (Ages 6+)",c:"Kids",e:"🎨",dt:"Dec 11",r:1797035419453,l:"https://www.amazon.com/dp/B0DGLT8YJD",img:"img/B0DGLT8YJD.jpg"},
 {t:"Car Trash Cans with Bags",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 11",r:1797035419453,l:"https://www.amazon.com/dp/B0H5K1WQ4X",img:"img/B0H5K1WQ4X.jpg"},
