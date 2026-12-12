@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LAURA GELLER Cold Cream Makeup Removing Cleanser",c:"Beauty",e:"💄",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0F9BCRQDJ",img:"img/B0F9BCRQDJ.jpg"},
 {t:"LAURA GELLER NEW YORK Chromatic Water Lip Tint, Holographic Lip Color, Water-Based Formula to Hydrate Dry",c:"Home",e:"🏠",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0CTFFKBYN",img:"img/B0CTFFKBYN.jpg"},
 {t:"Neck Heating Pads",c:"Home",e:"🏠",n:"Use code W08DY6Z7",dt:"Dec 12",r:1797107419503,l:"https://www.amazon.com/dp/B0H2WZZBT6",img:"img/B0H2WZZBT6.jpg"},
 {t:"Funtopia FUse Beads Kits",c:"Home",e:"🏠",n:"Use code GRYTKG7Q",dt:"Dec 12",r:1797107419503,l:"https://www.amazon.com/dp/B0GXFL6X9P",img:"img/B0GXFL6X9P.jpg"},
