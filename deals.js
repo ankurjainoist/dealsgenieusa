@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Charger 40000Mah",c:"Electronics",e:"🔌",n:"50% off with code 01501BWY",dt:"Dec 12",r:1797082219481,l:"https://www.amazon.com/dp/B0H869SLY1",img:"img/B0H869SLY1.jpg"},
 {t:"8K 96MP Digital Camera",c:"Electronics",e:"🔌",n:"30% off with code E2WQ2L76",dt:"Dec 12",r:1797082219481,l:"https://www.amazon.com/dp/B0HBB3G48T",img:"img/B0HBB3G48T.jpg"},
 {t:"E62 Professional Nail Drills",c:"Tools",e:"🔧",n:"Use code 9F68LDKW",dt:"Dec 12",r:1797080419573,l:"https://www.amazon.com/dp/B0H4Z7P4G5",img:"img/B0H4Z7P4G5.jpg"},
 {t:"Stroller Caddy Organizers",c:"Home",e:"🏠",n:"50% off with code Q753WFCU",dt:"Dec 12",r:1797080419573,l:"https://www.amazon.com/dp/B0H9948DNP",img:"img/B0H9948DNP.jpg"},
