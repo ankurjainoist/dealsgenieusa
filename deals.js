@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"USB-C Multi-Port Charging Cables",c:"Electronics",e:"🔌",n:"Use code KO37A6B0",dt:"Dec 12",r:1797073219496,l:"https://www.amazon.com/dp/B0FFP3D2HP",img:"img/B0FFP3D2HP.jpg"},
 {t:"Uineer Vertical Ergonomic Mice",c:"Home",e:"🏠",n:"40% off with code A9401202",dt:"Dec 12",r:1797071419555,l:"https://www.amazon.com/dp/B0G7119TW8",img:"img/B0G7119TW8.jpg"},
 {t:"wig humanhair",c:"Home",e:"🏠",dt:"Dec 12",r:1797071419555,l:"https://www.amazon.com/dp/B0FR6LJ5ML",img:"img/B0FR6LJ5ML.jpg"},
 {t:"Snacks Solutions Sprouted Cashews, Maple Coffee, 2 oz (Pack of 8)",c:"Grocery",e:"🛒",dt:"Dec 12",r:1797071419555,l:"https://www.amazon.com/dp/B0GXGP9JHY",img:"img/B0GXGP9JHY.jpg"},
