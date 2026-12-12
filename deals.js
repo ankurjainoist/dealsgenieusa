@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Barneys World Toy Vacuum Cleaners",c:"Toys",e:"🧸",dt:"Dec 12",r:1797105619528,l:"https://www.amazon.com/dp/B0DK7VKGS2",img:"img/B0DK7VKGS2.jpg"},
 {t:"PRAKI Fruit Storage Containers",c:"Home",e:"🏠",dt:"Dec 12",r:1797103819690,l:"https://www.amazon.com/dp/B0FNWM9ZLV",img:"img/B0FNWM9ZLV.jpg"},
 {t:"Crazy Socks Snack Food Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 12",r:1797103819690,l:"https://www.amazon.com/dp/B0F6VMVZVG",img:"img/B0F6VMVZVG.jpg"},
 {t:"Candle Warmer Lamps with Timer",c:"Home",e:"🏠",n:"Use code HTOOX5XB",dt:"Dec 12",r:1797103819690,l:"https://www.amazon.com/dp/B0HKRTJNW8",img:"img/B0HKRTJNW8.jpg"},
