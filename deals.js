@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SHINE WELL Leg Massagers with Heat",c:"Health",e:"💊",n:"Use code VCRZXX79",dt:"Dec 12",r:1797114619588,l:"https://www.amazon.com/dp/B09MYT6CZ1",img:"img/B09MYT6CZ1.jpg"},
 {t:"Beferich 4K Dash Cams (Front and Rear)",c:"Home",e:"🏠",n:"Use code SSTY2465",dt:"Dec 12",r:1797114619588,l:"https://www.amazon.com/dp/B0G3NTB21W",img:"img/B0G3NTB21W.jpg"},
 {t:"Chfeila Magnetic Golf Phone Holders",c:"Home",e:"🏠",n:"50% off with code HNPQZ0O0",dt:"Dec 12",r:1797114619588,l:"https://www.amazon.com/dp/B0H5BTVLR3",img:"img/B0H5BTVLR3.jpg"},
 {t:"LAURA GELLER Best of the Best Baked Palette - Tuscan Dreams",c:"Home",e:"🏠",dt:"Dec 12",r:1797112819744,l:"https://www.amazon.com/dp/B0F9ZDPXGV",img:"img/B0F9ZDPXGV.jpg"},
