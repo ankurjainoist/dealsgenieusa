@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cream White Area Rugs (5x7)",c:"Beauty",e:"💄",n:"Use code BBU7BWVT",dt:"Dec 11",r:1797046219451,l:"https://www.amazon.com/dp/B0H9YJ5Z7M",img:"img/B0H9YJ5Z7M.jpg"},
 {t:"Digital Cameras 1080P with 32GB",c:"Electronics",e:"🔌",n:"Use code DN8BQ6EW",dt:"Dec 11",r:1797046219451,l:"https://www.amazon.com/dp/B0BRM31SQ1",img:"img/B0BRM31SQ1.jpg"},
 {t:"3 Set Girls Cotton Thermal Underwear Set Kids Base Layer Long Johns",c:"Fashion",e:"👗",dt:"Dec 11",r:1797044419522,l:"https://www.amazon.com/dp/B0H2GYVKW2",img:"img/B0H2GYVKW2.jpg"},
 {t:"Foldable Airtight Pet Food Containers",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 11",r:1797044419522,l:"https://www.amazon.com/dp/B0GTLK63GF",img:"img/B0GTLK63GF.jpg"},
