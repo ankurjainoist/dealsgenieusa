@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NOVSIGHT H11 Fog Light Bulbs",c:"Home",e:"🏠",n:"Use code NOVSIGHT1",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0FC1R7LWJ",img:"img/B0FC1R7LWJ.jpg"},
 {t:"Make It Real Swift Clicks Deluxe Bracelet Studio - DIY Friendship Kit",c:"Fashion",e:"👗",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0F9FSC7WX",img:"img/B0F9FSC7WX.jpg"},
 {t:"​Barbie Boat with Puppy and Themed Accessories, Floats in Water",c:"Pets",e:"🐾",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B08F7BMGGY",img:"img/B08F7BMGGY.jpg"},
 {t:"Fever-Tree Light Tonic Water Mixer, 24 Pack, 6.8 Fl Oz Bottles",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B001XUO9EE",img:"img/B001XUO9EE.jpg"},
