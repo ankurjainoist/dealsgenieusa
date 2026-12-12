@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Amazon Essentials x Sofia Grainge Unisex Babies’ Long Sleeve Cotton Ruffle Collar Bodysuit, Snap Closure",c:"Home",e:"🏠",dt:"Dec 11",r:1797033619538,l:"https://www.amazon.com/dp/B0FFJNRGN5",img:"img/B0FFJNRGN5.jpg"},
 {t:"Fit King Air Compression Leg Massagers",c:"Health",e:"💊",n:"Use code ZDST30F8",dt:"Dec 11",r:1797033619538,l:"https://www.amazon.com/dp/B08QMQDW2N",img:"img/B08QMQDW2N.jpg"},
 {t:"Osmo Little Genius Kit, Ages 3-5, Preschool Phonics & Letters Fire Tablet",c:"Home",e:"🏠",dt:"Dec 11",r:1797031819736,l:"https://www.amazon.com/dp/B0869Q3LD2",img:"img/B0869Q3LD2.jpg"},
 {t:"Aeitto Nugget Ice Makers",c:"Home",e:"🏠",n:"Use code 00ANSM8H",dt:"Dec 11",r:1797031819736,l:"https://www.amazon.com/dp/B0G6JFCVVF",img:"img/B0G6JFCVVF.jpg"},
