@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CGK Printed Flannel Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797078619567,l:"https://www.amazon.com/dp/B0DVCFRSG1",img:"img/B0DVCFRSG1.jpg"},
 {t:"Dog Fence Pens (24 Inch)",c:"Pets",e:"🐾",n:"40% off with code XEJLCNB4",dt:"Dec 12",r:1797076819626,l:"https://www.amazon.com/dp/B0HB3ZC1JB",img:"img/B0HB3ZC1JB.jpg"},
 {t:"Childproof Oven Door Locks",c:"Home",e:"🏠",n:"Use code MZPPBW3B",dt:"Dec 12",r:1797076819626,l:"https://www.amazon.com/dp/B0HN2247X1",img:"img/B0HN2247X1.jpg"},
 {t:"VTOMAN VL3 Jump Starters",c:"Home",e:"🏠",n:"Use code UY4QIK09",dt:"Dec 12",r:1797076819626,l:"https://www.amazon.com/dp/B0G442G6QZ",img:"img/B0G442G6QZ.jpg"},
