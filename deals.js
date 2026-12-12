@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CHANCEE Ergonomic Seat Cushions (Grey)",c:"Home",e:"🏠",n:"Use code APA7T4B6",dt:"Dec 12",r:1797055219761,l:"https://www.amazon.com/dp/B0GPVQ1M74",img:"img/B0GPVQ1M74.jpg"},
 {t:"Womens Grey Canvas Sneakers",c:"Fashion",e:"👗",n:"45% off with code D9JSL66K",dt:"Dec 12",r:1797055219761,l:"https://www.amazon.com/dp/B08TM4ZDV9",img:"img/B08TM4ZDV9.jpg"},
 {t:"Christmas Cone Tree Lights",c:"Home",e:"🎄",n:"50% off with code KPYSUMAL",dt:"Dec 12",r:1797055219761,l:"https://www.amazon.com/dp/B0H61XJSMC",img:"img/B0H61XJSMC.jpg"},
 {t:"AUTOONE Toyota Tundra Tail Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797053419383,l:"https://www.amazon.com/dp/B0C7C56RQ3",img:"img/B0C7C56RQ3.jpg"},
