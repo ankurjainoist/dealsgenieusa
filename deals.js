@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toddler Girls Winter Coat",c:"Baby",e:"👶",n:"40% off with code 5PG1OW2N",dt:"Dec 12",r:1797051619488,l:"https://www.amazon.com/dp/B0H79DC495",img:"img/B0H79DC495.jpg"},
 {t:"3 Pack Slip Shorts",c:"Home",e:"🏠",n:"50% off with code FMF3T9BB",dt:"Dec 12",r:1797051619488,l:"https://www.amazon.com/dp/B092VKX799",img:"img/B092VKX799.jpg"},
 {t:"Mattel Disney and Pixar Cars Mini Racers 10-Pack",c:"Auto",e:"🚗",dt:"Dec 12",r:1797051619488,l:"https://www.amazon.com/dp/B08W1KC3K6",img:"img/B08W1KC3K6.jpg"},
 {t:"Moroccan Argan Hair Oil, Frizz Control & Heat Protectant, 3.4 FI Oz",c:"Beauty",e:"💄",n:"48% off with code RN50RUOI",dt:"Dec 12",r:1797051619488,l:"https://www.amazon.com/dp/B0H93ZFD9J",img:"img/B0H93ZFD9J.jpg"},
