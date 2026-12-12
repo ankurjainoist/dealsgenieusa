@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Satin BloUse Long Sleeve Button Front V Neck Shirt",c:"Fashion",e:"👗",n:"50% off with code ZPPLKXVX",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0FW3YYYCR",img:"img/B0FW3YYYCR.jpg"},
 {t:"Womens Plus Size Pants Wide Leg",c:"Fashion",e:"👗",n:"50% off with code KVOUF2BU",dt:"Dec 12",r:1797093019532,l:"https://www.amazon.com/dp/B0DQG2RYQH",img:"img/B0DQG2RYQH.jpg"},
 {t:"14.5 in Skort Skirts for Women with Shorts & 2 Pockets Tennis Skirt",c:"Fashion",e:"👗",n:"65% off with code 3EVE3ZOJ",dt:"Dec 12",r:1797093019532,l:"https://www.amazon.com/dp/B0D7RSZSSN",img:"img/B0D7RSZSSN.jpg"},
 {t:"JoyCat Water Coloring Book for Toddlers, Shapes & Transportation Theme",c:"Baby",e:"👶",dt:"Dec 12",r:1797093019532,l:"https://www.amazon.com/dp/B0GSZH5Z1F",img:"img/B0GSZH5Z1F.jpg"},
