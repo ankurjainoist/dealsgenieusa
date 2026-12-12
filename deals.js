@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fever-Tree Light Tonic Water Mixer, 24 Pack, 6.8 Fl Oz Bottles",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B001XUO9EE",img:"img/B001XUO9EE.jpg"},
 {t:"Battery Operated Tea Light Candles",c:"Electronics",e:"🔌",n:"Use code 4MBEYOBI",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B0D7BYZ96Q",img:"img/B0D7BYZ96Q.jpg"},
 {t:"Wellness Complete Health Adult Dry Dog Food, Wholesome Grain Kibble, Natural, Chicken and Oatmeal Recipe, 5",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B01ADDG5NY",img:"img/B01ADDG5NY.jpg"},
 {t:"Hasbro Gaming Bop It Extreme Electronic Game for 1 or More Players, Fun Party Interactive Game for Kids Ages",c:"Kids",e:"🎨",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B09JDMZ8X4",img:"img/B09JDMZ8X4.jpg"},
