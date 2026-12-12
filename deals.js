@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Under Armour Unisex Hustle 5.0 Backpack",c:"Home",e:"🏠",dt:"Dec 12",r:1797075019476,l:"https://www.amazon.com/dp/B07Z79PDMJ",img:"img/B07Z79PDMJ.jpg"},
 {t:"Drive Medical Scooter Baskets",c:"Home",e:"🏠",n:"Clip the 44% coupon",dt:"Dec 12",r:1797073219496,l:"https://www.amazon.com/dp/B002VWK3HU",img:"img/B002VWK3HU.jpg"},
 {t:"Chillin with My Peeps Backdrop 7x5FT Spring Bunny Happy Easter Peeps Background Easter Party Decorations",c:"Home",e:"🏠",dt:"Dec 12",r:1797073219496,l:"https://www.amazon.com/dp/B0G64QC6DH",img:"img/B0G64QC6DH.jpg"},
 {t:"Yofidra Heated Snow Melting Mats",c:"Home",e:"🏠",n:"40% off with code RXDPZW12",dt:"Dec 12",r:1797073219496,l:"https://www.amazon.com/dp/B0HJ61K8CH",img:"img/B0HJ61K8CH.jpg"},
