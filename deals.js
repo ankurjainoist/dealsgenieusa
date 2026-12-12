@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GlocUsent LED Rechargeable Book Lights",c:"Home",e:"🏠",n:"44% off with code VVOUGY7R",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0FL2B8R8R",img:"img/B0FL2B8R8R.jpg"},
 {t:"NOVSIGHT H11 Fog Light Bulbs",c:"Home",e:"🏠",n:"Use code NOVSIGHT1",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0FC1R7LWJ",img:"img/B0FC1R7LWJ.jpg"},
 {t:"Make It Real Swift Clicks Deluxe Bracelet Studio - DIY Friendship Kit",c:"Fashion",e:"👗",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0F9FSC7WX",img:"img/B0F9FSC7WX.jpg"},
 {t:"​Barbie Boat with Puppy and Themed Accessories, Floats in Water",c:"Pets",e:"🐾",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B08F7BMGGY",img:"img/B08F7BMGGY.jpg"},
