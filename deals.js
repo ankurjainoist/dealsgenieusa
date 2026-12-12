@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Barbie Dream Besties Festival Dolls",c:"Toys",e:"🧸",dt:"Dec 11",r:1797044419522,l:"https://www.amazon.com/dp/B0DMWCYPF8",img:"img/B0DMWCYPF8.jpg"},
 {t:"Outlet Extenders with USB Ports",c:"Home",e:"🏠",n:"Use code NS0LENEF",dt:"Dec 11",r:1797042619695,l:"https://www.amazon.com/dp/B0GKLZ2N3G",img:"img/B0GKLZ2N3G.jpg"},
 {t:"Leather Work Tote Bags",c:"Fashion",e:"👗",n:"Use code WC9PV9B1",dt:"Dec 11",r:1797042619695,l:"https://www.amazon.com/dp/B0HMLGV15C",img:"img/B0HMLGV15C.jpg"},
 {t:"DRESSIA Ergonomic MoUse Pads with Wrist Rest",c:"Home",e:"🏠",n:"50% off with code SH27AOOK",dt:"Dec 11",r:1797042619695,l:"https://www.amazon.com/dp/B0GZT97SSF",img:"img/B0GZT97SSF.jpg"},
