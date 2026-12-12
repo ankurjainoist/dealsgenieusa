@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Capri Sun Roarin Waters Variety Packs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B08TXZFR9K",img:"img/B08TXZFR9K.jpg"},
 {t:"Womens Cotton Pajama Sets",c:"Fashion",e:"👗",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0HF48HTJL",img:"img/B0HF48HTJL.jpg"},
 {t:"Luxury Hybrid King Mattresses",c:"Home",e:"🏠",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0HT81LBN6",img:"img/B0HT81LBN6.jpg"},
 {t:"Putysenxi Ribbed Knit Sweater Dresses",c:"Fashion",e:"👗",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0H93WC7HD",img:"img/B0H93WC7HD.jpg"},
