@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TULA Prebiotic Skincare Sets",c:"Beauty",e:"💄",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B0C3TFD84V",img:"img/B0C3TFD84V.jpg"},
 {t:"Bliss Face Mask Trio, Mighty Marshmallow, Drench+Quench, Pumpkin PowerhoUse",c:"Beauty",e:"🎃",dt:"Dec 12",r:1797098419613,l:"https://www.amazon.com/dp/B0H7Z5JWHX",img:"img/B0H7Z5JWHX.jpg"},
 {t:"Tea Forte Loose Leaf Tea Samplers",c:"Grocery",e:"🛒",dt:"Dec 12",r:1797098419613,l:"https://www.amazon.com/dp/B0GMY9VXDQ",img:"img/B0GMY9VXDQ.jpg"},
 {t:"SODI Wireless Charging Stations",c:"Home",e:"🏠",n:"Use code UV9ZSIAM",dt:"Dec 12",r:1797098419613,l:"https://www.amazon.com/dp/B0G41TR79V",img:"img/B0G41TR79V.jpg"},
