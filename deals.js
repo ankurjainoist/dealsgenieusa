@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Crazy Socks Snack Food Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 12",r:1797103819690,l:"https://www.amazon.com/dp/B0F6VMVZVG",img:"img/B0F6VMVZVG.jpg"},
 {t:"Candle Warmer Lamps with Timer",c:"Home",e:"🏠",n:"Use code HTOOX5XB",dt:"Dec 12",r:1797103819690,l:"https://www.amazon.com/dp/B0HKRTJNW8",img:"img/B0HKRTJNW8.jpg"},
 {t:"Fast iPhone Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0HD72RG81",img:"img/B0HD72RG81.jpg"},
 {t:"eufy Permanent Outdoor Lights E22, 100ft with 60 Triple-LED Lights",c:"Home",e:"🏠",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0FD3PBJQ5",img:"img/B0FD3PBJQ5.jpg"},
