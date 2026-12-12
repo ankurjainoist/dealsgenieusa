@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hasbro Gaming Bop It Extreme Electronic Game for 1 or More Players, Fun Party Interactive Game for Kids Ages",c:"Kids",e:"🎨",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B09JDMZ8X4",img:"img/B09JDMZ8X4.jpg"},
 {t:"Kids Oversized Blanket Hoodie",c:"Fashion",e:"👗",n:"40% off with code 2T747MGM",dt:"Dec 12",r:1797055219761,l:"https://www.amazon.com/dp/B0D3TZPKD5",img:"img/B0D3TZPKD5.jpg"},
 {t:"CHANCEE Ergonomic Seat Cushions (Grey)",c:"Home",e:"🏠",n:"Use code APA7T4B6",dt:"Dec 12",r:1797055219761,l:"https://www.amazon.com/dp/B0GPVQ1M74",img:"img/B0GPVQ1M74.jpg"},
 {t:"Womens Grey Canvas Sneakers",c:"Fashion",e:"👗",n:"45% off with code D9JSL66K",dt:"Dec 12",r:1797055219761,l:"https://www.amazon.com/dp/B08TM4ZDV9",img:"img/B08TM4ZDV9.jpg"},
