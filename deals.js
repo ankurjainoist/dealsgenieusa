@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The ChildrenS Place Baby-Boys And Toddler Basic Long Sleeve Tee",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B08HMJ9JXV",img:"img/B08HMJ9JXV.jpg"},
 {t:"Toddler Girls Winter Coat Lightweight Hooded Jacket Size 1-5T",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B0H9WW2NCT",img:"img/B0H9WW2NCT.jpg"},
 {t:"GlocUsent LED Rechargeable Book Lights",c:"Home",e:"🏠",n:"44% off with code VVOUGY7R",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0FL2B8R8R",img:"img/B0FL2B8R8R.jpg"},
 {t:"NOVSIGHT H11 Fog Light Bulbs",c:"Home",e:"🏠",n:"Use code NOVSIGHT1",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0FC1R7LWJ",img:"img/B0FC1R7LWJ.jpg"},
