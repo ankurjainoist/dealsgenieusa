@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VAVA Color-Changing Night Lights",c:"Home",e:"🏠",n:"Use code A4XCP53Z",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0HSP9J5SS",img:"img/B0HSP9J5SS.jpg"},
 {t:"Sonic Basketball Arcade Games",c:"Home",e:"🏠",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0GT6RRX7R",img:"img/B0GT6RRX7R.jpg"},
 {t:"NY Threads Plush Fleece Robes",c:"Home",e:"🏠",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B083ZD2ZBT",img:"img/B083ZD2ZBT.jpg"},
 {t:"Womens Sweat Sets 2 Piece",c:"Fashion",e:"👗",n:"Use code WDISN02V",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B0HHHQWKLN",img:"img/B0HHHQWKLN.jpg"},
