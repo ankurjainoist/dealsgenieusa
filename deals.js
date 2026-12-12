@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nike Men’s Air Max Alpha Trainer 6 Workout Shoes",c:"Fashion",e:"👗",dt:"Dec 11",r:1797040819740,l:"https://www.amazon.com/dp/B0G2RVBKG5",img:"img/B0G2RVBKG5.jpg"},
 {t:"Assorted Hot Cocoa Advent Calendars",c:"Home",e:"🏠",n:"Clip the 47% coupon",dt:"Dec 11",r:1797040819740,l:"https://www.amazon.com/dp/B0FPZPB2LT",img:"img/B0FPZPB2LT.jpg"},
 {t:"Timbertouch Office Desks with Storage",c:"Home",e:"🏠",n:"Use code A7HC912O",dt:"Dec 11",r:1797040819740,l:"https://www.amazon.com/dp/B0H6WP8GK2",img:"img/B0H6WP8GK2.jpg"},
 {t:"Christmas Bath, Hand & Washcloth Towel Set, 3 Pack",c:"Home",e:"🎄",n:"Use code WU4ARPYK",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B0F63B2C7F",img:"img/B0F63B2C7F.jpg"},
