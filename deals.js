@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Car Door Assist Handles",c:"Auto",e:"🚗",n:"Use code HY2F4OB2",dt:"Dec 12",r:1797112819744,l:"https://www.amazon.com/dp/B0CQF9LX2D",img:"img/B0CQF9LX2D.jpg"},
 {t:"NTONPOWER 25 ft Extension Cords",c:"Electronics",e:"🔌",n:"Use code 18AM0RFE",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0991TDTJC",img:"img/B0991TDTJC.jpg"},
 {t:"Fit King Air Compression Boots",c:"Health",e:"💊",n:"57% off with code 4Y559GMR",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0B62V291P",img:"img/B0B62V291P.jpg"},
 {t:"LISEN Magnetic Phone Holders",c:"Home",e:"🏠",n:"Use code V47ZOXNJ",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0FFSNWGX5",img:"img/B0FFSNWGX5.jpg"},
