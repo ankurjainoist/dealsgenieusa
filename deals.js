@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Chillin with My Peeps Backdrop 7x5FT Spring Bunny Happy Easter Peeps Background Easter Party Decorations",c:"Home",e:"🏠",dt:"Dec 12",r:1797073219496,l:"https://www.amazon.com/dp/B0G64QC6DH",img:"img/B0G64QC6DH.jpg"},
 {t:"Yofidra Heated Snow Melting Mats",c:"Home",e:"🏠",n:"40% off with code RXDPZW12",dt:"Dec 12",r:1797073219496,l:"https://www.amazon.com/dp/B0HJ61K8CH",img:"img/B0HJ61K8CH.jpg"},
 {t:"USB-C Multi-Port Charging Cables",c:"Electronics",e:"🔌",n:"Use code KO37A6B0",dt:"Dec 12",r:1797073219496,l:"https://www.amazon.com/dp/B0FFP3D2HP",img:"img/B0FFP3D2HP.jpg"},
 {t:"Uineer Vertical Ergonomic Mice",c:"Home",e:"🏠",n:"40% off with code A9401202",dt:"Dec 12",r:1797071419555,l:"https://www.amazon.com/dp/B0G7119TW8",img:"img/B0G7119TW8.jpg"},
