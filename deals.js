@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"1000 Pieces Jigsaw Puzzles for Adults",c:"Toys",e:"🧸",n:"40% off with code V4WSS8VN",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0DMSXYW1Z",img:"img/B0DMSXYW1Z.jpg"},
 {t:"The Children’s Place Baby Holiday Long Sleeve Pajama Sets, Cotton",c:"Baby",e:"👶",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0HC8FL8NW",img:"img/B0HC8FL8NW.jpg"},
 {t:"Civolox Wireless Security Cameras",c:"Electronics",e:"🔌",n:"Use code FQ8588AA",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0HF7SLF8J",img:"img/B0HF7SLF8J.jpg"},
 {t:"Music Boxing Machine for Kid and Teen Adults, Trainer Equipment with Gloves",c:"Fashion",e:"👗",n:"50% off with code 7L9P9SVM",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0DCZ4TXVQ",img:"img/B0DCZ4TXVQ.jpg"},
