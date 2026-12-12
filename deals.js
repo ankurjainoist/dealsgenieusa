@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"DeerFable Bed Rails for Queen Beds",c:"Home",e:"🏠",n:"Use code AIIURLL3",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0H3ZD5PKN",img:"img/B0H3ZD5PKN.jpg"},
 {t:"Maxi Skirt Women Modal Soft Drawstring Skirts with 2 Pockets",c:"Fashion",e:"👗",n:"50% off with code 3KWMF57F",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0FJ1MYMQ8",img:"img/B0FJ1MYMQ8.jpg"},
 {t:"Casual Short Sleeve Mini Dresses For Women",c:"Fashion",e:"👗",n:"60% off with code 50QKIQ15",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0HCHNCC14",img:"img/B0HCHNCC14.jpg"},
 {t:"Womens Satin BloUse Long Sleeve Button Front V Neck Shirt",c:"Fashion",e:"👗",n:"50% off with code ZPPLKXVX",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0FW3YYYCR",img:"img/B0FW3YYYCR.jpg"},
