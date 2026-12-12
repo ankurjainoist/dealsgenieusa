@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LifeTree Muslin Swaddle Blankets",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 11",r:1797048019447,l:"https://www.amazon.com/dp/B0FQMJQ19B",img:"img/B0FQMJQ19B.jpg"},
 {t:"kate spade new york Women’s Duo Mini Shoulder Bag",c:"Fashion",e:"👗",dt:"Dec 11",r:1797048019447,l:"https://www.amazon.com/dp/B0H6NPDW75",img:"img/B0H6NPDW75.jpg"},
 {t:"3D Paint by Numbers Kits",c:"Home",e:"🏠",n:"Use code 47GVOACY",dt:"Dec 11",r:1797046219451,l:"https://www.amazon.com/dp/B0H555Z1X3",img:"img/B0H555Z1X3.jpg"},
 {t:"ORB Easy Sqweezy Neon Jumbo Banana Squishy - Colorful, Stretchy Purple and Pink Giant Fruit Squishy Toy",c:"Toys",e:"🧸",dt:"Dec 11",r:1797046219451,l:"https://www.amazon.com/dp/B0HNK7S1V4",img:"img/B0HNK7S1V4.jpg"},
