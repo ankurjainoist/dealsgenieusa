@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Size XS",c:"Home",e:"🏠",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0GMYDWSCR",img:"img/B0GMYDWSCR.jpg"},
 {t:"12 little kid but check all",c:"Home",e:"🏠",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0CLB7XPLW",img:"img/B0CLB7XPLW.jpg"},
 {t:"Airtight Food Storage Containers, 12-Piece Kitchen Storage Set",c:"Kitchen",e:"🍳",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0GS1BSB1C",img:"img/B0GS1BSB1C.jpg"},
 {t:"Malacasa Ceramic Dog Bowls",c:"Pets",e:"🐾",n:"50% off with code TARA50DEC1",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0F8MDWFYX",img:"img/B0F8MDWFYX.jpg"},
