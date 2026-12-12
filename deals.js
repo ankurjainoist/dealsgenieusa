@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Party Sweets Buttermints (250-Pack)",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0H5KR7HNF",img:"img/B0H5KR7HNF.jpg"},
 {t:"Pipe Cleaner Flower Kits",c:"Home",e:"🏠",n:"50% off with code GQD5EQ25",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0H8CJBWLT",img:"img/B0H8CJBWLT.jpg"},
 {t:"Waterproof Phone Pouches (2-Pack)",c:"Home",e:"🏠",n:"Use code YQ4N5BOB",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0CYX1YP43",img:"img/B0CYX1YP43.jpg"},
 {t:"LifeTree Muslin Swaddle Blankets",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 11",r:1797048019447,l:"https://www.amazon.com/dp/B0FQMJQ19B",img:"img/B0FQMJQ19B.jpg"},
