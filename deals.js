@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Llano Multi Card Readers",c:"Home",e:"🏠",n:"40% off with code LLANOZW305",dt:"Dec 12",r:1797089419735,l:"https://www.amazon.com/dp/B0GSQSNXV8",img:"img/B0GSQSNXV8.jpg"},
 {t:"Gesture Sensing RC Stunt Car, Remote Control 2.4GHz 4WD Hand Controlled Car",c:"Auto",e:"🚗",n:"50% off with code 7BH2RUDW",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0FJLLD577",img:"img/B0FJLLD577.jpg"},
 {t:"AstroAI Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code 1BYM6KY4",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0GGGTLJ9F",img:"img/B0GGGTLJ9F.jpg"},
 {t:"Baby Shower Blocks, Wooden Decorating Kit for Party Activities",c:"Baby",e:"👶",n:"50% off with code ZS0XZHSD",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0HK31XVZR",img:"img/B0HK31XVZR.jpg"},
