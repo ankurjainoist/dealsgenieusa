@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"check all",c:"Home",e:"🏠",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B0HG9YGX91",img:"img/B0HG9YGX91.jpg"},
 {t:"Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Black, Clear Lenses",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B0FLYD7G7D",img:"img/B0FLYD7G7D.jpg"},
 {t:"Hills Science Diet Adult Urinary & Hairball Control Wet Cat Food, 12-Pack",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B07T17KVHQ",img:"img/B07T17KVHQ.jpg"},
 {t:"Play-Doh Barbie Ruffles and Bows Set, Make Doll Clothes with Modeling Compound & 9 Fashion Accessories, Arts",c:"Toys",e:"🧸",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0DNTSK3S3",img:"img/B0DNTSK3S3.jpg"},
