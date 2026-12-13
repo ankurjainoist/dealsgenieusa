@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NIIMBOT Label Makers",c:"Home",e:"🏠",n:"Use code ZLPG4X42",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0D1CBDFP3",img:"img/B0D1CBDFP3.jpg"},
 {t:"Mens Slip On Canvas Loafers Arch Support Walking Orthopedic Shoes",c:"Fashion",e:"👗",n:"32% off with code D2G2LHAK",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0FGJDWXYC",img:"img/B0FGJDWXYC.jpg"},
 {t:"Womens Walking Shoes Slip on Sneakers Cushion Running Nurse Tennis",c:"Fashion",e:"👗",n:"38% off with code ZT8NN2H0",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0H4PS4MGN",img:"img/B0H4PS4MGN.jpg"},
 {t:"Garmin Instinct 3 AMOLED, Rugged GPS Smartwatch, 45mm, Black",c:"Home",e:"🏠",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0DSC8JF59",img:"img/B0DSC8JF59.jpg"},
