@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ionic High Speed Hair Dryers",c:"Beauty",e:"💄",n:"Use code B2JBU87O",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B0G13GZKPS",img:"img/B0G13GZKPS.jpg"},
 {t:"TL Care Cotton Toddler Sheet Sets",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B01BSH7NOY",img:"img/B01BSH7NOY.jpg"},
 {t:"Zeagoo Ribbed Short Sleeve Tops",c:"Home",e:"🏠",n:"Use code 49OV6P3V",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B0HMP81GTW",img:"img/B0HMP81GTW.jpg"},
 {t:"Electric Back Scrubbers (Green)",c:"Home",e:"🏠",n:"Use code RJ08D8KJ",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B0GL88YZYL",img:"img/B0GL88YZYL.jpg"},
