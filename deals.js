@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WTZ 3 Tier Bamboo Bookshelves with LED",c:"Home",e:"🏠",n:"Use code P9VZS82H",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0GSVTRHDN",img:"img/B0GSVTRHDN.jpg"},
 {t:"STSVZORR Orthopedic Arch Support Insoles",c:"Home",e:"🏠",n:"Use code LKCGUFD1",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0CRV5D97L",img:"img/B0CRV5D97L.jpg"},
 {t:"Gydom Smart Watches with Bluetooth",c:"Electronics",e:"🔌",n:"66% off with code LJPHICWC",dt:"Dec 13",r:1797157819457,l:"https://www.amazon.com/dp/B0GZ2BNW4D",img:"img/B0GZ2BNW4D.jpg"},
 {t:"Kids Dart Board 26 in Large with 20 Sticky Balls, Foldable Double-Sided Indoor Outdoor Sport Party Play Game",c:"Toys",e:"🧸",n:"Use code AF6WPWEK",dt:"Dec 13",r:1797157819457,l:"https://www.amazon.com/dp/B0FF329DQZ",img:"img/B0FF329DQZ.jpg"},
