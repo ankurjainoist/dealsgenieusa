@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Workout Tops Racerback Athletic Tank Tops Loose Fit",c:"Fashion",e:"👗",dt:"Dec 12",r:1797136219441,l:"https://www.amazon.com/dp/B0GH6VKS3M",img:"img/B0GH6VKS3M.jpg"},
 {t:"Sennheiser ACCENTUM Open Wireless Earbuds, Bluetooth, 28hr Battery, Sakura",c:"Electronics",e:"🔌",dt:"Dec 12",r:1797136219441,l:"https://www.amazon.com/dp/B0F4MKTZGM",img:"img/B0F4MKTZGM.jpg"},
 {t:"2 Pack Tabletop Gift Wrapping Paper Tool Tape Dispenser & Paper Cutter,Red",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 12",r:1797134419609,l:"https://www.amazon.com/dp/B0FVS554P5",img:"img/B0FVS554P5.jpg"},
 {t:"Womens Winter Gloves --4 Pairs",c:"Fashion",e:"👗",n:"40% off with code SRJLHBN",dt:"Dec 12",r:1797134419609,l:"https://www.amazon.com/dp/B0FGJF7NK4",img:"img/B0FGJF7NK4.jpg"},
