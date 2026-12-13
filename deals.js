@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nioxin Hair Fall Defense Serum Leave-In Scalp Treatment For Hair Fall",c:"Beauty",e:"💄",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0F3MQJJLX",img:"img/B0F3MQJJLX.jpg"},
 {t:"AT-A-GLANCE Academic Planners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 13",r:1797145219519,l:"https://www.amazon.com/dp/B0GD454XYL",img:"img/B0GD454XYL.jpg"},
 {t:"Espresso Tamper Kits (51mm)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 13",r:1797145219519,l:"https://www.amazon.com/dp/B0HLDFCX8M",img:"img/B0HLDFCX8M.jpg"},
 {t:"YESPER Portable Car Battery Jump Starters",c:"Auto",e:"🚗",n:"41% off with code MULLTR4S",dt:"Dec 13",r:1797145219519,l:"https://www.amazon.com/dp/B09Q15SPZJ",img:"img/B09Q15SPZJ.jpg"},
