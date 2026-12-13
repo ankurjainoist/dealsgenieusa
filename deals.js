@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wine Chiller Bucket & Champagne Bucket, Wood, Stainless Steel Liner, 750ml",c:"Home",e:"🏠",n:"Use code UC9LH4RH",dt:"Dec 13",r:1797139819374,l:"https://www.amazon.com/dp/B0HMLRMBKX",img:"img/B0HMLRMBKX.jpg"},
 {t:"Rudolph 8-Inch Nutcracker",c:"Home",e:"🏠",dt:"Dec 13",r:1797139819374,l:"https://www.amazon.com/dp/B08SBRKBSG",img:"img/B08SBRKBSG.jpg"},
 {t:"Big Sister Gifts for Girls Age 2-8, 12",c:"Home",e:"🏠",dt:"Dec 13",r:1797139819374,l:"https://www.amazon.com/dp/B0GLZNNZY7",img:"img/B0GLZNNZY7.jpg"},
 {t:"Nike Unisex Kids Stellar Ride Running Shoes - Boys and Girls Sneakers",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0FYCYC1B7",img:"img/B0FYCYC1B7.jpg"},
