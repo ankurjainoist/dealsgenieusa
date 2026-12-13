@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Back Scrubbers (Green)",c:"Home",e:"🏠",n:"Use code RJ08D8KJ",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B0GL88YZYL",img:"img/B0GL88YZYL.jpg"},
 {t:"Music Boxing Machines with Gloves",c:"Fashion",e:"👗",n:"Use code K96STROG",dt:"Dec 12",r:1797130819612,l:"https://www.amazon.com/dp/B0D93NVBDR",img:"img/B0D93NVBDR.jpg"},
 {t:"Opjoy Solar Turtle Lanterns",c:"Home",e:"🏠",n:"Use code UIYBDV86",dt:"Dec 12",r:1797130819612,l:"https://www.amazon.com/dp/B0DK3S8TQ2",img:"img/B0DK3S8TQ2.jpg"},
 {t:"Ultimate Ears Wonderboom 4 Speakers",c:"Electronics",e:"🔌",dt:"Dec 12",r:1797130819612,l:"https://www.amazon.com/dp/B0BRXL78DB",img:"img/B0BRXL78DB.jpg"},
