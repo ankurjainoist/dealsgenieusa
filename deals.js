@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Spin Scrubbers",c:"Home",e:"🏠",n:"Use code H3X239XB",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B0H4KSMWHH",img:"img/B0H4KSMWHH.jpg"},
 {t:"MANSCAPED The Lawn Mower 3.0 Plus Groin & Body Hair Trimmer, Tuxedo Black",c:"Beauty",e:"💄",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B0GWK7LLGD",img:"img/B0GWK7LLGD.jpg"},
 {t:"Kinsa Smart,Fever, Digital Medical Baby, Kid and Adult Termometro - Accurate, Fast, FDA Cleared Thermometer",c:"Baby",e:"👶",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B0795ZW85G",img:"img/B0795ZW85G.jpg"},
 {t:"Natures Bounty Acidophilus Probiotic, Daily Probiotic Supplement",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B004JO3JTM",img:"img/B004JO3JTM.jpg"},
