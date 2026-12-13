@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Neverland Car Sunshade Windshields",c:"Auto",e:"🚗",n:"45% off with code 57O6WU84",dt:"Dec 12",r:1797123619624,l:"https://www.amazon.com/dp/B0DP2NRJR5",img:"img/B0DP2NRJR5.jpg"},
 {t:"SuccorWare Reusable Ice Packs",c:"Home",e:"🏠",dt:"Dec 12",r:1797123619624,l:"https://www.amazon.com/dp/B0D7FVFF1T",img:"img/B0D7FVFF1T.jpg"},
 {t:"Off Shoulder Dress",c:"Fashion",e:"👗",n:"Use code OZ00CGTD",dt:"Dec 12",r:1797123619624,l:"https://www.amazon.com/dp/B0HCV32P2M",img:"img/B0HCV32P2M.jpg"},
 {t:"2 Piece Midi Skirt Set",c:"Home",e:"🏠",n:"71% off with code 50R1HK1D",dt:"Dec 12",r:1797123619624,l:"https://www.amazon.com/dp/B0HCYFPTNW",img:"img/B0HCYFPTNW.jpg"},
