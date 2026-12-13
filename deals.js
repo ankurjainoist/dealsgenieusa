@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ninja DualZone Air Fryer, 10 Qt Smart, 6-in-1, Grey, DZ950",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797154219767,l:"https://www.amazon.com/dp/B0HBCWRTJC",img:"img/B0HBCWRTJC.jpg"},
 {t:"Ultra Soft Muslin Baby Blankets",c:"Baby",e:"👶",n:"40% off with code 0WUZ2WEK",dt:"Dec 13",r:1797154219767,l:"https://www.amazon.com/dp/B0F1XM4BWJ",img:"img/B0F1XM4BWJ.jpg"},
 {t:"Anker Prime TB5 Docking Station, 14-in-1 Thunderbolt 5 Dock for Laptops",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B0DSVVJXK5",img:"img/B0DSVVJXK5.jpg"},
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B0HG9YGX91",img:"img/B0HG9YGX91.jpg"},
