@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Play and Learn Sensory Table for Kids, White/Primary",c:"Toys",e:"🧸",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0CHTGNNLS",img:"img/B0CHTGNNLS.jpg"},
 {t:"NBA Basketball Crossbody Bags",c:"Home",e:"🏠",n:"43% off with code 9AFN7J4G",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0H4P97GX7",img:"img/B0H4P97GX7.jpg"},
 {t:"JDIAG Automotive Test Lights",c:"Home",e:"🏠",n:"Use code 7S37XK8U",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0F99M421R",img:"img/B0F99M421R.jpg"},
 {t:"Christian Dior Sauvage Eau De Toilette Spray 2 Fl Oz/ 60 Ml for Men By Christian Dior",c:"Home",e:"🏠",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B07C1YNQDM",img:"img/B07C1YNQDM.jpg"},
