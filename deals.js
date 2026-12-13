@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SHOKZ OpenRun Pro 2 Bone Conduction Sport Headphones, Rose Gold Gift Edition, Amazon Exclusive Rose Gold;",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0H7RJD7QZ",img:"img/B0H7RJD7QZ.jpg"},
 {t:"Portable Power Bank Stations",c:"Home",e:"🏠",n:"50% off with code 7MEZMOKA",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0D8W35DKX",img:"img/B0D8W35DKX.jpg"},
 {t:"Canon EOS R6 Mark II Mirrorless Camera (Body Only)",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0BL7ZVY78",img:"img/B0BL7ZVY78.jpg"},
 {t:"Beyn Food Warming Mats",c:"Home",e:"🏠",n:"43% off with code R6M9Q909",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0H5R9XP85",img:"img/B0H5R9XP85.jpg"},
