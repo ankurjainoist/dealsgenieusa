@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kids Dart Board 26 in Large with 20 Sticky Balls, Foldable Double-Sided Indoor Outdoor Sport Party Play Game",c:"Toys",e:"🧸",n:"Use code AF6WPWEK",dt:"Dec 13",r:1797157819457,l:"https://www.amazon.com/dp/B0FF329DQZ",img:"img/B0FF329DQZ.jpg"},
 {t:"Dont miss",c:"Home",e:"🏠",dt:"Dec 13",r:1797157819457,l:"https://www.amazon.com/dp/B0FGDV33GM",img:"img/B0FGDV33GM.jpg"},
 {t:"Physicians CHOICE Psyllium Husk Fiber, GLP-1 Friendly, Vegan, 300 Capsules",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 13",r:1797156019558,l:"https://www.amazon.com/dp/B0HC91MNK2",img:"img/B0HC91MNK2.jpg"},
 {t:"Toniebox Lite Audio Player Bluey Bundle for Kids 3+ - Arctic Blue",c:"Kids",e:"🎨",dt:"Dec 13",r:1797156019558,l:"https://www.amazon.com/dp/B0HTXBDLB9",img:"img/B0HTXBDLB9.jpg"},
