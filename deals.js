@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Walking Shoes Slip on Sneakers Cushion Running Nurse Tennis",c:"Fashion",e:"👗",n:"38% off with code ZT8NN2H0",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0H4PS4MGN",img:"img/B0H4PS4MGN.jpg"},
 {t:"Garmin Instinct 3 AMOLED, Rugged GPS Smartwatch, 45mm, Black",c:"Home",e:"🏠",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0DSC8JF59",img:"img/B0DSC8JF59.jpg"},
 {t:"Capri Sun Roarin Waters Variety Packs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B08TXZFR9K",img:"img/B08TXZFR9K.jpg"},
 {t:"Womens Cotton Pajama Sets",c:"Fashion",e:"👗",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0HF48HTJL",img:"img/B0HF48HTJL.jpg"},
