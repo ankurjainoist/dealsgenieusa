@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nakiri Knife 7 Inch, Razor Sharp Meat and Vegetable Kitchen Knife, High Carbon Steel Japanese Chef Knife",c:"Kitchen",e:"🍳",n:"50% off with code M0BUTXZH",dt:"Dec 13",r:1797166819547,l:"https://www.amazon.com/dp/B0FSXM48CB",img:"img/B0FSXM48CB.jpg"},
 {t:"Snow Tube with Backrest, Heavy Duty Inflatable Snow Sled for Adults",c:"Home",e:"🏠",n:"45% off with code EKPLOO4G",dt:"Dec 13",r:1797166819547,l:"https://www.amazon.com/dp/B0HJ5W8ZFC",img:"img/B0HJ5W8ZFC.jpg"},
 {t:"PINDODO Vintage Pendant Lights",c:"Home",e:"🏠",n:"Use code MUX1WMOU",dt:"Dec 13",r:1797166819547,l:"https://www.amazon.com/dp/B0GX58JHVC",img:"img/B0GX58JHVC.jpg"},
 {t:"Rihero Mens Dress Tuxedo Shoes Formal Patent Classic Velvet Oxford",c:"Fashion",e:"👗",n:"52% off with code GBZD56EI",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B0FPLNZX7G",img:"img/B0FPLNZX7G.jpg"},
