@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"49pc 6 Sets Christmas Kitchen Gift Acacia Wood Cutting Board Utensil Women",c:"Fashion",e:"🎄",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0HHJPNZJ1",img:"img/B0HHJPNZJ1.jpg"},
 {t:"Vancasso Bohemian Dinnerware Sets",c:"Home",e:"🏠",n:"Use code KRVI50DEC1",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0G2XN9BBB",img:"img/B0G2XN9BBB.jpg"},
 {t:"48 Pcs Christmas Crafts Kits for Kids Pink Gingerbread HoUse",c:"Kids",e:"🎄",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0DD4BWM3S",img:"img/B0DD4BWM3S.jpg"},
 {t:"Snktiny 2027 Nature Wall Calendars",c:"Home",e:"🏠",n:"Use code 4JZS3FAQ",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0HJWBDDPV",img:"img/B0HJWBDDPV.jpg"},
