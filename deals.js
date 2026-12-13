@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Canon EOS R6 Mark II Mirrorless Camera (Body Only)",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0BL7ZVY78",img:"img/B0BL7ZVY78.jpg"},
 {t:"Beyn Food Warming Mats",c:"Home",e:"🏠",n:"43% off with code R6M9Q909",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0H5R9XP85",img:"img/B0H5R9XP85.jpg"},
 {t:"Handi-Snacks OREO Cookie Sticks N Creme Dip Snack Packs, 20 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0CJ25GVFG",img:"img/B0CJ25GVFG.jpg"},
 {t:"AINAVI Single Din Car Stereos",c:"Auto",e:"🚗",n:"Use code U70P4WP2",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0H82DZWRC",img:"img/B0H82DZWRC.jpg"},
