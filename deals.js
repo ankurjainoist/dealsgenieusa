@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Cedar Garlands",c:"Home",e:"🎄",n:"50% off with code DGEAEV9T",dt:"Dec 12",r:1797129019500,l:"https://www.amazon.com/dp/B0HBRCRZ7T",img:"img/B0HBRCRZ7T.jpg"},
 {t:"Mini Magnetic Letter Tiles--26 Pcs",c:"Home",e:"🏠",n:"63% off with code D8OAU2O1",dt:"Dec 12",r:1797127219644,l:"https://www.amazon.com/dp/B0HKS2675S",img:"img/B0HKS2675S.jpg"},
 {t:"Preserved Pine Branche 17＂ Real Greener Set",c:"Home",e:"🏠",n:"50% off with code 5X3EWH2Z",dt:"Dec 12",r:1797127219644,l:"https://www.amazon.com/dp/B0HB9W2HZ6",img:"img/B0HB9W2HZ6.jpg"},
 {t:"Rechargeable Camping Lantern",c:"Home",e:"🏠",n:"50% off with code 2NRFJ7QP",dt:"Dec 12",r:1797127219644,l:"https://www.amazon.com/dp/B0FD9RKP11",img:"img/B0FD9RKP11.jpg"},
