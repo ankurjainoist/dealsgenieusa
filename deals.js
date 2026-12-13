@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"48 Pcs Christmas Crafts Kits for Kids Pink Gingerbread HoUse",c:"Kids",e:"🎄",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0DD4BWM3S",img:"img/B0DD4BWM3S.jpg"},
 {t:"Snktiny 2027 Nature Wall Calendars",c:"Home",e:"🏠",n:"Use code 4JZS3FAQ",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0HJWBDDPV",img:"img/B0HJWBDDPV.jpg"},
 {t:"Metal Detectors for Kids",c:"Kids",e:"🎨",n:"40% off with code H9E8YQ8V",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0FJQNQJ8D",img:"img/B0FJQNQJ8D.jpg"},
 {t:"WTZ 3 Tier Bamboo Bookshelves with LED",c:"Home",e:"🏠",n:"Use code P9VZS82H",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0GSVTRHDN",img:"img/B0GSVTRHDN.jpg"},
