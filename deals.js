@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Snow Tube with Backrest, Heavy Duty Inflatable Snow Sled for Adults",c:"Home",e:"🏠",n:"45% off with code EKPLOO4G",dt:"Dec 13",r:1797166819547,l:"https://www.amazon.com/dp/B0HJ5W8ZFC",img:"img/B0HJ5W8ZFC.jpg"},
 {t:"PINDODO Vintage Pendant Lights",c:"Home",e:"🏠",n:"Use code MUX1WMOU",dt:"Dec 13",r:1797166819547,l:"https://www.amazon.com/dp/B0GX58JHVC",img:"img/B0GX58JHVC.jpg"},
 {t:"Rihero Mens Dress Tuxedo Shoes Formal Patent Classic Velvet Oxford",c:"Fashion",e:"👗",n:"52% off with code GBZD56EI",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B0FPLNZX7G",img:"img/B0FPLNZX7G.jpg"},
 {t:"Mens Hiking Boots Fashion Casual Chukka Work Booties for Men",c:"Fashion",e:"👗",n:"48% off with code 69TGXX7Z",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B0GQ8MJY77",img:"img/B0GQ8MJY77.jpg"},
