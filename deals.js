@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kinsa Smart,Fever, Digital Medical Baby, Kid and Adult Termometro - Accurate, Fast, FDA Cleared Thermometer",c:"Baby",e:"👶",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B0795ZW85G",img:"img/B0795ZW85G.jpg"},
 {t:"Natures Bounty Acidophilus Probiotic, Daily Probiotic Supplement",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B004JO3JTM",img:"img/B004JO3JTM.jpg"},
 {t:"Play and Learn Sensory Table for Kids, White/Primary",c:"Toys",e:"🧸",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0CHTGNNLS",img:"img/B0CHTGNNLS.jpg"},
 {t:"NBA Basketball Crossbody Bags",c:"Home",e:"🏠",n:"43% off with code 9AFN7J4G",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0H4P97GX7",img:"img/B0H4P97GX7.jpg"},
