@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Marvel Spiderman Pool Slides for Boys, Blue, Size 2/3",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GGL38J5R",img:"img/B0GGL38J5R.jpg"},
 {t:"Disney Stitch Toddler Girls Clogs, Pool Water Shoes",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GFPRG2BP",img:"img/B0GFPRG2BP.jpg"},
 {t:"Paw Patrol Water Shoes for Toddlers - Marshall Open Toe Clogs for Kids",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GL9C3DGF",img:"img/B0GL9C3DGF.jpg"},
 {t:"Thymes Olive Leaf Body Lotions",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B073Z3VMFX",img:"img/B073Z3VMFX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Calvin Klein Mens 6 Pack Cushioned Low Cut Tab No Show Socks",c:"Fashion",e:"👗",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B0BTQY5BB7",img:"img/B0BTQY5BB7.jpg"},
 {t:"Nmoiss Windshield Snow Covers",c:"Auto",e:"🚗",n:"Use code OA5AY5EZ",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B0FVKY68CY",img:"img/B0FVKY68CY.jpg"},
 {t:"SpaceAid 4 Pack Bed Sheet Organizers and Storage, Foldable Organizer for Linen Closet, Sheets Set Folder",c:"Home",e:"🏠",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B0C9QBRQB4",img:"img/B0C9QBRQB4.jpg"},
-{t:"Lasko Space Heater for Indoor Use, Portable Electric Heater, Thermostat",c:"Home",e:"🏠",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B000TTSXNI",img:"img/B000TTSXNI.jpg"},
 ];
