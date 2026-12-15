@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vince Camuto Terra Extreme Eau de Parfum Spray Cologne for Men",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DKB4SFFN",img:"img/B0DKB4SFFN.jpg"},
 {t:"Mens Polar Fleece Vest Sleeveless Jacket Warm Zip Up Outerwear",c:"Fashion",e:"👗",n:"54% off with code 3OELYIM1",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HBC3G1Y8",img:"img/B0HBC3G1Y8.jpg"},
 {t:"Women’s Quilted Barn Jacket Lightweight Button Down Puffer Shacket",c:"Fashion",e:"👗",n:"60% off with code 55MOID6I",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H83127D9",img:"img/B0H83127D9.jpg"},
 {t:"Cordless Heating Pad",c:"Home",e:"🏠",n:"Use code 2ZPYUS0F",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HTHSC82H",img:"img/B0HTHSC82H.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MSXTTLY Magnetic Car Chargers",c:"Auto",e:"🚗",n:"Use code MS1203",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0H7HH57YS",img:"img/B0H7HH57YS.jpg"},
 {t:"4.5 inH Mini Lighted Ceramic Christmas Trees Set of 4 or 6",c:"Home",e:"🎄",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0H4QWJK92",img:"img/B0H4QWJK92.jpg"},
 {t:"Whimzees Variety Value Box Large NET WT 29.6 OZ (14 pieces)",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B01GX9A9SO",img:"img/B01GX9A9SO.jpg"},
-{t:"Remote Control Dinosaur & Shark RC Cars Toy, Snake Game Toys For Kids 4-12",c:"Auto",e:"🚗",n:"50% off with code 7Q4R9ZGF",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0HK36QN31",img:"img/B0HK36QN31.jpg"},
 ];
