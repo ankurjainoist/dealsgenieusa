@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Thymes Olive Leaf Body Lotions",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B073Z3VMFX",img:"img/B073Z3VMFX.jpg"},
 {t:"Knitus Rainbow Rope Storage Baskets",c:"Home",e:"🏠",n:"Use code KNTFB50X",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GZVH9HBP",img:"img/B0GZVH9HBP.jpg"},
 {t:"Frito-Lay Fun Times Mix Variety Pack, 40 Count",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B076H6F974",img:"img/B076H6F974.jpg"},
 {t:"Squeeze Toy Stress Balls",c:"Toys",e:"🧸",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HGXFT3GK",img:"img/B0HGXFT3GK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lasko Space Heater for Indoor Use, Portable Electric Heater, Thermostat",c:"Home",e:"🏠",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B000TTSXNI",img:"img/B000TTSXNI.jpg"},
 {t:"Deli Electric Pencil Sharpeners",c:"Kids",e:"🎨",n:"50% off with code GXRU28YU",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0GQYFB71D",img:"img/B0GQYFB71D.jpg"},
 {t:"Bright Christmas Crewneck Sweatshirt",c:"Fashion",e:"🎄",n:"50% off with code V8L5SNRK",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0HC6TGV8P",img:"img/B0HC6TGV8P.jpg"},
-{t:"Omerai Cooling Sheet Sets",c:"Home",e:"🏠",n:"Use code UO57PWFY",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0FX8HJWX2",img:"img/B0FX8HJWX2.jpg"},
 ];
