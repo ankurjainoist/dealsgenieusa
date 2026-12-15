@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VXMXFTE Abstract Landscape Canvas Paintings",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GVJFGQJZ",img:"img/B0GVJFGQJZ.jpg"},
 {t:"Girls Sweatpants Kids Fleece Joggers Athletic Pants With Pockets",c:"Fashion",e:"👗",n:"52% off with code IZM6PN27",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H71PK7P3",img:"img/B0H71PK7P3.jpg"},
 {t:"Vince Camuto Terra Extreme Eau de Parfum Spray Cologne for Men",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DKB4SFFN",img:"img/B0DKB4SFFN.jpg"},
 {t:"Mens Polar Fleece Vest Sleeveless Jacket Warm Zip Up Outerwear",c:"Fashion",e:"👗",n:"54% off with code 3OELYIM1",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HBC3G1Y8",img:"img/B0HBC3G1Y8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"SEESII Heat Guns",c:"Home",e:"🏠",n:"Use code SVEGP9TG",dt:"Dec 9",r:1796817619632,l:"https://www.amazon.com/dp/B0H3KY79XC",img:"img/B0H3KY79XC.jpg"},
 {t:"MagSafe 25W Wireless Charger for Apple Magnetic Fast Charging Pad, 2pk, White",c:"Electronics",e:"🔌",n:"49% off with code 1C4QLXLZ",dt:"Dec 9",r:1796817619632,l:"https://www.amazon.com/dp/B0GGPBR4YP",img:"img/B0GGPBR4YP.jpg"},
 {t:"MSXTTLY Magnetic Car Chargers",c:"Auto",e:"🚗",n:"Use code MS1203",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0H7HH57YS",img:"img/B0H7HH57YS.jpg"},
-{t:"4.5 inH Mini Lighted Ceramic Christmas Trees Set of 4 or 6",c:"Home",e:"🎄",dt:"Dec 9",r:1796815819868,l:"https://www.amazon.com/dp/B0H4QWJK92",img:"img/B0H4QWJK92.jpg"},
 ];
