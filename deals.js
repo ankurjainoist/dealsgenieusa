@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ANUA Peach Niacinamide Cream, 1.69 fl.oz",c:"Beauty",e:"💄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CQ55WK8L",img:"img/B0CQ55WK8L.jpg"},
 {t:"Fishing Tool Kits (7-Piece)",c:"Tools",e:"🔧",n:"Use code JM9TPFBA",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FNK1S4X7",img:"img/B0FNK1S4X7.jpg"},
 {t:"Blueys Happy Snaps: Deluxe Edition, AMAZON EXCLUSIVE - Nintendo Switch",c:"Games",e:"🎮",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GW9K31LY",img:"img/B0GW9K31LY.jpg"},
 {t:"GlocUsent LED Music Stand Lights",c:"Home",e:"🏠",n:"47% off with code ONDYU6D7",dt:"Dec 15",l:"https://www.amazon.com/dp/B09YRWWW7L",img:"img/B09YRWWW7L.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Graphic T-Shirts",c:"Home",e:"🎄",n:"Use code ODCTHHW9",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B0HD5MRX6F",img:"img/B0HD5MRX6F.jpg"},
 {t:"Amy&Benton 1000pcs Party Favors for Kids 3-12,Bulk Assorted Toys for Prizes",c:"Toys",e:"🧸",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B072MDT1HT",img:"img/B072MDT1HT.jpg"},
 {t:"YETI Rambler Jr. 12 oz Kids Bottle, with Straw Cap",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0H1SVK1F2",img:"img/B0H1SVK1F2.jpg"},
-{t:"HEYDUDE Youth Wally Holiday Disneys Mickey Slip On, Red Plaid Slipper",c:"Fashion",e:"👗",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0GRK28YLJ",img:"img/B0GRK28YLJ.jpg"},
 ];
