@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lifewit Over-Door Organizers",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FYF5MW1F",img:"img/B0FYF5MW1F.jpg"},
 {t:"One4all Happy Holidays Dining Gift Cards",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FXWN8ZYW",img:"img/B0FXWN8ZYW.jpg"},
 {t:"TRIP Calm Drink, Non-Alcoholic Adaptogen Mocktail Citrus Berry Variety 12pk",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FN9PSSXB",img:"img/B0FN9PSSXB.jpg"},
 {t:"FlyMeaning 5-Subscribeject Spiral Notebooks",c:"Home",e:"🏠",n:"Use code QLDCABJ1",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GXF2YVHN",img:"img/B0GXF2YVHN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"GL.iNet GL-MT3600BE Beryl 7 Dual-Band Wi-Fi 7 Travel Router",c:"Home",e:"🏠",dt:"Dec 9",r:1796806819406,l:"https://www.amazon.com/dp/B0GF1J99S4",img:"img/B0GF1J99S4.jpg"},
 {t:"Super Mario Galaxy Movie Toy Bowser Jr. Planet Playset with Clown Car",c:"Auto",e:"🚗",dt:"Dec 9",r:1796806819406,l:"https://www.amazon.com/dp/B07KXFR48B",img:"img/B07KXFR48B.jpg"},
 {t:"BAOZKIPS Christmas Diamond Painting Kits",c:"Home",e:"🎄",n:"40% off with code 94ZQZ89X",dt:"Dec 9",r:1796806819406,l:"https://www.amazon.com/dp/B0HDZ6XRSM",img:"img/B0HDZ6XRSM.jpg"},
-{t:"Note Pro AI Voice Recorder, AI Meeting Recorder and Note Taker",c:"Home",e:"🏠",dt:"Dec 9",r:1796806819406,l:"https://www.amazon.com/dp/B0G1XQ3H4H",img:"img/B0G1XQ3H4H.jpg"},
 ];
