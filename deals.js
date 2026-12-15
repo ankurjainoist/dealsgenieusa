@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"amFilm Nintendo Switch 2 Screen Protectors",c:"Games",e:"🎮",n:"Use code JGGE4HUK",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DRY2VVHP",img:"img/B0DRY2VVHP.jpg"},
 {t:"WIHOLL Womens Boat Neck & Off Shoulder Tops Bell Sleeves Shirts Trendy 2027",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HPKHQZVQ",img:"img/B0HPKHQZVQ.jpg"},
 {t:"Aveeno Daily Moisturizing Body Oil Mist, 6.7 fl. oz",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B08D43LHYP",img:"img/B08D43LHYP.jpg"},
 {t:"Hand Warmers Rechargeable, Digital Display,3 Heat Settings",c:"Home",e:"🏠",n:"Use code YQP97BMY",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HF4KPKB8",img:"img/B0HF4KPKB8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"ECOVACS DEEBOT T90 MAX Plus Robot Vacuum with OZMO Roller 3.0, 40000Pa",c:"Home",e:"🏠",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0HCVF3P83",img:"img/B0HCVF3P83.jpg"},
 {t:"Magic Grooved Writing Practice Books",c:"Home",e:"🏠",n:"50% off with code 6DVTWC0C",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0H9S6HJT5",img:"img/B0H9S6HJT5.jpg"},
 {t:"UGG Hedi King Size Sheets Set, Luxury Cooling Sheets, 4-Piece, Pink",c:"Home",e:"🏠",dt:"Dec 9",r:1796803220289,l:"https://www.amazon.com/dp/B0CDHYNGJ6",img:"img/B0CDHYNGJ6.jpg"},
-{t:"Educational Insights Design & Drill See-Through Creative Workshop",c:"Tools",e:"🔧",dt:"Dec 9",r:1796801419640,l:"https://www.amazon.com/dp/B076B9R1TY",img:"img/B076B9R1TY.jpg"},
 ];
