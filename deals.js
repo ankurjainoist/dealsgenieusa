@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SheaMoisture Shea Sugar Body Scrub Coconut Hibiscus 12 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DDWB77QB",img:"img/B0DDWB77QB.jpg"},
 {t:"Finish Quantum Dishwasher Pods, Dish Detergent, Fresh Scent, 84ct",c:"Grocery",e:"🛒",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CN86DV9L",img:"img/B0CN86DV9L.jpg"},
 {t:"Christmas Snow Globe Kit, Santa Claus, Mason Jar Table Decorations",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HFX1VZ93",img:"img/B0HFX1VZ93.jpg"},
 {t:"Melissa & Doug Deluxe Wood Lacing Sneaker Skill Building Montessori Toy",c:"Toys",e:"🧸",dt:"Dec 15",l:"https://www.amazon.com/dp/B000F9ISX2",img:"img/B000F9ISX2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Wavytalk Red Light Therapy Mask for Face, ELLE Best Skin Care Tool 2026",c:"Tools",e:"🔧",dt:"Dec 9",r:1796801419640,l:"https://www.amazon.com/dp/B0FSDMPGCW",img:"img/B0FSDMPGCW.jpg"},
 {t:"HyperX CloudX Stinger 2 Core Wired Gaming Headset for Xbox",c:"Games",e:"🎮",dt:"Dec 9",r:1796799619785,l:"https://www.amazon.com/dp/B0BDGTM1DP",img:"img/B0BDGTM1DP.jpg"},
 {t:"LED Drawing Tablets for Kids",c:"Kids",e:"🎨",n:"50% off with code GYHDZETW",dt:"Dec 9",r:1796799619785,l:"https://www.amazon.com/dp/B0HC2SSFZ6",img:"img/B0HC2SSFZ6.jpg"},
-{t:"Findmy iPad Pencils",c:"Kids",e:"🎨",n:"40% off with code TCK65ODE",dt:"Dec 9",r:1796799619785,l:"https://www.amazon.com/dp/B0FS296WMD",img:"img/B0FS296WMD.jpg"},
 ];
