@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Carhartt Mens Iconic K288 Logo Sweatshirt",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B09KT85B9W",img:"img/B09KT85B9W.jpg"},
 {t:"Soccer 3D USB-C Charging Cables",c:"Electronics",e:"🔌",n:"45% off with code H0OVX9K6",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GR8BCDZV",img:"img/B0GR8BCDZV.jpg"},
 {t:"Marvel Spiderman Pool Slides for Boys, Blue, Size 2/3",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GGL38J5R",img:"img/B0GGL38J5R.jpg"},
 {t:"Disney Stitch Toddler Girls Clogs, Pool Water Shoes",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GFPRG2BP",img:"img/B0GFPRG2BP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Rechargeable Tactical Flashlights",c:"Home",e:"🏠",n:"42% off with code PET620TS",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B0D5LPCBS4",img:"img/B0D5LPCBS4.jpg"},
 {t:"Shapiro MD Hair Growth Experts Natural Hair Kit for Thicker Looking Hair",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B08K2Y5P2P",img:"img/B08K2Y5P2P.jpg"},
 {t:"Calvin Klein Mens 6 Pack Cushioned Low Cut Tab No Show Socks",c:"Fashion",e:"👗",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B0BTQY5BB7",img:"img/B0BTQY5BB7.jpg"},
-{t:"Nmoiss Windshield Snow Covers",c:"Auto",e:"🚗",n:"Use code OA5AY5EZ",dt:"Dec 9",r:1796794219583,l:"https://www.amazon.com/dp/B0FVKY68CY",img:"img/B0FVKY68CY.jpg"},
 ];
