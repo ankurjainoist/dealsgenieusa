@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VTech SoundBeat Noise Cancelling Headphones",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HHRXP4PX",img:"img/B0HHRXP4PX.jpg"},
 {t:"Womens Two Piece Airport Outfits Matching Skirt Sets",c:"Fashion",e:"👗",n:"55% off with code LVWL746L",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H5W7XZP3",img:"img/B0H5W7XZP3.jpg"},
 {t:"LED Drawing Boards with Markers",c:"Kids",e:"🎨",n:"Use code KAYR5041",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DSBQN5GJ",img:"img/B0DSBQN5GJ.jpg"},
 {t:"Paper Food Trays (1 lb)",c:"Home",e:"🏠",n:"Clip the 49% coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B09MJQ55VR",img:"img/B09MJQ55VR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Non-Slip Cutting Board Set – Kitchen Essentials with Easy Grip Handle for Meat, Veggies, and Fruits, 4",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796776219554,l:"https://www.amazon.com/dp/B0D5D6HKBB",img:"img/B0D5D6HKBB.jpg"},
 {t:"ZAFUL Men 1/4 Zipper Ethnic Aztec Fleece Unisex Winter Sweatshirt Tops 2026",c:"Fashion",e:"👗",dt:"Dec 8",r:1796776219554,l:"https://www.amazon.com/dp/B0CBMVQ5PS",img:"img/B0CBMVQ5PS.jpg"},
 {t:"Lavazza Espresso Ground Coffee, Medium Roast, 100% Arabica, 8 oz Tin (Pack of 6)",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B07FD68XG7",img:"img/B07FD68XG7.jpg"},
-{t:"Konnwei 12V Car Battery Testers",c:"Auto",e:"🚗",n:"Use code 1LYQP8M2",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B08MPXGSGN",img:"img/B08MPXGSGN.jpg"},
 ];
