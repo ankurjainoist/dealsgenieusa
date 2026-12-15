@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Frito-Lay Fun Times Mix Variety Pack, 40 Count",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B076H6F974",img:"img/B076H6F974.jpg"},
 {t:"Squeeze Toy Stress Balls",c:"Toys",e:"🧸",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HGXFT3GK",img:"img/B0HGXFT3GK.jpg"},
 {t:"Smart Cupping Sets",c:"Electronics",e:"🔌",n:"Use code 1JMO8DM4",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H868WDFM",img:"img/B0H868WDFM.jpg"},
 {t:"Melissa & Doug Cookie Sets",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B00146K0I6",img:"img/B00146K0I6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Bright Christmas Crewneck Sweatshirt",c:"Fashion",e:"🎄",n:"50% off with code V8L5SNRK",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0HC6TGV8P",img:"img/B0HC6TGV8P.jpg"},
 {t:"Omerai Cooling Sheet Sets",c:"Home",e:"🏠",n:"Use code UO57PWFY",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0FX8HJWX2",img:"img/B0FX8HJWX2.jpg"},
 {t:"Casual Wide Leg Rompers",c:"Home",e:"🏠",n:"50% off with code EWH3ZG5E",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0HDBL1CMR",img:"img/B0HDBL1CMR.jpg"},
-{t:"6-Layer Cotton Muslin Blanket",c:"Home",e:"🏠",n:"50% off with code MEH8DFVY",dt:"Dec 8",r:1796790619523,l:"https://www.amazon.com/dp/B0DFYFJSVQ",img:"img/B0DFYFJSVQ.jpg"},
 ];
