@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens 2 Piece Sweat Set Casual Fall Outfits",c:"Fashion",e:"👗",n:"67% off with code ME2LM0WQ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GWMCZTKY",img:"img/B0GWMCZTKY.jpg"},
 {t:"Workout Sets for Women Fitness Clothing 2 Piece Sets Leggings with Pockets",c:"Fashion",e:"👗",n:"58% off with code PENMM6SM",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H94T3Y87",img:"img/B0H94T3Y87.jpg"},
 {t:"Womens 2 Piece Mock Neck Sweater Skirt Set Matching Winter Outfit",c:"Fashion",e:"👗",n:"40% off with code 2Y0TLV6P",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HJPZKC6N",img:"img/B0HJPZKC6N.jpg"},
 {t:"VTech SoundBeat Noise Cancelling Headphones",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HHRXP4PX",img:"img/B0HHRXP4PX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Original Stationery Ice Cream Slime Kit for Girls Toys, DIY Cherry-Scented Slime Making Set with 31 Pieces",c:"Beauty",e:"💄",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B084DPVZSW",img:"img/B084DPVZSW.jpg"},
 {t:"Ratchet Belts for Men Leather Trim to Fit 13/8“ Gift Boxed",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0CZNZB175",img:"img/B0CZNZB175.jpg"},
 {t:"Liunkeng Unicorn Train Sets",c:"Home",e:"🏠",n:"Use code AELFC1N9",dt:"Dec 8",r:1796776219554,l:"https://www.amazon.com/dp/B0HDP9RB6H",img:"img/B0HDP9RB6H.jpg"},
-{t:"Non-Slip Cutting Board Set – Kitchen Essentials with Easy Grip Handle for Meat, Veggies, and Fruits, 4",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796776219554,l:"https://www.amazon.com/dp/B0D5D6HKBB",img:"img/B0D5D6HKBB.jpg"},
 ];
