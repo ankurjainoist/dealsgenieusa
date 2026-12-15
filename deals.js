@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"IdealhoUse Lighted Christmas Wreaths",c:"Home",e:"🎄",n:"Use code TZTK2MKH",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HGLDVPZ4",img:"img/B0HGLDVPZ4.jpg"},
 {t:"Ceramic Slow Feeder Cat Bowls 6 Inch Cute Bone Slow Feeding Dog Food Bowl,Whisker-Friendly, Anti-Vomiting",c:"Pets",e:"🐾",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FDQCBXJF",img:"img/B0FDQCBXJF.jpg"},
 {t:"SAIMON Baby Swaddle Sleep Sacks",c:"Baby",e:"👶",n:"Clip the 40% coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GQQJQ7LN",img:"img/B0GQQJQ7LN.jpg"},
 {t:"Eastpak Duffel Pack Wheel",c:"Home",e:"🏠",dt:"Dec 13",r:1797168619429,l:"https://www.amazon.com/dp/B0FHLWTNB2",img:"img/B0FHLWTNB2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Electric Conical Burr Coffee Grinder, Espresso,Anti-static,0.1s Timer",c:"Kitchen",e:"🍳",n:"43% off with code I740Q90W",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0H82PGV8W",img:"img/B0H82PGV8W.jpg"},
 {t:"Microdermabrasion Machine Pro",c:"Home",e:"🏠",n:"50% off with code SM7PSHBU",dt:"Dec 8",r:1796769019635,l:"https://www.amazon.com/dp/B0CCV6F6M1"},
 {t:"Chic Sit-Stand tv tray desk, Rolling laptop table with Sturdy Frame",c:"Electronics",e:"🔌",n:"50% off with code 50FE02ME",dt:"Dec 8",r:1796769019635,l:"https://www.amazon.com/dp/B0HLL4C8S7",img:"img/B0HLL4C8S7.jpg"},
-{t:"LSKINBATH Keratin Collagen Hair Masks",c:"Beauty",e:"💄",n:"40% off with code K8R22KHE",dt:"Dec 8",r:1796769019635,l:"https://www.amazon.com/dp/B0F548BWQL",img:"img/B0F548BWQL.jpg"},
 ];
