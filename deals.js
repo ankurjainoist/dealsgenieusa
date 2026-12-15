@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JUQU Electric Train Sets",c:"Home",e:"🏠",n:"Use code K30F6PWS",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D9PZNL7H",img:"img/B0D9PZNL7H.jpg"},
 {t:"Skin Aurea Cordless IPL Hair Removal Devices",c:"Beauty",e:"💄",n:"60% off with code SKINAUREAONE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G52CJPJT",img:"img/B0G52CJPJT.jpg"},
 {t:"BONGFUN Donut Seat Cushions",c:"Home",e:"🏠",n:"Use code TPIMF6UE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D89VV9NR",img:"img/B0D89VV9NR.jpg"},
 {t:"IdealhoUse Lighted Christmas Wreaths",c:"Home",e:"🎄",n:"Use code TZTK2MKH",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HGLDVPZ4",img:"img/B0HGLDVPZ4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Wireless Indoor Security Cameras",c:"Electronics",e:"🔌",n:"Use code INSEETECHINC",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0FDJLSD83",img:"img/B0FDJLSD83.jpg"},
 {t:"11 PCS Christmas Village Set, Lighted Ceramic HoUses, Gold",c:"Home",e:"🎄",n:"50% off with code JXSJJBCO",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0HS9PPLVJ",img:"img/B0HS9PPLVJ.jpg"},
 {t:"4-Pack 8-Inch All Purpose Scissors for School & Office Supplies",c:"Home",e:"🏠",n:"40% off with code LUMUVJX3",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0H87WGNBM",img:"img/B0H87WGNBM.jpg"},
-{t:"Electric Conical Burr Coffee Grinder, Espresso,Anti-static,0.1s Timer",c:"Kitchen",e:"🍳",n:"43% off with code I740Q90W",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0H82PGV8W",img:"img/B0H82PGV8W.jpg"},
 ];
