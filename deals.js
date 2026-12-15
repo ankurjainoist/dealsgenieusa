@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Thymes Hand Wash Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B084BWYD1M",img:"img/B084BWYD1M.jpg"},
 {t:"2K Dash Cam, Stealth Display & Voice Control & WiFi Car Camera",c:"Auto",e:"🚗",n:"40% off with code KAWAMPRO",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FK2JTL77",img:"img/B0FK2JTL77.jpg"},
 {t:"Climbing Toys for Toddlers 1-3, Foam Climb Blocks for Baby，4-Piece Baby Climbing Crawling Toys Soft Foam",c:"Baby",e:"👶",n:"Use code Q9V5TBGE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DSHXDNY6",img:"img/B0DSHXDNY6.jpg"},
 {t:"MagSafe Car Cup Phone Holder",c:"Auto",e:"🚗",n:"52% off with code JKTT30HT",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H1GWF1XP",img:"img/B0H1GWF1XP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Polarized Wraparound Cycling Glasses, UV380 Sports Sunglasses for Men & Women",c:"Fashion",e:"👗",n:"50% off with code 4N6YLQJ4",dt:"Dec 9",r:1796821219642,l:"https://www.amazon.com/dp/B0HHD81HSW",img:"img/B0HHD81HSW.jpg"},
 {t:"DeLonghi 51mm Espresso Accessories Kits",c:"Home",e:"🏠",n:"40% off with code RNF5FGPI",dt:"Dec 9",r:1796821219642,l:"https://www.amazon.com/dp/B0GGBG8K94",img:"img/B0GGBG8K94.jpg"},
 {t:"Pickleball Paddle Thermoformed Carbon Fiber",c:"Home",e:"🏠",n:"47% off with code 4HM0O1WV",dt:"Dec 9",r:1796821219642,l:"https://www.amazon.com/dp/B0H4PYY8VL",img:"img/B0H4PYY8VL.jpg"},
-{t:"Extra Large Heat Surface Electric Warming Mat for Food, 3-in-1 Food Warmers",c:"Home",e:"🏠",n:"45% off with code 2S0IW1TO",dt:"Dec 9",r:1796819419419,l:"https://www.amazon.com/dp/B0HDCBPTPN",img:"img/B0HDCBPTPN.jpg"},
 ];
