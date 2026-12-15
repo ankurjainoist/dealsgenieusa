@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toniebox Lite Starter Set - Screen-Free Audio Player for Kids 1-12+",c:"Kids",e:"🎨",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GP97BRL2",img:"img/B0GP97BRL2.jpg"},
 {t:"Dora Pop N Go Treat Cart with 15-Piece Pretend Play Food & Storage",c:"Toys",e:"🧸",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FM8M9MQ3",img:"img/B0FM8M9MQ3.jpg"},
 {t:"Melissa & Doug Emergency Vehicle Carrier Wooden Toy Truck & Rescue Vehicles",c:"Auto",e:"🚗",dt:"Dec 15",l:"https://www.amazon.com/dp/B074NJZK3W",img:"img/B074NJZK3W.jpg"},
 {t:"ANUA Peach Niacinamide Cream, 1.69 fl.oz",c:"Beauty",e:"💄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CQ55WK8L",img:"img/B0CQ55WK8L.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Cordless Electric Scissors",c:"Home",e:"🏠",n:"Use code V83MHJ55",dt:"Dec 8",r:1796788819491,l:"https://www.amazon.com/dp/B0DKY58RKF",img:"img/B0DKY58RKF.jpg"},
 {t:"UpNature Breathe Essential Oils for Humidifiers & DiffUsers (Large 2oz)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B0HCR9GJCZ",img:"img/B0HCR9GJCZ.jpg"},
 {t:"Portable Propane Heaters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B0HCST4RXS",img:"img/B0HCST4RXS.jpg"},
-{t:"Christmas Graphic T-Shirts",c:"Home",e:"🎄",n:"Use code ODCTHHW9",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B0HD5MRX6F",img:"img/B0HD5MRX6F.jpg"},
 ];
