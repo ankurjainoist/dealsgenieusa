@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mud Pie Santa Rooftop Glass Platters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H34SLLW9",img:"img/B0H34SLLW9.jpg"},
 {t:"amika signature saviors essential trial set",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D384QQ9W",img:"img/B0D384QQ9W.jpg"},
 {t:"MALACASA Large 9x13 Ceramic Baking Dish with Handles, 4.8 Qt, Khaki & Grey-w/o Rack",c:"Home",e:"🏠",n:"50% off with code YZZQZ985",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F7QZTHPW",img:"img/B0F7QZTHPW.jpg"},
 {t:"Meteor Shower Christmas Lights (2-Pack)",c:"Home",e:"🎄",n:"Use code GMRN4ZTQ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F8BCZC69",img:"img/B0F8BCZC69.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Bella 10-in-1 MultiCookers",c:"Home",e:"🏠",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0G4T4NXMW",img:"img/B0G4T4NXMW.jpg"},
 {t:"Toddler Nap Mat Sets",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 8",r:1796783419533,l:"https://www.amazon.com/dp/B0DJM3FJTY",img:"img/B0DJM3FJTY.jpg"},
 {t:"Solar Street Lights (4-Pack)",c:"Home",e:"🏠",n:"Use code LNQVZGGH",dt:"Dec 8",r:1796783419533,l:"https://www.amazon.com/dp/B0F3J4H6KV",img:"img/B0F3J4H6KV.jpg"},
-{t:"Gag Gift Sets",c:"Home",e:"🏠",dt:"Dec 8",r:1796783419533,l:"https://www.amazon.com/dp/B0HJ6HX66V",img:"img/B0HJ6HX66V.jpg"},
 ];
