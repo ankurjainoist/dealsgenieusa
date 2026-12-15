@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Paper Food Trays (1 lb)",c:"Home",e:"🏠",n:"Clip the 49% coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B09MJQ55VR",img:"img/B09MJQ55VR.jpg"},
 {t:"Brodark Serrated Steak Knives",c:"Home",e:"🏠",n:"Use code A232J5QJ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D6BL823Y",img:"img/B0D6BL823Y.jpg"},
 {t:"STYPOP Christmas Gift Bags",c:"Home",e:"🎄",n:"Use code MQXM5JI6",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DB5NFZHD",img:"img/B0DB5NFZHD.jpg"},
 {t:"Obligz Solar Security Cameras",c:"Electronics",e:"🔌",n:"50% off with code OBLIGZ654",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FND54GT1",img:"img/B0FND54GT1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Konnwei 12V Car Battery Testers",c:"Auto",e:"🚗",n:"Use code 1LYQP8M2",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B08MPXGSGN",img:"img/B08MPXGSGN.jpg"},
 {t:"Waterproof TPU Shower Curtain Liner, Washable Fabric Shower Curtain for Bathroom",c:"Home",e:"🏠",n:"40% off with code HG1O996B",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B0H7BPC9D5",img:"img/B0H7BPC9D5.jpg"},
 {t:"6 ft Extendable Duster Kit with 30 Refills for Swiffer Duster",c:"Home",e:"🏠",n:"45% off with code S54FJU41",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B0H93PGCTR",img:"img/B0H93PGCTR.jpg"},
-{t:"bayfree Lip Tint Stain Set, 3 PCS Lip & Cheek Tint Lightweight Non-sticky",c:"Home",e:"🏠",dt:"Dec 8",r:1796772619717,l:"https://www.amazon.com/dp/B0BYD8WDV1",img:"img/B0BYD8WDV1.jpg"},
 ];
