@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Melissa & Doug Emergency Vehicle Carrier Wooden Toy Truck & Rescue Vehicles",c:"Auto",e:"🚗",dt:"Dec 15",l:"https://www.amazon.com/dp/B074NJZK3W",img:"img/B074NJZK3W.jpg"},
 {t:"ANUA Peach Niacinamide Cream, 1.69 fl.oz",c:"Beauty",e:"💄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CQ55WK8L",img:"img/B0CQ55WK8L.jpg"},
 {t:"Fishing Tool Kits (7-Piece)",c:"Tools",e:"🔧",n:"Use code JM9TPFBA",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FNK1S4X7",img:"img/B0FNK1S4X7.jpg"},
 {t:"Blueys Happy Snaps: Deluxe Edition, AMAZON EXCLUSIVE - Nintendo Switch",c:"Games",e:"🎮",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GW9K31LY",img:"img/B0GW9K31LY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Portable Propane Heaters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B0HCST4RXS",img:"img/B0HCST4RXS.jpg"},
 {t:"Christmas Graphic T-Shirts",c:"Home",e:"🎄",n:"Use code ODCTHHW9",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B0HD5MRX6F",img:"img/B0HD5MRX6F.jpg"},
 {t:"Amy&Benton 1000pcs Party Favors for Kids 3-12,Bulk Assorted Toys for Prizes",c:"Toys",e:"🧸",dt:"Dec 8",r:1796787019368,l:"https://www.amazon.com/dp/B072MDT1HT",img:"img/B072MDT1HT.jpg"},
-{t:"YETI Rambler Jr. 12 oz Kids Bottle, with Straw Cap",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0H1SVK1F2",img:"img/B0H1SVK1F2.jpg"},
 ];
