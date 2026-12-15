@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"VEVOR Drywall Knife Set, 6 PCS Drywall Tools, Stainless Steel Spackle Tool",c:"Tools",e:"🔧",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DN63LHXS",img:"img/B0DN63LHXS.jpg"},
 {t:"LEGO Speed Champions Porsche 911 GT3 RS Super Car 77239",c:"Auto",e:"🚗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DRW5TL43",img:"img/B0DRW5TL43.jpg"},
 {t:"JUQU Electric Train Sets",c:"Home",e:"🏠",n:"Use code K30F6PWS",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D9PZNL7H",img:"img/B0D9PZNL7H.jpg"},
 {t:"Skin Aurea Cordless IPL Hair Removal Devices",c:"Beauty",e:"💄",n:"60% off with code SKINAUREAONE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G52CJPJT",img:"img/B0G52CJPJT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Music Boxing Machine for Kids & Adults - Wall Punching Pad with Lighting, 9-Speed Bluetooth Boxing Game with",c:"Electronics",e:"🔌",n:"50% off with code H6CR8RK8",dt:"Dec 8",r:1796772619717,l:"https://www.amazon.com/dp/B0HV5B79Q2",img:"img/B0HV5B79Q2.jpg"},
 {t:"Lovinland Christmas Cookie Boxes",c:"Home",e:"🎄",n:"41% off with code FDPJVH39",dt:"Dec 8",r:1796772619717,l:"https://www.amazon.com/dp/B09GXXMYWF",img:"img/B09GXXMYWF.jpg"},
 {t:"Wireless Indoor Security Cameras",c:"Electronics",e:"🔌",n:"Use code INSEETECHINC",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0FDJLSD83",img:"img/B0FDJLSD83.jpg"},
-{t:"11 PCS Christmas Village Set, Lighted Ceramic HoUses, Gold",c:"Home",e:"🎄",n:"50% off with code JXSJJBCO",dt:"Dec 8",r:1796770819436,l:"https://www.amazon.com/dp/B0HS9PPLVJ",img:"img/B0HS9PPLVJ.jpg"},
 ];
