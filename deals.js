@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LED Drawing Boards with Markers",c:"Kids",e:"🎨",n:"Use code KAYR5041",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DSBQN5GJ",img:"img/B0DSBQN5GJ.jpg"},
 {t:"Paper Food Trays (1 lb)",c:"Home",e:"🏠",n:"Clip the 49% coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B09MJQ55VR",img:"img/B09MJQ55VR.jpg"},
 {t:"Brodark Serrated Steak Knives",c:"Home",e:"🏠",n:"Use code A232J5QJ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D6BL823Y",img:"img/B0D6BL823Y.jpg"},
 {t:"STYPOP Christmas Gift Bags",c:"Home",e:"🎄",n:"Use code MQXM5JI6",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DB5NFZHD",img:"img/B0DB5NFZHD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lavazza Espresso Ground Coffee, Medium Roast, 100% Arabica, 8 oz Tin (Pack of 6)",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B07FD68XG7",img:"img/B07FD68XG7.jpg"},
 {t:"Konnwei 12V Car Battery Testers",c:"Auto",e:"🚗",n:"Use code 1LYQP8M2",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B08MPXGSGN",img:"img/B08MPXGSGN.jpg"},
 {t:"Waterproof TPU Shower Curtain Liner, Washable Fabric Shower Curtain for Bathroom",c:"Home",e:"🏠",n:"40% off with code HG1O996B",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B0H7BPC9D5",img:"img/B0H7BPC9D5.jpg"},
-{t:"6 ft Extendable Duster Kit with 30 Refills for Swiffer Duster",c:"Home",e:"🏠",n:"45% off with code S54FJU41",dt:"Dec 8",r:1796774419874,l:"https://www.amazon.com/dp/B0H93PGCTR",img:"img/B0H93PGCTR.jpg"},
 ];
