@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Food Warmers for Parties Buffet, 4 Pack Rectangular Chafing Dishes",c:"Kitchen",e:"🍳",n:"35% off with code 9D5ME9KV (works on Silver-4 and Silver-4pk)",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H719CWBG",img:"img/B0H719CWBG.jpg"},
 {t:"V410 OBD2 Scanners",c:"Home",e:"🏠",n:"50% off with code DOR2BN53",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GX679P8J",img:"img/B0GX679P8J.jpg"},
 {t:"AOC Portable Bluetooth Speakers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HJ7Y23ZC",img:"img/B0HJ7Y23ZC.jpg"},
 {t:"Christmas Gnome Decorations Resin Statue Set of 2",c:"Home",e:"🎄",n:"50% off with code H36H6NL3",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H2LM3K2L",img:"img/B0H2LM3K2L.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"8 Pcs Red & White Candy Cane",c:"Grocery",e:"🛒",n:"45% off with code UG2P69Q1",dt:"Dec 8",r:1796779819573,l:"https://www.amazon.com/dp/B0HDJ84QNG",img:"img/B0HDJ84QNG.jpg"},
 {t:"Womens Puffer Vest Quilted Winter Hoodies Cap Sleeveless Jacket",c:"Fashion",e:"👗",n:"Use code BTNOP294",dt:"Dec 8",r:1796779819573,l:"https://www.amazon.com/dp/B0HGFV9K7H",img:"img/B0HGFV9K7H.jpg"},
 {t:"Comfy Cubs Swaddle Blankets with Zipper",c:"Home",e:"🏠",dt:"Dec 8",r:1796779819573,l:"https://www.amazon.com/dp/B0BLHZG175",img:"img/B0BLHZG175.jpg"},
-{t:"Keep trying to add this!",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B00U2EM3VS",img:"img/B00U2EM3VS.jpg"},
 ];
