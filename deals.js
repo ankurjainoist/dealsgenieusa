@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Burgundy Rose Bouquet Building Set for Adults Women, Christmas Decor",c:"Fashion",e:"🎄",n:"67% off with code F4OQVGJ0",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H6BGJFXM",img:"img/B0H6BGJFXM.jpg"},
 {t:"STANLEY Quencher H2.0 Tumbler with Handle and Straw 40 oz, Flowstate 3-Position Lid, Cup Holder Compatible",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DYQZWCM3",img:"img/B0DYQZWCM3.jpg"},
 {t:"Handheld Game Console for Kids, 300 Preloaded Retro Games, 3-Inch LCD Screen",c:"Kids",e:"🎨",n:"53% off with code O9286PWK",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HMBJJTWN",img:"img/B0HMBJJTWN.jpg"},
 {t:"Beet Root Energy Gummies",c:"Home",e:"🏠",n:"Use code TLKDAGPP",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FMF5HH69",img:"img/B0FMF5HH69.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Newborn Baby Winter Snowsuit, Bear Fleece Footie Romper, 0-12M",c:"Baby",e:"👶",n:"50% off with code 5GEL0812",dt:"Dec 9",r:1796814019815,l:"https://www.amazon.com/dp/B0DJNC34ZT",img:"img/B0DJNC34ZT.jpg"},
 {t:"Baby Girl Overalls Set with Long Sleeve Top",c:"Baby",e:"👶",n:"50% off with code N6GS8OJ0",dt:"Dec 9",r:1796814019815,l:"https://www.amazon.com/dp/B0H5PGB6K5",img:"img/B0H5PGB6K5.jpg"},
 {t:"Mens Sweatpants with Zipper Pockets Cuffed Joggers",c:"Fashion",e:"👗",n:"50% off with code UBVJKW5H",dt:"Dec 9",r:1796814019815,l:"https://www.amazon.com/dp/B0FF47YTZK",img:"img/B0FF47YTZK.jpg"},
-{t:"Matching Christmas Pajama Set Long Sleeve Couple Pjs Sleepwear",c:"Home",e:"🎄",n:"56% off with code MLPE3387",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0FMJ4HV58",img:"img/B0FMJ4HV58.jpg"},
 ];
