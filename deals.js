@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fisher-Price Learning Chairs",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D6X9RPZZ",img:"img/B0D6X9RPZZ.jpg"},
 {t:"Cute Castle Hooded Baby Towels",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0933MC989",img:"img/B0933MC989.jpg"},
 {t:"Lifewit Over-Door Organizers",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FYF5MW1F",img:"img/B0FYF5MW1F.jpg"},
 {t:"One4all Happy Holidays Dining Gift Cards",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FXWN8ZYW",img:"img/B0FXWN8ZYW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"JOYBUBBA Portable Bottle Warmers",c:"Kitchen",e:"🍳",n:"Clip the 50% coupon",dt:"Dec 9",r:1796808620214,l:"https://www.amazon.com/dp/B0H5W2QMVB",img:"img/B0H5W2QMVB.jpg"},
 {t:"Danny Go! Music Mix-Up Boombox Interactive Sound Toy",c:"Toys",e:"🧸",dt:"Dec 9",r:1796808620214,l:"https://www.amazon.com/dp/B0FHWYWD7C",img:"img/B0FHWYWD7C.jpg"},
 {t:"GL.iNet GL-MT3600BE Beryl 7 Dual-Band Wi-Fi 7 Travel Router",c:"Home",e:"🏠",dt:"Dec 9",r:1796806819406,l:"https://www.amazon.com/dp/B0GF1J99S4",img:"img/B0GF1J99S4.jpg"},
-{t:"Super Mario Galaxy Movie Toy Bowser Jr. Planet Playset with Clown Car",c:"Auto",e:"🚗",dt:"Dec 9",r:1796806819406,l:"https://www.amazon.com/dp/B07KXFR48B",img:"img/B07KXFR48B.jpg"},
 ];
