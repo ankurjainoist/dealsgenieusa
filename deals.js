@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sonicore Pickleball Paddle Sets",c:"Home",e:"🏠",n:"Use code SG0O04G9",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G35L9H7G",img:"img/B0G35L9H7G.jpg"},
 {t:"Arvana LED Drawing Boards (White)",c:"Home",e:"🏠",n:"Use code IOM1Z4K3",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F7H5F3R4",img:"img/B0F7H5F3R4.jpg"},
 {t:"HERSHEYS Miniatures Assorted Chocolate Candy Variety Pack, 30 oz",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FTZPSXLS",img:"img/B0FTZPSXLS.jpg"},
 {t:"Carhartt Mens Iconic K288 Logo Sweatshirt",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B09KT85B9W",img:"img/B09KT85B9W.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STANLEY Straight Cut Aviation Snips, 10 in, Steel Tin Snips (14-563)",c:"Home",e:"🏠",dt:"Dec 9",r:1796797819530,l:"https://www.amazon.com/dp/B00009OYFY",img:"img/B00009OYFY.jpg"},
 {t:"PPeen Bible Covers (Blue Gingham)",c:"Home",e:"🏠",n:"Use code BNCBSVCV",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B0G424YSW1",img:"img/B0G424YSW1.jpg"},
 {t:"Learning Resources Primary Science Deluxe Lab Set",c:"Home",e:"🏠",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B0BQ8ML1CF",img:"img/B0BQ8ML1CF.jpg"},
-{t:"Rechargeable Tactical Flashlights",c:"Home",e:"🏠",n:"42% off with code PET620TS",dt:"Dec 9",r:1796796019491,l:"https://www.amazon.com/dp/B0D5LPCBS4",img:"img/B0D5LPCBS4.jpg"},
 ];
