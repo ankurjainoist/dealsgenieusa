@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hoverboard G13 All-Terrain Off-Road Bluetooth LED Lights for Kids",c:"Electronics",e:"🔌",n:"42% off with code H4I8XXUX (works on Pink and Blue)",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CBC925PR",img:"img/B0CBC925PR.jpg"},
 {t:"GobiDex Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code 7KMVSC5Y",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FK9GYM3X",img:"img/B0FK9GYM3X.jpg"},
 {t:"Womens 2 Piece Sweat Set Casual Fall Outfits",c:"Fashion",e:"👗",n:"67% off with code ME2LM0WQ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GWMCZTKY",img:"img/B0GWMCZTKY.jpg"},
 {t:"Workout Sets for Women Fitness Clothing 2 Piece Sets Leggings with Pockets",c:"Fashion",e:"👗",n:"58% off with code PENMM6SM",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H94T3Y87",img:"img/B0H94T3Y87.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Luxury Ruched Velvet Quilt Set, Queen Size, Stormy Blue",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0C334L48L",img:"img/B0C334L48L.jpg"},
 {t:"Zulay Kitchen 5 QT Enameled Cast Iron Dutch Oven Pot with Lid, Black",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0DTJL72YY",img:"img/B0DTJL72YY.jpg"},
 {t:"Original Stationery Ice Cream Slime Kit for Girls Toys, DIY Cherry-Scented Slime Making Set with 31 Pieces",c:"Beauty",e:"💄",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B084DPVZSW",img:"img/B084DPVZSW.jpg"},
-{t:"Ratchet Belts for Men Leather Trim to Fit 13/8“ Gift Boxed",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0CZNZB175",img:"img/B0CZNZB175.jpg"},
 ];
