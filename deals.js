@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AOC Portable Bluetooth Speakers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HJ7Y23ZC",img:"img/B0HJ7Y23ZC.jpg"},
 {t:"Christmas Gnome Decorations Resin Statue Set of 2",c:"Home",e:"🎄",n:"50% off with code H36H6NL3",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H2LM3K2L",img:"img/B0H2LM3K2L.jpg"},
 {t:"Hoverboard G13 All-Terrain Off-Road Bluetooth LED Lights for Kids",c:"Electronics",e:"🔌",n:"42% off with code H4I8XXUX (works on Pink and Blue)",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CBC925PR",img:"img/B0CBC925PR.jpg"},
 {t:"GobiDex Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code 7KMVSC5Y",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FK9GYM3X",img:"img/B0FK9GYM3X.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Comfy Cubs Swaddle Blankets with Zipper",c:"Home",e:"🏠",dt:"Dec 8",r:1796779819573,l:"https://www.amazon.com/dp/B0BLHZG175",img:"img/B0BLHZG175.jpg"},
 {t:"Keep trying to add this!",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B00U2EM3VS",img:"img/B00U2EM3VS.jpg"},
 {t:"Luxury Ruched Velvet Quilt Set, Queen Size, Stormy Blue",c:"Home",e:"🏠",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0C334L48L",img:"img/B0C334L48L.jpg"},
-{t:"Zulay Kitchen 5 QT Enameled Cast Iron Dutch Oven Pot with Lid, Black",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796778019750,l:"https://www.amazon.com/dp/B0DTJL72YY",img:"img/B0DTJL72YY.jpg"},
 ];
