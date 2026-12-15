@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas American Mahjong Tile Sets",c:"Home",e:"🎄",n:"50% off with code T0RDPIUB",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HF4LNDB6",img:"img/B0HF4LNDB6.jpg"},
 {t:"Capybara Strawberry Pajamas Sets Cute Summer Shorts Set for Nightwears",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FDQJWGB6",img:"img/B0FDQJWGB6.jpg"},
 {t:"Bahomu Anime Blind Box Figures",c:"Home",e:"🏠",n:"Use code KASAZW261211",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DMR1NN21",img:"img/B0DMR1NN21.jpg"},
 {t:"Enameled Cast Iron Dutch Oven Pot with Lid, 6QT Dutch Oven for Bread Baking",c:"Kitchen",e:"🍳",n:"30% off with code PN940VCI",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F32DLZL5",img:"img/B0F32DLZL5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Womens Sleeveless Jumpsuits",c:"Fashion",e:"👗",n:"50% off with code AW5YQPB0",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0HDBP8Y1Y",img:"img/B0HDBP8Y1Y.jpg"},
 {t:"2 Piece Sets for Women Summer Wide Leg Pants Matching Lounge Set",c:"Fashion",e:"👗",n:"63% off with code WRQEJZYZ",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0G7RNLV9L",img:"img/B0G7RNLV9L.jpg"},
 {t:"LUseta Coconut Oil Purple Shampoo & Conditioner Set for Blonde & Gray Hair",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 9",r:1796810419843,l:"https://www.amazon.com/dp/B07CSPRKWV",img:"img/B07CSPRKWV.jpg"},
-{t:"BioSilk Volumizing Therapy Texturizing Powder, 0.5 Oz",c:"Health",e:"💊",dt:"Dec 9",r:1796810419843,l:"https://www.amazon.com/dp/B00FNON4JC",img:"img/B00FNON4JC.jpg"},
 ];
