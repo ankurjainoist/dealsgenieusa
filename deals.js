@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Beet Root Energy Gummies",c:"Home",e:"🏠",n:"Use code TLKDAGPP",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FMF5HH69",img:"img/B0FMF5HH69.jpg"},
 {t:"Electric Scooter, 500W/1200W Peak Motor, 28-21 Miles, 10 in-8.5 in Tires",c:"Auto",e:"🚗",n:"50% off with code 1QD0HD5T",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H2YPFYRY",img:"img/B0H2YPFYRY.jpg"},
 {t:"Christmas American Mahjong Tile Sets",c:"Home",e:"🎄",n:"50% off with code T0RDPIUB",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HF4LNDB6",img:"img/B0HF4LNDB6.jpg"},
 {t:"Capybara Strawberry Pajamas Sets Cute Summer Shorts Set for Nightwears",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FDQJWGB6",img:"img/B0FDQJWGB6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Matching Christmas Pajama Set Long Sleeve Couple Pjs Sleepwear",c:"Home",e:"🎄",n:"56% off with code MLPE3387",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0FMJ4HV58",img:"img/B0FMJ4HV58.jpg"},
 {t:"Girls Clothes Long Sleeve Top Cargo Pants 2ps Fall Outfits 8-16 Years",c:"Fashion",e:"👗",n:"50% off with code KHH3DSE5",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0H6JVXX9L",img:"img/B0H6JVXX9L.jpg"},
 {t:"Womens Sleeveless Jumpsuits",c:"Fashion",e:"👗",n:"50% off with code AW5YQPB0",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0HDBP8Y1Y",img:"img/B0HDBP8Y1Y.jpg"},
-{t:"2 Piece Sets for Women Summer Wide Leg Pants Matching Lounge Set",c:"Fashion",e:"👗",n:"63% off with code WRQEJZYZ",dt:"Dec 9",r:1796812219645,l:"https://www.amazon.com/dp/B0G7RNLV9L",img:"img/B0G7RNLV9L.jpg"},
 ];
