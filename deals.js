@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Blueys Happy Snaps: Deluxe Edition, AMAZON EXCLUSIVE - Nintendo Switch",c:"Games",e:"🎮",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GW9K31LY",img:"img/B0GW9K31LY.jpg"},
 {t:"GlocUsent LED Music Stand Lights",c:"Home",e:"🏠",n:"47% off with code ONDYU6D7",dt:"Dec 15",l:"https://www.amazon.com/dp/B09YRWWW7L",img:"img/B09YRWWW7L.jpg"},
 {t:"Melissa & Doug Sunny Patch Giddy Buggy Bowling Action Game - 6 Bug Pins, 1 Plastic Ball",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B01AYCU5EE",img:"img/B01AYCU5EE.jpg"},
 {t:"Mud Pie Santa Rooftop Glass Platters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H34SLLW9",img:"img/B0H34SLLW9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"YETI Rambler Jr. 12 oz Kids Bottle, with Straw Cap",c:"Kitchen",e:"🍳",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0H1SVK1F2",img:"img/B0H1SVK1F2.jpg"},
 {t:"HEYDUDE Youth Wally Holiday Disneys Mickey Slip On, Red Plaid Slipper",c:"Fashion",e:"👗",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0GRK28YLJ",img:"img/B0GRK28YLJ.jpg"},
 {t:"Dofira Acacia Wood Cake Stands",c:"Home",e:"🏠",n:"Use code 31O72710",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0HJCNJ5QR",img:"img/B0HJCNJ5QR.jpg"},
-{t:"Bella 10-in-1 MultiCookers",c:"Home",e:"🏠",dt:"Dec 8",r:1796785219643,l:"https://www.amazon.com/dp/B0G4T4NXMW",img:"img/B0G4T4NXMW.jpg"},
 ];
