@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Smart Cupping Sets",c:"Electronics",e:"🔌",n:"Use code 1JMO8DM4",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H868WDFM",img:"img/B0H868WDFM.jpg"},
 {t:"Melissa & Doug Cookie Sets",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B00146K0I6",img:"img/B00146K0I6.jpg"},
 {t:"Swig Life Insulated Mega Mugs",c:"Kitchen",e:"🍳",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F2WNWQMX",img:"img/B0F2WNWQMX.jpg"},
 {t:"PureDomic Car Push Retainer CLIPs Kits",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H41DYFTC",img:"img/B0H41DYFTC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Casual Wide Leg Rompers",c:"Home",e:"🏠",n:"50% off with code EWH3ZG5E",dt:"Dec 9",r:1796792419781,l:"https://www.amazon.com/dp/B0HDBL1CMR",img:"img/B0HDBL1CMR.jpg"},
 {t:"6-Layer Cotton Muslin Blanket",c:"Home",e:"🏠",n:"50% off with code MEH8DFVY",dt:"Dec 8",r:1796790619523,l:"https://www.amazon.com/dp/B0DFYFJSVQ",img:"img/B0DFYFJSVQ.jpg"},
 {t:"NuDerma Professional Skin Therapy Wand - Portable Skin Therapy Machine with 6 Neon & Argon Wands – Boost Your",c:"Health",e:"💊",dt:"Dec 8",r:1796790619523,l:"https://www.amazon.com/dp/B07P9265FF",img:"img/B07P9265FF.jpg"},
-{t:"Side Sleeper Pillows",c:"Home",e:"🏠",n:"Use code 3Z5JZ1LQ",dt:"Dec 8",r:1796790619523,l:"https://www.amazon.com/dp/B0HKN4XYVD",img:"img/B0HKN4XYVD.jpg"},
 ];
