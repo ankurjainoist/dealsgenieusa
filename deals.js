@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Snow Globe Kit, Santa Claus, Mason Jar Table Decorations",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HFX1VZ93",img:"img/B0HFX1VZ93.jpg"},
 {t:"Melissa & Doug Deluxe Wood Lacing Sneaker Skill Building Montessori Toy",c:"Toys",e:"🧸",dt:"Dec 15",l:"https://www.amazon.com/dp/B000F9ISX2",img:"img/B000F9ISX2.jpg"},
 {t:"Thymes Moisturizing Hand Lotions (Lemon Leaf)",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B084BTV8FY",img:"img/B084BTV8FY.jpg"},
 {t:"John Deere Sandbox Playset with Protective Cover, Includes 5 Realistic Trucks & Tractors, Perfect Outdoor",c:"Auto",e:"🚗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FDSH979K",img:"img/B0FDSH979K.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LED Drawing Tablets for Kids",c:"Kids",e:"🎨",n:"50% off with code GYHDZETW",dt:"Dec 9",r:1796799619785,l:"https://www.amazon.com/dp/B0HC2SSFZ6",img:"img/B0HC2SSFZ6.jpg"},
 {t:"Findmy iPad Pencils",c:"Kids",e:"🎨",n:"40% off with code TCK65ODE",dt:"Dec 9",r:1796799619785,l:"https://www.amazon.com/dp/B0FS296WMD",img:"img/B0FS296WMD.jpg"},
 {t:"Ergonomic Cervical Neck Pillows",c:"Home",e:"🏠",n:"Use code HMH392P9",dt:"Dec 9",r:1796799619785,l:"https://www.amazon.com/dp/B0GX96HD1Q",img:"img/B0GX96HD1Q.jpg"},
-{t:"Arrtx Alcohol Markers",c:"Kids",e:"🎨",n:"40% off with code DEALSEEK40",dt:"Dec 9",r:1796797819530,l:"https://www.amazon.com/dp/B08GPKRLWM",img:"img/B08GPKRLWM.jpg"},
 ];
