@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"RORRY Portable Power Banks",c:"Home",e:"🏠",n:"Use code RORRYYCB4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GD7PVPCM",img:"img/B0GD7PVPCM.jpg"},
 {t:"Bikini Trimmers for Women",c:"Beauty",e:"💄",n:"40% off with code VC6SBQC0",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G238X3Z3",img:"img/B0G238X3Z3.jpg"},
 {t:"2K Indoor Clock Cameras",c:"Electronics",e:"🔌",n:"50% off with code NNJWX2V5",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HR8W81VT",img:"img/B0HR8W81VT.jpg"},
 {t:"Phomemo D30 Label Makers",c:"Home",e:"🏠",n:"Use code D0E5XLNQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B08HV3MPFD",img:"img/B08HV3MPFD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Funnymon 462pcs DIY Keychain Making Kit - Christmas Charms & Bag Charm Kit",c:"Home",e:"🎄",n:"Use code DO8LFPJY",dt:"Dec 10",r:1796884219733,l:"https://www.amazon.com/dp/B0HC5YYNKQ",img:"img/B0HC5YYNKQ.jpg"},
 {t:"PEKTACO Cat Water Fountains",c:"Pets",e:"🐾",n:"42% off with code 4JM5G1WB",dt:"Dec 10",r:1796882419447,l:"https://www.amazon.com/dp/B0H1WZJ2X8",img:"img/B0H1WZJ2X8.jpg"},
 {t:"Hills Science Diet Adult 1-6 Dry Cat Food",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 10",r:1796882419447,l:"https://www.amazon.com/dp/B000084DWM",img:"img/B000084DWM.jpg"},
-{t:"Martha: The Cookbook: 100 Favorite Recipes, with Lessons and Stories from My Kitchen",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796882419447,l:"https://www.amazon.com/dp/0593139208",img:"img/0593139208.jpg"},
 ];
