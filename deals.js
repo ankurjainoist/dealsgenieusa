@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Senvok Emergency First Aid Kits",c:"Home",e:"🏠",n:"Use code OCH85Z6R",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FW3NHXKZ",img:"img/B0FW3NHXKZ.jpg"},
 {t:"Marc Jacobs Daisy Wild Eau de Parfum - Adventurous Floral Women’s Perfume - With Notes of Banana Blossom",c:"Beauty",e:"💄",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H8ZZKMBD",img:"img/B0H8ZZKMBD.jpg"},
 {t:"HP Film & Slide Scanners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F8D5LXQ3",img:"img/B0F8D5LXQ3.jpg"},
 {t:"Christmas Tree Diamond Painting Kits",c:"Home",e:"🎄",n:"50% off with code 4DM1UZ5Q",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHNMP9GN",img:"img/B0HHNMP9GN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Music Boxing Machines",c:"Home",e:"🏠",n:"45% off with code 9MFL238S",dt:"Dec 10",r:1796913019733,l:"https://www.amazon.com/dp/B0DCZ1KQJY",img:"img/B0DCZ1KQJY.jpg"},
 {t:"Bimiti Sound Dampening Blankets",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0GR4SFCM7",img:"img/B0GR4SFCM7.jpg"},
 {t:"3 in 1 Triple Fusion Back Massager with Heat, Vibration & Airbag Stretch",c:"Health",e:"💊",n:"64% off with code 6LKWRL2L (works on Starry Sky)",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0HTSXD6PW",img:"img/B0HTSXD6PW.jpg"},
-{t:"4X4 High-Speed RC Monster Trucks",c:"Auto",e:"🚗",n:"Use code S2ZVDV5X",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0FJRGK374",img:"img/B0FJRGK374.jpg"},
 ];
