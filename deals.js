@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"925 Sterling Silver Birthstone Cross Necklace",c:"Fashion",e:"👗",n:"Use code WZAURTI0",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GL8HK8VW",img:"img/B0GL8HK8VW.jpg"},
 {t:"VioletEverGarden Valentine’s Day Wreath 18 Inch Valentines Day Door Wreath with White Pink Red Tulip Berry",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CKN1F6J8",img:"img/B0CKN1F6J8.jpg"},
 {t:"65 in Interactive Digital Signage Displays",c:"Home",e:"🏠",n:"Use code SDW3EAQ9",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CZ9GH372",img:"img/B0CZ9GH372.jpg"},
 {t:"HFLYJPYW Kitchen Scissors Sets",c:"Kitchen",e:"🍳",n:"Use code CPL99BW1",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GTH9R28B",img:"img/B0GTH9R28B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Stasher Reusable Silicone Food Storage Bag, Stand-Up Mid, Clear, 56 oz",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 10",r:1796900419620,l:"https://www.amazon.com/dp/B07RCP7WCH",img:"img/B07RCP7WCH.jpg"},
 {t:"Mini 4K WiFi Projectors",c:"Electronics",e:"🔌",n:"50% off with code M4X8K4HQ",dt:"Dec 10",r:1796900419620,l:"https://www.amazon.com/dp/B0GCD7FSXJ",img:"img/B0GCD7FSXJ.jpg"},
 {t:"Logitech M196 MoUse",c:"Home",e:"🏠",dt:"Dec 10",r:1796900419620,l:"https://www.amazon.com/dp/B0DN4TXT9S",img:"img/B0DN4TXT9S.jpg"},
-{t:"SPTA Car Detailing Brush Kit - 6 Pack, Auto Boar Hair Detail Brush Set Automotive Interior Exterior No",c:"Auto",e:"🚗",dt:"Dec 10",r:1796900419620,l:"https://www.amazon.com/dp/B0CW1QC2C6",img:"img/B0CW1QC2C6.jpg"},
 ];
