@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bissell CleanView Max Allergen Upright Vacuum, 4377",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GFXNFHNP",img:"img/B0GFXNFHNP.jpg"},
 {t:"JuviPerpric Automotive Cable Trackers",c:"Electronics",e:"🔌",n:"Use code MSYGTU8U",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHH8KV1R",img:"img/B0FHH8KV1R.jpg"},
 {t:"Adjustable Kids Basketball Hoops",c:"Kids",e:"🎨",dt:"Dec 16",l:"https://www.amazon.com/dp/B09MFPNGLL",img:"img/B09MFPNGLL.jpg"},
 {t:"Skillmatics Water Spotter Animals",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FBM2TBG6",img:"img/B0FBM2TBG6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"IPL Laser Hair Removal Devices",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796916619662,l:"https://www.amazon.com/dp/B0D92BBTZR",img:"img/B0D92BBTZR.jpg"},
 {t:"Magnetic Dryer Vent Couplings",c:"Home",e:"🏠",n:"50% off with code D7KHGIVI",dt:"Dec 10",r:1796916619662,l:"https://www.amazon.com/dp/B0DRRYM7GL",img:"img/B0DRRYM7GL.jpg"},
 {t:"JolyWell Night Lights for Kids",c:"Kids",e:"🎨",n:"Use code D4FWVBF3",dt:"Dec 10",r:1796916619662,l:"https://www.amazon.com/dp/B097YP171M",img:"img/B097YP171M.jpg"},
-{t:"Joyreal Wooden Montessori Toys",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 10",r:1796914819782,l:"https://www.amazon.com/dp/B0GJRZ6YRC",img:"img/B0GJRZ6YRC.jpg"},
 ];
