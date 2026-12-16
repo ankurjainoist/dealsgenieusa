@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rechargeable Flashlights 2 Pack, Super Bright LED",c:"Home",e:"🏠",n:"Use code WU6K9XEL",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GFN8CFJR",img:"img/B0GFN8CFJR.jpg"},
 {t:"Skillmatics Peelies Unicorn Sticker Books",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GZJYKL9H",img:"img/B0GZJYKL9H.jpg"},
 {t:"LUXMOM Emergency Survival Kit and First Aid Kit",c:"Home",e:"🏠",n:"Use code UX5VG9CQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B09CDCRKNZ",img:"img/B09CDCRKNZ.jpg"},
 {t:"PRETTYGARDEN Women 2 Piece Lounge Casual Pant Set",c:"Fashion",e:"👗",n:"Use code JRGE1PDK",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FQMVZ5Z4",img:"img/B0FQMVZ5Z4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Tile Lock Scrabble Board Game, Board Holds Tiles in Place, Game for 2-4 Players",c:"Home",e:"🏠",dt:"Dec 10",r:1796905819627,l:"https://www.amazon.com/dp/1223063151",img:"img/1223063151.jpg"},
 {t:"Plush Dog Stuffed Animal Set, 4-Piece Puppy Family Plush Toys",c:"Pets",e:"🐾",dt:"Dec 10",r:1796905819627,l:"https://www.amazon.com/dp/B0F5LS923X",img:"img/B0F5LS923X.jpg"},
 {t:"Nostalgia Portable Heated Lunch Box – 2.5-Cup Stainless Steel Food Warmer – Detachable Cord, Leak-Proof Lid",c:"Home",e:"🏠",dt:"Dec 10",r:1796904019689,l:"https://www.amazon.com/dp/B0FPSS8YX3",img:"img/B0FPSS8YX3.jpg"},
-{t:"Heated Rechargeable Socks",c:"Home",e:"🏠",n:"Use code VX3I6FEB",dt:"Dec 10",r:1796904019689,l:"https://www.amazon.com/dp/B0H41LCTYT",img:"img/B0H41LCTYT.jpg"},
 ];
