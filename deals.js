@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ligency Smart Neon Rope Lights",c:"Electronics",e:"🔌",n:"50% off with code 4P43LGIO",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GS7RC26T",img:"img/B0GS7RC26T.jpg"},
 {t:"Fragralley Waterproof Winter Dog Coats",c:"Pets",e:"🐾",n:"50% off with code XUNTC2058",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HMRHP6K4",img:"img/B0HMRHP6K4.jpg"},
 {t:"TioyFiuy Bike Lights (4-Pack)",c:"Home",e:"🏠",n:"Use code YMHU7UMD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HKVSNYDB",img:"img/B0HKVSNYDB.jpg"},
 {t:"Merryking AI Smartwatches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HK871CMH",img:"img/B0HK871CMH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"PPSU Anti-Colic Baby Bottles",c:"Baby",e:"👶",n:"Use code 495W4XOP",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0H6SFNMCN",img:"img/B0H6SFNMCN.jpg"},
 {t:"Add 1 of each",c:"Home",e:"🏠",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0BHVBVRYY"},
 {t:"Extendable Snow Brushes & Ice Scrapers",c:"Home",e:"🏠",n:"Use code UDVPTLBJ",dt:"Dec 10",r:1796878819732,l:"https://www.amazon.com/dp/B0FMRD8Q98",img:"img/B0FMRD8Q98.jpg"},
-{t:"Lounge Sets for Women 2 Piece Teacher Outfits Airport Travel Outfit",c:"Fashion",e:"👗",n:"50% off with code JYH5A2K8",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0HDZ1F8FY",img:"img/B0HDZ1F8FY.jpg"},
 ];
