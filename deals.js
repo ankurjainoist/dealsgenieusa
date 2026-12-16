@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"loatme Silicone Night Lights",c:"Home",e:"🏠",n:"Use code 7RD2SNSA",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D9JCSXKX",img:"img/B0D9JCSXKX.jpg"},
 {t:"GOOLOO GT160 Tire Inflators",c:"Auto",e:"🚗",n:"43% off with code I233VB37",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FG73LCR9",img:"img/B0FG73LCR9.jpg"},
 {t:"Cordless Handheld Snow Blowers",c:"Home",e:"🏠",n:"Use code 39TEH06N",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HVBS975G",img:"img/B0HVBS975G.jpg"},
 {t:"Gyroor S1 Electric Balance Bikes",c:"Home",e:"🏠",n:"Use code 5EYE66BI",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G14G4JC4",img:"img/B0G14G4JC4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Large Food Warming Mats",c:"Home",e:"🏠",n:"50% off with code 4F2E0DXK",dt:"Dec 9",r:1796869819424,l:"https://www.amazon.com/dp/B0HJ28RJZ2",img:"img/B0HJ28RJZ2.jpg"},
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code 482VLL4C",dt:"Dec 9",r:1796869819424,l:"https://www.amazon.com/dp/B0HMZTSTZQ",img:"img/B0HMZTSTZQ.jpg"},
 {t:"Melissa & Doug Wooden Doctor Play Centers",c:"Toys",e:"🧸",dt:"Dec 9",r:1796869819424,l:"https://www.amazon.com/dp/B07TYQZPNP",img:"img/B07TYQZPNP.jpg"},
-{t:"UGG Tasman Mules",c:"Home",e:"🏠",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0F85LGFGJ",img:"img/B0F85LGFGJ.jpg"},
 ];
