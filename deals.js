@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bean Bag Toss Game for Kids Set",c:"Kids",e:"🎨",n:"50% off with code EP7OVZFD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F634F9QZ",img:"img/B0F634F9QZ.jpg"},
 {t:"Manscaped Crop Cleansers (6oz)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B09G5DX4D5",img:"img/B09G5DX4D5.jpg"},
 {t:"TOIVO Christmas Bathroom Rugs Set 4 Piece, Red Snowflake Christmas Bath Mats and Christmas Outdoor Mat for",c:"Home",e:"🎄",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HFMR7J26",img:"img/B0HFMR7J26.jpg"},
 {t:"EVERFUN Hiking Hydration Backpacks",c:"Home",e:"🏠",n:"Use code HE9M6PD3",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BZ2Z118M",img:"img/B0BZ2Z118M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Steamer for Clothes",c:"Home",e:"🏠",n:"50% off with code U3O5MYDK",dt:"Dec 10",r:1796923819670,l:"https://www.amazon.com/dp/B0GKP29MLK",img:"img/B0GKP29MLK.jpg"},
 {t:"COSLUS Water Dental Flossers",c:"Home",e:"🏠",n:"Use code 3LUX4XLX",dt:"Dec 10",r:1796923819670,l:"https://www.amazon.com/dp/B0D1FZGZ6M",img:"img/B0D1FZGZ6M.jpg"},
 {t:"Pringles Potato Crisps Chips, Lunch Snacks(12 Cans)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 10",r:1796922019475,l:"https://www.amazon.com/dp/B000Y2WPKC",img:"img/B000Y2WPKC.jpg"},
-{t:"Electric Warming Mats (6-Pack)",c:"Home",e:"🏠",n:"Use code YKHORLQC",dt:"Dec 10",r:1796922019475,l:"https://www.amazon.com/dp/B0HKFTFQZG",img:"img/B0HKFTFQZG.jpg"},
 ];
