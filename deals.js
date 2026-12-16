@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Projector with WiFi and Bluetooth, 4K Support Android Projector",c:"Electronics",e:"🔌",n:"50% off with code 7BQ1SQT9",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G1GDWL1N",img:"img/B0G1GDWL1N.jpg"},
 {t:"Solar Bird Feeder with Camera 2K HD AI Smart Identify",c:"Electronics",e:"🔌",n:"50% off with code LC35T1XE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DWWJ7PYT",img:"img/B0DWWJ7PYT.jpg"},
 {t:"Heated Winter Socks",c:"Home",e:"🏠",n:"Use code QUF022C9",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HV7TPJY3",img:"img/B0HV7TPJY3.jpg"},
 {t:"3 Wheel Kids Scooter",c:"Kids",e:"🎨",n:"50% off with code R2EXOWNS",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HCBMPJPS",img:"img/B0HCBMPJPS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Cooking Torch",c:"Home",e:"🏠",n:"50% off with code T2Z21S9Q",dt:"Dec 9",r:1796828419820,l:"https://www.amazon.com/dp/B0FFSGZR7F",img:"img/B0FFSGZR7F.jpg"},
 {t:"dbsono Stocking Stuffers for Teens, Teen Boy Gifts, Portable Speaker, Black",c:"Electronics",e:"🔌",dt:"Dec 9",r:1796828419820,l:"https://www.amazon.com/dp/B0FK49NPXQ",img:"img/B0FK49NPXQ.jpg"},
 {t:"Electric Leaf Blower",c:"Home",e:"🏠",n:"30% off with code A37586QE",dt:"Dec 9",r:1796828419820,l:"https://www.amazon.com/dp/B0H5KCJ164",img:"img/B0H5KCJ164.jpg"},
-{t:"Winter Snow Garage Door Cover Backdrop Christmas Pine Tree Woodland Forest Deer Winter Holiday Garage Door",c:"Home",e:"🎄",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0DNDRC3M1",img:"img/B0DNDRC3M1.jpg"},
 ];
