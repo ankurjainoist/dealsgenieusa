@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Florielle Artificial Christmas Hanging Baskets",c:"Home",e:"🎄",n:"40% off with code FLORIELLE30",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FP4Q9QQT",img:"img/B0FP4Q9QQT.jpg"},
 {t:"Rotary Cheese Graters (Green)",c:"Home",e:"🏠",n:"Use code 7F15HHWO",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FSXDCKQ6",img:"img/B0FSXDCKQ6.jpg"},
 {t:"Cotton Waffle Blankets",c:"Home",e:"🏠",n:"Use code ZIADHSL4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CTXXJN7Z",img:"img/B0CTXXJN7Z.jpg"},
 {t:"Womens Lightweight Zip-Up Sweatshirts",c:"Fashion",e:"👗",n:"Use code UBX9YH51",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FJXYN2L6",img:"img/B0FJXYN2L6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Pacifica Tahitian Gardenia Perfume Spray 1oz – Tropical Floral Fragrance with Gardenia Bloom, Jasmine & Sweet",c:"Beauty",e:"💄",dt:"Dec 10",r:1796891419726,l:"https://www.amazon.com/dp/B001C53IFQ",img:"img/B001C53IFQ.jpg"},
 {t:"medicube Eye Serum with Deep Reviving Peptide for Fine Lines & Aging Care",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796891419726,l:"https://www.amazon.com/dp/B09C19CGPF",img:"img/B09C19CGPF.jpg"},
 {t:"Amazon biz accounts",c:"Home",e:"🏠",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0DM6B34Q6",img:"img/B0DM6B34Q6.jpg"},
-{t:"TECKNET Rechargeable Bluetooth Mice",c:"Electronics",e:"🔌",n:"50% off with code RG1NNVSQ",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0FF4XF8P3",img:"img/B0FF4XF8P3.jpg"},
 ];
