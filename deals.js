@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Amazon Echo Spot Smart Alarms",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BFC7WQ6R",img:"img/B0BFC7WQ6R.jpg"},
 {t:"Chillax Baby Monitors with Camera",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHKVPGSG",img:"img/B0FHKVPGSG.jpg"},
 {t:"dev",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B07TYQZPNP",img:"img/B07TYQZPNP.jpg"},
 {t:"Yofidra Magnifying Lamps with Stand",c:"Home",e:"🏠",n:"50% off with code FDJTDD08",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6JMDC6W",img:"img/B0H6JMDC6W.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Big RED Heavy Duty ATV Trailer Steel Dump Cart: Yard Garden Trailer for Lawn Mower, Tractor, Garden Waste -",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0DK46N3Z9",img:"img/B0DK46N3Z9.jpg"},
 {t:"+ bonus gift",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0D8W1YVBX"},
 {t:"WORX Cordless Snow Shovel, 40V 12 in Snow Blower, WG460",c:"Home",e:"🏠",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B0DKXGNTSM",img:"img/B0DKXGNTSM.jpg"},
-{t:"Elizabeth Arden Eight Hour Cream Skin Protectant, All Purpose Beauty Salve, Moisturizing Balm for Body",c:"Beauty",e:"💄",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B00375L8SI",img:"img/B00375L8SI.jpg"},
 ];
