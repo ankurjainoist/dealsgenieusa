@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Netin 20 in Outdoor Ceiling Fans with Lights",c:"Home",e:"🏠",n:"40% off with code 74EE6GD4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GGZY14MZ",img:"img/B0GGZY14MZ.jpg"},
 {t:"OHFLY Portable Baby Bassinets",c:"Baby",e:"👶",n:"Use code CJP7Y0G0",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DP8S85J9",img:"img/B0DP8S85J9.jpg"},
 {t:"Campbell’s Chunky Soup, Spicy Chicken & Sausage Gumbo Soup, 15.25 oz Microwavable Bowl (Case of 8)",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CT625899",img:"img/B0CT625899.jpg"},
 {t:"BESTEK Car Power Adapters",c:"Auto",e:"🚗",n:"Use code PLD4DWXH",dt:"Dec 16",l:"https://www.amazon.com/dp/B003YJ8TVQ",img:"img/B003YJ8TVQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dual-Motor Electric Utility Wagon 330 Lbs 600W Power Foldable Cart",c:"Home",e:"🏠",n:"49% off with code HM9KRGTQ (works on P7+-jet Black)",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B0HDTL23J7",img:"img/B0HDTL23J7.jpg"},
 {t:"Gosemai Insulin Cooler Travel Cases",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B0CLC8YF6F",img:"img/B0CLC8YF6F.jpg"},
 {t:"ZSIMC Adjustable Laptop Stands (Silver)",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B096RCTXBQ",img:"img/B096RCTXBQ.jpg"},
-{t:"ELCUPA Hair Tool Travel Cases",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 10",r:1796907619633,l:"https://www.amazon.com/dp/B0D5PZW893",img:"img/B0D5PZW893.jpg"},
 ];
