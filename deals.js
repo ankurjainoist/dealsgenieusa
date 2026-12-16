@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"roborock F25 Ultra Steam Wet Dry Vacuum Mop, 356°F Steam, 187°F Hot Water",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHHRXJ56",img:"img/B0FHHRXJ56.jpg"},
 {t:"Cuisinart Coffee Maker, Programmable, 14-Cup Glass Carafe, DCC-3200",c:"Kitchen",e:"🍳",dt:"Dec 16",l:"https://www.amazon.com/dp/B00MVWGQX0",img:"img/B00MVWGQX0.jpg"},
 {t:"hahaland Baby Sensory Toys 6-12 Months Montessori Toys 1 Year Old Play Food",c:"Baby",e:"👶",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DMVXR942",img:"img/B0DMVXR942.jpg"},
 {t:"Evenflo Revolve360 Extend All-in-One Rotating Car Seat",c:"Auto",e:"🚗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DM2NDM41",img:"img/B0DM2NDM41.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"ZMENCY Christmas Gift Bags",c:"Home",e:"🎄",n:"Use code BY3M1QEB",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B0DJ27S8VD",img:"img/B0DJ27S8VD.jpg"},
 {t:"Bedtime Adventures Interactive Story Challenges",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B0BMRYGPJL",img:"img/B0BMRYGPJL.jpg"},
 {t:"Wooden Toddler Activity Tables",c:"Baby",e:"👶",n:"Use code QQPWVEDX",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B0HKJFBKKM",img:"img/B0HKJFBKKM.jpg"},
-{t:"Ocean Spray White Grapefruit Juices",c:"Grocery",e:"🛒",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B087BWYL6M",img:"img/B087BWYL6M.jpg"},
 ];
