@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Butter Squishy Fidget Toys",c:"Kitchen",e:"🍳",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GS226KMJ",img:"img/B0GS226KMJ.jpg"},
 {t:"Hot Wheels Toy Race Cars",c:"Auto",e:"🚗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CNJFV6KH",img:"img/B0CNJFV6KH.jpg"},
 {t:"Kleenex Ultra Soft Facial Tissues",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G1V9DWP5",img:"img/B0G1V9DWP5.jpg"},
 {t:"Yoo-hoo Chocolate Flavored Drink, 6.5 fl oz Boxes 40 Pack",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B003ZS6CXS",img:"img/B003ZS6CXS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Farberware 22-Piece Kitchen Knife Block Set, High Carbon Stainless Steel",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796896819839,l:"https://www.amazon.com/dp/B01DB285NW",img:"img/B01DB285NW.jpg"},
 {t:"Orgain Kids 8g Grass-Fed Dairy Protein Powder, Vanilla Bean Ice Cream, 1lb",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796896819839,l:"https://www.amazon.com/dp/B0C34B1X69",img:"img/B0C34B1X69.jpg"},
 {t:"Learning Resources Gears RoverGears",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0714NGKTD",img:"img/B0714NGKTD.jpg"},
-{t:"Aokudoni Waterfall Christmas Lights",c:"Home",e:"🎄",n:"50% off with code 09UOI0MR",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0B7BFXYG7",img:"img/B0B7BFXYG7.jpg"},
 ];
