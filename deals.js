@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Professional Hair Cutting Scissors",c:"Beauty",e:"💄",n:"50% off with code 8D52IA4F",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F614DBVP",img:"img/B0F614DBVP.jpg"},
 {t:"Bosch 300 Series Fully Auto Espresso Machine with Grinder and Steam Wand",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DGWL13JM",img:"img/B0DGWL13JM.jpg"},
 {t:"eKids Pokemon Pikachu Wired Kids Headphones, Adjustable, Stereo Sound, 3.5Mm Jack, Tangle-Free, Volume",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B07CB2C2TK",img:"img/B07CB2C2TK.jpg"},
 {t:"Memory Foam Wedge Seat Cushions",c:"Home",e:"🏠",n:"50% off with code V0EX5MIS",dt:"Dec 16",l:"https://www.amazon.com/dp/B09XV454KL",img:"img/B09XV454KL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Red Light Therapy Masks",c:"Beauty",e:"💄",n:"50% off with code 8UFZ8YLY",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B0HFWGQLLN",img:"img/B0HFWGQLLN.jpg"},
 {t:"Crystala Samsung Refrigerator Water Filters",c:"Home",e:"🏠",n:"26% off with code KPONCFFT",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B076JDY2GX",img:"img/B076JDY2GX.jpg"},
 {t:"Fnnoral Christmas Tree Wind Chimes",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B0CHRDHHXW",img:"img/B0CHRDHHXW.jpg"},
-{t:"Bible Cover Case for Women Large Bible Cover Bag Quilted Bible Carrying Case for Girls Bible Study Supplies",c:"Fashion",e:"👗",n:"Use code BNCBSVCV",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B0GJ59M2DX",img:"img/B0GJ59M2DX.jpg"},
 ];
