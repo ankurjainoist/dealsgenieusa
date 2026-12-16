@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dbsono Wireless Noise Cancelling Headphones",c:"Electronics",e:"🔌",n:"Coupon: 50% off",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HMRBDY1Q",img:"img/B0HMRBDY1Q.jpg"},
 {t:"Robitussin Maximum Strength Elderberry Cough Plus Chest Congestion DM, 8 fl oz (2 Pack",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B09CL7HS94",img:"img/B09CL7HS94.jpg"},
 {t:"Winter Thermal Work Gloves",c:"Fashion",e:"👗",n:"Use code Y9LJ3YCX",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQCSFHF6",img:"img/B0FQCSFHF6.jpg"},
 {t:"12 Pack Christmas Cookie Boxes",c:"Home",e:"🎄",n:"50% off with code OTDE5E8O",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HGRC4SFP",img:"img/B0HGRC4SFP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Shoe Storage Bench",c:"Home",e:"🏠",n:"50% off with code 27TOF6K8",dt:"Dec 9",r:1796837419445,l:"https://www.amazon.com/dp/B0HTDXM2M5",img:"img/B0HTDXM2M5.jpg"},
 {t:"Shoe Storage Bench",c:"Home",e:"🏠",n:"50% off with code ISYHK863",dt:"Dec 9",r:1796837419445,l:"https://www.amazon.com/dp/B0HTF42NDV",img:"img/B0HTF42NDV.jpg"},
 {t:"LISEN Phone Holders",c:"Home",e:"🏠",n:"Use code D8OOCHBO",dt:"Dec 9",r:1796835619924,l:"https://www.amazon.com/dp/B0FM3DW5B7",img:"img/B0FM3DW5B7.jpg"},
-{t:"Lenny & Larry’S The Complete Cookie, Peanut Butter, 4-Ounce Cookies (Pack of 12)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 9",r:1796835619924,l:"https://www.amazon.com/dp/B004IJK6YO",img:"img/B004IJK6YO.jpg"},
 ];
