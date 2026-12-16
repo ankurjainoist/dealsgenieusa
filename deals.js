@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TCL 4K Smart Projectors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FD3CGH9P",img:"img/B0FD3CGH9P.jpg"},
 {t:"Curology Pimple Patches (Variety Bundle)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DF72FF6F",img:"img/B0DF72FF6F.jpg"},
 {t:"KERRAM Acoustic Wall Panels",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GDFMNV63",img:"img/B0GDFMNV63.jpg"},
 {t:"LEHOM Rolling Storage Carts (White)",c:"Home",e:"🏠",n:"Use code RR3X3462",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHY876Z2",img:"img/B0GHY876Z2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LED Christmas String Lights",c:"Home",e:"🎄",n:"Use code IP3FKRW0",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0FMHRK248",img:"img/B0FMHRK248.jpg"},
 {t:"Lightweight Floral Dress",c:"Fashion",e:"👗",n:"59% off with code 55OR4SRW",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B09MFJ563B",img:"img/B09MFJ563B.jpg"},
 {t:"Wow! Stuff Disney Stitch Puppetronic by RealFX, Looks, Feels & Sounds Real!, Disneys Lilo & Stitch, Over 100",c:"Home",e:"🏠",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B0CY5N7XDW",img:"img/B0CY5N7XDW.jpg"},
-{t:"OMOTON Privacy Screen Protectors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B0G2RZF7H2",img:"img/B0G2RZF7H2.jpg"},
 ];
