@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Legion Prenatal Sport Multivitamins",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GR6W4GFD",img:"img/B0GR6W4GFD.jpg"},
 {t:"Melissa & Doug Wooden Vending Machine Play Set",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CLM4KL2Q",img:"img/B0CLM4KL2Q.jpg"},
 {t:"Wireless Induction Speakers",c:"Electronics",e:"🔌",n:"50% off with code 78MGDE2P",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FCFZ7L4T",img:"img/B0FCFZ7L4T.jpg"},
 {t:"Vofolen Samsung Galaxy S26 FE Wallet Cases",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHD1K9P6",img:"img/B0HHD1K9P6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Doll Clothes & Accessories Sets",c:"Toys",e:"🧸",n:"43% off with code DPATD4JZ",dt:"Dec 10",r:1796886019742,l:"https://www.amazon.com/dp/B0F657K8KH",img:"img/B0F657K8KH.jpg"},
 {t:"Inflatable Travel Seat Cushions",c:"Home",e:"🏠",n:"Use code QE74G7ZB",dt:"Dec 10",r:1796886019742,l:"https://www.amazon.com/dp/B0H695X2CP",img:"img/B0H695X2CP.jpg"},
 {t:"Ski Goggles Anti-fog Mirror",c:"Home",e:"🏠",n:"50% off with code NJNGQNJ9",dt:"Dec 10",r:1796884219733,l:"https://www.amazon.com/dp/B09CYQJNTD",img:"img/B09CYQJNTD.jpg"},
-{t:"Kids Rain Boots, Waterproof Boots with Adjustable Drawstring",c:"Kids",e:"🎨",dt:"Dec 10",r:1796884219733,l:"https://www.amazon.com/dp/B0FZSGCYM9",img:"img/B0FZSGCYM9.jpg"},
 ];
