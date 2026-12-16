@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JUOVI CLIP Wireless Portable Bluetooth Speaker 24H Playtime",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DTK1QDS7",img:"img/B0DTK1QDS7.jpg"},
 {t:"Dream Reach Fixed Blade Knives",c:"Tools",e:"🔧",n:"Clip the 50% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B09J3D7MFC",img:"img/B09J3D7MFC.jpg"},
 {t:"Arspura Smart Range Hoods",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GSZ1MHBD",img:"img/B0GSZ1MHBD.jpg"},
 {t:"ATK Blazing Sky Gaming Mice",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHYDK31L",img:"img/B0GHYDK31L.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"The Beard Club Pro Beard Trimmer for Men - Professional Men’s Hair Trimmer for Barbers - Electric Cordless",c:"Beauty",e:"💄",dt:"Dec 9",r:1796866219669,l:"https://www.amazon.com/dp/B0GGNWNXM1",img:"img/B0GGNWNXM1.jpg"},
 {t:"Sonic Dermaplaning Razors for Women",c:"Fashion",e:"👗",n:"Clip the 50% coupon",dt:"Dec 9",r:1796866219669,l:"https://www.amazon.com/dp/B0H451DS9L",img:"img/B0H451DS9L.jpg"},
 {t:"LNRYY Rechargeable LED Work Lights",c:"Home",e:"🏠",n:"Use code GI4P4ZVX",dt:"Dec 9",r:1796866219669,l:"https://www.amazon.com/dp/B0GPWPBH4V",img:"img/B0GPWPBH4V.jpg"},
-{t:"Heated MoUse Pad Wrist Rests",c:"Home",e:"🏠",n:"Use code 36TIC187",dt:"Dec 9",r:1796864419714,l:"https://www.amazon.com/dp/B0HTF32WJB",img:"img/B0HTF32WJB.jpg"},
 ];
