@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SOTY PS VR2 Charging Stations",c:"Home",e:"🏠",n:"Use code 9H2KSS3Y",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G8CTXF6K",img:"img/B0G8CTXF6K.jpg"},
 {t:"Womens Winter Ribbed Beanies",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B07LG3GBVF",img:"img/B07LG3GBVF.jpg"},
 {t:"Play-Doh Hair Styling Salons",c:"Beauty",e:"💄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0C34RZ84M",img:"img/B0C34RZ84M.jpg"},
 {t:"Cococare Vitamin E Lip Balms (5 Pack)",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GX3161Q8",img:"img/B0GX3161Q8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Hisine Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Clip the 50% coupon",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0DHDFJ1JR",img:"img/B0DHDFJ1JR.jpg"},
 {t:"Tulvend Artificial Pine Branches",c:"Home",e:"🏠",n:"Use code N7W2TZ77",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0FBLHKGHD",img:"img/B0FBLHKGHD.jpg"},
 {t:"Cordless Electric Nail Drill Professional, 35000RPM, Orange",c:"Tools",e:"🔧",n:"75% off with code RBEPGWCX",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0HKFD1VHV",img:"img/B0HKFD1VHV.jpg"},
-{t:"Baby Bilingual Musical Elephant Stuffed Animals Toys, Infant Early Learning Toy with Light-Up Music & Crinkle",c:"Baby",e:"👶",n:"50% off with code V6F6X5DC",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0DBLW27T2",img:"img/B0DBLW27T2.jpg"},
 ];
