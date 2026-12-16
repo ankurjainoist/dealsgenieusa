@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Memory Foam Wedge Seat Cushions",c:"Home",e:"🏠",n:"50% off with code V0EX5MIS",dt:"Dec 16",l:"https://www.amazon.com/dp/B09XV454KL",img:"img/B09XV454KL.jpg"},
 {t:"Educational Insights Pluffle Mini 8-pack",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B08WBVQ779",img:"img/B08WBVQ779.jpg"},
 {t:"Oreo Mini Cookies, Chips Ahoy! Mini Cookies, Sour Patch Kids Candy & Nutter Butter Bites Variety Pack, 32",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0872ZS2Y2",img:"img/B0872ZS2Y2.jpg"},
 {t:"Eight Saints Skincare Cloud Whip Vitamin C Face Moisturizer, Day Cream For Women, Anti Aging Cream To Reduce",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B08YZ8219S",img:"img/B08YZ8219S.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Bible Cover Case for Women Large Bible Cover Bag Quilted Bible Carrying Case for Girls Bible Study Supplies",c:"Fashion",e:"👗",n:"Use code BNCBSVCV",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B0GJ59M2DX",img:"img/B0GJ59M2DX.jpg"},
 {t:"NTONPOWER 1080J Surge Protector Power Strip Tower",c:"Electronics",e:"🔌",n:"Use code URM8YBZU",dt:"Dec 9",r:1796855419783,l:"https://www.amazon.com/dp/B0CN8J5W1W",img:"img/B0CN8J5W1W.jpg"},
 {t:"LEVAO Womens Tummy Control Underwear 4 Pack",c:"Fashion",e:"👗",n:"Use code FMHZLDZW",dt:"Dec 9",r:1796855419783,l:"https://www.amazon.com/dp/B0GHMWNFN9",img:"img/B0GHMWNFN9.jpg"},
-{t:"Womens Cotton Linen Pants Wide Leg Casual Pull On TroUsers",c:"Fashion",e:"👗",n:"20% off with code N5Z2W5WW",dt:"Dec 9",r:1796855419783,l:"https://www.amazon.com/dp/B0GHVL7ZJJ",img:"img/B0GHVL7ZJJ.jpg"},
 ];
