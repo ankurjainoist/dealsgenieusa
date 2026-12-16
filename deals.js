@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bedsure Fleece Blankets (Queen)",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B08BC7J6BS",img:"img/B08BC7J6BS.jpg"},
 {t:"Blue Marble Light-Up Snow Globes",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DSM2KHZ4",img:"img/B0DSM2KHZ4.jpg"},
 {t:"Butter Squishy Fidget Toys",c:"Kitchen",e:"🍳",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GS226KMJ",img:"img/B0GS226KMJ.jpg"},
 {t:"Hot Wheels Toy Race Cars",c:"Auto",e:"🚗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CNJFV6KH",img:"img/B0CNJFV6KH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"JanSport 26L Cross Town Plus Backpack, Pasta Party",c:"Home",e:"🏠",dt:"Dec 10",r:1796898619681,l:"https://www.amazon.com/dp/B0FLF49GQ3",img:"img/B0FLF49GQ3.jpg"},
 {t:"Bluetooth Speaker White Elephant Gifts: Induction Phone Stand Black",c:"Electronics",e:"🔌",dt:"Dec 10",r:1796896819839,l:"https://www.amazon.com/dp/B0BZPKVYW1",img:"img/B0BZPKVYW1.jpg"},
 {t:"Farberware 22-Piece Kitchen Knife Block Set, High Carbon Stainless Steel",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796896819839,l:"https://www.amazon.com/dp/B01DB285NW",img:"img/B01DB285NW.jpg"},
-{t:"Orgain Kids 8g Grass-Fed Dairy Protein Powder, Vanilla Bean Ice Cream, 1lb",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796896819839,l:"https://www.amazon.com/dp/B0C34B1X69",img:"img/B0C34B1X69.jpg"},
 ];
