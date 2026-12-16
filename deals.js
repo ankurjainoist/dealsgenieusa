@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Winter Thermal Work Gloves",c:"Fashion",e:"👗",n:"Use code Y9LJ3YCX",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQCSFHF6",img:"img/B0FQCSFHF6.jpg"},
 {t:"12 Pack Christmas Cookie Boxes",c:"Home",e:"🎄",n:"50% off with code OTDE5E8O",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HGRC4SFP",img:"img/B0HGRC4SFP.jpg"},
 {t:"20-Piece Cocktail Shaker Set",c:"Home",e:"🏠",n:"50% off with code CFL00350",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FFGLMYRH",img:"img/B0FFGLMYRH.jpg"},
 {t:"Thymes Noir Woods Scented Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DN2SSCSN",img:"img/B0DN2SSCSN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LISEN Phone Holders",c:"Home",e:"🏠",n:"Use code D8OOCHBO",dt:"Dec 9",r:1796835619924,l:"https://www.amazon.com/dp/B0FM3DW5B7",img:"img/B0FM3DW5B7.jpg"},
 {t:"Lenny & Larry’S The Complete Cookie, Peanut Butter, 4-Ounce Cookies (Pack of 12)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 9",r:1796835619924,l:"https://www.amazon.com/dp/B004IJK6YO",img:"img/B004IJK6YO.jpg"},
 {t:"Alpaca Wool Thermal Hiking Socks",c:"Home",e:"🏠",n:"Use code EUEV8IFO",dt:"Dec 9",r:1796835619924,l:"https://www.amazon.com/dp/B0HJ59X1HG",img:"img/B0HJ59X1HG.jpg"},
-{t:"RFID Blocking Slim Wallets",c:"Home",e:"🏠",n:"Use code 7YU4UK2Q",dt:"Dec 9",r:1796833819429,l:"https://www.amazon.com/dp/B0GYDLM5TV",img:"img/B0GYDLM5TV.jpg"},
 ];
