@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bedsure Chew Proof Dog Bed for Large Dogs, 35x22 Inch, Black",c:"Pets",e:"🐾",n:"50% off with code 34SUQORT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FYDK7WFM",img:"img/B0FYDK7WFM.jpg"},
 {t:"FliKEZE Back Massagers with Red Light",c:"Health",e:"💊",n:"42% off with code D9FYJ7UT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GF86PSNH",img:"img/B0GF86PSNH.jpg"},
 {t:"Nature Republic Blue Aloe Calming Mists",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GZT358LB",img:"img/B0GZT358LB.jpg"},
 {t:"Christmas Refrigerator Magnets",c:"Home",e:"🎄",n:"Use code WOWCKKO4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CLXZDMMT",img:"img/B0CLXZDMMT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"ASETY Damascus Chef Knives",c:"Home",e:"🏠",n:"Use code WHSFB39A",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0F8VWBZV5",img:"img/B0F8VWBZV5.jpg"},
 {t:"Size M",c:"Home",e:"🏠",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0FF5DPK1H",img:"img/B0FF5DPK1H.jpg"},
 {t:"3D Christmas HoUse Diamond Paintings",c:"Home",e:"🎄",n:"40% off with code 80A9SBG3",dt:"Dec 10",r:1796886019742,l:"https://www.amazon.com/dp/B0HK7YDGCJ",img:"img/B0HK7YDGCJ.jpg"},
-{t:"DUCO Polarized Sports Sunglasses",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796886019742,l:"https://www.amazon.com/dp/B0F6L8HTWZ",img:"img/B0F6L8HTWZ.jpg"},
 ];
