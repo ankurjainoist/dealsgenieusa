@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Arspura Smart Range Hoods",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GSZ1MHBD",img:"img/B0GSZ1MHBD.jpg"},
 {t:"ATK Blazing Sky Gaming Mice",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHYDK31L",img:"img/B0GHYDK31L.jpg"},
 {t:"Vinyl Record Shelf Wall Mount,Record Album Display Holder,6 Pack",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DMZNVVH2",img:"img/B0DMZNVVH2.jpg"},
 {t:"Loyparner Christmas Goose Outfits",c:"Home",e:"🎄",n:"50% off with code NXXM17YZ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FR9LDQKP",img:"img/B0FR9LDQKP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LNRYY Rechargeable LED Work Lights",c:"Home",e:"🏠",n:"Use code GI4P4ZVX",dt:"Dec 9",r:1796866219669,l:"https://www.amazon.com/dp/B0GPWPBH4V",img:"img/B0GPWPBH4V.jpg"},
 {t:"Heated MoUse Pad Wrist Rests",c:"Home",e:"🏠",n:"Use code 36TIC187",dt:"Dec 9",r:1796864419714,l:"https://www.amazon.com/dp/B0HTF32WJB",img:"img/B0HTF32WJB.jpg"},
 {t:"Troispot Weighted Vests (20LB)",c:"Home",e:"🏠",n:"50% off with code KY46RGIQ",dt:"Dec 9",r:1796864419714,l:"https://www.amazon.com/dp/B0FQPDZPYJ",img:"img/B0FQPDZPYJ.jpg"},
-{t:"Ferrero Rocher Chocolate Candy, Hazelnut Milk Chocolates, 24 Ct, 10.6 oz",c:"Grocery",e:"🛒",dt:"Dec 9",r:1796864419714,l:"https://www.amazon.com/dp/B002Y1Z80U",img:"img/B002Y1Z80U.jpg"},
 ];
