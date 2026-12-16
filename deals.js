@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JLab Go Air Pop Earbuds",c:"Electronics",e:"🔌",n:"Use code HERD2026",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CYNMYHYX",img:"img/B0CYNMYHYX.jpg"},
 {t:"Thymes Kimono Rose Hand Creams",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B002WJHL04",img:"img/B002WJHL04.jpg"},
 {t:"Preserved Red Real Rose With 4 Leaf Clover Necklace,To My Daughter Necklace Flowers Rose Birthday Gifts for",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F5HPJHRH",img:"img/B0F5HPJHRH.jpg"},
 {t:"Privacy Screen Protectors for iPhone 18 Pro Max",c:"Home",e:"🏠",n:"50% off with code 7CF3WJQJ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HL8CT9KQ",img:"img/B0HL8CT9KQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"2 in 1 Bikini Trimmer",c:"Beauty",e:"💄",n:"60% off with code RI51P6EG",dt:"Dec 9",r:1796871619652,l:"https://www.amazon.com/dp/B0GYSYRH2C",img:"img/B0GYSYRH2C.jpg"},
 {t:"Leather Crossbody Bags",c:"Home",e:"🏠",n:"50% off with code YJFFURHO",dt:"Dec 9",r:1796871619652,l:"https://www.amazon.com/dp/B0FLPTBW25",img:"img/B0FLPTBW25.jpg"},
 {t:"Degree Antiperspirant for Women Pure Clean 2.6 oz, Pack of 4",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 9",r:1796871619652,l:"https://www.amazon.com/dp/B001ECQ5IO",img:"img/B001ECQ5IO.jpg"},
-{t:"BBQ Meat Resting Blankets",c:"Home",e:"🏠",n:"50% off with code 0WG3GFRR",dt:"Dec 9",r:1796871619652,l:"https://www.amazon.com/dp/B0GX3SVJVX",img:"img/B0GX3SVJVX.jpg"},
 ];
