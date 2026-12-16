@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Thymes Frasier Fir Gift Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FK9MCZYG",img:"img/B0FK9MCZYG.jpg"},
 {t:"Seat Cover and Bed Mat",c:"Home",e:"🏠",n:"50% off with code U73DCSC13",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HW6HKX7D",img:"img/B0HW6HKX7D.jpg"},
 {t:"Bedsure Chew Proof Dog Bed for Large Dogs, 35x22 Inch, Black",c:"Pets",e:"🐾",n:"50% off with code 34SUQORT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FYDK7WFM",img:"img/B0FYDK7WFM.jpg"},
 {t:"FliKEZE Back Massagers with Red Light",c:"Health",e:"💊",n:"42% off with code D9FYJ7UT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GF86PSNH",img:"img/B0GF86PSNH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"The Beard Club Derma Roller and Biotin Beard Balm Bundle - Mens Grooming Kit with 540 Titanium Microneedle",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0HC89RRJ5"},
 {t:"Ukey Steam Hair Straighteners (Pink)",c:"Beauty",e:"💄",n:"50% off with code 7C6YMXPL",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0H7R47M3J",img:"img/B0H7R47M3J.jpg"},
 {t:"ASETY Damascus Chef Knives",c:"Home",e:"🏠",n:"Use code WHSFB39A",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0F8VWBZV5",img:"img/B0F8VWBZV5.jpg"},
-{t:"Size M",c:"Home",e:"🏠",dt:"Dec 10",r:1796887819703,l:"https://www.amazon.com/dp/B0FF5DPK1H",img:"img/B0FF5DPK1H.jpg"},
 ];
