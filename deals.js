@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"STYPOP Christmas Gift Bags",c:"Home",e:"🎄",n:"Use code JH53ASJQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DB5L56HK",img:"img/B0DB5L56HK.jpg"},
 {t:"KHQ 1080P Mini Projectors",c:"Electronics",e:"🔌",n:"Use code 23GNW3L9",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HPLTZ7T5",img:"img/B0HPLTZ7T5.jpg"},
 {t:"JU JIAN TEC Torx Bit Socket Sets",c:"Home",e:"🏠",n:"50% off with code E3XW8PIR",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GC3TT2NZ",img:"img/B0GC3TT2NZ.jpg"},
 {t:"JUOVI CLIP Wireless Portable Bluetooth Speaker 24H Playtime",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DTK1QDS7",img:"img/B0DTK1QDS7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Smart Health Tracker Rings",c:"Electronics",e:"🔌",n:"50% off with code W974Q8BC",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0GNK13LGK",img:"img/B0GNK13LGK.jpg"},
 {t:"Little bety Boys Christmas Reindeer Pajamas Toddlers Cotton Long Sleeve",c:"Baby",e:"🎄",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0D6KDTK26",img:"img/B0D6KDTK26.jpg"},
 {t:"Baby Diaper Caddy Organizers",c:"Baby",e:"👶",n:"Use code JRN07R5W",dt:"Dec 9",r:1796868019839,l:"https://www.amazon.com/dp/B0GYC5MQPX",img:"img/B0GYC5MQPX.jpg"},
-{t:"The Beard Club Pro Beard Trimmer for Men - Professional Men’s Hair Trimmer for Barbers - Electric Cordless",c:"Beauty",e:"💄",dt:"Dec 9",r:1796866219669,l:"https://www.amazon.com/dp/B0GGNWNXM1",img:"img/B0GGNWNXM1.jpg"},
 ];
