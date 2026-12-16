@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Skillmatics Water Spotter Animals",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FBM2TBG6",img:"img/B0FBM2TBG6.jpg"},
 {t:"Baby Starters Musical Light-Up Plush Toys",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D74W87TF",img:"img/B0D74W87TF.jpg"},
 {t:"Dance Mats for Girls",c:"Home",e:"🏠",n:"Use code B1PA0GZS",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HPSYG6GL",img:"img/B0HPSYG6GL.jpg"},
 {t:"G Gradual Fleece Lined Pants",c:"Fashion",e:"👗",n:"Use code MZJQ24YH",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H724NMG8",img:"img/B0H724NMG8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Joyreal Wooden Montessori Toys",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 10",r:1796914819782,l:"https://www.amazon.com/dp/B0GJRZ6YRC",img:"img/B0GJRZ6YRC.jpg"},
 {t:"Self Warming Cat Bed, Reversible Cooling Mat for Dogs and Cats, 1.5 in Medium",c:"Pets",e:"🐾",n:"40% off with code VBE3MPNI",dt:"Dec 10",r:1796914819782,l:"https://www.amazon.com/dp/B0HJ8BPQSV",img:"img/B0HJ8BPQSV.jpg"},
 {t:"Stadium Seats with Back Support 1PACK Adjustable Bleacher Chairs Bleacher Seat with Cup Holder, Carry Handle",c:"Home",e:"🏠",n:"50% off with code 84W0888K (works on all options)",dt:"Dec 10",r:1796914819782,l:"https://www.amazon.com/dp/B0HRTMHXMR",img:"img/B0HRTMHXMR.jpg"},
-{t:"43 in Grabber Reacher Tool for Seniors 2 Pack",c:"Tools",e:"🔧",n:"41% off with code OQUYVAGS",dt:"Dec 10",r:1796914819782,l:"https://www.amazon.com/dp/B0FX4X3HPR",img:"img/B0FX4X3HPR.jpg"},
 ];
