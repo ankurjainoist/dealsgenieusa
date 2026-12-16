@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Play-Doh Hair Styling Salons",c:"Beauty",e:"💄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0C34RZ84M",img:"img/B0C34RZ84M.jpg"},
 {t:"Cococare Vitamin E Lip Balms (5 Pack)",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GX3161Q8",img:"img/B0GX3161Q8.jpg"},
 {t:"S5 Mini Rechargeable Flashlights",c:"Home",e:"🏠",n:"25% off with code TX27I3EI",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HJW7B4KK",img:"img/B0HJW7B4KK.jpg"},
 {t:"Foldable Convertible High Chairs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GZYKB3WJ",img:"img/B0GZYKB3WJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Cordless Electric Nail Drill Professional, 35000RPM, Orange",c:"Tools",e:"🔧",n:"75% off with code RBEPGWCX",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0HKFD1VHV",img:"img/B0HKFD1VHV.jpg"},
 {t:"Baby Bilingual Musical Elephant Stuffed Animals Toys, Infant Early Learning Toy with Light-Up Music & Crinkle",c:"Baby",e:"👶",n:"50% off with code V6F6X5DC",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0DBLW27T2",img:"img/B0DBLW27T2.jpg"},
 {t:"Heating Pad for Neck and Shoulders and Back",c:"Home",e:"🏠",n:"50% off with code DBMP39AF",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B0HQ3Y68VH",img:"img/B0HQ3Y68VH.jpg"},
-{t:"Moving Target Set with Floating Target, 2 Popper Air Toy Guns, 18 Foam Balls",c:"Toys",e:"🧸",n:"40% off with code INJAI51R",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B093KMSXH3",img:"img/B093KMSXH3.jpg"},
 ];
