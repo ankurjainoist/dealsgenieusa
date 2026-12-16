@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"hahaland Baby Sensory Toys 6-12 Months Montessori Toys 1 Year Old Play Food",c:"Baby",e:"👶",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DMVXR942",img:"img/B0DMVXR942.jpg"},
 {t:"Evenflo Revolve360 Extend All-in-One Rotating Car Seat",c:"Auto",e:"🚗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DM2NDM41",img:"img/B0DM2NDM41.jpg"},
 {t:"Professional Hair Cutting Scissors",c:"Beauty",e:"💄",n:"50% off with code 8D52IA4F",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F614DBVP",img:"img/B0F614DBVP.jpg"},
 {t:"Bosch 300 Series Fully Auto Espresso Machine with Grinder and Steam Wand",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DGWL13JM",img:"img/B0DGWL13JM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Wooden Toddler Activity Tables",c:"Baby",e:"👶",n:"Use code QQPWVEDX",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B0HKJFBKKM",img:"img/B0HKJFBKKM.jpg"},
 {t:"Ocean Spray White Grapefruit Juices",c:"Grocery",e:"🛒",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B087BWYL6M",img:"img/B087BWYL6M.jpg"},
 {t:"Red Light Therapy Masks",c:"Beauty",e:"💄",n:"50% off with code 8UFZ8YLY",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B0HFWGQLLN",img:"img/B0HFWGQLLN.jpg"},
-{t:"Crystala Samsung Refrigerator Water Filters",c:"Home",e:"🏠",n:"26% off with code KPONCFFT",dt:"Dec 9",r:1796857219690,l:"https://www.amazon.com/dp/B076JDY2GX",img:"img/B076JDY2GX.jpg"},
 ];
