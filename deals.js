@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Phomemo D30 Label Makers",c:"Home",e:"🏠",n:"Use code D0E5XLNQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B08HV3MPFD",img:"img/B08HV3MPFD.jpg"},
 {t:"COZYCOCO Beeswax Bread Bags",c:"Home",e:"🏠",n:"Use code CZMBD899",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GK761Y91",img:"img/B0GK761Y91.jpg"},
 {t:"easy@Home Blood Pressure Monitors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CSSQZLG7",img:"img/B0CSSQZLG7.jpg"},
 {t:"LADYSPOT SpinDuo Electric Bikini Trimmers",c:"Beauty",e:"💄",n:"Use code LADYSPOT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5WQ1GNQ",img:"img/B0H5WQ1GNQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Martha: The Cookbook: 100 Favorite Recipes, with Lessons and Stories from My Kitchen",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796882419447,l:"https://www.amazon.com/dp/0593139208",img:"img/0593139208.jpg"},
 {t:"Ateroll Cool Mist Humidifiers",c:"Home",e:"🏠",n:"Use code S333RL77",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B0HDB3NFYB",img:"img/B0HDB3NFYB.jpg"},
 {t:"Cricut Foil Transfer Kit - for Cricut Maker & Explore Machines",c:"Home",e:"🏠",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B08H4VH8VY",img:"img/B08H4VH8VY.jpg"},
-{t:"Solar String Lights (Rainbow-Colored)",c:"Home",e:"🏠",n:"50% off with code VKX7CJSX",dt:"Dec 10",r:1796880619731,l:"https://www.amazon.com/dp/B0D761H2Q8",img:"img/B0D761H2Q8.jpg"},
 ];
