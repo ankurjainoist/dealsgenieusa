@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Dental Flossers",c:"Home",e:"🏠",n:"50% off with code 8AF8K3NB",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6F7DK2W",img:"img/B0H6F7DK2W.jpg"},
 {t:"Energizer Rugged Bluetooth Speakers",c:"Electronics",e:"🔌",n:"Use code SJHSPKJU",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6B8N77K",img:"img/B0H6B8N77K.jpg"},
 {t:"JLab Go Air Pop Earbuds",c:"Electronics",e:"🔌",n:"Use code HERD2026",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CYNMYHYX",img:"img/B0CYNMYHYX.jpg"},
 {t:"Thymes Kimono Rose Hand Creams",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B002WJHL04",img:"img/B002WJHL04.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Tennis & Pickleball Picker Uppers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 9",r:1796873419723,l:"https://www.amazon.com/dp/B0HDC5TBD4",img:"img/B0HDC5TBD4.jpg"},
 {t:"Brobantle 360 Arm Trainers",c:"Home",e:"🏠",n:"Use code I4HSH4QS",dt:"Dec 9",r:1796873419723,l:"https://www.amazon.com/dp/B0H33JSQ7T",img:"img/B0H33JSQ7T.jpg"},
 {t:"2 in 1 Bikini Trimmer",c:"Beauty",e:"💄",n:"60% off with code RI51P6EG",dt:"Dec 9",r:1796871619652,l:"https://www.amazon.com/dp/B0GYSYRH2C",img:"img/B0GYSYRH2C.jpg"},
-{t:"Leather Crossbody Bags",c:"Home",e:"🏠",n:"50% off with code YJFFURHO",dt:"Dec 9",r:1796871619652,l:"https://www.amazon.com/dp/B0FLPTBW25",img:"img/B0FLPTBW25.jpg"},
 ];
