@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Medicube Exosome Shot Serums",c:"Beauty",e:"💄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D16L5F2M",img:"img/B0D16L5F2M.jpg"},
 {t:"ZAP IT! Rechargeable Electric Fly Swatter Racket - 4,000-Volt Mosquito Zapper with USB Charging Cable and",c:"Electronics",e:"🔌",dt:"Dec 15",l:"https://www.amazon.com/dp/B06WW6831F",img:"img/B06WW6831F.jpg"},
 {t:"Dr. Scholls Joplin Knee High Boots",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F74T7M2D",img:"img/B0F74T7M2D.jpg"},
 {t:"Laptop Bag",c:"Electronics",e:"🔌",n:"40% off with code WJ70X7RJ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HMHH488R",img:"img/B0HMHH488R.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Steam Cleaner Set",c:"Home",e:"🏠",n:"40% off with code CG5GEUWE",dt:"Dec 9",r:1796844619714,l:"https://www.amazon.com/dp/B0FR4NZN55",img:"img/B0FR4NZN55.jpg"},
 {t:"Santa Christmas Baby Girl Rompers",c:"Baby",e:"🎄",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0DBZRWRX7",img:"img/B0DBZRWRX7.jpg"},
 {t:"Bamboo Suction Plate Bowl Sets",c:"Home",e:"🏠",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0F74PNZS2",img:"img/B0F74PNZS2.jpg"},
-{t:"Megatek Video Baby Monitors",c:"Baby",e:"👶",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0FDGNSDQN",img:"img/B0FDGNSDQN.jpg"},
 ];
