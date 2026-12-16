@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Merryking AI Smartwatches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HK871CMH",img:"img/B0HK871CMH.jpg"},
 {t:"100FT Outdoor RGB Eave Lights",c:"Home",e:"🏠",n:"40% off with code 59VLHFE5",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VZKN5M",img:"img/B0H5VZKN5M.jpg"},
 {t:"YaFex Adjustable Curtain Rods",c:"Home",e:"🏠",n:"Use code 4RTZFMCD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F6LM8VH3",img:"img/B0F6LM8VH3.jpg"},
 {t:"TCL 4K Smart Projectors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FD3CGH9P",img:"img/B0FD3CGH9P.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lounge Sets for Women 2 Piece Teacher Outfits Airport Travel Outfit",c:"Fashion",e:"👗",n:"50% off with code JYH5A2K8",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0HDZ1F8FY",img:"img/B0HDZ1F8FY.jpg"},
 {t:"Mini ANC Sleep Earbuds",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0HNNJVWQ2",img:"img/B0HNNJVWQ2.jpg"},
 {t:"T-Shirt Midi Tank Dress",c:"Fashion",e:"👗",n:"48% off with code B3T8817Y",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0FTM83CSD",img:"img/B0FTM83CSD.jpg"},
-{t:"LED Christmas String Lights",c:"Home",e:"🎄",n:"Use code IP3FKRW0",dt:"Dec 9",r:1796877019436,l:"https://www.amazon.com/dp/B0FMHRK248",img:"img/B0FMHRK248.jpg"},
 ];
