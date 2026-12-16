@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"XTEND Sport BCAA Powder Blue Raspberry Ice - Electrolyte Powder for Recovery & Hydration with Amino Acids -",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B07BV6Y72J",img:"img/B07BV6Y72J.jpg"},
 {t:"Bathroom Exhaust Fan with RGB Light",c:"Home",e:"🏠",n:"33% off with code E0YCIPF3",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GQ6V8WT1",img:"img/B0GQ6V8WT1.jpg"},
 {t:"12-Pack Solar Christmas Pathway Lights",c:"Home",e:"🎄",n:"Use code D7B3HMDL",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HB31V4V7",img:"img/B0HB31V4V7.jpg"},
 {t:"Acer A7404K Webcams",c:"Home",e:"🏠",n:"Use code ACER740BF",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H94TVP9S",img:"img/B0H94TVP9S.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Gesture Sensing Remote Control Car Drift RC Stunt",c:"Auto",e:"🚗",n:"46% off with code Z3ASTXW7",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0CC5MZJN4",img:"img/B0CC5MZJN4.jpg"},
 {t:"LEGO Christmas Table Decoration 40743",c:"Toys",e:"🎄",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0DRW88QG9",img:"img/B0DRW88QG9.jpg"},
 {t:"PULITUO 20V Cordless Drill Kits (Pink)",c:"Tools",e:"🔧",n:"Use code 1AA2DAGC",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0GR5YCD8D",img:"img/B0GR5YCD8D.jpg"},
-{t:"CVLIFE Shooting Rest Bags",c:"Home",e:"🏠",n:"Use code KUG650EZ",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0C49W8TNT",img:"img/B0C49W8TNT.jpg"},
 ];
