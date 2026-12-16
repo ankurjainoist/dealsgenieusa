@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KERRAM Acoustic Wall Panels",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GDFMNV63",img:"img/B0GDFMNV63.jpg"},
 {t:"LEHOM Rolling Storage Carts (White)",c:"Home",e:"🏠",n:"Use code RR3X3462",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHY876Z2",img:"img/B0GHY876Z2.jpg"},
 {t:"Lifewit Kitchen Cabinet Organizers",c:"Kitchen",e:"🍳",n:"Use code JMYJBMUQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HF8GWF3G",img:"img/B0HF8GWF3G.jpg"},
 {t:"Bluetooth Label Maker Machine with 1Tape",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D3YSJ9GP",img:"img/B0D3YSJ9GP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Wow! Stuff Disney Stitch Puppetronic by RealFX, Looks, Feels & Sounds Real!, Disneys Lilo & Stitch, Over 100",c:"Home",e:"🏠",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B0CY5N7XDW",img:"img/B0CY5N7XDW.jpg"},
 {t:"OMOTON Privacy Screen Protectors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B0G2RZF7H2",img:"img/B0G2RZF7H2.jpg"},
 {t:"Skirt Sets 2 Piece",c:"Home",e:"🏠",n:"50% off with code 3K4BK7TO",dt:"Dec 9",r:1796875219447,l:"https://www.amazon.com/dp/B0HGFRL28X",img:"img/B0HGFRL28X.jpg"},
-{t:"5-Tier Wooden Kids Bookshelves",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Dec 9",r:1796873419723,l:"https://www.amazon.com/dp/B0GY3YTYV9",img:"img/B0GY3YTYV9.jpg"},
 ];
