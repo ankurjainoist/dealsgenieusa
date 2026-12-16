@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ELEMUse Twin Black Mattress Toppers",c:"Home",e:"🏠",n:"Use code 2QL21ARG",dt:"Dec 16",l:"https://www.amazon.com/dp/B09G3647S2",img:"img/B09G3647S2.jpg"},
 {t:"30PCS Wooden Toddler Play Purse for Little Girl with Pretend Makeup",c:"Baby",e:"👶",n:"40% off with code 57RMULEY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GBTGZHFF",img:"img/B0GBTGZHFF.jpg"},
 {t:"Remote Control Car for boy Transforming Toy 360° Rotating Christmas",c:"Auto",e:"🎄",n:"50% off with code CUAHNVXZ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VRHF44",img:"img/B0H5VRHF44.jpg"},
 {t:"Drone for Kids",c:"Kids",e:"🎨",n:"50% off with code 6QGCOP9W",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HTDX5L4R",img:"img/B0HTDX5L4R.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Goldfish Cheddar Cheese Crackers, 27.3 Oz Carton (Pack of 2)",c:"Home",e:"🏠",dt:"Dec 10",r:1796922019475,l:"https://www.amazon.com/dp/B0D2R4B4JG",img:"img/B0D2R4B4JG.jpg"},
 {t:"Smart Watch for Women,1.85HD Screen,Alexa Built-in compatible iOS/Android",c:"Electronics",e:"🔌",n:"52% off with code RDW14FW8",dt:"Dec 10",r:1796920219510,l:"https://www.amazon.com/dp/B0HGXM9LQ7",img:"img/B0HGXM9LQ7.jpg"},
 {t:"Nuliie S32 Wearable Breast Pump Hands-Free",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796920219510,l:"https://www.amazon.com/dp/B0CGN7LJVH",img:"img/B0CGN7LJVH.jpg"},
-{t:"Car Toys for Toddlers, Dump Truck Toy with 1 Self-Lifting Bed",c:"Baby",e:"👶",n:"Use code EX7DWQIR",dt:"Dec 10",r:1796920219510,l:"https://www.amazon.com/dp/B0FDVRNYGH",img:"img/B0FDVRNYGH.jpg"},
 ];
