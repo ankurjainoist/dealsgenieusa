@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Laptop Bag",c:"Electronics",e:"🔌",n:"40% off with code WJ70X7RJ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HMHH488R",img:"img/B0HMHH488R.jpg"},
 {t:"Bible Bag With Study Supplies Accessories",c:"Home",e:"🏠",n:"50% off with code B0JA6YQ0",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GKF6QFY1",img:"img/B0GKF6QFY1.jpg"},
 {t:"Amazon Basics Storage Cubes",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B09TTS4WKJ",img:"img/B09TTS4WKJ.jpg"},
 {t:"Foot Warmer Pads",c:"Home",e:"🏠",n:"Use code CM21VJK8",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HTF5BWQL",img:"img/B0HTF5BWQL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Megatek Video Baby Monitors",c:"Baby",e:"👶",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0FDGNSDQN",img:"img/B0FDGNSDQN.jpg"},
 {t:"Zesty Paws Dog Calming DiffUser, Dog Calming Pheromones DiffUser Kit",c:"Pets",e:"🐾",dt:"Dec 9",r:1796842819875,l:"https://www.amazon.com/dp/B0H4RQHDVM",img:"img/B0H4RQHDVM.jpg"},
 {t:"Dinosaur Talking Pen",c:"Home",e:"🏠",n:"50% off with code M27S1301",dt:"Dec 9",r:1796841019788,l:"https://www.amazon.com/dp/B0F4KBYVX1",img:"img/B0F4KBYVX1.jpg"},
-{t:"Spider Wall Climbing Car Toys",c:"Auto",e:"🚗",n:"40% off with code M42DIY8I",dt:"Dec 9",r:1796841019788,l:"https://www.amazon.com/dp/B0HJCDP9DX",img:"img/B0HJCDP9DX.jpg"},
 ];
