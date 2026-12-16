@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Solar String Lights Outdoor",c:"Home",e:"🏠",n:"Use code BBNOLFE4",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQNMN7SW",img:"img/B0FQNMN7SW.jpg"},
 {t:"EagleStone Bubble Machines",c:"Home",e:"🏠",n:"40% off with code BP7QF9VD",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H6QD4VQV",img:"img/B0H6QD4VQV.jpg"},
 {t:"Uineer Wireless Mice",c:"Home",e:"🏠",n:"Use code 3CO0985J",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GK6FBNZP",img:"img/B0GK6FBNZP.jpg"},
 {t:"Physicians CHOICE Probiotics 60 Billion CFU - 10 Strains + Organic Prebiotics - Immune, Digestive & Gut",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B079H53D2B",img:"img/B079H53D2B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AISEELY Ionic Hair Dryers",c:"Beauty",e:"💄",n:"Use code KMIS8O73",dt:"Dec 9",r:1796839219524,l:"https://www.amazon.com/dp/B0H4VRBR5P",img:"img/B0H4VRBR5P.jpg"},
 {t:"90PCS Dinosaur Electric Train Set",c:"Home",e:"🏠",n:"27% off with code 0IB0NBNW",dt:"Dec 9",r:1796839219524,l:"https://www.amazon.com/dp/B0HCNKJW7H",img:"img/B0HCNKJW7H.jpg"},
 {t:"Christmas Heated Blanket",c:"Home",e:"🎄",n:"50% off with code 4M5NV8H8",dt:"Dec 9",r:1796837419445,l:"https://www.amazon.com/dp/B0HFSKDN4B",img:"img/B0HFSKDN4B.jpg"},
-{t:"Muscle Stimulator",c:"Home",e:"🏠",n:"50% off with code 5QY4UXDV",dt:"Dec 9",r:1796837419445,l:"https://www.amazon.com/dp/B0DT19CHHZ",img:"img/B0DT19CHHZ.jpg"},
 ];
