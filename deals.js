@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AOC Wireless Headsets with Mic",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HQNFKSW2",img:"img/B0HQNFKSW2.jpg"},
 {t:"16 oz Plastic Cups with Lids and Straws 100 Pack for Cold Drink",c:"Home",e:"🏠",n:"Use code 7K8TLZ2S",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DZMTCKTC",img:"img/B0DZMTCKTC.jpg"},
 {t:"Red Light Therapy Wraps",c:"Health",e:"💊",n:"Use code SDVAQLSF",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VPVYGP",img:"img/B0H5VPVYGP.jpg"},
 {t:"270°Flip Screen Digital Camera",c:"Electronics",e:"🔌",n:"35% off with code A2PJJELY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H3P4MQF1",img:"img/B0H3P4MQF1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"EZVALO Wireless Wall Sconces (White)",c:"Home",e:"🏠",n:"Use code 7XPLQ5AY",dt:"Dec 9",r:1796848219737,l:"https://www.amazon.com/dp/B0G441LYGT",img:"img/B0G441LYGT.jpg"},
 {t:"Levis Womens Faux Leather Motocross Racer Jacket (Standard and Plus)",c:"Fashion",e:"👗",dt:"Dec 9",r:1796848219737,l:"https://www.amazon.com/dp/B01MQYLP1U",img:"img/B01MQYLP1U.jpg"},
 {t:"33Pcs Velvet Christmas Bows",c:"Home",e:"🎄",n:"50% off with code FDKSCP42",dt:"Dec 9",r:1796846419920,l:"https://www.amazon.com/dp/B0HGXLGBYK",img:"img/B0HGXLGBYK.jpg"},
-{t:"JBL Tune 730BT (2026): Wireless Over-Ear Headphones Bluetooth 6.0 (Black",c:"Electronics",e:"🔌",dt:"Dec 9",r:1796846419920,l:"https://www.amazon.com/dp/B0GMTNSFR3",img:"img/B0GMTNSFR3.jpg"},
 ];
