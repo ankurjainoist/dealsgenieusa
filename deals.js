@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Front Door Mat Outside Entrance 17 inx29 in Doormat Mud Dirt Trapper",c:"Home",e:"🏠",n:"Use code B9SXV51R",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HBWK62KN",img:"img/B0HBWK62KN.jpg"},
 {t:"Womens 2 Piece Sets Lounge Fall Outfits Matching Clothing Clothes",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HCTXW1V7",img:"img/B0HCTXW1V7.jpg"},
 {t:"Bedsure ComfyFleece Orthopedic Dog Couch Bed Large, Cozy Fluffy Side 35",c:"Pets",e:"🐾",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DTH4195V",img:"img/B0DTH4195V.jpg"},
 {t:"Joyroom Portable Power Banks",c:"Home",e:"🏠",n:"Use code HJ0T0SBR",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FX9QCMBL",img:"img/B0FX9QCMBL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Melissa & Doug Wooden Railway 130-Piece Train Set",c:"Home",e:"🏠",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B07QXM2V9Y",img:"img/B07QXM2V9Y.jpg"},
 {t:"HomeHacks 2 Pack Large Laundry Baskets, Laundry Hampers Bags (Grey 75Lx2)",c:"Home",e:"🏠",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B09KT67BL1",img:"img/B09KT67BL1.jpg"},
 {t:"Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief",c:"Home",e:"🏠",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B07D5DN269",img:"img/B07D5DN269.jpg"},
-{t:"Women Slippers Two-Tone HoUse Slippers for Woman with Arch Support",c:"Fashion",e:"👗",n:"Use code KMUMA5GS",dt:"Dec 9",r:1796851819724,l:"https://www.amazon.com/dp/B0H331BQDT",img:"img/B0H331BQDT.jpg"},
 ];
