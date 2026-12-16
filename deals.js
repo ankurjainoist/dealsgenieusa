@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"RESARE Natural Cotton Door Mats",c:"Home",e:"🏠",n:"Use code VZBLSV8H",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6ZZHP5B",img:"img/B0H6ZZHP5B.jpg"},
 {t:"BEBASIA Fingerprint Door Locks",c:"Home",e:"🏠",n:"Use code XA68O8I2",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D56RGRF4",img:"img/B0D56RGRF4.jpg"},
 {t:"Rechargeable Flashlights 2 Pack, Super Bright LED",c:"Home",e:"🏠",n:"Use code WU6K9XEL",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GFN8CFJR",img:"img/B0GFN8CFJR.jpg"},
 {t:"Skillmatics Peelies Unicorn Sticker Books",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GZJYKL9H",img:"img/B0GZJYKL9H.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"National Geographic Amazing Chemistry Set with 100+ Experiments Ages 8-12",c:"Home",e:"🏠",dt:"Dec 10",r:1796907619633,l:"https://www.amazon.com/dp/B093CPZYR8",img:"img/B093CPZYR8.jpg"},
 {t:"Contigo SnapSeal Stainless Steel Water Bottle, 20oz",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796905819627,l:"https://www.amazon.com/dp/B0GH8PG9Y9",img:"img/B0GH8PG9Y9.jpg"},
 {t:"Tile Lock Scrabble Board Game, Board Holds Tiles in Place, Game for 2-4 Players",c:"Home",e:"🏠",dt:"Dec 10",r:1796905819627,l:"https://www.amazon.com/dp/1223063151",img:"img/1223063151.jpg"},
-{t:"Plush Dog Stuffed Animal Set, 4-Piece Puppy Family Plush Toys",c:"Pets",e:"🐾",dt:"Dec 10",r:1796905819627,l:"https://www.amazon.com/dp/B0F5LS923X",img:"img/B0F5LS923X.jpg"},
 ];
