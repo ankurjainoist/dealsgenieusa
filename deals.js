@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Heated Winter Socks",c:"Home",e:"🏠",n:"Use code QUF022C9",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HV7TPJY3",img:"img/B0HV7TPJY3.jpg"},
 {t:"3 Wheel Kids Scooter",c:"Kids",e:"🎨",n:"50% off with code R2EXOWNS",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HCBMPJPS",img:"img/B0HCBMPJPS.jpg"},
 {t:"7-in-1 Toddler Truck Toys",c:"Baby",e:"👶",n:"30% off with code 1YBQIHZE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQP8CHWN",img:"img/B0FQP8CHWN.jpg"},
 {t:"Kids Baseball Pitching Machine Toy",c:"Toys",e:"🧸",n:"50% off with code Y21Y3TYU",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HHF3JFQ7",img:"img/B0HHF3JFQ7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Electric Leaf Blower",c:"Home",e:"🏠",n:"30% off with code A37586QE",dt:"Dec 9",r:1796828419820,l:"https://www.amazon.com/dp/B0H5KCJ164",img:"img/B0H5KCJ164.jpg"},
 {t:"Winter Snow Garage Door Cover Backdrop Christmas Pine Tree Woodland Forest Deer Winter Holiday Garage Door",c:"Home",e:"🎄",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0DNDRC3M1",img:"img/B0DNDRC3M1.jpg"},
 {t:"Heated Cat HoUse for Outside,Weatherproof Insulated hoUses",c:"Pets",e:"🐾",n:"20% off with code O87GN7KN",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0HHDYL7HT",img:"img/B0HHDYL7HT.jpg"},
-{t:"Horse Hair Toothbrush, 4 Pack Non Plastic Bamboo Toothbrushes",c:"Beauty",e:"💄",n:"50% off with code ET5912IL",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0GTRBT8NM",img:"img/B0GTRBT8NM.jpg"},
 ];
