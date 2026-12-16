@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"BEAR Fruit Rolls Strawberry 20g (Pack of 18) – Made with Real Fruit",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CQ67YSQQ",img:"img/B0CQ67YSQQ.jpg"},
 {t:"​Hot Wheels Sprint Race Circuit Track Set with 3 Toy Cars",c:"Auto",e:"🚗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G43WNX6Q",img:"img/B0G43WNX6Q.jpg"},
 {t:"Winter Holiday Wreaths",c:"Home",e:"🏠",n:"50% off with code B7QU92X2",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HN7RRLM3",img:"img/B0HN7RRLM3.jpg"},
 {t:"roborock F25 Ultra Steam Wet Dry Vacuum Mop, 356°F Steam, 187°F Hot Water",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHHRXJ56",img:"img/B0FHHRXJ56.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"KIRUNDO Fuzzy Knit Cardigans",c:"Home",e:"🏠",dt:"Dec 9",r:1796860819528,l:"https://www.amazon.com/dp/B0FGX6MZ41",img:"img/B0FGX6MZ41.jpg"},
 {t:"Seesii Grease Gun Accessory Kits",c:"Home",e:"🏠",n:"Use code GJMARBNT",dt:"Dec 9",r:1796860819528,l:"https://www.amazon.com/dp/B0FFN4VSVX",img:"img/B0FFN4VSVX.jpg"},
 {t:"Womens Half Zip Pullover Oversized Sweatshirt",c:"Fashion",e:"👗",dt:"Dec 9",r:1796860819528,l:"https://www.amazon.com/dp/B0FCRT7DBY",img:"img/B0FCRT7DBY.jpg"},
-{t:"ZMENCY Christmas Gift Bags",c:"Home",e:"🎄",n:"Use code BY3M1QEB",dt:"Dec 9",r:1796859019426,l:"https://www.amazon.com/dp/B0DJ27S8VD",img:"img/B0DJ27S8VD.jpg"},
 ];
