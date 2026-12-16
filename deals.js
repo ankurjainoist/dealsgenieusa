@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3-in-1 Trash Bag Dispensers",c:"Home",e:"🏠",n:"Use code U2R4XEHL",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HLDZ6QT9",img:"img/B0HLDZ6QT9.jpg"},
 {t:"Wooden Peg Puzzles for Toddlers 2-4, 6 Pack Educational Peg Puzzles Montessori Toys, Learning Puzzles for",c:"Baby",e:"👶",n:"40% off with code T16F6A5Z",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D4M3N63R",img:"img/B0D4M3N63R.jpg"},
 {t:"URATOT Winter Warm Sets Knitted Scarf Beanie Pompom Hat Touch Screen Gloves and Winter Ear Warmer Set for Men",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B09Z21PHP8",img:"img/B09Z21PHP8.jpg"},
 {t:"Bissell CleanView Max Allergen Upright Vacuum, 4377",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GFXNFHNP",img:"img/B0GFXNFHNP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Phyoneer Mini Electric Screwdrivers (25-in-1)",c:"Tools",e:"🔧",n:"Use code FFYP5VIA",dt:"Dec 10",r:1796918419453,l:"https://www.amazon.com/dp/B0GZ2FYP4R",img:"img/B0GZ2FYP4R.jpg"},
 {t:"Ghirardelli Chocolate Gift Tower by Wine Country Gift-Baskets Gift for Families College Students Appreciation",c:"Grocery",e:"🛒",dt:"Dec 10",r:1796918419453,l:"https://www.amazon.com/dp/B0GHCJ2SN4",img:"img/B0GHCJ2SN4.jpg"},
 {t:"Learning Resources Pretend & Play Teaching ATM Bank",c:"Toys",e:"🧸",dt:"Dec 10",r:1796916619662,l:"https://www.amazon.com/dp/B01MXV4IFQ",img:"img/B01MXV4IFQ.jpg"},
-{t:"IPL Laser Hair Removal Devices",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796916619662,l:"https://www.amazon.com/dp/B0D92BBTZR",img:"img/B0D92BBTZR.jpg"},
 ];
