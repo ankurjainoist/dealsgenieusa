@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"dev",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B07TYQZPNP",img:"img/B07TYQZPNP.jpg"},
 {t:"Yofidra Magnifying Lamps with Stand",c:"Home",e:"🏠",n:"50% off with code FDJTDD08",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6JMDC6W",img:"img/B0H6JMDC6W.jpg"},
 {t:"OPT7 Redline Tailgate Light Bars",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DD6YNQDL",img:"img/B0DD6YNQDL.jpg"},
 {t:"MERACH Booty Resistance Bands",c:"Home",e:"🏠",n:"Use code OYWQ205C",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H2VH5592",img:"img/B0H2VH5592.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"WORX Cordless Snow Shovel, 40V 12 in Snow Blower, WG460",c:"Home",e:"🏠",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B0DKXGNTSM",img:"img/B0DKXGNTSM.jpg"},
 {t:"Elizabeth Arden Eight Hour Cream Skin Protectant, All Purpose Beauty Salve, Moisturizing Balm for Body",c:"Beauty",e:"💄",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B00375L8SI",img:"img/B00375L8SI.jpg"},
 {t:"SKLZ Bashhhketball Pro Silent Basketball – Official Size 7, 29.5 in Indoor Foam Training Ball, Quiet Dribbling",c:"Home",e:"🏠",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B0FTP1NTGZ",img:"img/B0FTP1NTGZ.jpg"},
-{t:"Physicians CHOICE Womens Probiotic 50 Billion CFU, Digestive Health, 30ct",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 10",r:1796893219530,l:"https://www.amazon.com/dp/B07B8BSGPL",img:"img/B07B8BSGPL.jpg"},
 ];
