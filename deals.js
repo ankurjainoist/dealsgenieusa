@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Viaptus Retainer Cases (Pink)",c:"Home",e:"🏠",n:"50% off with code AFRW8AQV",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHMR9XVD",img:"img/B0HHMR9XVD.jpg"},
 {t:"LEGO Technic 2 Fast 2 Furious Nissan Skyline GT-R (R34) Car 42210",c:"Auto",e:"🚗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DRW6C13X",img:"img/B0DRW6C13X.jpg"},
 {t:"ASUS Zenbook 14 OLED Laptops",c:"Electronics",e:"🔌",n:"Clip the 41% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HLFG3R9F",img:"img/B0HLFG3R9F.jpg"},
 {t:"Linkind Smart Edison Bulbs",c:"Electronics",e:"🔌",n:"Use code U4KFWTKE",dt:"Dec 16",l:"https://www.amazon.com/dp/B0B87L8JGG",img:"img/B0B87L8JGG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Pokemon Battle Figure 8 Pack - Six 2-Inch and Two 3-Inch Battle Ready Figures including Pikachu",c:"Home",e:"🏠",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B07HYWQDSP",img:"img/B07HYWQDSP.jpg"},
 {t:"Crocs Unisex Child Classic Graphic Clog",c:"Home",e:"🏠",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B0FD632LK3",img:"img/B0FD632LK3.jpg"},
 {t:"Diaper Bag Backpacks",c:"Baby",e:"👶",n:"Use code 2P6AUWRS",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B0GWDGKNYL",img:"img/B0GWDGKNYL.jpg"},
-{t:"Sticky Soccer Toss Game Set for Kids 3‑12",c:"Kids",e:"🎨",n:"Use code LNT4R9NF",dt:"Dec 9",r:1796850019836,l:"https://www.amazon.com/dp/B0CMD3LF1V",img:"img/B0CMD3LF1V.jpg"},
 ];
