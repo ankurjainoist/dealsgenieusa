@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HP Film & Slide Scanners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F8D5LXQ3",img:"img/B0F8D5LXQ3.jpg"},
 {t:"Christmas Tree Diamond Painting Kits",c:"Home",e:"🎄",n:"50% off with code 4DM1UZ5Q",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHNMP9GN",img:"img/B0HHNMP9GN.jpg"},
 {t:"Netin 20 in Outdoor Ceiling Fans with Lights",c:"Home",e:"🏠",n:"40% off with code 74EE6GD4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GGZY14MZ",img:"img/B0GGZY14MZ.jpg"},
 {t:"OHFLY Portable Baby Bassinets",c:"Baby",e:"👶",n:"Use code CJP7Y0G0",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DP8S85J9",img:"img/B0DP8S85J9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"3 in 1 Triple Fusion Back Massager with Heat, Vibration & Airbag Stretch",c:"Health",e:"💊",n:"64% off with code 6LKWRL2L (works on Starry Sky)",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0HTSXD6PW",img:"img/B0HTSXD6PW.jpg"},
 {t:"4X4 High-Speed RC Monster Trucks",c:"Auto",e:"🚗",n:"Use code S2ZVDV5X",dt:"Dec 10",r:1796911219835,l:"https://www.amazon.com/dp/B0FJRGK374",img:"img/B0FJRGK374.jpg"},
 {t:"Dual-Motor Electric Utility Wagon 330 Lbs 600W Power Foldable Cart",c:"Home",e:"🏠",n:"49% off with code HM9KRGTQ (works on P7+-jet Black)",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B0HDTL23J7",img:"img/B0HDTL23J7.jpg"},
-{t:"Gosemai Insulin Cooler Travel Cases",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 10",r:1796909419536,l:"https://www.amazon.com/dp/B0CLC8YF6F",img:"img/B0CLC8YF6F.jpg"},
 ];
