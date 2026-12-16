@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Thymes Noir Woods Scented Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DN2SSCSN",img:"img/B0DN2SSCSN.jpg"},
 {t:"or less reg",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B01M0J84GQ",img:"img/B01M0J84GQ.jpg"},
 {t:"Foldable Dog Ramps & Stairs",c:"Pets",e:"🐾",n:"Use code VHOT59TL",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GZL1F3ZV",img:"img/B0GZL1F3ZV.jpg"},
 {t:"6PCS Acrylic Buffet Risers with 6 Dry Erase Signs and 2 Markers For Dessert Table",c:"Kids",e:"🎨",n:"50% off with code CESXDXS7",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H7BZV3S4",img:"img/B0H7BZV3S4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"RFID Blocking Slim Wallets",c:"Home",e:"🏠",n:"Use code 7YU4UK2Q",dt:"Dec 9",r:1796833819429,l:"https://www.amazon.com/dp/B0GYDLM5TV",img:"img/B0GYDLM5TV.jpg"},
 {t:"Rainbow LED Drawing Boards",c:"Home",e:"🏠",dt:"Dec 9",r:1796833819429,l:"https://www.amazon.com/dp/B0HDS14KCM",img:"img/B0HDS14KCM.jpg"},
 {t:"Huuger 4824 Standing Desk with Drawers Power",c:"Home",e:"🏠",n:"50% off with code 9T6BG5MK",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0HM6FZGG8",img:"img/B0HM6FZGG8.jpg"},
-{t:"Monopoly Panini Prizm: FIFA World Cup Trading Cards Booster Box, Current Stars and Legends, 2+ Players, Ages",c:"Home",e:"🏠",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0FHL12F97",img:"img/B0FHL12F97.jpg"},
 ];
