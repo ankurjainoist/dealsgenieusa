@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Odoland Ski Helmet & Goggles Set, Snowboard Helmet for Adult, Men, Women",c:"Fashion",e:"👗",n:"Use code JXOIIQCQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H2HHB9XT",img:"img/B0H2HHB9XT.jpg"},
 {t:"WHALL Full Touch Screen Toaster 4 Slice, Smart",c:"Electronics",e:"🔌",n:"Use code 9Y09SWKU",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HSQWMPCJ",img:"img/B0HSQWMPCJ.jpg"},
 {t:"LongBay Womens Slipper Boots Warm Winter Gift",c:"Fashion",e:"👗",n:"Use code HMRUS028",dt:"Dec 16",l:"https://www.amazon.com/dp/B07WJB98ST",img:"img/B07WJB98ST.jpg"},
 {t:"Electric Christmas Train Set Battery-Powered Toy Train",c:"Electronics",e:"🎄",n:"Use code 0YA0GL69",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HQGVKF8X",img:"img/B0HQGVKF8X.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"U2 Vinyl",c:"Home",e:"🏠",dt:"Dec 10",r:1796904019689,l:"https://www.amazon.com/dp/B0015HZAKW",img:"img/B0015HZAKW.jpg"},
 {t:"Donginbi Red Ginseng Defense Creams",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796902219593,l:"https://www.amazon.com/dp/B09HJP68L6",img:"img/B09HJP68L6.jpg"},
 {t:"Sattiyrch Digital Calipers",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 10",r:1796902219593,l:"https://www.amazon.com/dp/B07DC3XFYW",img:"img/B07DC3XFYW.jpg"},
-{t:"Anolon X Hybrid Nonstick Induction Saute Pan With Lid, 3.5 Quart - Charcoal Gray",c:"Kitchen",e:"🍳",dt:"Dec 10",r:1796902219593,l:"https://www.amazon.com/dp/B0C3YL4YFD",img:"img/B0C3YL4YFD.jpg"},
 ];
