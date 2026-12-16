@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"6PCS Acrylic Buffet Risers with 6 Dry Erase Signs and 2 Markers For Dessert Table",c:"Kids",e:"🎨",n:"50% off with code CESXDXS7",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H7BZV3S4",img:"img/B0H7BZV3S4.jpg"},
 {t:"2pack Rechargeable EDC Flat Flashlight",c:"Home",e:"🏠",n:"50% off with code TVBU6S07",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQ2QX5Z8",img:"img/B0FQ2QX5Z8.jpg"},
 {t:"XTEND Sport BCAA Powder Blue Raspberry Ice - Electrolyte Powder for Recovery & Hydration with Amino Acids -",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B07BV6Y72J",img:"img/B07BV6Y72J.jpg"},
 {t:"Bathroom Exhaust Fan with RGB Light",c:"Home",e:"🏠",n:"33% off with code E0YCIPF3",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GQ6V8WT1",img:"img/B0GQ6V8WT1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Monopoly Panini Prizm: FIFA World Cup Trading Cards Booster Box, Current Stars and Legends, 2+ Players, Ages",c:"Home",e:"🏠",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0FHL12F97",img:"img/B0FHL12F97.jpg"},
 {t:"Oversized Cozy Wearable Blanket Hoodie For Kids",c:"Fashion",e:"👗",n:"46% off with code 934BYNKP",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0D3TYRPKF",img:"img/B0D3TYRPKF.jpg"},
 {t:"Gesture Sensing Remote Control Car Drift RC Stunt",c:"Auto",e:"🚗",n:"46% off with code Z3ASTXW7",dt:"Dec 9",r:1796832019755,l:"https://www.amazon.com/dp/B0CC5MZJN4",img:"img/B0CC5MZJN4.jpg"},
-{t:"LEGO Christmas Table Decoration 40743",c:"Toys",e:"🎄",dt:"Dec 9",r:1796830219514,l:"https://www.amazon.com/dp/B0DRW88QG9",img:"img/B0DRW88QG9.jpg"},
 ];
