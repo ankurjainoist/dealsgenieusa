@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Eight Saints Skincare Cloud Whip Vitamin C Face Moisturizer, Day Cream For Women, Anti Aging Cream To Reduce",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B08YZ8219S",img:"img/B08YZ8219S.jpg"},
 {t:"tarte tartelette tubing mascara – Lash Extensions in a Tube, Easy-to-Remove Eye Makeup, Clinically Proven to",c:"Beauty",e:"💄",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6Y156TR",img:"img/B0H6Y156TR.jpg"},
 {t:"Liliful 15 Pcs Velvet Christmas Balls, Brown",c:"Home",e:"🎄",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CHJPR6GR",img:"img/B0CHJPR6GR.jpg"},
 {t:"Mini Christmas Tree Decorations",c:"Home",e:"🎄",n:"Use code ASKW9MYP",dt:"Dec 16",l:"https://www.amazon.com/dp/B0C7R1BXPQ",img:"img/B0C7R1BXPQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Womens Cotton Linen Pants Wide Leg Casual Pull On TroUsers",c:"Fashion",e:"👗",n:"20% off with code N5Z2W5WW",dt:"Dec 9",r:1796855419783,l:"https://www.amazon.com/dp/B0GHVL7ZJJ",img:"img/B0GHVL7ZJJ.jpg"},
 {t:"Kitsch Dry Brushing Body Brush for Lymphatic Drainage",c:"Home",e:"🏠",dt:"Dec 9",r:1796853619851,l:"https://www.amazon.com/dp/B09RYLXT1D",img:"img/B09RYLXT1D.jpg"},
 {t:"Disney Mickey MoUse Christmas Fleece Pullover Hoodie & Jogger",c:"Fashion",e:"🎄",dt:"Dec 9",r:1796853619851,l:"https://www.amazon.com/dp/B0D23S3M6J",img:"img/B0D23S3M6J.jpg"},
-{t:"Peach & Lily Glass Skin Kits (All-in-One Beauty Routine) Skincare Gift Sets",c:"Beauty",e:"💄",dt:"Dec 9",r:1796853619851,l:"https://www.amazon.com/dp/B0BKQ451Z6",img:"img/B0BKQ451Z6.jpg"},
 ];
