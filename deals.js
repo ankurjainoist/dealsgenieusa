@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"APHELION: Pioneer Edition - PlayStation 5",c:"Games",e:"🎮",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G4ZLNN7R",img:"img/B0G4ZLNN7R.jpg"},
 {t:"Christmas Norfolk Pine Garlands",c:"Home",e:"🎄",n:"50% off with code FGU7635Y",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GVH9TCXD",img:"img/B0GVH9TCXD.jpg"},
 {t:"OREO, CHIPS AHOY! & NUTTER BUTTER Cookie Snacks Variety Pack, 56 ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0872ZMXBG",img:"img/B0872ZMXBG.jpg"},
 {t:"BEAR Fruit Rolls Strawberry 20g (Pack of 18) – Made with Real Fruit",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CQ67YSQQ",img:"img/B0CQ67YSQQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Smart Body Fat Scales (Pink)",c:"Electronics",e:"🔌",n:"Use code FP3CAYCC",dt:"Dec 9",r:1796862619906,l:"https://www.amazon.com/dp/B0GRMTCXBR",img:"img/B0GRMTCXBR.jpg"},
 {t:"VIRETH HAUS Storage Baskets (2 Sizes)",c:"Home",e:"🏠",n:"50% off with code FWH8TIQ5",dt:"Dec 9",r:1796862619906,l:"https://www.amazon.com/dp/B0GN8QFDD7",img:"img/B0GN8QFDD7.jpg"},
 {t:"Oversized Hoodies",c:"Fashion",e:"👗",dt:"Dec 9",r:1796860819528,l:"https://www.amazon.com/dp/B0FWR5DV43",img:"img/B0FWR5DV43.jpg"},
-{t:"KIRUNDO Fuzzy Knit Cardigans",c:"Home",e:"🏠",dt:"Dec 9",r:1796860819528,l:"https://www.amazon.com/dp/B0FGX6MZ41",img:"img/B0FGX6MZ41.jpg"},
 ];
