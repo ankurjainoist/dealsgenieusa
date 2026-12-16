@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Amazon Basics Storage Cubes",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B09TTS4WKJ",img:"img/B09TTS4WKJ.jpg"},
 {t:"Foot Warmer Pads",c:"Home",e:"🏠",n:"Use code CM21VJK8",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HTF5BWQL",img:"img/B0HTF5BWQL.jpg"},
 {t:"grace & stella Face Towels Disposable XL- Travel Essentials (60 Count)",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DQ17J5YW",img:"img/B0DQ17J5YW.jpg"},
 {t:"Electric Nail CLIPpers",c:"Beauty",e:"💄",n:"Use code 3Y1ZZT3G",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HD7NYC6T",img:"img/B0HD7NYC6T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dinosaur Talking Pen",c:"Home",e:"🏠",n:"50% off with code M27S1301",dt:"Dec 9",r:1796841019788,l:"https://www.amazon.com/dp/B0F4KBYVX1",img:"img/B0F4KBYVX1.jpg"},
 {t:"Spider Wall Climbing Car Toys",c:"Auto",e:"🚗",n:"40% off with code M42DIY8I",dt:"Dec 9",r:1796841019788,l:"https://www.amazon.com/dp/B0HJCDP9DX",img:"img/B0HJCDP9DX.jpg"},
 {t:"Magnetic Rechargeable LED Work Lights",c:"Home",e:"🏠",n:"Use code BJBGB4QB",dt:"Dec 9",r:1796841019788,l:"https://www.amazon.com/dp/B0H8XTJGGP",img:"img/B0H8XTJGGP.jpg"},
-{t:"Diamond Magnetic Tiles 60pcs",c:"Home",e:"🏠",n:"40% off with code EG6O4S1V",dt:"Dec 9",r:1796839219524,l:"https://www.amazon.com/dp/B0FW54G3Z5",img:"img/B0FW54G3Z5.jpg"},
 ];
