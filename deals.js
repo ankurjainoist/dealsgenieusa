@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"7-in-1 Toddler Truck Toys",c:"Baby",e:"👶",n:"30% off with code 1YBQIHZE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQP8CHWN",img:"img/B0FQP8CHWN.jpg"},
 {t:"Kids Baseball Pitching Machine Toy",c:"Toys",e:"🧸",n:"50% off with code Y21Y3TYU",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HHF3JFQ7",img:"img/B0HHF3JFQ7.jpg"},
 {t:"FGRLJFGLK Wireless Lavalier Microphones",c:"Home",e:"🏠",n:"40% off with code MJXRCGAX",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GV8XPQ3P",img:"img/B0GV8XPQ3P.jpg"},
 {t:"SOTY PS VR2 Charging Stations",c:"Home",e:"🏠",n:"Use code 9H2KSS3Y",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G8CTXF6K",img:"img/B0G8CTXF6K.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Heated Cat HoUse for Outside,Weatherproof Insulated hoUses",c:"Pets",e:"🐾",n:"20% off with code O87GN7KN",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0HHDYL7HT",img:"img/B0HHDYL7HT.jpg"},
 {t:"Horse Hair Toothbrush, 4 Pack Non Plastic Bamboo Toothbrushes",c:"Beauty",e:"💄",n:"50% off with code ET5912IL",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0GTRBT8NM",img:"img/B0GTRBT8NM.jpg"},
 {t:"Air Tracker Smart Tags for Android & iOS 4 Pack, Removable Battery",c:"Electronics",e:"🔌",n:"60% off with code BYSGK434",dt:"Dec 9",r:1796826619659,l:"https://www.amazon.com/dp/B0GJJBYML4",img:"img/B0GJJBYML4.jpg"},
-{t:"Hisine Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Clip the 50% coupon",dt:"Dec 9",r:1796824819479,l:"https://www.amazon.com/dp/B0DHDFJ1JR",img:"img/B0DHDFJ1JR.jpg"},
 ];
