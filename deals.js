@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cotton Waffle Blankets",c:"Home",e:"🏠",n:"Use code ZIADHSL4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CTXXJN7Z",img:"img/B0CTXXJN7Z.jpg"},
 {t:"Womens Lightweight Zip-Up Sweatshirts",c:"Fashion",e:"👗",n:"Use code UBX9YH51",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FJXYN2L6",img:"img/B0FJXYN2L6.jpg"},
 {t:"Easy@Home Wireless Blood Pressure Monitors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FFTC85Z3",img:"img/B0FFTC85Z3.jpg"},
 {t:"TCL PlayCube Portable Projectors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHW1CXDG",img:"img/B0FHW1CXDG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Amazon biz accounts",c:"Home",e:"🏠",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0DM6B34Q6",img:"img/B0DM6B34Q6.jpg"},
 {t:"TECKNET Rechargeable Bluetooth Mice",c:"Electronics",e:"🔌",n:"50% off with code RG1NNVSQ",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0FF4XF8P3",img:"img/B0FF4XF8P3.jpg"},
 {t:"Ingenuity Keep Cozy 3-in-1 Grow with Me Vibrating Baby Bouncer, Seat & Infant to Toddler Rocker, Vibrations &",c:"Baby",e:"👶",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B08PDPK1JS",img:"img/B08PDPK1JS.jpg"},
-{t:"check all",c:"Home",e:"🏠",dt:"Dec 10",r:1796889619690,l:"https://www.amazon.com/dp/B0C15L53SR",img:"img/B0C15L53SR.jpg"},
 ];
