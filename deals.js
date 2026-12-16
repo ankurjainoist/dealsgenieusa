@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nature Republic Blue Aloe Calming Mists",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GZT358LB",img:"img/B0GZT358LB.jpg"},
 {t:"Christmas Refrigerator Magnets",c:"Home",e:"🎄",n:"Use code WOWCKKO4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CLXZDMMT",img:"img/B0CLXZDMMT.jpg"},
 {t:"Legion Prenatal Sport Multivitamins",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GR6W4GFD",img:"img/B0GR6W4GFD.jpg"},
 {t:"Melissa & Doug Wooden Vending Machine Play Set",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CLM4KL2Q",img:"img/B0CLM4KL2Q.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"3D Christmas HoUse Diamond Paintings",c:"Home",e:"🎄",n:"40% off with code 80A9SBG3",dt:"Dec 10",r:1796886019742,l:"https://www.amazon.com/dp/B0HK7YDGCJ",img:"img/B0HK7YDGCJ.jpg"},
 {t:"DUCO Polarized Sports Sunglasses",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796886019742,l:"https://www.amazon.com/dp/B0F6L8HTWZ",img:"img/B0F6L8HTWZ.jpg"},
 {t:"Doll Clothes & Accessories Sets",c:"Toys",e:"🧸",n:"43% off with code DPATD4JZ",dt:"Dec 10",r:1796886019742,l:"https://www.amazon.com/dp/B0F657K8KH",img:"img/B0F657K8KH.jpg"},
-{t:"Inflatable Travel Seat Cushions",c:"Home",e:"🏠",n:"Use code QE74G7ZB",dt:"Dec 10",r:1796886019742,l:"https://www.amazon.com/dp/B0H695X2CP",img:"img/B0H695X2CP.jpg"},
 ];
