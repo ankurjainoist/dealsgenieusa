@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kleenex Ultra Soft Facial Tissues",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G1V9DWP5",img:"img/B0G1V9DWP5.jpg"},
 {t:"Yoo-hoo Chocolate Flavored Drink, 6.5 fl oz Boxes 40 Pack",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B003ZS6CXS",img:"img/B003ZS6CXS.jpg"},
 {t:"Amazon Echo Spot Smart Alarms",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BFC7WQ6R",img:"img/B0BFC7WQ6R.jpg"},
 {t:"Chillax Baby Monitors with Camera",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHKVPGSG",img:"img/B0FHKVPGSG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Learning Resources Gears RoverGears",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0714NGKTD",img:"img/B0714NGKTD.jpg"},
 {t:"Aokudoni Waterfall Christmas Lights",c:"Home",e:"🎄",n:"50% off with code 09UOI0MR",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0B7BFXYG7",img:"img/B0B7BFXYG7.jpg"},
 {t:"Big RED Heavy Duty ATV Trailer Steel Dump Cart: Yard Garden Trailer for Lawn Mower, Tractor, Garden Waste -",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0DK46N3Z9",img:"img/B0DK46N3Z9.jpg"},
-{t:"+ bonus gift",c:"Home",e:"🏠",dt:"Dec 10",r:1796895019681,l:"https://www.amazon.com/dp/B0D8W1YVBX"},
 ];
