@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Manscaped Crop Cleansers (6oz)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B09G5DX4D5",img:"img/B09G5DX4D5.jpg"},
 {t:"TOIVO Christmas Bathroom Rugs Set 4 Piece, Red Snowflake Christmas Bath Mats and Christmas Outdoor Mat for",c:"Home",e:"🎄",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HFMR7J26",img:"img/B0HFMR7J26.jpg"},
 {t:"EVERFUN Hiking Hydration Backpacks",c:"Home",e:"🏠",n:"Use code HE9M6PD3",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BZ2Z118M",img:"img/B0BZ2Z118M.jpg"},
 {t:"ELEMUse Twin Black Mattress Toppers",c:"Home",e:"🏠",n:"Use code 2QL21ARG",dt:"Dec 16",l:"https://www.amazon.com/dp/B09G3647S2",img:"img/B09G3647S2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"COSLUS Water Dental Flossers",c:"Home",e:"🏠",n:"Use code 3LUX4XLX",dt:"Dec 10",r:1796923819670,l:"https://www.amazon.com/dp/B0D1FZGZ6M",img:"img/B0D1FZGZ6M.jpg"},
 {t:"Pringles Potato Crisps Chips, Lunch Snacks(12 Cans)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 10",r:1796922019475,l:"https://www.amazon.com/dp/B000Y2WPKC",img:"img/B000Y2WPKC.jpg"},
 {t:"Electric Warming Mats (6-Pack)",c:"Home",e:"🏠",n:"Use code YKHORLQC",dt:"Dec 10",r:1796922019475,l:"https://www.amazon.com/dp/B0HKFTFQZG",img:"img/B0HKFTFQZG.jpg"},
-{t:"Goldfish Cheddar Cheese Crackers, 27.3 Oz Carton (Pack of 2)",c:"Home",e:"🏠",dt:"Dec 10",r:1796922019475,l:"https://www.amazon.com/dp/B0D2R4B4JG",img:"img/B0D2R4B4JG.jpg"},
 ];
