@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Red Light Therapy Wraps",c:"Health",e:"💊",n:"Use code SDVAQLSF",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VPVYGP",img:"img/B0H5VPVYGP.jpg"},
 {t:"270°Flip Screen Digital Camera",c:"Electronics",e:"🔌",n:"35% off with code A2PJJELY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H3P4MQF1",img:"img/B0H3P4MQF1.jpg"},
 {t:"Boho Queen Comforter Sets",c:"Home",e:"🏠",n:"40% off with code QJNB1WS1",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHMYGRVL",img:"img/B0GHMYGRVL.jpg"},
 {t:"Hugo Boss Rollerball Pen Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G2M7FYRY",img:"img/B0G2M7FYRY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"33Pcs Velvet Christmas Bows",c:"Home",e:"🎄",n:"50% off with code FDKSCP42",dt:"Dec 9",r:1796846419920,l:"https://www.amazon.com/dp/B0HGXLGBYK",img:"img/B0HGXLGBYK.jpg"},
 {t:"JBL Tune 730BT (2026): Wireless Over-Ear Headphones Bluetooth 6.0 (Black",c:"Electronics",e:"🔌",dt:"Dec 9",r:1796846419920,l:"https://www.amazon.com/dp/B0GMTNSFR3",img:"img/B0GMTNSFR3.jpg"},
 {t:"Velvet Ornaments",c:"Home",e:"🏠",n:"50% off with code PHROKXCN",dt:"Dec 9",r:1796846419920,l:"https://www.amazon.com/dp/B0FCKMS9KZ",img:"img/B0FCKMS9KZ.jpg"},
-{t:"2 Pack Rubber Boot Set",c:"Home",e:"🏠",n:"40% off with code 4EML8FYJ",dt:"Dec 9",r:1796846419920,l:"https://www.amazon.com/dp/B0DWFHG7VG",img:"img/B0DWFHG7VG.jpg"},
 ];
