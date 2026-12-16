@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"S5 Mini Rechargeable Flashlights",c:"Home",e:"🏠",n:"25% off with code TX27I3EI",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HJW7B4KK",img:"img/B0HJW7B4KK.jpg"},
 {t:"Foldable Convertible High Chairs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GZYKB3WJ",img:"img/B0GZYKB3WJ.jpg"},
 {t:"BESTEK 300W Power Inverters",c:"Home",e:"🏠",n:"Use code WAUN3110",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CR3T9QGT",img:"img/B0CR3T9QGT.jpg"},
 {t:"60 Pairs Christmas Earrings for Women, Holiday Earrings Bulk for Women",c:"Fashion",e:"🎄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H6PVTG59",img:"img/B0H6PVTG59.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Heating Pad for Neck and Shoulders and Back",c:"Home",e:"🏠",n:"50% off with code DBMP39AF",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B0HQ3Y68VH",img:"img/B0HQ3Y68VH.jpg"},
 {t:"Moving Target Set with Floating Target, 2 Popper Air Toy Guns, 18 Foam Balls",c:"Toys",e:"🧸",n:"40% off with code INJAI51R",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B093KMSXH3",img:"img/B093KMSXH3.jpg"},
 {t:"Dinosaur Headlamp for Kids Flashlight T-Rex LED Headlights",c:"Kids",e:"🎨",n:"50% off with code 1Z4E25H3",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B0DRSSNCY7",img:"img/B0DRSSNCY7.jpg"},
-{t:"Dogcheer Waterproof Winter Dog Coats",c:"Pets",e:"🐾",n:"50% off with code WVSFDZE6",dt:"Dec 9",r:1796823019478,l:"https://www.amazon.com/dp/B0FQJ5N1W2",img:"img/B0FQJ5N1W2.jpg"},
 ];
