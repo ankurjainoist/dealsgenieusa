@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ensure Max Protein Milk Chocolate Shake, 30g High Protein, 12 Pack",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0791Y2LMB",img:"img/B0791Y2LMB.jpg"},
 {t:"Wortade Interactive Cat Toys",c:"Pets",e:"🐾",n:"45% off with code KQKM9A2I",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMTRXTW",img:"img/B0HHMTRXTW.jpg"},
 {t:"HOME GROWN Bonsai Tree Starter Kit, Grow 4 Bonsai Trees, Gardening Gift",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B085P1J7LL",img:"img/B085P1J7LL.jpg"},
 {t:"Stock Your Home 9-Inch Christmas Paper Plates Uncoated, Everyday Disposable Plates, Bulk, White, 500 Count",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07YNT6GLD",img:"img/B07YNT6GLD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"E33R Ear Wax Removal Kits",c:"Home",e:"🏠",n:"Use code MINIXTEC",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0HKCZWDYM",img:"img/B0HKCZWDYM.jpg"},
 {t:"COSOUL Compact Body Hair Trimmers",c:"Beauty",e:"💄",n:"Coupon: 40% off",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0G58ZVR6B",img:"img/B0G58ZVR6B.jpg"},
 {t:"Air Tracker Tags (4-Pack)",c:"Home",e:"🏠",n:"50% off with code MABBVYCA",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0GCMFJLLR",img:"img/B0GCMFJLLR.jpg"},
-{t:"BTFBM Fall Fashion Faux Suede Jacket Women Winter Clothing",c:"Fashion",e:"👗",n:"Use code 30JF7N4U",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B0FQ5SNM2L",img:"img/B0FQ5SNM2L.jpg"},
 ];
