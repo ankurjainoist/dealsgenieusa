@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SAPITAL Drop Safes",c:"Home",e:"🏠",n:"Use code 9A08BUT6",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CRGYG4C7",img:"img/B0CRGYG4C7.jpg"},
 {t:"MiroPure Curling Iron Wands (Pink)",c:"Home",e:"🏠",n:"48% off with code UOS7QFZQ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FJL5BTBZ",img:"img/B0FJL5BTBZ.jpg"},
 {t:"WestinghoUse Roku TV Projectors",c:"Electronics",e:"🔌",n:"Use code WH3Q10IS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMGQ6ZV",img:"img/B0HHMGQ6ZV.jpg"},
 {t:"Stainless Steel Baby Bottles",c:"Baby",e:"👶",n:"40% off with code ING13B29",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HGLF268D",img:"img/B0HGLF268D.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ms. Rachel My First Learning Farm with Songs, Phrases & Animal Figures",c:"Home",e:"🏠",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B0GH2DHSFH",img:"img/B0GH2DHSFH.jpg"},
 {t:"Inscape Data Christmas Dog Santa Hats",c:"Pets",e:"🎄",n:"40% off with code QWYUV6YR",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B08K9B4HPG",img:"img/B08K9B4HPG.jpg"},
 {t:"Permanent Outdoor Lights for HoUse, 99ft Smart RGB Christmas Lights",c:"Electronics",e:"🎄",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B0HMMR9SNG",img:"img/B0HMMR9SNG.jpg"},
-{t:"Navobary NAC Supplements 600mg",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 11",r:1796974219570,l:"https://www.amazon.com/dp/B0H5K5XM69",img:"img/B0H5K5XM69.jpg"},
 ];
