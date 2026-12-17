@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GLLQUEN Baby Muslin Swaddle Blankets",c:"Baby",e:"👶",n:"Use code 7BPIXMK2",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DD3FV899",img:"img/B0DD3FV899.jpg"},
 {t:"Thinkcar OBD2 Diagnostic Scanners",c:"Home",e:"🏠",n:"Use code REI8BZ4J",dt:"Dec 17",l:"https://www.amazon.com/dp/B0B5D6M3HN",img:"img/B0B5D6M3HN.jpg"},
 {t:"Silicone Sink Protector Mats",c:"Home",e:"🏠",n:"40% off with code IAKWKX18",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FBX5191S",img:"img/B0FBX5191S.jpg"},
 {t:"Tnight Motion Sensor Ceiling Lights",c:"Home",e:"🏠",n:"Use code ZBBJ89K9",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HD6KWZ6T",img:"img/B0HD6KWZ6T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Keenstone Warming Mats (Dual Zone)",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 11",r:1796985019580,l:"https://www.amazon.com/dp/B0HD11TJXP",img:"img/B0HD11TJXP.jpg"},
 {t:"Truly Beauty Coco Cloud Deodorant, Aluminum-Free for Sensitive Skin",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B0DC11QDQC",img:"img/B0DC11QDQC.jpg"},
 {t:"Neakasa Magic 1 Vacuum Steamer with Recycled Steam, 2-Year Protection Plan",c:"Home",e:"🏠",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B0DKFL1T33",img:"img/B0DKFL1T33.jpg"},
-{t:"Frida Mom C-Section Recovery Must Have Kit for Labor, Delivery & Postpartum",c:"Home",e:"🏠",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B09SMRJFXP",img:"img/B09SMRJFXP.jpg"},
 ];
