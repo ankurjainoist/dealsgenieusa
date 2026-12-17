@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"This is the Ass of a Killer Bella, Funny Humorous Office Coffee Mug",c:"Kitchen",e:"🍳",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GVJRGRLY",img:"img/B0GVJRGRLY.jpg"},
 {t:"Long Sleeve Ribbed Tops",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CYZLWNL6",img:"img/B0CYZLWNL6.jpg"},
 {t:"Womens Fuzzy Slippers",c:"Fashion",e:"👗",n:"Use code AAA9092",dt:"Dec 16",l:"https://www.amazon.com/dp/B0C853F7JX",img:"img/B0C853F7JX.jpg"},
 {t:"Cordless Heating Pad",c:"Home",e:"🏠",n:"57% off with code TWVX9DX0",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HFWC1MN8",img:"img/B0HFWC1MN8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"20 in Moving Gears Wall Clocks",c:"Home",e:"🏠",n:"Use code ULO4ITT3",dt:"Dec 10",r:1796936419622,l:"https://www.amazon.com/dp/B0H5HLNJHR",img:"img/B0H5HLNJHR.jpg"},
 {t:"Hair Straightening Brush Hot Oil 9 Temp Ionic Hair Straightener Comb with LED Display",c:"Beauty",e:"💄",n:"40% off with code YK07K6N6",dt:"Dec 10",r:1796934619663,l:"https://www.amazon.com/dp/B0DKP13MPC",img:"img/B0DKP13MPC.jpg"},
 {t:"6Ft Christmas Norfolk Pine Garland Dense Artificial Pines Garland Ornaments",c:"Home",e:"🎄",n:"Use code QARCS0QM",dt:"Dec 10",r:1796934619663,l:"https://www.amazon.com/dp/B0D66L3S1J",img:"img/B0D66L3S1J.jpg"},
-{t:"Electric Mason Jar Vacuum Sealer Kit with One Touch Auto-PaUse, Black",c:"Home",e:"🏠",n:"50% off with code 7T14BFRM",dt:"Dec 10",r:1796934619663,l:"https://www.amazon.com/dp/B0BDDX27WT",img:"img/B0BDDX27WT.jpg"},
 ];
