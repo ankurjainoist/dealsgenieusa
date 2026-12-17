@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"BirdSuite Window Vacuum Squeegees",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H7KW5R8Q",img:"img/B0H7KW5R8Q.jpg"},
 {t:"ORICO Power Strips with USB",c:"Electronics",e:"🔌",n:"Use code 7O3PSCQ4",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GWQD57TF",img:"img/B0GWQD57TF.jpg"},
 {t:"AZDOME WiFi Dash Cams",c:"Electronics",e:"🔌",n:"50% off with code E6K8XFGM",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FKH94VVZ",img:"img/B0FKH94VVZ.jpg"},
 {t:"Liteland Electric Nail Drills",c:"Tools",e:"🔧",n:"Use code LGYIYJTO",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HJH99FLH",img:"img/B0HJH99FLH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Vibration Plate Exercise Machines",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0GKZJT13P",img:"img/B0GKZJT13P.jpg"},
 {t:"AGITVPS Inflatable Baby Seats",c:"Baby",e:"👶",n:"40% off with code S27LU2IK",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0D31FP5J6",img:"img/B0D31FP5J6.jpg"},
 {t:"Dishwasher Top Rack Adjuster Kits",c:"Home",e:"🏠",n:"50% off with code R2B5J9YN",dt:"Dec 11",r:1796988619690,l:"https://www.amazon.com/dp/B0HKRDRVT1",img:"img/B0HKRDRVT1.jpg"},
-{t:"SAFEMATE Car Battery Jump Starters",c:"Auto",e:"🚗",n:"Use code 7E68DPG5",dt:"Dec 11",r:1796988619690,l:"https://www.amazon.com/dp/B0DH3Z8Z68",img:"img/B0DH3Z8Z68.jpg"},
 ];
