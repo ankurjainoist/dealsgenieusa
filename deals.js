@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Trendy Short Sleeve Ribbed Knit Sweaters",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HGXYD872",img:"img/B0HGXYD872.jpg"},
 {t:"Curology Ethereal Glow Skincare Sets",c:"Beauty",e:"💄",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HN3GYT3V",img:"img/B0HN3GYT3V.jpg"},
 {t:"Duluvulu 4K Vlogging Cameras",c:"Electronics",e:"🔌",n:"Use code 7DBZKHY5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DHRQRLYW",img:"img/B0DHRQRLYW.jpg"},
 {t:"Magnetic Ratchet Screwdriver Sets",c:"Tools",e:"🔧",n:"Use code OE1DWNI1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GZMM4V7S",img:"img/B0GZMM4V7S.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"SmartBones Twist Sticks Rawhide-Free Dog Treats, Peanut Butter, 50 Count",c:"Pets",e:"🐾",dt:"Dec 11",r:1796994019470,l:"https://www.amazon.com/dp/B0787JNJTX",img:"img/B0787JNJTX.jpg"},
 {t:"REFRESHD Freeze Dried Sour Candies",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 11",r:1796992219418,l:"https://www.amazon.com/dp/B0HJ92RRBM",img:"img/B0HJ92RRBM.jpg"},
 {t:"Beef Tallow Hydrating Balms",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796992219418,l:"https://www.amazon.com/dp/B0FZLXWX29",img:"img/B0FZLXWX29.jpg"},
-{t:"Frida Electric NoseFrida Nasal Aspirator for Baby & Toddler, Essential",c:"Baby",e:"👶",dt:"Dec 11",r:1796992219418,l:"https://www.amazon.com/dp/B0DSCJW89Z",img:"img/B0DSCJW89Z.jpg"},
 ];
