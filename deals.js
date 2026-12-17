@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CAROTE Non-Stick Cookware Sets",c:"Kitchen",e:"🍳",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HKFBL144",img:"img/B0HKFBL144.jpg"},
 {t:"LEGO Pokemon Eevees",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FMYXQVSQ",img:"img/B0FMYXQVSQ.jpg"},
 {t:"PRICE DROP+ CLIP COUPON",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G34BCGW4",img:"img/B0G34BCGW4.jpg"},
 {t:"Birthday Christmas Gifts for Women #ad",c:"Fashion",e:"🎄",n:"50% off with code I2W5FAQ3",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GKDN87TP",img:"img/B0GKDN87TP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Amy&Benton Heart Glasses Party Favors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796943619800,l:"https://www.amazon.com/dp/B0FZBPY9WN",img:"img/B0FZBPY9WN.jpg"},
 {t:"JOYIN Christmas Snowman Bathroom Sets",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 10",r:1796943619800,l:"https://www.amazon.com/dp/B0H5VVJT7L",img:"img/B0H5VVJT7L.jpg"},
 {t:"Sipaya Womens Lace Sundresses",c:"Fashion",e:"👗",n:"Use code TCC3DHVW",dt:"Dec 10",r:1796943619800,l:"https://www.amazon.com/dp/B0HK71CG2S",img:"img/B0HK71CG2S.jpg"},
-{t:"Shahidas Yellow Polypropylene Ropes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796943619800,l:"https://www.amazon.com/dp/B0H4G9FTC9",img:"img/B0H4G9FTC9.jpg"},
 ];
