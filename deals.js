@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"65W USB-C Fast Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HH8VG13V",img:"img/B0HH8VG13V.jpg"},
 {t:"MANSCAPED Power Shave Gels",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DG9PVTC5",img:"img/B0DG9PVTC5.jpg"},
 {t:"Melissa & Doug Blockables Town Connectable Wooden Building Blocks",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D7NKNJDG",img:"img/B0D7NKNJDG.jpg"},
 {t:"Electric Ceramic Glass Cooktops",c:"Home",e:"🏠",n:"Use code T47VBNPU",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H5WDCZ8K",img:"img/B0H5WDCZ8K.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mens Athletic Running Shorts Zipper Pockets 9 in/7 in/5 Workout Gym",c:"Fashion",e:"👗",n:"58% off with code LNWL7OMD",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B09XQVCZ8B",img:"img/B09XQVCZ8B.jpg"},
 {t:"Bliss Mini Face Serum Kit - 3-Pack Skincare Collection - Cruelty-Free Vegan",c:"Beauty",e:"💄",dt:"Dec 11",r:1796995819448,l:"https://www.amazon.com/dp/B0CGZP3NLR",img:"img/B0CGZP3NLR.jpg"},
 {t:"JEAYYDSI Outdoor Christmas Lights",c:"Home",e:"🎄",n:"Clip the 40% coupon",dt:"Dec 11",r:1796995819448,l:"https://www.amazon.com/dp/B0DXFVQNNX",img:"img/B0DXFVQNNX.jpg"},
-{t:"Bliss Bright Idea Serum + Vitamin C Dark Spot Treatment, Amazon Exclusive",c:"Beauty",e:"💄",dt:"Dec 11",r:1796995819448,l:"https://www.amazon.com/dp/B0H7Z3JHP8",img:"img/B0H7Z3JHP8.jpg"},
 ];
