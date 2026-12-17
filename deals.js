@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"tarte maracuja juicy lip & cheek shift – pH-Powered Lip Gloss Balm with Vitamin E & Hyaluronic Acid for",c:"Health",e:"💊",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DPDP7LQ2",img:"img/B0DPDP7LQ2.jpg"},
 {t:"Cedar Christmas Tree Stakes",c:"Home",e:"🎄",n:"50% off with code 0YS3P0A5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HR9B1JQK",img:"img/B0HR9B1JQK.jpg"},
 {t:"Kenneth Cole Black All Over Body Spray for Men, 6.0 Fl. Oz",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B00RZUO1W6",img:"img/B00RZUO1W6.jpg"},
 {t:"Drunk Elephant Lippe Balm - 3.7 g/.13 oz - Nourishing Lip Balm - Clean Clinical Skincare - Cruelty-Free -",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CN3QNN3T",img:"img/B0CN3QNN3T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Kodiak Power Cakes Chocolate Chip Pancake & Waffle Mix, High Protein, 6pk",c:"Grocery",e:"🛒",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B07F44C5GG",img:"img/B07F44C5GG.jpg"},
 {t:"Womens Collared Sweaters",c:"Fashion",e:"👗",n:"40% off with code Y9TFMXZE",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B0HKS37MH8",img:"img/B0HKS37MH8.jpg"},
 {t:"Add 2 & CLIP coupon",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B019QROV9S",img:"img/B019QROV9S.jpg"},
-{t:"Whimsical Christmas Tree",c:"Home",e:"🎄",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B0HV2XZFGX",img:"img/B0HV2XZFGX.jpg"},
 ];
