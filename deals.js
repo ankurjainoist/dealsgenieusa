@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mud Pie Black Marble Dip Trays",c:"Home",e:"🏠",n:"Clip the 41% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CN853MK8",img:"img/B0CN853MK8.jpg"},
 {t:"Ninja Blast Portable Blenders",c:"Kitchen",e:"🍳",dt:"Dec 17",l:"https://www.amazon.com/dp/B0C2FRWBD6",img:"img/B0C2FRWBD6.jpg"},
 {t:"BLACK+DECKER Rice Cookers",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B016Y8JSK4",img:"img/B016Y8JSK4.jpg"},
 {t:"ADMD Sweet Romantic Perfumes",c:"Beauty",e:"💄",n:"Use code TKQR5521",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FZ1WZ96S",img:"img/B0FZ1WZ96S.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"ROTTOGOON Floor Lamps with Charging Station",c:"Home",e:"🏠",n:"Use code QCWVX3ZC",dt:"Dec 11",r:1797004819414,l:"https://www.amazon.com/dp/B0D31Y1R6X",img:"img/B0D31Y1R6X.jpg"},
 {t:"HAPBEAR Exercise Balls with Resistance Bands",c:"Home",e:"🏠",n:"Use code SJJJT2CR",dt:"Dec 11",r:1797004819414,l:"https://www.amazon.com/dp/B0FWK11919",img:"img/B0FWK11919.jpg"},
 {t:"Squishmallows Original 8in Capybara and Jam FlipAMallows – Official Jazwares Flippable Plush (Little)",c:"Home",e:"🏠",dt:"Dec 11",r:1797004819414,l:"https://www.amazon.com/dp/B0DK7X95CY",img:"img/B0DK7X95CY.jpg"},
-{t:"ShineJack Electric Suction Cup Lifters",c:"Home",e:"🏠",n:"40% off with code HOPH256H",dt:"Dec 11",r:1797003019743,l:"https://www.amazon.com/dp/B0F9WFMPVK",img:"img/B0F9WFMPVK.jpg"},
 ];
