@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Apple AirPods Pro 3",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FQFB8FMG",img:"img/B0FQFB8FMG.jpg"},
 {t:"SEYTUFU Montessori Busy Boards",c:"Home",e:"🏠",n:"Use code BIG50CODE",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G1C9JKR1",img:"img/B0G1C9JKR1.jpg"},
 {t:"Joyroom 125W USB-C Car Chargers",c:"Auto",e:"🚗",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H1H7Z41G",img:"img/B0H1H7Z41G.jpg"},
 {t:"Filtered Rain Shower Head with Handheld Combo High Pressure 12 Rainfall Shower Heads & Hidden Detachable Wand",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H9QRSWH3",img:"img/B0H9QRSWH3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STANLEY Heritage Classic Vacuum 1.1 qt Bottle with Handle, Hammertone Green",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B000FZX93K",img:"img/B000FZX93K.jpg"},
 {t:"4 Pcs Velvet Christmas Stockings, Bow Embroidery, Burgundy,Green",c:"Home",e:"🎄",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0HDTJ3V9R",img:"img/B0HDTJ3V9R.jpg"},
 {t:"HOLYOO Breastmilk Coolers",c:"Home",e:"🏠",n:"50% off with code H231X5QI",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0H3V3SYV1",img:"img/B0H3V3SYV1.jpg"},
-{t:"Top Loader Binder 9 Pocket, Card Binder Holds 360 Cards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0H94VWLGX",img:"img/B0H94VWLGX.jpg"},
 ];
