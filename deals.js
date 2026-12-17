@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PINOZE Propane Torch Weed Burners",c:"Home",e:"🏠",n:"40% off with code 1NV9XVE8",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DQYGVTXT",img:"img/B0DQYGVTXT.jpg"},
 {t:"Board Game Dining Tables",c:"Home",e:"🏠",n:"Use code QVWURGZ4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F5HM4RJW",img:"img/B0F5HM4RJW.jpg"},
 {t:"PowerStep Pinnacle Orthotics (Pink)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B00QGB3F8G",img:"img/B00QGB3F8G.jpg"},
 {t:"Barbie Pizza Shop Playset",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G43VV6DL",img:"img/B0G43VV6DL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Lollipop Pathway Lights",c:"Home",e:"🎄",n:"Use code CLK3CCA6",dt:"Dec 10",r:1796931020396,l:"https://www.amazon.com/dp/B0H32RXMKD",img:"img/B0H32RXMKD.jpg"},
 {t:"NY Threads Premium Soft Robes for Women with Hood Plush Fleece Bathrobe",c:"Fashion",e:"👗",dt:"Dec 10",r:1796931020396,l:"https://www.amazon.com/dp/B08KLGNSYV",img:"img/B08KLGNSYV.jpg"},
 {t:"Disney Frozen II Slushy Treat Maker Includes Slushy Unit, Ice Shaver, Ice Cube Molds, Ice Bucket, Slushy Cup",c:"Home",e:"🏠",dt:"Dec 10",r:1796929219665,l:"https://www.amazon.com/dp/B07VCG32W6",img:"img/B07VCG32W6.jpg"},
-{t:"Christmas Garland Real Touch Cedar Garland Extra Full Large Cedar Branches 9ft Thick Realistic Greenery Pine",c:"Home",e:"🎄",n:"Use code SPYXZW1202",dt:"Dec 10",r:1796929219665,l:"https://www.amazon.com/dp/B0FLD85HZ6",img:"img/B0FLD85HZ6.jpg"},
 ];
