@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Anysun Smart Robot Dogs",c:"Pets",e:"🐾",n:"Use code F13P4M7D",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HDT1NJNW",img:"img/B0HDT1NJNW.jpg"},
 {t:"SensaJoy Baby Fruit Feeders with Teethers",c:"Baby",e:"👶",n:"40% off with code SBZDJKZ3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HKRDGMZD",img:"img/B0HKRDGMZD.jpg"},
 {t:"CAROTE 15-Piece Knife Set, Kitchen Knife Set with Block Sharpener, Cream",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DB7Y69T4",img:"img/B0DB7Y69T4.jpg"},
 {t:"Crawling Crab Baby Toys",c:"Baby",e:"👶",n:"50% off with code 2X6ZGH2J",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GWR2ZF6B",img:"img/B0GWR2ZF6B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"IMPRESA Coffee Machine Descaler Tablets",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 10",r:1796954419491,l:"https://www.amazon.com/dp/B0HFKVJ9XP",img:"img/B0HFKVJ9XP.jpg"},
 {t:"Renergy Ear Wax Removal Kits",c:"Home",e:"🏠",n:"Use code 8AZ35OFF",dt:"Dec 10",r:1796954419491,l:"https://www.amazon.com/dp/B0HSBFXFRL",img:"img/B0HSBFXFRL.jpg"},
 {t:"Christmas Balloon Arch Garland Kits",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 10",r:1796954419491,l:"https://www.amazon.com/dp/B0FLHKHP3Q",img:"img/B0FLHKHP3Q.jpg"},
-{t:"Melissa & Doug Mine to Love Luke & Lucy Realistic Twin Baby Dolls (15-inch) - Dolls and Accessories with",c:"Baby",e:"👶",dt:"Dec 10",r:1796952619693,l:"https://www.amazon.com/dp/B08LG2Q5S7",img:"img/B08LG2Q5S7.jpg"},
 ];
