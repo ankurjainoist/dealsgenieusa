@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nidkoud Hydrocolloid Wound Dressings",c:"Home",e:"🏠",n:"50% off with code 4HYXU0VX",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FZQXLS4V",img:"img/B0FZQXLS4V.jpg"},
 {t:"VQU Car Radios (Chevy Silverado/Tahoe)",c:"Auto",e:"🚗",n:"Use code T8PN990U",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FV8BVWDP",img:"img/B0FV8BVWDP.jpg"},
 {t:"Zak Designs Bluey 30oz Spill-Proof Insulated Stainless Steel Travel Tumbler",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FT78XVH6",img:"img/B0FT78XVH6.jpg"},
 {t:"G4Free Fleece Lined Joggers",c:"Home",e:"🏠",n:"Use code 2DL6ND51",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FH53CT4V",img:"img/B0FH53CT4V.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Instant Pot Vortex Plus Mini Air Fryers",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797026419463,l:"https://www.amazon.com/dp/B08R6KMBQT",img:"img/B08R6KMBQT.jpg"},
 {t:"Business Accounts!",c:"Home",e:"🏠",dt:"Dec 11",r:1797026419463,l:"https://www.amazon.com/dp/B07T9MBNTT",img:"img/B07T9MBNTT.jpg"},
 {t:"Kids Smartphone Toys (Pink)",c:"Toys",e:"🧸",n:"40% off with code Y3816KE5",dt:"Dec 11",r:1797026419463,l:"https://www.amazon.com/dp/B0F8NB1J6T",img:"img/B0F8NB1J6T.jpg"},
-{t:"Lenny & Larrys Protein Pretzels",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797026419463,l:"https://www.amazon.com/dp/B0FR51G6XY",img:"img/B0FR51G6XY.jpg"},
 ];
