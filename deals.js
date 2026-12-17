@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Furbo Mini 360° Pet Camera w/AI Alerts & Cloud Recording, Subscribescription Req",c:"Pets",e:"🐾",n:"Subscribe & Save available",dt:"Dec 17",l:"https://www.amazon.com/dp/B0F8LGB7VR",img:"img/B0F8LGB7VR.jpg"},
 {t:"Liquid Death Soda Alternative - Rootbeer Wrath, 10 Calories, 2g Sugar, No Caffeine, No Artificial Colors or",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DPXTMSHN",img:"img/B0DPXTMSHN.jpg"},
 {t:"Whirlpool Refrigerator Air Filters (6-Pack)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G1XH9BPQ",img:"img/B0G1XH9BPQ.jpg"},
 {t:"Comfy Cubs Silicone Baby Spoons Set 6-Pack Blush - Flexible Baby Spoons",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GGDKB9R6",img:"img/B0GGDKB9R6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Tree Picks & Sprays",c:"Home",e:"🎄",dt:"Dec 10",r:1796956219629,l:"https://www.amazon.com/dp/B0FC662F4W",img:"img/B0FC662F4W.jpg"},
 {t:"Apple Watch SE (2nd Gen) [GPS 40mm] Smartwatch with Starlight",c:"Electronics",e:"🔌",dt:"Dec 10",r:1796956219629,l:"https://www.amazon.com/dp/B0DGJ73CFS",img:"img/B0DGJ73CFS.jpg"},
 {t:"Duludulu Christmas Diamond Art Kits",c:"Kids",e:"🎄",n:"40% off with code XWM7AOQY",dt:"Dec 10",r:1796956219629,l:"https://www.amazon.com/dp/B0HQGKYFG2",img:"img/B0HQGKYFG2.jpg"},
-{t:"Roadbox Mens Ugly Christmas Sweater - Funny Long Sleeve Crew Neck Pullover for Women Holiday Sweatshirts",c:"Fashion",e:"🎄",dt:"Dec 10",r:1796956219629,l:"https://www.amazon.com/dp/B0DB8HQKZ1",img:"img/B0DB8HQKZ1.jpg"},
 ];
