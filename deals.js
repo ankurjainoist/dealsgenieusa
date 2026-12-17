@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Smart Watches for Women (Purple)",c:"Electronics",e:"🔌",n:"Use code O25MDKAN",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FGQDQ8SZ",img:"img/B0FGQDQ8SZ.jpg"},
 {t:"Lamicall Tesla Phone Mounts",c:"Home",e:"🏠",n:"Use code LAMVHTC01",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H7WWBTP2",img:"img/B0H7WWBTP2.jpg"},
 {t:"Skip Hop x Blippi & Meekah Baby Snack Container Mealtime Snack Cup, BPA-Free & Phthalate-Free, Holds 7.5oz.",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GY1VY5LC",img:"img/B0GY1VY5LC.jpg"},
 {t:"16oz/470ml Glass Olive Oil Sprayer for Cooking",c:"Home",e:"🏠",n:"Use code KPRVP2L5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HH3VCVT5",img:"img/B0HH3VCVT5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CRAFTZONE Magnetic Pickup Tools",c:"Tools",e:"🔧",n:"Use code T99ZULBE",dt:"Dec 11",r:1797001219556,l:"https://www.amazon.com/dp/B0BXDDK15Q",img:"img/B0BXDDK15Q.jpg"},
 {t:"Potion Kit for Kids, 24 DIY Wizard Potion Bottles Making Craft Set",c:"Kitchen",e:"🍳",n:"40% off with code 4LH0R9ZN",dt:"Dec 11",r:1797001219556,l:"https://www.amazon.com/dp/B0H9RWN69V",img:"img/B0H9RWN69V.jpg"},
 {t:"IPL Laser Hair Removal Devices",c:"Beauty",e:"💄",n:"Use code JMPVMAR0",dt:"Dec 11",r:1796999419435,l:"https://www.amazon.com/dp/B0FV2WQ2CM",img:"img/B0FV2WQ2CM.jpg"},
-{t:"BJPKPK 20oz Coffee Tumbler with Lid & Straw, Insulated Stainless Steel Mug",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1796999419435,l:"https://www.amazon.com/dp/B096RTD281",img:"img/B096RTD281.jpg"},
 ];
