@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Learning Resources MathLink Cubes Kindergarten Math Activity Set",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B09SVVDZLP",img:"img/B09SVVDZLP.jpg"},
 {t:"FYDEE Electric Spin Scrubbers",c:"Home",e:"🏠",n:"50% off with code EX2QHSGP",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHMXSCNL",img:"img/B0HHMXSCNL.jpg"},
 {t:"Portable Electric Espresso Machines",c:"Home",e:"🏠",n:"Use code C7Q8XXLF",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FQBRR74M",img:"img/B0FQBRR74M.jpg"},
 {t:"CYMBIOTIKA Irish Sea Moss Supplements",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FC9TWSJV",img:"img/B0FC9TWSJV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"C9 Christmas Lights Outdoor",c:"Home",e:"🎄",n:"50% off with code A9BDX9SO",dt:"Dec 10",r:1796925619847,l:"https://www.amazon.com/dp/B0CKFBV479",img:"img/B0CKFBV479.jpg"},
 {t:"Dalattin LED Matrix Panel Signs",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 10",r:1796925619847,l:"https://www.amazon.com/dp/B0FGJDML35",img:"img/B0FGJDML35.jpg"},
 {t:"Espresso Machine with Milk Frother",c:"Home",e:"🏠",n:"50% off with code 1RBIBOQK",dt:"Dec 10",r:1796925619847,l:"https://www.amazon.com/dp/B0GY74JMX3",img:"img/B0GY74JMX3.jpg"},
-{t:"19pcs Red Christmas Table Runner Set",c:"Home",e:"🎄",n:"50% off with code KHC9XO1Y",dt:"Dec 10",r:1796923819670,l:"https://www.amazon.com/dp/B0HFLW1VYT",img:"img/B0HFLW1VYT.jpg"},
 ];
