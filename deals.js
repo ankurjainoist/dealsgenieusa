@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3 Pack Pee Pads & Puppy Blanket",c:"Pets",e:"🐾",n:"50% off with code TCU6WZW0",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HB4PS45V",img:"img/B0HB4PS45V.jpg"},
 {t:"Thymes Electric Oil DiffUser Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B08CVRZJQZ",img:"img/B08CVRZJQZ.jpg"},
 {t:"Hyaluronic Acid Collagen Powders",c:"Home",e:"🏠",n:"Use code WUF4DY09",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H2VZHPH1",img:"img/B0H2VZHPH1.jpg"},
 {t:"Freelander D2 Pocket Folding Knives",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HCH74V6F",img:"img/B0HCH74V6F.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Story of Seasons: Grand Bazaar Games",c:"Home",e:"🏠",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B0F2PPWWMX",img:"img/B0F2PPWWMX.jpg"},
 {t:"Smart Outdoor Christmas Trees",c:"Electronics",e:"🎄",n:"Use code WFUO9FN6",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B0DJX8P6JQ",img:"img/B0DJX8P6JQ.jpg"},
 {t:"McCormick Cinnamon Sticks",c:"Home",e:"🏠",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B001PQOAN6",img:"img/B001PQOAN6.jpg"},
-{t:"Pink Magnetic Dart Boards",c:"Home",e:"🏠",n:"Use code T2O7I5L8",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0DXCTBH7J",img:"img/B0DXCTBH7J.jpg"},
 ];
