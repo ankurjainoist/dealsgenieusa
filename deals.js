@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CAROTE 15-Piece Knife Set, Kitchen Knife Set with Block Sharpener, Cream",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DB7Y69T4",img:"img/B0DB7Y69T4.jpg"},
 {t:"Crawling Crab Baby Toys",c:"Baby",e:"👶",n:"50% off with code 2X6ZGH2J",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GWR2ZF6B",img:"img/B0GWR2ZF6B.jpg"},
 {t:"Magic Water Elf DIY Squishy Kits",c:"Toys",e:"🧸",n:"Use code ZBNC5YG6",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3T5FZ69",img:"img/B0H3T5FZ69.jpg"},
 {t:"Drunk Elephant Virgin Marula Luxury Facial Oil - 15 ml/.5 fl oz - Face Oil - Clean Clinical Skincare -",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0764N3QN1",img:"img/B0764N3QN1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Balloon Arch Garland Kits",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 10",r:1796954419491,l:"https://www.amazon.com/dp/B0FLHKHP3Q",img:"img/B0FLHKHP3Q.jpg"},
 {t:"Melissa & Doug Mine to Love Luke & Lucy Realistic Twin Baby Dolls (15-inch) - Dolls and Accessories with",c:"Baby",e:"👶",dt:"Dec 10",r:1796952619693,l:"https://www.amazon.com/dp/B08LG2Q5S7",img:"img/B08LG2Q5S7.jpg"},
 {t:"9 Pcs Light Up Christmas Village Set",c:"Home",e:"🎄",n:"40% off with code MTM80S65",dt:"Dec 10",r:1796952619693,l:"https://www.amazon.com/dp/B0FG7DV6JT",img:"img/B0FG7DV6JT.jpg"},
-{t:"Athlefit Knee High Boots (Brown)",c:"Home",e:"🏠",n:"45% off with code KPANM326",dt:"Dec 10",r:1796952619693,l:"https://www.amazon.com/dp/B0GSDNRPPB",img:"img/B0GSDNRPPB.jpg"},
 ];
