@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PRICE DROP+ CLIP COUPON",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G34BCGW4",img:"img/B0G34BCGW4.jpg"},
 {t:"Birthday Christmas Gifts for Women #ad",c:"Fashion",e:"🎄",n:"50% off with code I2W5FAQ3",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GKDN87TP",img:"img/B0GKDN87TP.jpg"},
 {t:"Wine Bottle Opener, Easy to Use, Perfect #ad",c:"Kitchen",e:"🍳",n:"60% off with code NCFCQYPG",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FLF19DDQ",img:"img/B0FLF19DDQ.jpg"},
 {t:"Initial Travel Toiletry Bag--2 Pcs",c:"Home",e:"🏠",n:"54% off with code 5725INUD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FPD8MCNN",img:"img/B0FPD8MCNN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Sipaya Womens Lace Sundresses",c:"Fashion",e:"👗",n:"Use code TCC3DHVW",dt:"Dec 10",r:1796943619800,l:"https://www.amazon.com/dp/B0HK71CG2S",img:"img/B0HK71CG2S.jpg"},
 {t:"Shahidas Yellow Polypropylene Ropes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796943619800,l:"https://www.amazon.com/dp/B0H4G9FTC9",img:"img/B0H4G9FTC9.jpg"},
 {t:"Bag Charm for Women Purse Charms for Handbags",c:"Fashion",e:"👗",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0GR9Q6CKK",img:"img/B0GR9Q6CKK.jpg"},
-{t:"Ufimcit Compression Knee Sleeves",c:"Health",e:"💊",n:"Clip the 50% coupon",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0GR98PZ4S",img:"img/B0GR98PZ4S.jpg"},
 ];
