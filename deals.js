@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lite-Brite - Colorpop Toy Story 5",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FPST7LPM",img:"img/B0FPST7LPM.jpg"},
 {t:"GobiDex 108PCS Magnetic Building Blocks with 8PCS Magnetic Action Figures",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FKBJNCPJ",img:"img/B0FKBJNCPJ.jpg"},
 {t:"Learning Resources Rock n Gem Surprise",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B07P8WBK9F",img:"img/B07P8WBK9F.jpg"},
 {t:"MWE 43 Inch 4K Digital Signage Displays",c:"Home",e:"🏠",n:"50% off with code NAVYX82V",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CRKZQV66",img:"img/B0CRKZQV66.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"1X/20X Makeup Mirror with Lights, Magnifying Vanity Mirror, Lighted Mirror",c:"Beauty",e:"💄",n:"Use code XFOAW131",dt:"Dec 10",r:1796963419835,l:"https://www.amazon.com/dp/B0HG1FRSHJ",img:"img/B0HG1FRSHJ.jpg"},
 {t:"Lighted Travel Makeup Mirror",c:"Beauty",e:"💄",n:"43% off with code 3ZE0YN76",dt:"Dec 10",r:1796963419835,l:"https://www.amazon.com/dp/B0H1WJK97J",img:"img/B0H1WJK97J.jpg"},
 {t:"Hobo Bag for Women",c:"Fashion",e:"👗",n:"50% off with code LQNBS5LZ",dt:"Dec 10",r:1796961619784,l:"https://www.amazon.com/dp/B0HNJHZ9YV",img:"img/B0HNJHZ9YV.jpg"},
-{t:"Kids Light Up Golf Sets",c:"Kids",e:"🎨",n:"Use code KLD6G5RC",dt:"Dec 10",r:1796961619784,l:"https://www.amazon.com/dp/B0GYCYYQ2B",img:"img/B0GYCYYQ2B.jpg"},
 ];
