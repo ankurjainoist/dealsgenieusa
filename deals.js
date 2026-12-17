@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kynstar Golf Training Aids",c:"Home",e:"🏠",n:"50% off with code K1SS8IE3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GY8PS2FY",img:"img/B0GY8PS2FY.jpg"},
 {t:"Silicone Cooking Spoon Spatulas (Grey)",c:"Home",e:"🏠",n:"Use code LGOCR2Z5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H8HFBF6C",img:"img/B0H8HFBF6C.jpg"},
 {t:"STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Chili Red",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DQY7FHQ1",img:"img/B0DQY7FHQ1.jpg"},
 {t:"PhoSwift Inkless Thermal Printers",c:"Home",e:"🏠",n:"50% off with code 5BP9FE8N",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HV1ZYVWM",img:"img/B0HV1ZYVWM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Electric Scooters for Kids",c:"Kids",e:"🎨",n:"Use code TKB03YZH",dt:"Dec 10",r:1796950819658,l:"https://www.amazon.com/dp/B0FM8979GM",img:"img/B0FM8979GM.jpg"},
 {t:"HOTBANANA Invisible CLIP-In Hair Extensions",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796949019696,l:"https://www.amazon.com/dp/B0DTQ2PTRX",img:"img/B0DTQ2PTRX.jpg"},
 {t:"Portable Diaper Changing Pads",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 10",r:1796949019696,l:"https://www.amazon.com/dp/B0DF6MMPW8",img:"img/B0DF6MMPW8.jpg"},
-{t:"Nikimotorsport Power Window Switches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796949019696,l:"https://www.amazon.com/dp/B0F4MFFQ4Q",img:"img/B0F4MFFQ4Q.jpg"},
 ];
