@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Birthday Christmas Gifts for Women #ad",c:"Fashion",e:"🎄",n:"50% off with code I2W5FAQ3",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GKDN87TP",img:"img/B0GKDN87TP.jpg"},
 {t:"Wine Bottle Opener, Easy to Use, Perfect #ad",c:"Kitchen",e:"🍳",n:"60% off with code NCFCQYPG",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FLF19DDQ",img:"img/B0FLF19DDQ.jpg"},
 {t:"Initial Travel Toiletry Bag--2 Pcs",c:"Home",e:"🏠",n:"54% off with code 5725INUD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FPD8MCNN",img:"img/B0FPD8MCNN.jpg"},
 {t:"Black Mirror Frame Border Wood Grain Peel and Stick #ad",c:"Home",e:"🏠",n:"60% off with code BADKAWIV",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H38YP1TC",img:"img/B0H38YP1TC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Shahidas Yellow Polypropylene Ropes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796943619800,l:"https://www.amazon.com/dp/B0H4G9FTC9",img:"img/B0H4G9FTC9.jpg"},
 {t:"Bag Charm for Women Purse Charms for Handbags",c:"Fashion",e:"👗",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0GR9Q6CKK",img:"img/B0GR9Q6CKK.jpg"},
 {t:"Ufimcit Compression Knee Sleeves",c:"Health",e:"💊",n:"Clip the 50% coupon",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0GR98PZ4S",img:"img/B0GR98PZ4S.jpg"},
-{t:"Toddler Floor Bed, No Assembly Needed, Super Soft Foam Kids Floor Bed",c:"Baby",e:"👶",n:"30% off with code WAXROQVG",dt:"Dec 10",r:1796941819822,l:"https://www.amazon.com/dp/B0FJRWR16M",img:"img/B0FJRWR16M.jpg"},
 ];
