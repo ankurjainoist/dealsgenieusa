@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Magnetic Blocks Travel Set",c:"Toys",e:"🧸",n:"50% off with code JHZG09S3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HM38R1QQ",img:"img/B0HM38R1QQ.jpg"},
 {t:"Ussybaby Musical Turtles",c:"Home",e:"🏠",n:"53% off with code 60ZWQK9Y",dt:"Dec 17",l:"https://www.amazon.com/dp/B0C2H81QCY",img:"img/B0C2H81QCY.jpg"},
 {t:"Wooden Train Set, Magnetic Pink Unicorn Toys Train Track",c:"Toys",e:"🧸",n:"50% off with code C6T3UZVQ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR43D36M",img:"img/B0GR43D36M.jpg"},
 {t:"Papablic Glass Breastmilk Pitchers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GVCLPZT2",img:"img/B0GVCLPZT2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"3 Tier Rolling Storage Carts",c:"Home",e:"🏠",n:"Use code XO4HBSAE",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0HSXJTTTM",img:"img/B0HSXJTTTM.jpg"},
 {t:"PRETTYGARDEN Knit Button Cardigans",c:"Home",e:"🏠",n:"Use code 5T1YRJG0",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0H5PNTTNH",img:"img/B0H5PNTTNH.jpg"},
 {t:"Mefirt Over-the-Door Shoe Organizers",c:"Home",e:"🏠",n:"Use code 4NKJKCW1",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0DWX1LZSZ",img:"img/B0DWX1LZSZ.jpg"},
-{t:"Red Light Therapy Belts",c:"Health",e:"💊",n:"Use code 3P9NLMID",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B0GJ3YBPCB",img:"img/B0GJ3YBPCB.jpg"},
 ];
