@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WORKPRO 20-in-1 Electric Screwdrivers",c:"Tools",e:"🔧",n:"Use code 8SKBQ34D",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FRMCJKJ9",img:"img/B0FRMCJKJ9.jpg"},
 {t:"AMANEER RGB Outdoor LED Lights",c:"Home",e:"🏠",n:"50% off with code V0VCM8D5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HC7CM7Z3",img:"img/B0HC7CM7Z3.jpg"},
 {t:"Personalized Knit Christmas Stockings",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0B8YYCHRW",img:"img/B0B8YYCHRW.jpg"},
 {t:"Melissa & Doug Forest Friends Touch & Feel Wooden Puzzle, 5-Piece Chunky Toddler Puzzles with Animals &",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FJV13V7Y",img:"img/B0FJV13V7Y.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"3-Piece Bed Sheet Set, 16 in Deep Pocket",c:"Home",e:"🏠",dt:"Dec 11",r:1797012019698,l:"https://www.amazon.com/dp/B0CNRX7KCV",img:"img/B0CNRX7KCV.jpg"},
 {t:"Sabrent USB-C Hubs",c:"Home",e:"🏠",n:"Use code 1YJNCA7U",dt:"Dec 11",r:1797012019698,l:"https://www.amazon.com/dp/B0FHMJVHX7",img:"img/B0FHMJVHX7.jpg"},
 {t:"Happy Curves Electric Bikini Trimmers",c:"Beauty",e:"💄",dt:"Dec 11",r:1797012019698,l:"https://www.amazon.com/dp/B0F3Q4XSMC",img:"img/B0F3Q4XSMC.jpg"},
-{t:"Insect Collection Building Toys",c:"Toys",e:"🧸",n:"50% off with code 15GH06EN",dt:"Dec 11",r:1797010219544,l:"https://www.amazon.com/dp/B0FD3LSR7B",img:"img/B0FD3LSR7B.jpg"},
 ];
