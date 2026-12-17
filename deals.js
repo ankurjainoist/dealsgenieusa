@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WestinghoUse Roku TV Projectors",c:"Electronics",e:"🔌",n:"Use code WH3Q10IS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMGQ6ZV",img:"img/B0HHMGQ6ZV.jpg"},
 {t:"Stainless Steel Baby Bottles",c:"Baby",e:"👶",n:"40% off with code ING13B29",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HGLF268D",img:"img/B0HGLF268D.jpg"},
 {t:"BEDELITE Cream Boho Throw Blankets",c:"Beauty",e:"💄",n:"Use code DBGUY4JY",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H1CV4HS8",img:"img/B0H1CV4HS8.jpg"},
 {t:"XBOX Wireless Gaming Headset, Forza Horizon 6 Limited Edition",c:"Games",e:"🎮",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GS74P7VQ",img:"img/B0GS74P7VQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Permanent Outdoor Lights for HoUse, 99ft Smart RGB Christmas Lights",c:"Electronics",e:"🎄",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B0HMMR9SNG",img:"img/B0HMMR9SNG.jpg"},
 {t:"Navobary NAC Supplements 600mg",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 11",r:1796974219570,l:"https://www.amazon.com/dp/B0H5K5XM69",img:"img/B0H5K5XM69.jpg"},
 {t:"medicube Jelly Mist Serum with PDRN Collagen, Glow Facial Mist, 3.38 fl.oz",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 11",r:1796974219570,l:"https://www.amazon.com/dp/B0FPPKK2Z5",img:"img/B0FPPKK2Z5.jpg"},
-{t:"hahaland Montessori Toys 18 Month Old Girl Gifts, Wooden Toddler Toys 2-3",c:"Baby",e:"👶",n:"Use code HAHAWOOD",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0GSVB7B5C",img:"img/B0GSVB7B5C.jpg"},
 ];
