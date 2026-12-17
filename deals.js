@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"XBOX Wireless Gaming Headset, Forza Horizon 6 Limited Edition",c:"Games",e:"🎮",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GS74P7VQ",img:"img/B0GS74P7VQ.jpg"},
 {t:"Fuel Sync Gas Saver Devices",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H9LC2YLC",img:"img/B0H9LC2YLC.jpg"},
 {t:"SIZE MED",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0163O0JOS",img:"img/B0163O0JOS.jpg"},
 {t:"Uspring Christmas 24 Days Countdown Advent Calendar 2026, Musical Wooden Christmas Tree with Classic Music",c:"Home",e:"🎄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DFW2LWG1",img:"img/B0DFW2LWG1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"hahaland Montessori Toys 18 Month Old Girl Gifts, Wooden Toddler Toys 2-3",c:"Baby",e:"👶",n:"Use code HAHAWOOD",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0GSVB7B5C",img:"img/B0GSVB7B5C.jpg"},
 {t:"Mens Moccasin Slippers Memory Foam Fuzzy Cozy HoUse Shoes for Men",c:"Fashion",e:"👗",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0FHHD65D8",img:"img/B0FHHD65D8.jpg"},
 {t:"12PCS Christmas Ball Ornaments, Rustic Christmas Tree Decorations",c:"Home",e:"🎄",n:"Use code 4IAIKOFO",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0HJNVV11N",img:"img/B0HJNVV11N.jpg"},
-{t:"Dong Cheng Brushless Impact Wrenches",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0DCBHQJW3",img:"img/B0DCBHQJW3.jpg"},
 ];
