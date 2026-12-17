@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SWEDISH FISH Mini Glow Ups Strawberry-Watermelon Soft & Chewy Candy, 12 ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DKYKGHVB",img:"img/B0DKYKGHVB.jpg"},
 {t:"Masters of the Universe Chronicles 2026 Movie Battle Cat Figure",c:"Pets",e:"🐾",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FK12X8KT",img:"img/B0FK12X8KT.jpg"},
 {t:"Lite-Brite - Colorpop Toy Story 5",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FPST7LPM",img:"img/B0FPST7LPM.jpg"},
 {t:"GobiDex 108PCS Magnetic Building Blocks with 8PCS Magnetic Action Figures",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FKBJNCPJ",img:"img/B0FKBJNCPJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Brightown Velvet Christmas Ball Ornaments",c:"Home",e:"🎄",n:"Use code AY55ACKD",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0H5Q85LCC",img:"img/B0H5Q85LCC.jpg"},
 {t:"Crayola Brush Tip Acrylic Paint Markers, 10ct, Adult Coloring Marker Set",c:"Kids",e:"🎨",dt:"Dec 10",r:1796963419835,l:"https://www.amazon.com/dp/B0GM1TMGHS",img:"img/B0GM1TMGHS.jpg"},
 {t:"1X/20X Makeup Mirror with Lights, Magnifying Vanity Mirror, Lighted Mirror",c:"Beauty",e:"💄",n:"Use code XFOAW131",dt:"Dec 10",r:1796963419835,l:"https://www.amazon.com/dp/B0HG1FRSHJ",img:"img/B0HG1FRSHJ.jpg"},
-{t:"Lighted Travel Makeup Mirror",c:"Beauty",e:"💄",n:"43% off with code 3ZE0YN76",dt:"Dec 10",r:1796963419835,l:"https://www.amazon.com/dp/B0H1WJK97J",img:"img/B0H1WJK97J.jpg"},
 ];
