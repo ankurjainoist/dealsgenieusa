@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vickerman 50 Pink Italian LED on White Wire - 25 Christmas Single Mold Light Strand - Festive and Unique Pink",c:"Home",e:"🎄",dt:"Dec 17",l:"https://www.amazon.com/dp/B00EB1SYW0",img:"img/B00EB1SYW0.jpg"},
 {t:"MSXTTLY Tesla Phone Mounts",c:"Home",e:"🏠",n:"45% off with code MS1215",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HKWHGPTZ",img:"img/B0HKWHGPTZ.jpg"},
 {t:"YEQOO Kids Smart Phones (Blue)",c:"Electronics",e:"🔌",n:"Use code 9X22YXX1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G3W3HGDN",img:"img/B0G3W3HGDN.jpg"},
 {t:"SAPITAL Drop Safes",c:"Home",e:"🏠",n:"Use code 9A08BUT6",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CRGYG4C7",img:"img/B0CRGYG4C7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"WIFTREY Black 12x12 Picture Frame Set of 18, Multi Photo Frames 12 by 12 Bulk for Wall Hanging or Tabletop",c:"Home",e:"🏠",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0FNRDK394",img:"img/B0FNRDK394.jpg"},
 {t:"3D Ocean Animal Foam Painting Kits",c:"Home",e:"🏠",n:"40% off with code 0WN27G6N",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0GTLK7C71",img:"img/B0GTLK7C71.jpg"},
 {t:"hello Unicorn Aluminum Free Deodorant for Women and Men, 2.6 oz (2 Pack)",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0BLFNXMJ9",img:"img/B0BLFNXMJ9.jpg"},
-{t:"Ms. Rachel My First Learning Farm with Songs, Phrases & Animal Figures",c:"Home",e:"🏠",dt:"Dec 11",r:1796976019426,l:"https://www.amazon.com/dp/B0GH2DHSFH",img:"img/B0GH2DHSFH.jpg"},
 ];
