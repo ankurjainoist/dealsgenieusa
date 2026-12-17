@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"STA-BIL Storage Fuel Stabilizer, 16 oz",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B000JJHNAW",img:"img/B000JJHNAW.jpg"},
 {t:"Evenflo Shyft DualRide Preemie and Infant Car Seat Stroller Combo",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DTXYFBS8",img:"img/B0DTXYFBS8.jpg"},
 {t:"KNKCS Paint Thickness Gauges",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0F8W6N6WG",img:"img/B0F8W6N6WG.jpg"},
 {t:"SWEDISH FISH Mini Glow Ups Strawberry-Watermelon Soft & Chewy Candy, 12 ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DKYKGHVB",img:"img/B0DKYKGHVB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Clear Plastic Storage Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0HJQF3RM9",img:"img/B0HJQF3RM9.jpg"},
 {t:"EUDELE Adhesive Shower Caddies",c:"Home",e:"🏠",n:"Use code YBURTE2A",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0BLSCY6PR",img:"img/B0BLSCY6PR.jpg"},
 {t:"Bluetooth Beanie Hat",c:"Electronics",e:"🔌",n:"54% off with code V5L8EB3Y",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B07L3BWW5W",img:"img/B07L3BWW5W.jpg"},
-{t:"Brightown Velvet Christmas Ball Ornaments",c:"Home",e:"🎄",n:"Use code AY55ACKD",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0H5Q85LCC",img:"img/B0H5Q85LCC.jpg"},
 ];
