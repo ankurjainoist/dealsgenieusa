@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wooden Train Set, Magnetic Pink Unicorn Toys Train Track",c:"Toys",e:"🧸",n:"50% off with code C6T3UZVQ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR43D36M",img:"img/B0GR43D36M.jpg"},
 {t:"Papablic Glass Breastmilk Pitchers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GVCLPZT2",img:"img/B0GVCLPZT2.jpg"},
 {t:"3 Pack Pee Pads & Puppy Blanket",c:"Pets",e:"🐾",n:"50% off with code TCU6WZW0",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HB4PS45V",img:"img/B0HB4PS45V.jpg"},
 {t:"Thymes Electric Oil DiffUser Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B08CVRZJQZ",img:"img/B08CVRZJQZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mefirt Over-the-Door Shoe Organizers",c:"Home",e:"🏠",n:"Use code 4NKJKCW1",dt:"Dec 11",r:1797024619646,l:"https://www.amazon.com/dp/B0DWX1LZSZ",img:"img/B0DWX1LZSZ.jpg"},
 {t:"Red Light Therapy Belts",c:"Health",e:"💊",n:"Use code 3P9NLMID",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B0GJ3YBPCB",img:"img/B0GJ3YBPCB.jpg"},
 {t:"Story of Seasons: Grand Bazaar Games",c:"Home",e:"🏠",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B0F2PPWWMX",img:"img/B0F2PPWWMX.jpg"},
-{t:"Smart Outdoor Christmas Trees",c:"Electronics",e:"🎄",n:"Use code WFUO9FN6",dt:"Dec 11",r:1797022819635,l:"https://www.amazon.com/dp/B0DJX8P6JQ",img:"img/B0DJX8P6JQ.jpg"},
 ];
