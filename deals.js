@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"34 in Extra Long Foldable Wagon with All-Terrain Wheels",c:"Home",e:"🏠",n:"Use code Q9G2BHT8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HFCB78D2",img:"img/B0HFCB78D2.jpg"},
 {t:"Magnetic Phone Holders for Tesla",c:"Home",e:"🏠",n:"50% off with code DC3L85R8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HQCW8S3Z",img:"img/B0HQCW8S3Z.jpg"},
 {t:"Fluffy Sherpa Full Size Comforter Sets, 3 Pieces Buffalo Plaid Bedding",c:"Home",e:"🏠",n:"Use code GENIOSPIN",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3JRMR6W",img:"img/B0H3JRMR6W.jpg"},
 {t:"Arboleaf Smart Scales with Tape Measure",c:"Electronics",e:"🔌",n:"50% off with code QMRBFS0F",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DZCM7NSJ",img:"img/B0DZCM7NSJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Travel Essentials, 6 Ft Flat Extension Cord, Small Power Strip with USB C",c:"Electronics",e:"🔌",n:"40% off with code RQ2GGOGX",dt:"Dec 11",r:1796999419435,l:"https://www.amazon.com/dp/B0HL8C4749",img:"img/B0HL8C4749.jpg"},
 {t:"Womens Winter Puffer Coat Hooded Long Warm Down Jacket",c:"Fashion",e:"👗",n:"58% off with code MDT4DWGQ",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B0HHSGZ4NM",img:"img/B0HHSGZ4NM.jpg"},
 {t:"Mens Softshell Fleece Lined Jacket Lightweight Hooded",c:"Fashion",e:"👗",n:"44% off with code VM7L9B2F",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B0HF7341YN",img:"img/B0HF7341YN.jpg"},
-{t:"Womens Softshell Jacket Fleece Lined Waterproof Hooded Rain Coat",c:"Fashion",e:"👗",n:"42% off with code D8JGCFUA",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B0HDSC8CM9",img:"img/B0HDSC8CM9.jpg"},
 ];
