@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SIZE MED",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0163O0JOS",img:"img/B0163O0JOS.jpg"},
 {t:"Uspring Christmas 24 Days Countdown Advent Calendar 2026, Musical Wooden Christmas Tree with Classic Music",c:"Home",e:"🎄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DFW2LWG1",img:"img/B0DFW2LWG1.jpg"},
 {t:"Infantino Flip 4-in-1 Baby Carrier, Convertible, 8-32 lbs, Gray",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B00M0DWQYI",img:"img/B00M0DWQYI.jpg"},
 {t:"Ensure Max Protein Milk Chocolate Shake, 30g High Protein, 12 Pack",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0791Y2LMB",img:"img/B0791Y2LMB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"12PCS Christmas Ball Ornaments, Rustic Christmas Tree Decorations",c:"Home",e:"🎄",n:"Use code 4IAIKOFO",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0HJNVV11N",img:"img/B0HJNVV11N.jpg"},
 {t:"Dong Cheng Brushless Impact Wrenches",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 11",r:1796972419586,l:"https://www.amazon.com/dp/B0DCBHQJW3",img:"img/B0DCBHQJW3.jpg"},
 {t:"Julep Its Balm Moisturizing Lip Crayon 2PC Set, Vintage Mauve, Brandy Wine",c:"Kids",e:"🎨",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0H76DV92Y",img:"img/B0H76DV92Y.jpg"},
-{t:"E33R Ear Wax Removal Kits",c:"Home",e:"🏠",n:"Use code MINIXTEC",dt:"Dec 11",r:1796970619630,l:"https://www.amazon.com/dp/B0HKCZWDYM",img:"img/B0HKCZWDYM.jpg"},
 ];
