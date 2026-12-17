@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Silicone Cooking Spoon Spatulas (Grey)",c:"Home",e:"🏠",n:"Use code LGOCR2Z5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H8HFBF6C",img:"img/B0H8HFBF6C.jpg"},
 {t:"STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Chili Red",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DQY7FHQ1",img:"img/B0DQY7FHQ1.jpg"},
 {t:"PhoSwift Inkless Thermal Printers",c:"Home",e:"🏠",n:"50% off with code 5BP9FE8N",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HV1ZYVWM",img:"img/B0HV1ZYVWM.jpg"},
 {t:"medicube Rosemary PDRN Korean Hair Care Set - Shampoo, Conditioner & Serum",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GN2BK41M",img:"img/B0GN2BK41M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"HOTBANANA Invisible CLIP-In Hair Extensions",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796949019696,l:"https://www.amazon.com/dp/B0DTQ2PTRX",img:"img/B0DTQ2PTRX.jpg"},
 {t:"Portable Diaper Changing Pads",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 10",r:1796949019696,l:"https://www.amazon.com/dp/B0DF6MMPW8",img:"img/B0DF6MMPW8.jpg"},
 {t:"Nikimotorsport Power Window Switches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796949019696,l:"https://www.amazon.com/dp/B0F4MFFQ4Q",img:"img/B0F4MFFQ4Q.jpg"},
-{t:"9FT Realistic Cedar Christmas Garlands",c:"Home",e:"🎄",n:"Use code 4FDHCY1I",dt:"Dec 10",r:1796947219655,l:"https://www.amazon.com/dp/B0HSSLZH2Y",img:"img/B0HSSLZH2Y.jpg"},
 ];
