@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stock Your Home 9-Inch Christmas Paper Plates Uncoated, Everyday Disposable Plates, Bulk, White, 500 Count",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07YNT6GLD",img:"img/B07YNT6GLD.jpg"},
 {t:"tarte maracuja juicy lip & cheek shift – pH-Powered Lip Gloss Balm with Vitamin E & Hyaluronic Acid for",c:"Health",e:"💊",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DPDP7LQ2",img:"img/B0DPDP7LQ2.jpg"},
 {t:"Cedar Christmas Tree Stakes",c:"Home",e:"🎄",n:"50% off with code 0YS3P0A5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HR9B1JQK",img:"img/B0HR9B1JQK.jpg"},
 {t:"Kenneth Cole Black All Over Body Spray for Men, 6.0 Fl. Oz",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B00RZUO1W6",img:"img/B00RZUO1W6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BTFBM Fall Fashion Faux Suede Jacket Women Winter Clothing",c:"Fashion",e:"👗",n:"Use code 30JF7N4U",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B0FQ5SNM2L",img:"img/B0FQ5SNM2L.jpg"},
 {t:"Kodiak Power Cakes Chocolate Chip Pancake & Waffle Mix, High Protein, 6pk",c:"Grocery",e:"🛒",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B07F44C5GG",img:"img/B07F44C5GG.jpg"},
 {t:"Womens Collared Sweaters",c:"Fashion",e:"👗",n:"40% off with code Y9TFMXZE",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B0HKS37MH8",img:"img/B0HKS37MH8.jpg"},
-{t:"Add 2 & CLIP coupon",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B019QROV9S",img:"img/B019QROV9S.jpg"},
 ];
