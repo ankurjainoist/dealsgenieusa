@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HydroJug Ease2o Water Bottles (24oz)",c:"Kitchen",e:"🍳",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GN959YW5",img:"img/B0GN959YW5.jpg"},
 {t:"Nidkoud Hydrocolloid Wound Dressings",c:"Home",e:"🏠",n:"50% off with code 4HYXU0VX",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FZQXLS4V",img:"img/B0FZQXLS4V.jpg"},
 {t:"VQU Car Radios (Chevy Silverado/Tahoe)",c:"Auto",e:"🚗",n:"Use code T8PN990U",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FV8BVWDP",img:"img/B0FV8BVWDP.jpg"},
 {t:"Zak Designs Bluey 30oz Spill-Proof Insulated Stainless Steel Travel Tumbler",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FT78XVH6",img:"img/B0FT78XVH6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STANLEY District Pulse Mug, 16 oz, Rouge Plaid",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797028219611,l:"https://www.amazon.com/dp/B0HJBHVX1C",img:"img/B0HJBHVX1C.jpg"},
 {t:"Instant Pot Vortex Plus Mini Air Fryers",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797026419463,l:"https://www.amazon.com/dp/B08R6KMBQT",img:"img/B08R6KMBQT.jpg"},
 {t:"Business Accounts!",c:"Home",e:"🏠",dt:"Dec 11",r:1797026419463,l:"https://www.amazon.com/dp/B07T9MBNTT",img:"img/B07T9MBNTT.jpg"},
-{t:"Kids Smartphone Toys (Pink)",c:"Toys",e:"🧸",n:"40% off with code Y3816KE5",dt:"Dec 11",r:1797026419463,l:"https://www.amazon.com/dp/B0F8NB1J6T",img:"img/B0F8NB1J6T.jpg"},
 ];
