@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Orthotic Arch Support Insoles",c:"Home",e:"🏠",n:"Use code OG9PPSQY",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H82NS522",img:"img/B0H82NS522.jpg"},
 {t:"Open Ear Bone Conduction Earbuds",c:"Electronics",e:"🔌",n:"Use code KCDCFSZL",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HS7M4S6P",img:"img/B0HS7M4S6P.jpg"},
 {t:"25 in Black Wind Chimes",c:"Home",e:"🏠",n:"53% off with code AKL35LU0",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FSZ6KVNT",img:"img/B0FSZ6KVNT.jpg"},
 {t:"Thymes Petite Oil Reed DiffUsers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B074KLPGCP",img:"img/B074KLPGCP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"POSCA PC-1M Water-Based Acrylic Paint Markers, Extra Fine Tip, 21 Count",c:"Kids",e:"🎨",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B071DHGPBP",img:"img/B071DHGPBP.jpg"},
 {t:"ACKIMA 37 in Magnetic Phone Tripods",c:"Home",e:"🏠",n:"40% off with code J65OQWJW",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0FRD6B539",img:"img/B0FRD6B539.jpg"},
 {t:"Portable Misters for Outside Patio, Battery-Powered with 4 Nozzles",c:"Electronics",e:"🔌",dt:"Dec 11",r:1796979619538,l:"https://www.amazon.com/dp/B0GSDLWTLY",img:"img/B0GSDLWTLY.jpg"},
-{t:"AIIR Texture Spray for Hair Women, Dry Texturizing Spray for Fine Hair, 7oz",c:"Beauty",e:"💄",dt:"Dec 11",r:1796979619538,l:"https://www.amazon.com/dp/B08F4JS5XT",img:"img/B08F4JS5XT.jpg"},
 ];
