@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Thymes Petite Oil Reed DiffUsers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B074KLPGCP",img:"img/B074KLPGCP.jpg"},
 {t:"Red Light Therapy Neck Massagers",c:"Health",e:"💊",n:"50% off with code ZHHILLXJ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H38T1WYM",img:"img/B0H38T1WYM.jpg"},
 {t:"Thames & Kosmos Dice Words, Family Strategy Word Game",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DSCLPBRG",img:"img/B0DSCLPBRG.jpg"},
 {t:"ENOMIR Smart Watches",c:"Electronics",e:"🔌",n:"61% off with code S6SBFHGA",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GHQ36GQM",img:"img/B0GHQ36GQM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AIIR Texture Spray for Hair Women, Dry Texturizing Spray for Fine Hair, 7oz",c:"Beauty",e:"💄",dt:"Dec 11",r:1796979619538,l:"https://www.amazon.com/dp/B08F4JS5XT",img:"img/B08F4JS5XT.jpg"},
 {t:"+ bonus gift",c:"Home",e:"🏠",dt:"Dec 11",r:1796979619538,l:"https://www.amazon.com/dp/B0CV3ZJ2PN"},
 {t:"Nabisco Cookies & Crackers Variety Pack, 5 Flavors, 50 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 11",r:1796979619538,l:"https://www.amazon.com/dp/B08F364J7J",img:"img/B08F364J7J.jpg"},
-{t:"Disney Wow! Stuff Hawaiian Chatty Stitch Puppetronic Animatronic Puppet",c:"Home",e:"🏠",dt:"Dec 11",r:1796977819408,l:"https://www.amazon.com/dp/B0H1N8CSQH",img:"img/B0H1N8CSQH.jpg"},
 ];
