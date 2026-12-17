@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AZDOME WiFi Dash Cams",c:"Electronics",e:"🔌",n:"50% off with code E6K8XFGM",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FKH94VVZ",img:"img/B0FKH94VVZ.jpg"},
 {t:"Liteland Electric Nail Drills",c:"Tools",e:"🔧",n:"Use code LGYIYJTO",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HJH99FLH",img:"img/B0HJH99FLH.jpg"},
 {t:"Indi by Kishu Nursing Covers",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BG3KLFFV",img:"img/B0BG3KLFFV.jpg"},
 {t:"Pacific Coast Goose Down Comforters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G2LKQ9NN",img:"img/B0G2LKQ9NN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dishwasher Top Rack Adjuster Kits",c:"Home",e:"🏠",n:"50% off with code R2B5J9YN",dt:"Dec 11",r:1796988619690,l:"https://www.amazon.com/dp/B0HKRDRVT1",img:"img/B0HKRDRVT1.jpg"},
 {t:"SAFEMATE Car Battery Jump Starters",c:"Auto",e:"🚗",n:"Use code 7E68DPG5",dt:"Dec 11",r:1796988619690,l:"https://www.amazon.com/dp/B0DH3Z8Z68",img:"img/B0DH3Z8Z68.jpg"},
 {t:"Cooksir 24 Inch Electric Cooktops",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796988619690,l:"https://www.amazon.com/dp/B0BFL5DDDS",img:"img/B0BFL5DDDS.jpg"},
-{t:"Montessori Wooden Sensory Busy Boards",c:"Home",e:"🏠",n:"Use code K5ACC0IC",dt:"Dec 11",r:1796986819554,l:"https://www.amazon.com/dp/B0H4Y12HTR",img:"img/B0H4Y12HTR.jpg"},
 ];
