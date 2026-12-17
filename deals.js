@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stino iPhone Phone Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FVXY7BZ5",img:"img/B0FVXY7BZ5.jpg"},
 {t:"Air Dry Clay Kits for Kids",c:"Kids",e:"🎨",n:"45% off with code PRF9N9Y8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMP7K6X",img:"img/B0HHMP7K6X.jpg"},
 {t:"Camo Walkie Talkie Watches",c:"Electronics",e:"🔌",n:"Use code 32SJEL0S",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FNLDGQWR",img:"img/B0FNLDGQWR.jpg"},
 {t:"GU Energy, Original Energy Gels, Chocolate Outrage - 24 Count",c:"Grocery",e:"🛒",dt:"Dec 17",l:"https://www.amazon.com/dp/B000CSCRHY",img:"img/B000CSCRHY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Toddler Potty Training Seat: 2- in-1 with 8 Height Levels Anti-Slip",c:"Baby",e:"👶",n:"27% off with code 67RDK1TK",dt:"Dec 11",r:1797013819521,l:"https://www.amazon.com/dp/B0H3L1P294",img:"img/B0H3L1P294.jpg"},
 {t:"Toothbrush Sanitizer Holder",c:"Home",e:"🏠",n:"30% off with code XH9OROKZ",dt:"Dec 11",r:1797013819521,l:"https://www.amazon.com/dp/B0FQNH3D1C",img:"img/B0FQNH3D1C.jpg"},
 {t:"Steamer for Clothes",c:"Home",e:"🏠",n:"57% off with code 3NX5T3HD",dt:"Dec 11",r:1797013819521,l:"https://www.amazon.com/dp/B0HF3Q1JT9",img:"img/B0HF3Q1JT9.jpg"},
-{t:"Precision Vacuum Sealer Machine",c:"Home",e:"🏠",n:"50% off with code MCG1S5P3",dt:"Dec 11",r:1797013819521,l:"https://www.amazon.com/dp/B0HQJ211JR",img:"img/B0HQJ211JR.jpg"},
 ];
