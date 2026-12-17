@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Maple Leaf String Lights Thanksgiving Decorations, Fall Garland Lights String with 35 LED Orange Yellow Green",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D56M66K1",img:"img/B0D56M66K1.jpg"},
 {t:"Jinbla Interactive Cat Ferris Wheels (Pink)",c:"Pets",e:"🐾",n:"50% off with code RKW0Z43M",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H1N9VTM1",img:"img/B0H1N9VTM1.jpg"},
 {t:"Orthotic Arch Support Insoles",c:"Home",e:"🏠",n:"Use code OG9PPSQY",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H82NS522",img:"img/B0H82NS522.jpg"},
 {t:"Open Ear Bone Conduction Earbuds",c:"Electronics",e:"🔌",n:"Use code KCDCFSZL",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HS7M4S6P",img:"img/B0HS7M4S6P.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dorai Home Stone Kitchen Sink Caddy - Diatomaceous Earth Sink Tray with Stainless Steel Feet, Water-Absorbing",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0GPXLV6KM",img:"img/B0GPXLV6KM.jpg"},
 {t:"SKLZ Hit-A-Way Batting Swing Trainer for Baseball and Softball",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0000ATXQI",img:"img/B0000ATXQI.jpg"},
 {t:"POSCA PC-1M Water-Based Acrylic Paint Markers, Extra Fine Tip, 21 Count",c:"Kids",e:"🎨",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B071DHGPBP",img:"img/B071DHGPBP.jpg"},
-{t:"ACKIMA 37 in Magnetic Phone Tripods",c:"Home",e:"🏠",n:"40% off with code J65OQWJW",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0FRD6B539",img:"img/B0FRD6B539.jpg"},
 ];
