@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Silicone Sink Protector Mats",c:"Home",e:"🏠",n:"40% off with code IAKWKX18",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FBX5191S",img:"img/B0FBX5191S.jpg"},
 {t:"Tnight Motion Sensor Ceiling Lights",c:"Home",e:"🏠",n:"Use code ZBBJ89K9",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HD6KWZ6T",img:"img/B0HD6KWZ6T.jpg"},
 {t:"Maple Leaf String Lights Thanksgiving Decorations, Fall Garland Lights String with 35 LED Orange Yellow Green",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D56M66K1",img:"img/B0D56M66K1.jpg"},
 {t:"Jinbla Interactive Cat Ferris Wheels (Pink)",c:"Pets",e:"🐾",n:"50% off with code RKW0Z43M",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H1N9VTM1",img:"img/B0H1N9VTM1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Neakasa Magic 1 Vacuum Steamer with Recycled Steam, 2-Year Protection Plan",c:"Home",e:"🏠",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B0DKFL1T33",img:"img/B0DKFL1T33.jpg"},
 {t:"Frida Mom C-Section Recovery Must Have Kit for Labor, Delivery & Postpartum",c:"Home",e:"🏠",dt:"Dec 11",r:1796983219700,l:"https://www.amazon.com/dp/B09SMRJFXP",img:"img/B09SMRJFXP.jpg"},
 {t:"Dorai Home Stone Kitchen Sink Caddy - Diatomaceous Earth Sink Tray with Stainless Steel Feet, Water-Absorbing",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0GPXLV6KM",img:"img/B0GPXLV6KM.jpg"},
-{t:"SKLZ Hit-A-Way Batting Swing Trainer for Baseball and Softball",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796981419804,l:"https://www.amazon.com/dp/B0000ATXQI",img:"img/B0000ATXQI.jpg"},
 ];
