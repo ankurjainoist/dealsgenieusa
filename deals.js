@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HP OmniBook X Flip AI Laptops",c:"Electronics",e:"🔌",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HS816FG4",img:"img/B0HS816FG4.jpg"},
 {t:"Wet Ones Singles Antibacterial Hand Wipes, Fresh Scent, 24 ct (6 Pack)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07YP7V4KX",img:"img/B07YP7V4KX.jpg"},
 {t:"Kynstar Golf Training Aids",c:"Home",e:"🏠",n:"50% off with code K1SS8IE3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GY8PS2FY",img:"img/B0GY8PS2FY.jpg"},
 {t:"Silicone Cooking Spoon Spatulas (Grey)",c:"Home",e:"🏠",n:"Use code LGOCR2Z5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H8HFBF6C",img:"img/B0H8HFBF6C.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Little Red Sleigh: A Heartwarming Christmas Book For Children (Little Heroes, Big Hearts)",c:"Kids",e:"🎄",dt:"Dec 10",r:1796950819658,l:"https://www.amazon.com/dp/1728223555",img:"img/1728223555.jpg"},
 {t:"Wasabi-O Red Chili Wasabi Sauces",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 10",r:1796950819658,l:"https://www.amazon.com/dp/B0FKC3QBRN",img:"img/B0FKC3QBRN.jpg"},
 {t:"Electric Scooters for Kids",c:"Kids",e:"🎨",n:"Use code TKB03YZH",dt:"Dec 10",r:1796950819658,l:"https://www.amazon.com/dp/B0FM8979GM",img:"img/B0FM8979GM.jpg"},
-{t:"HOTBANANA Invisible CLIP-In Hair Extensions",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 10",r:1796949019696,l:"https://www.amazon.com/dp/B0DTQ2PTRX",img:"img/B0DTQ2PTRX.jpg"},
 ];
