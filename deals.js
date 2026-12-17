@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Freelander D2 Pocket Folding Knives",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HCH74V6F",img:"img/B0HCH74V6F.jpg"},
 {t:"LC-dolida Open-Ear CLIP-On Earbuds",c:"Electronics",e:"🔌",n:"Use code BGSNCPAB",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HN7FFKLH",img:"img/B0HN7FFKLH.jpg"},
 {t:"Baby Boys Girls Winter Coats",c:"Baby",e:"👶",n:"Use code I6IS6ANL",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CDWPDC58",img:"img/B0CDWPDC58.jpg"},
 {t:"Apple AirPods Pro 3",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FQFB8FMG",img:"img/B0FQFB8FMG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Pink Magnetic Dart Boards",c:"Home",e:"🏠",n:"Use code T2O7I5L8",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0DXCTBH7J",img:"img/B0DXCTBH7J.jpg"},
 {t:"Mini Sticker Printers",c:"Home",e:"🏠",n:"Use code HGKT38MN",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0HT4CCVBD",img:"img/B0HT4CCVBD.jpg"},
 {t:"Sweepulire Handheld Garment Steamers",c:"Home",e:"🏠",n:"Use code 8A75H7GS",dt:"Dec 11",r:1797021019611,l:"https://www.amazon.com/dp/B0HQMW9H7X",img:"img/B0HQMW9H7X.jpg"},
-{t:"STANLEY Heritage Classic Vacuum 1.1 qt Bottle with Handle, Hammertone Green",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B000FZX93K",img:"img/B000FZX93K.jpg"},
 ];
