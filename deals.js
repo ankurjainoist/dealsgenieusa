@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Fuzzy Slippers",c:"Fashion",e:"👗",n:"Use code AAA9092",dt:"Dec 16",l:"https://www.amazon.com/dp/B0C853F7JX",img:"img/B0C853F7JX.jpg"},
 {t:"Cordless Heating Pad",c:"Home",e:"🏠",n:"57% off with code TWVX9DX0",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HFWC1MN8",img:"img/B0HFWC1MN8.jpg"},
 {t:"Electric Heating Pad",c:"Home",e:"🏠",n:"40% off with code DJAKW9XY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HCYNY7J4",img:"img/B0HCYNY7J4.jpg"},
 {t:"45W Fast USB-C Chargers",c:"Electronics",e:"🔌",n:"Use code IWD834ZH",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CNGVPT22",img:"img/B0CNGVPT22.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"6Ft Christmas Norfolk Pine Garland Dense Artificial Pines Garland Ornaments",c:"Home",e:"🎄",n:"Use code QARCS0QM",dt:"Dec 10",r:1796934619663,l:"https://www.amazon.com/dp/B0D66L3S1J",img:"img/B0D66L3S1J.jpg"},
 {t:"Electric Mason Jar Vacuum Sealer Kit with One Touch Auto-PaUse, Black",c:"Home",e:"🏠",n:"50% off with code 7T14BFRM",dt:"Dec 10",r:1796934619663,l:"https://www.amazon.com/dp/B0BDDX27WT",img:"img/B0BDDX27WT.jpg"},
 {t:"Dual-Line Dental Flossers (340 Count)",c:"Home",e:"🏠",n:"Use code 7JHF8SHD",dt:"Dec 10",r:1796934619663,l:"https://www.amazon.com/dp/B0GJPPBST2",img:"img/B0GJPPBST2.jpg"},
-{t:"Smart Cupping Sets",c:"Electronics",e:"🔌",n:"Use code ZDC69PXR",dt:"Dec 10",r:1796932819492,l:"https://www.amazon.com/dp/B0HR9K8DYB",img:"img/B0HR9K8DYB.jpg"},
 ];
