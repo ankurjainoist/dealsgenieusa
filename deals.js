@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Eufy C28 Vacuum Replacement Parts",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H97Z29RK",img:"img/B0H97Z29RK.jpg"},
 {t:"Truly Beauty Brightening Body Serum, Dark Spot Corrector for Body & Thighs",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GDP1QQYM",img:"img/B0GDP1QQYM.jpg"},
 {t:"iSpring CKC1C Chlorine Removal Countertop Water Filter System, 10000 Gal",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B00A2WTLAQ",img:"img/B00A2WTLAQ.jpg"},
 {t:"Persil Intense Fresh Liquid Laundry Detergent, 110 Loads, 82.5 Fl Oz",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07L5YKGCC",img:"img/B07L5YKGCC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Stainless Steel Dog Water Bowls",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 10",r:1796961619784,l:"https://www.amazon.com/dp/B0GMG77Z6Y",img:"img/B0GMG77Z6Y.jpg"},
 {t:"Steam Oil Hair Straightener Brush #ad",c:"Beauty",e:"💄",n:"60% off with code DHQQR1BT",dt:"Dec 10",r:1796959819577,l:"https://www.amazon.com/dp/B0HG9Q6R1Y",img:"img/B0HG9Q6R1Y.jpg"},
 {t:"Travel Toiletry Bag #ad",c:"Home",e:"🏠",n:"40% off with code FA6I9ZCI",dt:"Dec 10",r:1796959819577,l:"https://www.amazon.com/dp/B0HKN4H6B4",img:"img/B0HKN4H6B4.jpg"},
-{t:"Bamboo Body Pillowcase #ad",c:"Home",e:"🏠",n:"50% off with code CGF0JXBV",dt:"Dec 10",r:1796959819577,l:"https://www.amazon.com/dp/B0HG9DJDBZ",img:"img/B0HG9DJDBZ.jpg"},
 ];
