@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"OLANLY 5x7 Christmas Area Rug, Non Slip Carpet for Bedroom Living Room",c:"Home",e:"🎄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HC752WXX",img:"img/B0HC752WXX.jpg"},
 {t:"Miisso Ultra Slim Power Banks",c:"Home",e:"🏠",n:"Use code QXQF3QKR",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3NMKR8D",img:"img/B0H3NMKR8D.jpg"},
 {t:"Hapbear Non-Slip Yoga Towels",c:"Home",e:"🏠",n:"40% off with code I9B5OCG2",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FV88W3X5",img:"img/B0FV88W3X5.jpg"},
 {t:"Curology Gentle Facial Cleansers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H9K6QGV1",img:"img/B0H9K6QGV1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Osmo Little Genius Kit, Ages 3-5, Preschool Phonics & Letters Fire Tablet",c:"Home",e:"🏠",dt:"Dec 11",r:1797031819736,l:"https://www.amazon.com/dp/B0869Q3LD2",img:"img/B0869Q3LD2.jpg"},
 {t:"Aeitto Nugget Ice Makers",c:"Home",e:"🏠",n:"Use code 00ANSM8H",dt:"Dec 11",r:1797031819736,l:"https://www.amazon.com/dp/B0G6JFCVVF",img:"img/B0G6JFCVVF.jpg"},
 {t:"Wild Manes Horse Toys – Bailey’s Surf & Snacks Playset with Boba Cart, Surfboard & Accessories – Includes",c:"Grocery",e:"🛒",dt:"Dec 11",r:1797031819736,l:"https://www.amazon.com/dp/B0CRK8L4ZJ",img:"img/B0CRK8L4ZJ.jpg"},
-{t:"Ravensburger CreArt Christmas Paint by Numbers Kit for Adults -12023024 - Painting Arts and Crafts for Ages",c:"Kids",e:"🎄",dt:"Dec 11",r:1797031819736,l:"https://www.amazon.com/dp/B0F2GQZKMQ",img:"img/B0F2GQZKMQ.jpg"},
 ];
