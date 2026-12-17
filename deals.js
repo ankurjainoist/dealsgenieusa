@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Taco Cat Holiday Card Games",c:"Pets",e:"🐾",dt:"Dec 17",l:"https://www.amazon.com/dp/B07TWBS42T",img:"img/B07TWBS42T.jpg"},
 {t:"Vacuum Storage Bags with Pump",c:"Home",e:"🏠",n:"50% off with code HTTX7FDV",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FQNJ7Q7R",img:"img/B0FQNJ7Q7R.jpg"},
 {t:"PowerStep Pinnacle Plus Orthotic Insoles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B00WIY97F0",img:"img/B00WIY97F0.jpg"},
 {t:"STANLEY Flowstate Spring Bottle, 20 oz, Shadow Green Night Sky",c:"Kitchen",e:"🍳",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HJ9YNK68",img:"img/B0HJ9YNK68.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Stainless Steel Air Fryer Racks",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 11",r:1797003019743,l:"https://www.amazon.com/dp/B0H1WR5NCH",img:"img/B0H1WR5NCH.jpg"},
 {t:"Acer Wireless Gaming Headsets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797003019743,l:"https://www.amazon.com/dp/B0HF7MGHQB",img:"img/B0HF7MGHQB.jpg"},
 {t:"Bidet Attachment for Toilet, Self-Cleaning Nozzle Angle Adjustable",c:"Home",e:"🏠",n:"50% off with code TY8AVWA7",dt:"Dec 11",r:1797003019743,l:"https://www.amazon.com/dp/B09QPVMYP6",img:"img/B09QPVMYP6.jpg"},
-{t:"4.5QT Flat Air Fryer with 11 Presets, 11-in-1 Crisps Airfryer with View Window for Cooking & Baking, Fits",c:"Kitchen",e:"🍳",n:"25% off with code 4G10CJXB",dt:"Dec 11",r:1797001219556,l:"https://www.amazon.com/dp/B0FVFFT9DQ",img:"img/B0FVFFT9DQ.jpg"},
 ];
