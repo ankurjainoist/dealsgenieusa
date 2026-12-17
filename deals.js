@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Camo Walkie Talkie Watches",c:"Electronics",e:"🔌",n:"Use code 32SJEL0S",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FNLDGQWR",img:"img/B0FNLDGQWR.jpg"},
 {t:"GU Energy, Original Energy Gels, Chocolate Outrage - 24 Count",c:"Grocery",e:"🛒",dt:"Dec 17",l:"https://www.amazon.com/dp/B000CSCRHY",img:"img/B000CSCRHY.jpg"},
 {t:"WORKPRO 20-in-1 Electric Screwdrivers",c:"Tools",e:"🔧",n:"Use code 8SKBQ34D",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FRMCJKJ9",img:"img/B0FRMCJKJ9.jpg"},
 {t:"AMANEER RGB Outdoor LED Lights",c:"Home",e:"🏠",n:"50% off with code V0VCM8D5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HC7CM7Z3",img:"img/B0HC7CM7Z3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Steamer for Clothes",c:"Home",e:"🏠",n:"57% off with code 3NX5T3HD",dt:"Dec 11",r:1797013819521,l:"https://www.amazon.com/dp/B0HF3Q1JT9",img:"img/B0HF3Q1JT9.jpg"},
 {t:"Precision Vacuum Sealer Machine",c:"Home",e:"🏠",n:"50% off with code MCG1S5P3",dt:"Dec 11",r:1797013819521,l:"https://www.amazon.com/dp/B0HQJ211JR",img:"img/B0HQJ211JR.jpg"},
 {t:"3-Piece Bed Sheet Set, 16 in Deep Pocket",c:"Home",e:"🏠",dt:"Dec 11",r:1797012019698,l:"https://www.amazon.com/dp/B0CNRX7KCV",img:"img/B0CNRX7KCV.jpg"},
-{t:"Sabrent USB-C Hubs",c:"Home",e:"🏠",n:"Use code 1YJNCA7U",dt:"Dec 11",r:1797012019698,l:"https://www.amazon.com/dp/B0FHMJVHX7",img:"img/B0FHMJVHX7.jpg"},
 ];
