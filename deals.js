@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pokmon TCG Mega Forces Tins",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H4Y35H1J",img:"img/B0H4Y35H1J.jpg"},
 {t:"KAWAHOME Sherpa Fleece Throws",c:"Home",e:"🏠",n:"Clip the 60% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B078XR41ZN",img:"img/B078XR41ZN.jpg"},
 {t:"Innerking Ski Goggles",c:"Home",e:"🏠",n:"Use code 8HVBYCUU",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FJLR5PRL",img:"img/B0FJLR5PRL.jpg"},
 {t:"Mud Pie Black Marble Dip Trays",c:"Home",e:"🏠",n:"Clip the 41% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CN853MK8",img:"img/B0CN853MK8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"5 Pack 18 in x 24 in Washable Pee Pads & Puppy Blanket",c:"Pets",e:"🐾",n:"50% off with code VMYGXHYQ",dt:"Dec 11",r:1797006619678,l:"https://www.amazon.com/dp/B0HB4BXYQR",img:"img/B0HB4BXYQR.jpg"},
 {t:"URMYWO Baby Play Gym Mats",c:"Baby",e:"👶",n:"Use code D6VMFBGN",dt:"Dec 11",r:1797006619678,l:"https://www.amazon.com/dp/B0HH8D34MS",img:"img/B0HH8D34MS.jpg"},
 {t:"4-in-1 Magnetic Wireless Charger,RGB Night Light Moon Stand",c:"Electronics",e:"🔌",n:"45% off with code HOYKECDEAL",dt:"Dec 11",r:1797006619678,l:"https://www.amazon.com/dp/B0HFJ1N7TH",img:"img/B0HFJ1N7TH.jpg"},
-{t:"ROTTOGOON Floor Lamps with Charging Station",c:"Home",e:"🏠",n:"Use code QCWVX3ZC",dt:"Dec 11",r:1797004819414,l:"https://www.amazon.com/dp/B0D31Y1R6X",img:"img/B0D31Y1R6X.jpg"},
 ];
