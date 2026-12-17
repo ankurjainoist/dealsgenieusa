@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Personalized Knit Christmas Stockings",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0B8YYCHRW",img:"img/B0B8YYCHRW.jpg"},
 {t:"Melissa & Doug Forest Friends Touch & Feel Wooden Puzzle, 5-Piece Chunky Toddler Puzzles with Animals &",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FJV13V7Y",img:"img/B0FJV13V7Y.jpg"},
 {t:"NUKALO Reusable K Cups (4 Pack)",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GJS4N5XY",img:"img/B0GJS4N5XY.jpg"},
 {t:"5000A Jump Starters with OBD2 Scanner",c:"Home",e:"🏠",n:"Use code PLBOZ5SI",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GHSX9QM5",img:"img/B0GHSX9QM5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Happy Curves Electric Bikini Trimmers",c:"Beauty",e:"💄",dt:"Dec 11",r:1797012019698,l:"https://www.amazon.com/dp/B0F3Q4XSMC",img:"img/B0F3Q4XSMC.jpg"},
 {t:"Insect Collection Building Toys",c:"Toys",e:"🧸",n:"50% off with code 15GH06EN",dt:"Dec 11",r:1797010219544,l:"https://www.amazon.com/dp/B0FD3LSR7B",img:"img/B0FD3LSR7B.jpg"},
 {t:"GE Dryer Timer Control Knobs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797010219544,l:"https://www.amazon.com/dp/B0HFJ9Z6JP",img:"img/B0HFJ9Z6JP.jpg"},
-{t:"Victrola Quincy - 6-in-1 Bluetooth Record Player - Espresso",c:"Electronics",e:"🔌",dt:"Dec 11",r:1797010219544,l:"https://www.amazon.com/dp/B06XHVDF6R",img:"img/B06XHVDF6R.jpg"},
 ];
