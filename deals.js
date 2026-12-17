@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Duluvulu 4K Vlogging Cameras",c:"Electronics",e:"🔌",n:"Use code 7DBZKHY5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DHRQRLYW",img:"img/B0DHRQRLYW.jpg"},
 {t:"Magnetic Ratchet Screwdriver Sets",c:"Tools",e:"🔧",n:"Use code OE1DWNI1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GZMM4V7S",img:"img/B0GZMM4V7S.jpg"},
 {t:"Probiotics for Dogs and Cats",c:"Pets",e:"🐾",n:"Use code A8JWY67L",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR56VH6F",img:"img/B0GR56VH6F.jpg"},
 {t:"BirdSuite Window Vacuum Squeegees",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H7KW5R8Q",img:"img/B0H7KW5R8Q.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Beef Tallow Hydrating Balms",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796992219418,l:"https://www.amazon.com/dp/B0FZLXWX29",img:"img/B0FZLXWX29.jpg"},
 {t:"Frida Electric NoseFrida Nasal Aspirator for Baby & Toddler, Essential",c:"Baby",e:"👶",dt:"Dec 11",r:1796992219418,l:"https://www.amazon.com/dp/B0DSCJW89Z",img:"img/B0DSCJW89Z.jpg"},
 {t:"FAMIKYA Hair Mascara Wax Sticks",c:"Beauty",e:"💄",n:"45% off with code 74V62D70",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0GTVNV8JL",img:"img/B0GTVNV8JL.jpg"},
-{t:"Vibration Plate Exercise Machines",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0GKZJT13P",img:"img/B0GKZJT13P.jpg"},
 ];
