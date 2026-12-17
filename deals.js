@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Warming Tray #ad",c:"Home",e:"🏠",n:"50% off with code UAOQTITI",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HCPLDZ41",img:"img/B0HCPLDZ41.jpg"},
 {t:"8 Pairs No Show Socks #ad",c:"Home",e:"🏠",n:"50% off with code 1R9UGO2C",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FJ1XF4QL",img:"img/B0FJ1XF4QL.jpg"},
 {t:"NBA 2K27 Games",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H9Z71PJK",img:"img/B0H9Z71PJK.jpg"},
 {t:"NovaMatrix 2-in-1 Ice Makers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HMKM6ZBC",img:"img/B0HMKM6ZBC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Golden Wave Waterproof Bluetooth Speakers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 10",r:1796947219655,l:"https://www.amazon.com/dp/B0GRG6RY81",img:"img/B0GRG6RY81.jpg"},
 {t:"Nikimotorsport Tundra Tailgate Handles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796945419470,l:"https://www.amazon.com/dp/B0DNVNGRX8",img:"img/B0DNVNGRX8.jpg"},
 {t:"GTPLAYER Gaming Chairs (Pearl White)",c:"Home",e:"🏠",dt:"Dec 10",r:1796945419470,l:"https://www.amazon.com/dp/B0FVXRZJ12",img:"img/B0FVXRZJ12.jpg"},
-{t:"Waist Trainer for Women Corset Shapewear Postpartum Belly Band",c:"Fashion",e:"👗",dt:"Dec 10",r:1796945419470,l:"https://www.amazon.com/dp/B0G5XCQ69J",img:"img/B0G5XCQ69J.jpg"},
 ];
