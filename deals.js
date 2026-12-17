@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Probiotics for Dogs and Cats",c:"Pets",e:"🐾",n:"Use code A8JWY67L",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR56VH6F",img:"img/B0GR56VH6F.jpg"},
 {t:"BirdSuite Window Vacuum Squeegees",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H7KW5R8Q",img:"img/B0H7KW5R8Q.jpg"},
 {t:"ORICO Power Strips with USB",c:"Electronics",e:"🔌",n:"Use code 7O3PSCQ4",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GWQD57TF",img:"img/B0GWQD57TF.jpg"},
 {t:"AZDOME WiFi Dash Cams",c:"Electronics",e:"🔌",n:"50% off with code E6K8XFGM",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FKH94VVZ",img:"img/B0FKH94VVZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"FAMIKYA Hair Mascara Wax Sticks",c:"Beauty",e:"💄",n:"45% off with code 74V62D70",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0GTVNV8JL",img:"img/B0GTVNV8JL.jpg"},
 {t:"Vibration Plate Exercise Machines",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0GKZJT13P",img:"img/B0GKZJT13P.jpg"},
 {t:"AGITVPS Inflatable Baby Seats",c:"Baby",e:"👶",n:"40% off with code S27LU2IK",dt:"Dec 11",r:1796990419526,l:"https://www.amazon.com/dp/B0D31FP5J6",img:"img/B0D31FP5J6.jpg"},
-{t:"Dishwasher Top Rack Adjuster Kits",c:"Home",e:"🏠",n:"50% off with code R2B5J9YN",dt:"Dec 11",r:1796988619690,l:"https://www.amazon.com/dp/B0HKRDRVT1",img:"img/B0HKRDRVT1.jpg"},
 ];
