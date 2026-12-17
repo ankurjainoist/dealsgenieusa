@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Matte Black Kitchen Faucets",c:"Kitchen",e:"🍳",n:"Use code T5BA4Z4T",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D1WPS83C",img:"img/B0D1WPS83C.jpg"},
 {t:"Hongteya Christmas Plaid Pants",c:"Fashion",e:"🎄",n:"Use code MWNWNPW5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0F91YJMND",img:"img/B0F91YJMND.jpg"},
 {t:"Keep checking stock:",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H8QL1637",img:"img/B0H8QL1637.jpg"},
 {t:"Trendy Short Sleeve Ribbed Knit Sweaters",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HGXYD872",img:"img/B0HGXYD872.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Boy Smells Chestnut Cheeks Shimmer Mist 3oz - Body & Hair Spray",c:"Beauty",e:"💄",dt:"Dec 11",r:1796995819448,l:"https://www.amazon.com/dp/B0FZDG8PBB",img:"img/B0FZDG8PBB.jpg"},
 {t:"Goodies Strawberry PB&J Poppers, Soft Baked Kids Snack Bars, 24 Bars",c:"Grocery",e:"🛒",n:"Subscribe & Save available",dt:"Dec 11",r:1796994019470,l:"https://www.amazon.com/dp/B0GV4X3NLV",img:"img/B0GV4X3NLV.jpg"},
 {t:"Columbia Mens Steens Mountain Full Zip 2.0",c:"Fashion",e:"👗",dt:"Dec 11",r:1796994019470,l:"https://www.amazon.com/dp/B09KMJ9BLD",img:"img/B09KMJ9BLD.jpg"},
-{t:"SmartBones Twist Sticks Rawhide-Free Dog Treats, Peanut Butter, 50 Count",c:"Pets",e:"🐾",dt:"Dec 11",r:1796994019470,l:"https://www.amazon.com/dp/B0787JNJTX",img:"img/B0787JNJTX.jpg"},
 ];
