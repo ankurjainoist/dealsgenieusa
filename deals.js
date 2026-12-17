@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Joyroom 125W USB-C Car Chargers",c:"Auto",e:"🚗",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H1H7Z41G",img:"img/B0H1H7Z41G.jpg"},
 {t:"Filtered Rain Shower Head with Handheld Combo High Pressure 12 Rainfall Shower Heads & Hidden Detachable Wand",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H9QRSWH3",img:"img/B0H9QRSWH3.jpg"},
 {t:"Energizer AAA Alkaline Batteries",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B09RTVN5GN",img:"img/B09RTVN5GN.jpg"},
 {t:"Calvin Klein Womens Bubble Lamb Organization Satchel Handbag",c:"Fashion",e:"👗",dt:"Dec 17",l:"https://www.amazon.com/dp/B097NMKCXY",img:"img/B097NMKCXY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"HOLYOO Breastmilk Coolers",c:"Home",e:"🏠",n:"50% off with code H231X5QI",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0H3V3SYV1",img:"img/B0H3V3SYV1.jpg"},
 {t:"Top Loader Binder 9 Pocket, Card Binder Holds 360 Cards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797019219677,l:"https://www.amazon.com/dp/B0H94VWLGX",img:"img/B0H94VWLGX.jpg"},
 {t:"Slim Storage Cart 3 Tier,Bathroom Organizer Rolling Utility,Mobile Shelving Unit Slide Out for Office",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797017419731,l:"https://www.amazon.com/dp/B09F6JPYSY",img:"img/B09F6JPYSY.jpg"},
-{t:"Birthday Gifts for Women, Heated Blanket Gift Basket, Pink",c:"Fashion",e:"👗",n:"Use code GMA3OPXU",dt:"Dec 11",r:1797017419731,l:"https://www.amazon.com/dp/B0H6LD7ZL4",img:"img/B0H6LD7ZL4.jpg"},
 ];
