@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Arboleaf Smart Scales with Tape Measure",c:"Electronics",e:"🔌",n:"50% off with code QMRBFS0F",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DZCM7NSJ",img:"img/B0DZCM7NSJ.jpg"},
 {t:"65W USB-C Fast Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HH8VG13V",img:"img/B0HH8VG13V.jpg"},
 {t:"MANSCAPED Power Shave Gels",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DG9PVTC5",img:"img/B0DG9PVTC5.jpg"},
 {t:"Melissa & Doug Blockables Town Connectable Wooden Building Blocks",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D7NKNJDG",img:"img/B0D7NKNJDG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Womens Softshell Jacket Fleece Lined Waterproof Hooded Rain Coat",c:"Fashion",e:"👗",n:"42% off with code D8JGCFUA",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B0HDSC8CM9",img:"img/B0HDSC8CM9.jpg"},
 {t:"Mens Athletic Running Shorts Zipper Pockets 9 in/7 in/5 Workout Gym",c:"Fashion",e:"👗",n:"58% off with code LNWL7OMD",dt:"Dec 11",r:1796997619406,l:"https://www.amazon.com/dp/B09XQVCZ8B",img:"img/B09XQVCZ8B.jpg"},
 {t:"Bliss Mini Face Serum Kit - 3-Pack Skincare Collection - Cruelty-Free Vegan",c:"Beauty",e:"💄",dt:"Dec 11",r:1796995819448,l:"https://www.amazon.com/dp/B0CGZP3NLR",img:"img/B0CGZP3NLR.jpg"},
-{t:"JEAYYDSI Outdoor Christmas Lights",c:"Home",e:"🎄",n:"Clip the 40% coupon",dt:"Dec 11",r:1796995819448,l:"https://www.amazon.com/dp/B0DXFVQNNX",img:"img/B0DXFVQNNX.jpg"},
 ];
