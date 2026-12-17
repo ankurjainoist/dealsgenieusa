@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"RoyalBaby Girls Bike Belle EZ Kids Bike",c:"Kids",e:"🎨",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GCDVZXFB",img:"img/B0GCDVZXFB.jpg"},
 {t:"Magic Style iPad Air Keyboard Cases",c:"Home",e:"🏠",n:"50% off with code AICRNO93",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DY1JFBH6",img:"img/B0DY1JFBH6.jpg"},
 {t:"Persil Free & Sensitive Liquid Laundry Detergent, 110 Loads, 82.5 Fl Oz",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BZB51C1R",img:"img/B0BZB51C1R.jpg"},
 {t:"iPhone 17 Pro Max Kickstand Cases",c:"Home",e:"🏠",n:"Use code JLFW5MZQ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H99MQ4L7",img:"img/B0H99MQ4L7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Faux Fur Heated Blanket #ad",c:"Home",e:"🏠",n:"45% off with code BJJU6ITH",dt:"Dec 10",r:1796959819577,l:"https://www.amazon.com/dp/B0H4SZR8DV",img:"img/B0H4SZR8DV.jpg"},
 {t:"Collapsible Stool #ad",c:"Home",e:"🏠",n:"50% off with code TJSWKQL8",dt:"Dec 10",r:1796958019503,l:"https://www.amazon.com/dp/B0GXZCKVNT",img:"img/B0GXZCKVNT.jpg"},
 {t:"McAfee Total Protection 2027 Antivirus Software for 5 Devices, Auto-Renews",c:"Home",e:"🏠",dt:"Dec 10",r:1796958019503,l:"https://www.amazon.com/dp/B0BB2GF9WW",img:"img/B0BB2GF9WW.jpg"},
-{t:"Magnetic Tool Belt Adjustable Tool Pouch #ad",c:"Tools",e:"🔧",n:"45% off with code J42AR0XC",dt:"Dec 10",r:1796958019503,l:"https://www.amazon.com/dp/B0H4VTBX1P",img:"img/B0H4VTBX1P.jpg"},
 ];
