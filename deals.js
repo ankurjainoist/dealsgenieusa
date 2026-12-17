@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fingerprint Smart Lock with Keypad, App Control, Auto Lock",c:"Electronics",e:"🔌",n:"Use code W5SSFWQT",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D9JX1Y9Z",img:"img/B0D9JX1Y9Z.jpg"},
 {t:"MakeFit Filtered Shower Heads",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FNMSSRSX",img:"img/B0FNMSSRSX.jpg"},
 {t:"Columbia Powder Lite II Mid Jackets",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CLQYKPNJ",img:"img/B0CLQYKPNJ.jpg"},
 {t:"MFish 75W Travel Adapters",c:"Home",e:"🏠",n:"Use code 67TOG5HY",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G2LJ43V3",img:"img/B0G2LJ43V3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Nutcracker Christmas Tree Decorations",c:"Home",e:"🎄",n:"Use code YQ7ZO8Z1",dt:"Dec 11",r:1797008419530,l:"https://www.amazon.com/dp/B0H3KJ47YF",img:"img/B0H3KJ47YF.jpg"},
 {t:"Outdoor Christmas Star String Lights, 320 LED 11.5 ft Waterfall Tree Lights with 8 Lighting Modes for",c:"Home",e:"🎄",dt:"Dec 11",r:1797008419530,l:"https://www.amazon.com/dp/B0B12DLYZK",img:"img/B0B12DLYZK.jpg"},
 {t:"KitschPop Hair CLIPs For Women with Charm Sets- Pearlized Cream, 7pcs Set",c:"Beauty",e:"💄",dt:"Dec 11",r:1797008419530,l:"https://www.amazon.com/dp/B0GN3VZ46H",img:"img/B0GN3VZ46H.jpg"},
-{t:"KEJIAR Cedar Cigar Humidors",c:"Home",e:"🏠",n:"Use code 35ULH24K",dt:"Dec 11",r:1797008419530,l:"https://www.amazon.com/dp/B0FQ5MR1Y9",img:"img/B0FQ5MR1Y9.jpg"},
 ];
