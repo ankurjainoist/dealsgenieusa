@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lamicall Tesla Phone Mounts",c:"Home",e:"🏠",n:"Use code LAMVHTC01",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H7WWBTP2",img:"img/B0H7WWBTP2.jpg"},
 {t:"Skip Hop x Blippi & Meekah Baby Snack Container Mealtime Snack Cup, BPA-Free & Phthalate-Free, Holds 7.5oz.",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GY1VY5LC",img:"img/B0GY1VY5LC.jpg"},
 {t:"16oz/470ml Glass Olive Oil Sprayer for Cooking",c:"Home",e:"🏠",n:"Use code KPRVP2L5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HH3VCVT5",img:"img/B0HH3VCVT5.jpg"},
 {t:"34 in Extra Long Foldable Wagon with All-Terrain Wheels",c:"Home",e:"🏠",n:"Use code Q9G2BHT8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HFCB78D2",img:"img/B0HFCB78D2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Potion Kit for Kids, 24 DIY Wizard Potion Bottles Making Craft Set",c:"Kitchen",e:"🍳",n:"40% off with code 4LH0R9ZN",dt:"Dec 11",r:1797001219556,l:"https://www.amazon.com/dp/B0H9RWN69V",img:"img/B0H9RWN69V.jpg"},
 {t:"IPL Laser Hair Removal Devices",c:"Beauty",e:"💄",n:"Use code JMPVMAR0",dt:"Dec 11",r:1796999419435,l:"https://www.amazon.com/dp/B0FV2WQ2CM",img:"img/B0FV2WQ2CM.jpg"},
 {t:"BJPKPK 20oz Coffee Tumbler with Lid & Straw, Insulated Stainless Steel Mug",c:"Kitchen",e:"🍳",dt:"Dec 11",r:1796999419435,l:"https://www.amazon.com/dp/B096RTD281",img:"img/B096RTD281.jpg"},
-{t:"Travel Essentials, 6 Ft Flat Extension Cord, Small Power Strip with USB C",c:"Electronics",e:"🔌",n:"40% off with code RQ2GGOGX",dt:"Dec 11",r:1796999419435,l:"https://www.amazon.com/dp/B0HL8C4749",img:"img/B0HL8C4749.jpg"},
 ];
