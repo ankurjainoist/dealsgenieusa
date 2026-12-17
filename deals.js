@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"DKNY Columba Flat Sandals",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GL3XK4R1",img:"img/B0GL3XK4R1.jpg"},
 {t:"Dinosaur LED Headlamps",c:"Home",e:"🏠",n:"Use code O5J2UFH8",dt:"Dec 16",l:"https://www.amazon.com/dp/B0956WTN6L",img:"img/B0956WTN6L.jpg"},
 {t:"Depend Fresh Protection Adult Diapers for Women, XL, 26 Count",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B004M379W8",img:"img/B004M379W8.jpg"},
 {t:"PINOZE Propane Torch Weed Burners",c:"Home",e:"🏠",n:"40% off with code 1NV9XVE8",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DQYGVTXT",img:"img/B0DQYGVTXT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"10 Inch Damascus Serrated Bread Knife",c:"Kitchen",e:"🍳",n:"50% off with code H8YOVI1H",dt:"Dec 10",r:1796932819492,l:"https://www.amazon.com/dp/B0DDCLK6HK",img:"img/B0DDCLK6HK.jpg"},
 {t:"Survival Kit",c:"Home",e:"🏠",n:"Use code R6KWCYE7",dt:"Dec 10",r:1796932819492,l:"https://www.amazon.com/dp/B0DBYNFBNB",img:"img/B0DBYNFBNB.jpg"},
 {t:"Littlearth NFL Cincinnati Bengals Wallets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796931020396,l:"https://www.amazon.com/dp/B01E56RXRC",img:"img/B01E56RXRC.jpg"},
-{t:"Christmas Lollipop Pathway Lights",c:"Home",e:"🎄",n:"Use code CLK3CCA6",dt:"Dec 10",r:1796931020396,l:"https://www.amazon.com/dp/B0H32RXMKD",img:"img/B0H32RXMKD.jpg"},
 ];
