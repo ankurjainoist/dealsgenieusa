@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Drunk Elephant Lippe Balm - 3.7 g/.13 oz - Nourishing Lip Balm - Clean Clinical Skincare - Cruelty-Free -",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CN3QNN3T",img:"img/B0CN3QNN3T.jpg"},
 {t:"Super Mario Galaxy Movie Minus World Diorama Playset, Wart and Penguin Toad",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FR9FJBY5",img:"img/B0FR9FJBY5.jpg"},
 {t:"STA-BIL Storage Fuel Stabilizer, 16 oz",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B000JJHNAW",img:"img/B000JJHNAW.jpg"},
 {t:"Evenflo Shyft DualRide Preemie and Infant Car Seat Stroller Combo",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DTXYFBS8",img:"img/B0DTXYFBS8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Whimsical Christmas Tree",c:"Home",e:"🎄",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B0HV2XZFGX",img:"img/B0HV2XZFGX.jpg"},
 {t:"Harimau Embroidery Starter Kits",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B0H2TLHDKX",img:"img/B0H2TLHDKX.jpg"},
 {t:"Clear Plastic Storage Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0HJQF3RM9",img:"img/B0HJQF3RM9.jpg"},
-{t:"EUDELE Adhesive Shower Caddies",c:"Home",e:"🏠",n:"Use code YBURTE2A",dt:"Dec 11",r:1796965219484,l:"https://www.amazon.com/dp/B0BLSCY6PR",img:"img/B0BLSCY6PR.jpg"},
 ];
