@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cedar Christmas Tree Stakes",c:"Home",e:"🎄",n:"50% off with code 0YS3P0A5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HR9B1JQK",img:"img/B0HR9B1JQK.jpg"},
 {t:"Kenneth Cole Black All Over Body Spray for Men, 6.0 Fl. Oz",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B00RZUO1W6",img:"img/B00RZUO1W6.jpg"},
 {t:"Drunk Elephant Lippe Balm - 3.7 g/.13 oz - Nourishing Lip Balm - Clean Clinical Skincare - Cruelty-Free -",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CN3QNN3T",img:"img/B0CN3QNN3T.jpg"},
 {t:"Super Mario Galaxy Movie Minus World Diorama Playset, Wart and Penguin Toad",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FR9FJBY5",img:"img/B0FR9FJBY5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Womens Collared Sweaters",c:"Fashion",e:"👗",n:"40% off with code Y9TFMXZE",dt:"Dec 11",r:1796968819422,l:"https://www.amazon.com/dp/B0HKS37MH8",img:"img/B0HKS37MH8.jpg"},
 {t:"Add 2 & CLIP coupon",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B019QROV9S",img:"img/B019QROV9S.jpg"},
 {t:"Whimsical Christmas Tree",c:"Home",e:"🎄",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B0HV2XZFGX",img:"img/B0HV2XZFGX.jpg"},
-{t:"Harimau Embroidery Starter Kits",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Dec 11",r:1796967019435,l:"https://www.amazon.com/dp/B0H2TLHDKX",img:"img/B0H2TLHDKX.jpg"},
 ];
