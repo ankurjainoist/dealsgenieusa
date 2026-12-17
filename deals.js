@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dinosaur LED Headlamps",c:"Home",e:"🏠",n:"Use code O5J2UFH8",dt:"Dec 16",l:"https://www.amazon.com/dp/B0956WTN6L",img:"img/B0956WTN6L.jpg"},
 {t:"Depend Fresh Protection Adult Diapers for Women, XL, 26 Count",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B004M379W8",img:"img/B004M379W8.jpg"},
 {t:"PINOZE Propane Torch Weed Burners",c:"Home",e:"🏠",n:"40% off with code 1NV9XVE8",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DQYGVTXT",img:"img/B0DQYGVTXT.jpg"},
 {t:"Board Game Dining Tables",c:"Home",e:"🏠",n:"Use code QVWURGZ4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F5HM4RJW",img:"img/B0F5HM4RJW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Survival Kit",c:"Home",e:"🏠",n:"Use code R6KWCYE7",dt:"Dec 10",r:1796932819492,l:"https://www.amazon.com/dp/B0DBYNFBNB",img:"img/B0DBYNFBNB.jpg"},
 {t:"Littlearth NFL Cincinnati Bengals Wallets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 10",r:1796931020396,l:"https://www.amazon.com/dp/B01E56RXRC",img:"img/B01E56RXRC.jpg"},
 {t:"Christmas Lollipop Pathway Lights",c:"Home",e:"🎄",n:"Use code CLK3CCA6",dt:"Dec 10",r:1796931020396,l:"https://www.amazon.com/dp/B0H32RXMKD",img:"img/B0H32RXMKD.jpg"},
-{t:"NY Threads Premium Soft Robes for Women with Hood Plush Fleece Bathrobe",c:"Fashion",e:"👗",dt:"Dec 10",r:1796931020396,l:"https://www.amazon.com/dp/B08KLGNSYV",img:"img/B08KLGNSYV.jpg"},
 ];
