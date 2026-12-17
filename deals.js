@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cosminy Crochet Kits for Beginners",c:"Home",e:"🏠",n:"40% off with code FIYTKAPC",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GDRNJC26",img:"img/B0GDRNJC26.jpg"},
 {t:"Calvin Klein Eternity Eau de Toilette – Fougère Men’s Cologne – With Notes of Mandarin, Sage",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6F39HFR",img:"img/B0H6F39HFR.jpg"},
 {t:"FunWater Inflatable Gymnastics Mats",c:"Home",e:"🏠",n:"Use code CRVPEYVB",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H96TPDDF",img:"img/B0H96TPDDF.jpg"},
 {t:"Calvin Klein CK One Eau de Toilette – Citrus Unisex Fragrance – With Notes of Green Tea",c:"Grocery",e:"🛒",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6DMRMYP",img:"img/B0H6DMRMYP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code T1CI30MJ",dt:"Dec 11",r:1797035419453,l:"https://www.amazon.com/dp/B0GLXR6V3B",img:"img/B0GLXR6V3B.jpg"},
 {t:"INTEX Pink Paradise Boat Float : Inflatable Pool Float – Perfect for Pool Parties – 2 Cup Holders – 220",c:"Home",e:"🏠",dt:"Dec 11",r:1797033619538,l:"https://www.amazon.com/dp/B0DCM1LX3L",img:"img/B0DCM1LX3L.jpg"},
 {t:"The Children’s Place Mommy and Me Matching Christmas Pajamas",c:"Kids",e:"🎄",dt:"Dec 11",r:1797033619538,l:"https://www.amazon.com/dp/B0HC8FV8G2",img:"img/B0HC8FV8G2.jpg"},
-{t:"Amazon Essentials x Sofia Grainge Unisex Babies’ Long Sleeve Cotton Ruffle Collar Bodysuit, Snap Closure",c:"Home",e:"🏠",dt:"Dec 11",r:1797033619538,l:"https://www.amazon.com/dp/B0FFJNRGN5",img:"img/B0FFJNRGN5.jpg"},
 ];
