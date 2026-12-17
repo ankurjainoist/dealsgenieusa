@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Barbie Pizza Shop Playset",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G43VV6DL",img:"img/B0G43VV6DL.jpg"},
 {t:"Manscaped Aftershave Serums",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DG6WCFQX",img:"img/B0DG6WCFQX.jpg"},
 {t:"Nabisco Sweet Treats Cookie Variety Pack OREO & CHIPS AHOY!, 30 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B071XHP12B",img:"img/B071XHP12B.jpg"},
 {t:"Klewo iPhone 17 Pro Max Screen Protectors",c:"Home",e:"🏠",n:"50% off with code 4BEGT3RR",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H8D5G3GY",img:"img/B0H8D5G3GY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Garland Real Touch Cedar Garland Extra Full Large Cedar Branches 9ft Thick Realistic Greenery Pine",c:"Home",e:"🎄",n:"Use code SPYXZW1202",dt:"Dec 10",r:1796929219665,l:"https://www.amazon.com/dp/B0FLD85HZ6",img:"img/B0FLD85HZ6.jpg"},
 {t:"Women Jumpsuits Sexy V Neck Tank One Piece Bodysuit Shapewear",c:"Fashion",e:"👗",n:"Use code UJSHVKSW3",dt:"Dec 10",r:1796929219665,l:"https://www.amazon.com/dp/B0GQS8BYMZ",img:"img/B0GQS8BYMZ.jpg"},
 {t:"You can now send a singing gift card through Amazon",c:"Home",e:"🏠",dt:"Dec 10",r:1796929219665,l:"https://www.amazon.com/dp/B0HC6GY1TV",img:"img/B0HC6GY1TV.jpg"},
-{t:"Portable Wifi Hotspot",c:"Electronics",e:"🔌",n:"50% off with code Q05R6N3R",dt:"Dec 10",r:1796927419547,l:"https://www.amazon.com/dp/B0HM39XFBJ",img:"img/B0HM39XFBJ.jpg"},
 ];
