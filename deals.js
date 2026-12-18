@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum, Clinically Tested",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B00325D0WK",img:"img/B00325D0WK.jpg"},
 {t:"Portable Travel Clothes Dryers",c:"Home",e:"🏠",n:"40% off with code HWAISEA",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H4QWJXKK",img:"img/B0H4QWJXKK.jpg"},
 {t:"Deye 75 Pint Dehumidifiers",c:"Home",e:"🏠",n:"Use code P71UBL6K",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GX4XZXDW",img:"img/B0GX4XZXDW.jpg"},
 {t:"PowerA Enhanced Wireless Controller for Nintendo Switch/Switch 2 / Switch Lite/OLED Model - Pokémon Blossom -",c:"Games",e:"🎮",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D79G8K7K",img:"img/B0D79G8K7K.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Timbertouch Office Desks with Storage",c:"Home",e:"🏠",n:"Use code A7HC912O",dt:"Dec 11",r:1797040819740,l:"https://www.amazon.com/dp/B0H6WP8GK2",img:"img/B0H6WP8GK2.jpg"},
 {t:"Christmas Bath, Hand & Washcloth Towel Set, 3 Pack",c:"Home",e:"🎄",n:"Use code WU4ARPYK",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B0F63B2C7F",img:"img/B0F63B2C7F.jpg"},
 {t:"Hasbro Candy Land Board Games",c:"Grocery",e:"🛒",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B00000DMF5",img:"img/B00000DMF5.jpg"},
-{t:"BSIRI Wooden Tic Tac Toe Games",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B084RCCDXK",img:"img/B084RCCDXK.jpg"},
 ];
