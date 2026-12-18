@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Memorial Wind Chimes (Black)",c:"Home",e:"🏠",n:"44% off with code 3XGHLT4Q",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GX5D1Z98",img:"img/B0GX5D1Z98.jpg"},
 {t:"Stokke Clikk High Chairs (Cloud Grey)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C2WPY3D9",img:"img/B0C2WPY3D9.jpg"},
 {t:"Warming Mats for Food (Extra Large)",c:"Home",e:"🏠",n:"Use code WDTNX7YR",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HB52TK3S",img:"img/B0HB52TK3S.jpg"},
 {t:"Wegear 30W GaN USB-C Chargers",c:"Electronics",e:"🔌",n:"Use code K8DZ2AI2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH4S2VK6",img:"img/B0FH4S2VK6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"DeerFable Bed Rails for Queen Beds",c:"Home",e:"🏠",n:"Use code AIIURLL3",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0H3ZD5PKN",img:"img/B0H3ZD5PKN.jpg"},
 {t:"Maxi Skirt Women Modal Soft Drawstring Skirts with 2 Pockets",c:"Fashion",e:"👗",n:"50% off with code 3KWMF57F",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0FJ1MYMQ8",img:"img/B0FJ1MYMQ8.jpg"},
 {t:"Casual Short Sleeve Mini Dresses For Women",c:"Fashion",e:"👗",n:"60% off with code 50QKIQ15",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0HCHNCC14",img:"img/B0HCHNCC14.jpg"},
-{t:"Womens Satin BloUse Long Sleeve Button Front V Neck Shirt",c:"Fashion",e:"👗",n:"50% off with code ZPPLKXVX",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0FW3YYYCR",img:"img/B0FW3YYYCR.jpg"},
 ];
