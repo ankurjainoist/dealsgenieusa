@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MAOKOT 4FT Christmas Trees with Lights",c:"Home",e:"🎄",n:"Use code X83IRBFQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HHSLJ1YP",img:"img/B0HHSLJ1YP.jpg"},
 {t:"Quilted Northern Ultra Plush Toilet Paper, 24 Mega Rolls = 96 Regular Rolls",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CQMJFR1S",img:"img/B0CQMJFR1S.jpg"},
 {t:"38PCS Christmas Gift Bags: Assorted Sizes Holiday Reusable Santa Gift Bags",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDCG1C2R",img:"img/B0HDCG1C2R.jpg"},
 {t:"Yungyan 48 Pcs Christmas Gift Sets Bulk for Coworkers Women Party Favors",c:"Fashion",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HGPYVNH6",img:"img/B0HGPYVNH6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Preserved Pine Branche 17＂ Real Greener Set",c:"Home",e:"🏠",n:"50% off with code 5X3EWH2Z",dt:"Dec 12",r:1797127219644,l:"https://www.amazon.com/dp/B0HB9W2HZ6",img:"img/B0HB9W2HZ6.jpg"},
 {t:"Rechargeable Camping Lantern",c:"Home",e:"🏠",n:"50% off with code 2NRFJ7QP",dt:"Dec 12",r:1797127219644,l:"https://www.amazon.com/dp/B0FD9RKP11",img:"img/B0FD9RKP11.jpg"},
 {t:"Ukulele Concert Spruce Top Rosewood Back Side Beginner Ukelele Kit",c:"Home",e:"🏠",n:"40% off with code QY8J8F5X (works on 23in-Rosewood,23in-MAD, 23in-Mahogany and 23in-Mahogany-Y))",dt:"Dec 12",r:1797125419377,l:"https://www.amazon.com/dp/B0FVRCH9YH",img:"img/B0FVRCH9YH.jpg"},
-{t:"Racing Car Building Block Sets",c:"Auto",e:"🚗",n:"50% off with code MKH75NIJ",dt:"Dec 12",r:1797125419377,l:"https://www.amazon.com/dp/B0F2TDYC4F",img:"img/B0F2TDYC4F.jpg"},
 ];
