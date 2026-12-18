@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mutant Angler Fish Building Set with Light-Up Lure",c:"Home",e:"🏠",n:"Use code 0GLNQ3GE",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3TYHYN8",img:"img/B0H3TYHYN8.jpg"},
 {t:"Gothic Skull Rose Flowers Building Blocks Set",c:"Toys",e:"🧸",n:"Use code IQ7ZAGHG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HGY649RX",img:"img/B0HGY649RX.jpg"},
 {t:"73pcs Magnetic Tiles Marble Run for Kids",c:"Kids",e:"🎨",n:"Use code PCAETF9N",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GWLM91F4",img:"img/B0GWLM91F4.jpg"},
 {t:"YETI Roadie 8 Hard Cooler - Small Portable Insulated Ice Chest",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3CTBJL3",img:"img/B0H3CTBJL3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ionic High Speed Hair Dryers",c:"Beauty",e:"💄",n:"Use code B2JBU87O",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B0G13GZKPS",img:"img/B0G13GZKPS.jpg"},
 {t:"TL Care Cotton Toddler Sheet Sets",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B01BSH7NOY",img:"img/B01BSH7NOY.jpg"},
 {t:"Zeagoo Ribbed Short Sleeve Tops",c:"Home",e:"🏠",n:"Use code 49OV6P3V",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B0HMP81GTW",img:"img/B0HMP81GTW.jpg"},
-{t:"Electric Back Scrubbers (Green)",c:"Home",e:"🏠",n:"Use code RJ08D8KJ",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B0GL88YZYL",img:"img/B0GL88YZYL.jpg"},
 ];
