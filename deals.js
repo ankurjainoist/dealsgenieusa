@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"21.5 Inch Smart Calendar Displays",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJ54RCK2",img:"img/B0GJ54RCK2.jpg"},
 {t:"Thymes Frasier Fir Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B01KIH4W6W",img:"img/B01KIH4W6W.jpg"},
 {t:"Mens Zip Up Sweatshirt Casual Lightweight Jackets Full Zip Sweater",c:"Fashion",e:"👗",n:"Use code MAOXIQ86",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H1QYCTM2",img:"img/B0H1QYCTM2.jpg"},
 {t:"Wavytalk Red Light Therapy Mask for Face, ELLE Best Skin Care Tool 2026",c:"Tools",e:"🔧",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FSDMPGCW",img:"img/B0FSDMPGCW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"12 little kid but check all",c:"Home",e:"🏠",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0CLB7XPLW",img:"img/B0CLB7XPLW.jpg"},
 {t:"Airtight Food Storage Containers, 12-Piece Kitchen Storage Set",c:"Kitchen",e:"🍳",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0GS1BSB1C",img:"img/B0GS1BSB1C.jpg"},
 {t:"Malacasa Ceramic Dog Bowls",c:"Pets",e:"🐾",n:"50% off with code TARA50DEC1",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0F8MDWFYX",img:"img/B0F8MDWFYX.jpg"},
-{t:"Alizeal Christmas Novelty Tie Sets",c:"Home",e:"🎄",n:"50% off with code HC5P0E9B",dt:"Dec 12",r:1797062419416,l:"https://www.amazon.com/dp/B0FPKPMYWR",img:"img/B0FPKPMYWR.jpg"},
 ];
