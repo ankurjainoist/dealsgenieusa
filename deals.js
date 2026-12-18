@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"BECOJADDE Wrist Weights (Pink)",c:"Home",e:"🏠",n:"Use code GKJ0UDR2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FX9CFF55",img:"img/B0FX9CFF55.jpg"},
 {t:"Melissa & Doug Wooden Work & Play Desktop Activity Board Infant and Toddler Sensory Toy - FSC-Certified",c:"Baby",e:"👶",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BGQR2XDJ",img:"img/B0BGQR2XDJ.jpg"},
 {t:"AECHY Dual Color Highlighter Pens",c:"Home",e:"🏠",n:"Use code J87QTLSF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H5K9R53Z",img:"img/B0H5K9R53Z.jpg"},
 {t:"Auccutro 35 in Snow Brushes & Ice Scrapers",c:"Home",e:"🏠",n:"Use code 7LWXK5DN",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FGHZJG18",img:"img/B0FGHZJG18.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Candle Warmer Lamps with Timer",c:"Home",e:"🏠",n:"Use code HTOOX5XB",dt:"Dec 12",r:1797103819690,l:"https://www.amazon.com/dp/B0HKRTJNW8",img:"img/B0HKRTJNW8.jpg"},
 {t:"Fast iPhone Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0HD72RG81",img:"img/B0HD72RG81.jpg"},
 {t:"eufy Permanent Outdoor Lights E22, 100ft with 60 Triple-LED Lights",c:"Home",e:"🏠",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0FD3PBJQ5",img:"img/B0FD3PBJQ5.jpg"},
-{t:"VAVA Color-Changing Night Lights",c:"Home",e:"🏠",n:"Use code A4XCP53Z",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0HSP9J5SS",img:"img/B0HSP9J5SS.jpg"},
 ];
