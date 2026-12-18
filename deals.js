@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pritech Dual Voltage Hair Dryer Brushes",c:"Beauty",e:"💄",n:"Use code 0JZJAVMM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HM33M4G9",img:"img/B0HM33M4G9.jpg"},
 {t:"Memorial Wind Chimes (Black)",c:"Home",e:"🏠",n:"44% off with code 3XGHLT4Q",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GX5D1Z98",img:"img/B0GX5D1Z98.jpg"},
 {t:"Stokke Clikk High Chairs (Cloud Grey)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C2WPY3D9",img:"img/B0C2WPY3D9.jpg"},
 {t:"Warming Mats for Food (Extra Large)",c:"Home",e:"🏠",n:"Use code WDTNX7YR",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HB52TK3S",img:"img/B0HB52TK3S.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lenski 6-in-1 Diaper Backpacks",c:"Baby",e:"👶",n:"50% off with code 1S4Z42ZF",dt:"Dec 12",r:1797096619391,l:"https://www.amazon.com/dp/B0BTPB7XD5",img:"img/B0BTPB7XD5.jpg"},
 {t:"DeerFable Bed Rails for Queen Beds",c:"Home",e:"🏠",n:"Use code AIIURLL3",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0H3ZD5PKN",img:"img/B0H3ZD5PKN.jpg"},
 {t:"Maxi Skirt Women Modal Soft Drawstring Skirts with 2 Pockets",c:"Fashion",e:"👗",n:"50% off with code 3KWMF57F",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0FJ1MYMQ8",img:"img/B0FJ1MYMQ8.jpg"},
-{t:"Casual Short Sleeve Mini Dresses For Women",c:"Fashion",e:"👗",n:"60% off with code 50QKIQ15",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0HCHNCC14",img:"img/B0HCHNCC14.jpg"},
 ];
