@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Beekeepers Naturals Superfood Honeys",c:"Home",e:"🏠",n:"Use code TLOLALIKES20",dt:"Dec 17",l:"https://www.amazon.com/dp/B01N14UZ0T",img:"img/B01N14UZ0T.jpg"},
 {t:"16 in 1 Air Quality Monitor",c:"Electronics",e:"🔌",n:"50% off with code 4C9XDODO",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3NVK92B",img:"img/B0H3NVK92B.jpg"},
 {t:"FEPPO Electric Warming Trays",c:"Home",e:"🏠",n:"Use code 40RMI4NV",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FHHS7LHQ",img:"img/B0FHHS7LHQ.jpg"},
 {t:"Under Sink Organizers",c:"Home",e:"🏠",n:"Use code 0PFPG2TK",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BNQ56MH5",img:"img/B0BNQ56MH5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AUTOONE Toyota Tundra Tail Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797053419383,l:"https://www.amazon.com/dp/B0C7C56RQ3",img:"img/B0C7C56RQ3.jpg"},
 {t:"Heated Chicken Waterer",c:"Home",e:"🏠",n:"50% off with code OJL2502S (works on Blue))",dt:"Dec 12",r:1797053419383,l:"https://www.amazon.com/dp/B0HK37XYLK",img:"img/B0HK37XYLK.jpg"},
 {t:"Roll On Wax Kit",c:"Home",e:"🏠",n:"50% off with code TWPK7GO9 (works on Rose))",dt:"Dec 12",r:1797053419383,l:"https://www.amazon.com/dp/B0H334S1DN",img:"img/B0H334S1DN.jpg"},
-{t:"Apple AirPods 5 with Active Noise Cancellation and Wireless Charging Case",c:"Home",e:"🏠",dt:"Dec 12",r:1797053419383,l:"https://www.amazon.com/dp/B0HJB76H2V",img:"img/B0HJB76H2V.jpg"},
 ];
