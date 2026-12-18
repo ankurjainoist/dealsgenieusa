@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cordless Pressure Washers",c:"Home",e:"🏠",n:"Use code 9UNNMF6H",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HTXYJN94",img:"img/B0HTXYJN94.jpg"},
 {t:"Guess Who Board Games",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B00S732WJE",img:"img/B00S732WJE.jpg"},
 {t:"Hanging Flower Pots, Fence Planters for Deck Patio Garden with Drain Holes & Detachable Hooks",c:"Home",e:"🏠",n:"Use code 26VTYYMV",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H1C8XZ3W",img:"img/B0H1C8XZ3W.jpg"},
 {t:"Collapsible Shopping Carts with Wheels",c:"Home",e:"🏠",n:"Use code DMZICNMQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H69HS5R5",img:"img/B0H69HS5R5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Neck Heating Pads",c:"Home",e:"🏠",n:"Use code W08DY6Z7",dt:"Dec 12",r:1797107419503,l:"https://www.amazon.com/dp/B0H2WZZBT6",img:"img/B0H2WZZBT6.jpg"},
 {t:"Funtopia FUse Beads Kits",c:"Home",e:"🏠",n:"Use code GRYTKG7Q",dt:"Dec 12",r:1797107419503,l:"https://www.amazon.com/dp/B0GXFL6X9P",img:"img/B0GXFL6X9P.jpg"},
 {t:"Vitalibre Multi Collagen Peptides",c:"Home",e:"🏠",n:"Use code ROMR8BLY",dt:"Dec 12",r:1797107419503,l:"https://www.amazon.com/dp/B0FCFJBC93",img:"img/B0FCFJBC93.jpg"},
-{t:"SOME BY MI AHA BHA PHA 30 Days Miracle Cream - 2.02oz, 60ml - Mild Refining & Centella Face Moisturizer for",c:"Beauty",e:"💄",dt:"Dec 12",r:1797105619528,l:"https://www.amazon.com/dp/B07KNP5CG3",img:"img/B07KNP5CG3.jpg"},
 ];
