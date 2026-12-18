@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hanging Flower Pots, Fence Planters for Deck Patio Garden with Drain Holes & Detachable Hooks",c:"Home",e:"🏠",n:"Use code 26VTYYMV",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H1C8XZ3W",img:"img/B0H1C8XZ3W.jpg"},
 {t:"Collapsible Shopping Carts with Wheels",c:"Home",e:"🏠",n:"Use code DMZICNMQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H69HS5R5",img:"img/B0H69HS5R5.jpg"},
 {t:"4 Inch Memory Foam Mattress Toppers (Queen)",c:"Home",e:"🏠",n:"Use code ZSPBL47V",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3NXF38M",img:"img/B0H3NXF38M.jpg"},
 {t:"Coccyx Support Car Seat Cushions",c:"Auto",e:"🚗",n:"Use code WV3YHED3",dt:"Dec 18",l:"https://www.amazon.com/dp/B09MTFTQ5L",img:"img/B09MTFTQ5L.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Vitalibre Multi Collagen Peptides",c:"Home",e:"🏠",n:"Use code ROMR8BLY",dt:"Dec 12",r:1797107419503,l:"https://www.amazon.com/dp/B0FCFJBC93",img:"img/B0FCFJBC93.jpg"},
 {t:"SOME BY MI AHA BHA PHA 30 Days Miracle Cream - 2.02oz, 60ml - Mild Refining & Centella Face Moisturizer for",c:"Beauty",e:"💄",dt:"Dec 12",r:1797105619528,l:"https://www.amazon.com/dp/B07KNP5CG3",img:"img/B07KNP5CG3.jpg"},
 {t:"HORI Piranha Plant Camera for Nintendo Switch 2",c:"Games",e:"🎮",dt:"Dec 12",r:1797105619528,l:"https://www.amazon.com/dp/B0F63XTRT8",img:"img/B0F63XTRT8.jpg"},
-{t:"Barneys World Toy Vacuum Cleaners",c:"Toys",e:"🧸",dt:"Dec 12",r:1797105619528,l:"https://www.amazon.com/dp/B0DK7VKGS2",img:"img/B0DK7VKGS2.jpg"},
 ];
