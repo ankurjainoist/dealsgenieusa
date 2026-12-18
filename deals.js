@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Add 3",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CKFPF41F",img:"img/B0CKFPF41F.jpg"},
 {t:"BACKBONE Pro Gaming Controller",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DQM23MLZ",img:"img/B0DQM23MLZ.jpg"},
 {t:"COVERGIRL Lash Blast Volume Mascara - 800 Very Black",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B00EMAM9BC",img:"img/B00EMAM9BC.jpg"},
 {t:"Urban Skin Rx Lip Balms",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G7KZWP83",img:"img/B0G7KZWP83.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CGK Printed Flannel Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797078619567,l:"https://www.amazon.com/dp/B0DVCFRSG1",img:"img/B0DVCFRSG1.jpg"},
 {t:"Dog Fence Pens (24 Inch)",c:"Pets",e:"🐾",n:"40% off with code XEJLCNB4",dt:"Dec 12",r:1797076819626,l:"https://www.amazon.com/dp/B0HB3ZC1JB",img:"img/B0HB3ZC1JB.jpg"},
 {t:"Childproof Oven Door Locks",c:"Home",e:"🏠",n:"Use code MZPPBW3B",dt:"Dec 12",r:1797076819626,l:"https://www.amazon.com/dp/B0HN2247X1",img:"img/B0HN2247X1.jpg"},
-{t:"VTOMAN VL3 Jump Starters",c:"Home",e:"🏠",n:"Use code UY4QIK09",dt:"Dec 12",r:1797076819626,l:"https://www.amazon.com/dp/B0G442G6QZ",img:"img/B0G442G6QZ.jpg"},
 ];
