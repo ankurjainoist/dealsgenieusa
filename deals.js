@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Russell Athletic Men’s Pullover Hoodie, Moisture Wicking Dri-Power Fleece",c:"Fashion",e:"👗",dt:"Dec 17",l:"https://www.amazon.com/dp/B004IZYF90",img:"img/B004IZYF90.jpg"},
 {t:"Every Man Jack Antiperspirant Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HM2FQP62",img:"img/B0HM2FQP62.jpg"},
 {t:"Qicewinly Highlighter Markers (48-Pack)",c:"Kids",e:"🎨",n:"50% off with code 3QSC4Q38",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GXY7G3PJ",img:"img/B0GXY7G3PJ.jpg"},
 {t:"Vivienne Sab Cabaret Premiere Mascaras",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B01LYSCW6Z",img:"img/B01LYSCW6Z.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Grownsy Baby Food Makers",c:"Baby",e:"👶",n:"Use code SCHTPY13",dt:"Dec 11",r:1797042619695,l:"https://www.amazon.com/dp/B0DGL879NT",img:"img/B0DGL879NT.jpg"},
 {t:"Fugglers Sketchy Squirrel Deluxe Puppetronic",c:"Home",e:"🏠",dt:"Dec 11",r:1797040819740,l:"https://www.amazon.com/dp/B0GQ56QSKH",img:"img/B0GQ56QSKH.jpg"},
 {t:"Nike Men’s Air Max Alpha Trainer 6 Workout Shoes",c:"Fashion",e:"👗",dt:"Dec 11",r:1797040819740,l:"https://www.amazon.com/dp/B0G2RVBKG5",img:"img/B0G2RVBKG5.jpg"},
-{t:"Assorted Hot Cocoa Advent Calendars",c:"Home",e:"🏠",n:"Clip the 47% coupon",dt:"Dec 11",r:1797040819740,l:"https://www.amazon.com/dp/B0FPZPB2LT",img:"img/B0FPZPB2LT.jpg"},
 ];
