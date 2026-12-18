@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lymphatic Drainage Massagers",c:"Health",e:"💊",n:"50% off with code RYRZUBZZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GHYK6L6Y",img:"img/B0GHYK6L6Y.jpg"},
 {t:"Purina Pro Plan Wet Puppy Food Pate, Chicken & Rice Entree, (12) 13 oz Cans",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B000HBAJ4O",img:"img/B000HBAJ4O.jpg"},
 {t:"CEUTNIZ Checkered Car Organizers",c:"Auto",e:"🚗",n:"Use code J5DMNZA7",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKVTDYB3",img:"img/B0HKVTDYB3.jpg"},
 {t:"MAMA Sweatshirt",c:"Fashion",e:"👗",n:"50% off with code 75Z8ECOM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HB3Z89MD",img:"img/B0HB3Z89MD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"The Childrens Place baby boys Button Long Sleeve Top and Pants Snug Fit 100% Cotton 2 Piece Pajama Set",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B0C2686BJY",img:"img/B0C2686BJY.jpg"},
 {t:"The ChildrenS Place Baby-Boys And Toddler Basic Long Sleeve Tee",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B08HMJ9JXV",img:"img/B08HMJ9JXV.jpg"},
 {t:"Toddler Girls Winter Coat Lightweight Hooded Jacket Size 1-5T",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B0H9WW2NCT",img:"img/B0H9WW2NCT.jpg"},
-{t:"GlocUsent LED Rechargeable Book Lights",c:"Home",e:"🏠",n:"44% off with code VVOUGY7R",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0FL2B8R8R",img:"img/B0FL2B8R8R.jpg"},
 ];
