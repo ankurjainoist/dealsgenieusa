@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GarveeHome Christmas Area Rug 3x5 Rug Washable Soft Bedroom Rugs, Stain Resistant Beige Christmas Rug",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH2JXZVC",img:"img/B0FH2JXZVC.jpg"},
 {t:"NYLGOXITK Personalized Makeup Bags",c:"Beauty",e:"💄",n:"49% off with code 5A6ZC1KO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H14YXKNL",img:"img/B0H14YXKNL.jpg"},
 {t:"Likuofiw iPhone 17 Cases (Pink)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GTL8ZKSG",img:"img/B0GTL8ZKSG.jpg"},
 {t:"Christmas Snowflakes Red Stair Treads for Wooden Steps Indoor Runner Rug Carpet, Winter Xmas Balls Pine",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D9N48YC7",img:"img/B0D9N48YC7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"SODI Portable Bluetooth Keyboards",c:"Electronics",e:"🔌",n:"Use code MX8GP0RW",dt:"Dec 12",r:1797089419735,l:"https://www.amazon.com/dp/B0FX8JWT37",img:"img/B0FX8JWT37.jpg"},
 {t:"Mattel Games UNO Flip Attack Card Game, Ages 7+, 2-10 Players",c:"Home",e:"🏠",dt:"Dec 12",r:1797089419735,l:"https://www.amazon.com/dp/B0CPKM9RY4",img:"img/B0CPKM9RY4.jpg"},
 {t:"Llano Multi Card Readers",c:"Home",e:"🏠",n:"40% off with code LLANOZW305",dt:"Dec 12",r:1797089419735,l:"https://www.amazon.com/dp/B0GSQSNXV8",img:"img/B0GSQSNXV8.jpg"},
-{t:"Gesture Sensing RC Stunt Car, Remote Control 2.4GHz 4WD Hand Controlled Car",c:"Auto",e:"🚗",n:"50% off with code 7BH2RUDW",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0FJLLD577",img:"img/B0FJLLD577.jpg"},
 ];
