@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bedsure XL Self Warming Dog Beds",c:"Pets",e:"🐾",n:"Use code L159WBQB",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GYLTNRRC",img:"img/B0GYLTNRRC.jpg"},
 {t:"22 Port Charging Stations",c:"Home",e:"🏠",n:"Use code UCKO8C9G",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HNJHYPC8",img:"img/B0HNJHYPC8.jpg"},
 {t:"Cordless Vacuum Cleaners",c:"Home",e:"🏠",n:"Use code NAN29FUO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H41JWSNZ",img:"img/B0H41JWSNZ.jpg"},
 {t:"FeeMeFee Wild Yam Creams",c:"Beauty",e:"💄",n:"Use code K7A9CJPQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DQ1BT9NM",img:"img/B0DQ1BT9NM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Cordless Hot Glue Guns",c:"Home",e:"🏠",n:"Use code HMX1SM3C",dt:"Dec 12",r:1797112819744,l:"https://www.amazon.com/dp/B0HTJNVCNQ",img:"img/B0HTJNVCNQ.jpg"},
 {t:"Car Door Assist Handles",c:"Auto",e:"🚗",n:"Use code HY2F4OB2",dt:"Dec 12",r:1797112819744,l:"https://www.amazon.com/dp/B0CQF9LX2D",img:"img/B0CQF9LX2D.jpg"},
 {t:"NTONPOWER 25 ft Extension Cords",c:"Electronics",e:"🔌",n:"Use code 18AM0RFE",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0991TDTJC",img:"img/B0991TDTJC.jpg"},
-{t:"Fit King Air Compression Boots",c:"Health",e:"💊",n:"57% off with code 4Y559GMR",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0B62V291P",img:"img/B0B62V291P.jpg"},
 ];
