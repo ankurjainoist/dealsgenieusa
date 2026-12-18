@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"FeeMeFee Wild Yam Creams",c:"Beauty",e:"💄",n:"Use code K7A9CJPQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DQ1BT9NM",img:"img/B0DQ1BT9NM.jpg"},
 {t:"URMYWO Press-to-Go Car Toys",c:"Auto",e:"🚗",n:"40% off with code 8G069MWM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H62KT11K",img:"img/B0H62KT11K.jpg"},
 {t:"Pilates Reformer Boards",c:"Home",e:"🏠",n:"Use code JOZBXI7E",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HJHMMYVR",img:"img/B0HJHMMYVR.jpg"},
 {t:"Rectangle Tablecloths (60x120)",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H7HRY7W9",img:"img/B0H7HRY7W9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Fit King Air Compression Boots",c:"Health",e:"💊",n:"57% off with code 4Y559GMR",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0B62V291P",img:"img/B0B62V291P.jpg"},
 {t:"LISEN Magnetic Phone Holders",c:"Home",e:"🏠",n:"Use code V47ZOXNJ",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0FFSNWGX5",img:"img/B0FFSNWGX5.jpg"},
 {t:"Mini Kids Karaoke Machines",c:"Kids",e:"🎨",n:"Use code 3OU63KTG",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0DQKYWVP9",img:"img/B0DQKYWVP9.jpg"},
-{t:"LAURA GELLER Cold Cream Makeup Removing Cleanser",c:"Beauty",e:"💄",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0F9BCRQDJ",img:"img/B0F9BCRQDJ.jpg"},
 ];
