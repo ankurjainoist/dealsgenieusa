@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Letter Tracing Toy",c:"Toys",e:"🧸",n:"50% off with code ULA24IYQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HPTNQGPD",img:"img/B0HPTNQGPD.jpg"},
 {t:"Watermelon Slicers",c:"Home",e:"🏠",n:"Use code NAVYSNK7",dt:"Dec 18",l:"https://www.amazon.com/dp/B07NWP27W1",img:"img/B07NWP27W1.jpg"},
 {t:"6 Pack Butter Squishy",c:"Kitchen",e:"🍳",n:"50% off with code QWFK1ACC",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HPTSJNWQ",img:"img/B0HPTSJNWQ.jpg"},
 {t:"Beetles Chrome Nail Powder Set 8 Colors Mirror Effect Metallic",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B07RQ8HY5X",img:"img/B07RQ8HY5X.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Natures Bounty Acidophilus Probiotic, Daily Probiotic Supplement",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B004JO3JTM",img:"img/B004JO3JTM.jpg"},
 {t:"Play and Learn Sensory Table for Kids, White/Primary",c:"Toys",e:"🧸",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0CHTGNNLS",img:"img/B0CHTGNNLS.jpg"},
 {t:"NBA Basketball Crossbody Bags",c:"Home",e:"🏠",n:"43% off with code 9AFN7J4G",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0H4P97GX7",img:"img/B0H4P97GX7.jpg"},
-{t:"JDIAG Automotive Test Lights",c:"Home",e:"🏠",n:"Use code 7S37XK8U",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0F99M421R",img:"img/B0F99M421R.jpg"},
 ];
