@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"200FT Permanent Outdoor Lights",c:"Home",e:"🏠",n:"Use code MWN0IIXE",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HS9WK9DB",img:"img/B0HS9WK9DB.jpg"},
 {t:"Electric Train Sets (Glow-in-the-Dark)",c:"Home",e:"🏠",n:"Use code EVXXS88X",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HRVMH2VX",img:"img/B0HRVMH2VX.jpg"},
 {t:"CINCOM Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code LARH65VS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CXY37L3M",img:"img/B0CXY37L3M.jpg"},
 {t:"Womens Cable Knit Sweater Sets",c:"Electronics",e:"🔌",n:"Use code YVLOM4A1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6XHJHL6",img:"img/B0H6XHJHL6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Toddler Girls Winter Coat",c:"Baby",e:"👶",n:"40% off with code 5PG1OW2N",dt:"Dec 12",r:1797051619488,l:"https://www.amazon.com/dp/B0H79DC495",img:"img/B0H79DC495.jpg"},
 {t:"3 Pack Slip Shorts",c:"Home",e:"🏠",n:"50% off with code FMF3T9BB",dt:"Dec 12",r:1797051619488,l:"https://www.amazon.com/dp/B092VKX799",img:"img/B092VKX799.jpg"},
 {t:"Mattel Disney and Pixar Cars Mini Racers 10-Pack",c:"Auto",e:"🚗",dt:"Dec 12",r:1797051619488,l:"https://www.amazon.com/dp/B08W1KC3K6",img:"img/B08W1KC3K6.jpg"},
-{t:"Moroccan Argan Hair Oil, Frizz Control & Heat Protectant, 3.4 FI Oz",c:"Beauty",e:"💄",n:"48% off with code RN50RUOI",dt:"Dec 12",r:1797051619488,l:"https://www.amazon.com/dp/B0H93ZFD9J",img:"img/B0H93ZFD9J.jpg"},
 ];
