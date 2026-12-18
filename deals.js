@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Amazon Basics Wooden Toy Storage Chests",c:"Toys",e:"🧸",dt:"Dec 18",l:"https://www.amazon.com/dp/B08NY3G5LD",img:"img/B08NY3G5LD.jpg"},
 {t:"Amazon Basics Mini Space Heaters",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B074MX8VN5",img:"img/B074MX8VN5.jpg"},
 {t:"Bedsure XL Self Warming Dog Beds",c:"Pets",e:"🐾",n:"Use code L159WBQB",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GYLTNRRC",img:"img/B0GYLTNRRC.jpg"},
 {t:"22 Port Charging Stations",c:"Home",e:"🏠",n:"Use code UCKO8C9G",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HNJHYPC8",img:"img/B0HNJHYPC8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Chfeila Magnetic Golf Phone Holders",c:"Home",e:"🏠",n:"50% off with code HNPQZ0O0",dt:"Dec 12",r:1797114619588,l:"https://www.amazon.com/dp/B0H5BTVLR3",img:"img/B0H5BTVLR3.jpg"},
 {t:"LAURA GELLER Best of the Best Baked Palette - Tuscan Dreams",c:"Home",e:"🏠",dt:"Dec 12",r:1797112819744,l:"https://www.amazon.com/dp/B0F9ZDPXGV",img:"img/B0F9ZDPXGV.jpg"},
 {t:"Cordless Hot Glue Guns",c:"Home",e:"🏠",n:"Use code HMX1SM3C",dt:"Dec 12",r:1797112819744,l:"https://www.amazon.com/dp/B0HTJNVCNQ",img:"img/B0HTJNVCNQ.jpg"},
-{t:"Car Door Assist Handles",c:"Auto",e:"🚗",n:"Use code HY2F4OB2",dt:"Dec 12",r:1797112819744,l:"https://www.amazon.com/dp/B0CQF9LX2D",img:"img/B0CQF9LX2D.jpg"},
 ];
