@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Starayglo Nail Glue Kits",c:"Beauty",e:"💄",n:"Use code E82DP990",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKFKFX33",img:"img/B0HKFKFX33.jpg"},
 {t:"Tonyeee Diaper Bag Backpacks",c:"Baby",e:"👶",n:"Use code XP3HFL51",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GXZYK464",img:"img/B0GXZYK464.jpg"},
 {t:"Apple MacBook Air 15-inch Laptops",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GR1DVSQP",img:"img/B0GR1DVSQP.jpg"},
 {t:"Car Backseat Organizers (Black)",c:"Auto",e:"🚗",n:"Use code FASTAGEI12",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FHWSRB2Z",img:"img/B0FHWSRB2Z.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Womens Cotton Pajama Sets",c:"Fashion",e:"👗",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0HF48HTJL",img:"img/B0HF48HTJL.jpg"},
 {t:"Luxury Hybrid King Mattresses",c:"Home",e:"🏠",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0HT81LBN6",img:"img/B0HT81LBN6.jpg"},
 {t:"Putysenxi Ribbed Knit Sweater Dresses",c:"Fashion",e:"👗",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0H93WC7HD",img:"img/B0H93WC7HD.jpg"},
-{t:"DR.CLEAN Interdental Brushes",c:"Home",e:"🏠",n:"Use code 1T2WUBZW",dt:"Dec 12",r:1797116419483,l:"https://www.amazon.com/dp/B0H255HPJS",img:"img/B0H255HPJS.jpg"},
 ];
