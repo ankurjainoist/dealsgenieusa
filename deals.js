@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"60TH Gift Set",c:"Home",e:"🏠",n:"45% off with code O3HIEZZU",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GZVFWHB4",img:"img/B0GZVFWHB4.jpg"},
 {t:"Yogurt Maker with Timer and Temperature Control",c:"Home",e:"🏠",n:"50% off with code EG8RRJ93",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FRRL8SV1",img:"img/B0FRRL8SV1.jpg"},
 {t:"Letter Tracing Toy",c:"Toys",e:"🧸",n:"50% off with code ULA24IYQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HPTNQGPD",img:"img/B0HPTNQGPD.jpg"},
 {t:"Watermelon Slicers",c:"Home",e:"🏠",n:"Use code NAVYSNK7",dt:"Dec 18",l:"https://www.amazon.com/dp/B07NWP27W1",img:"img/B07NWP27W1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MANSCAPED The Lawn Mower 3.0 Plus Groin & Body Hair Trimmer, Tuxedo Black",c:"Beauty",e:"💄",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B0GWK7LLGD",img:"img/B0GWK7LLGD.jpg"},
 {t:"Kinsa Smart,Fever, Digital Medical Baby, Kid and Adult Termometro - Accurate, Fast, FDA Cleared Thermometer",c:"Baby",e:"👶",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B0795ZW85G",img:"img/B0795ZW85G.jpg"},
 {t:"Natures Bounty Acidophilus Probiotic, Daily Probiotic Supplement",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B004JO3JTM",img:"img/B004JO3JTM.jpg"},
-{t:"Play and Learn Sensory Table for Kids, White/Primary",c:"Toys",e:"🧸",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0CHTGNNLS",img:"img/B0CHTGNNLS.jpg"},
 ];
