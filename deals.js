@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PUREVIA Shower Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY3YCL72",img:"img/B0GY3YCL72.jpg"},
 {t:"Campbells Chunky Soup, Creamy Chicken Noodle Soup, 18.8 Oz Can (Case of 12)",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 18",l:"https://www.amazon.com/dp/B01FNVHAX0",img:"img/B01FNVHAX0.jpg"},
 {t:"GarveeHome Christmas Area Rug 3x5 Rug Washable Soft Bedroom Rugs, Stain Resistant Beige Christmas Rug",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH2JXZVC",img:"img/B0FH2JXZVC.jpg"},
 {t:"NYLGOXITK Personalized Makeup Bags",c:"Beauty",e:"💄",n:"49% off with code 5A6ZC1KO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H14YXKNL",img:"img/B0H14YXKNL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Civolox Wireless Security Cameras",c:"Electronics",e:"🔌",n:"Use code FQ8588AA",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0HF7SLF8J",img:"img/B0HF7SLF8J.jpg"},
 {t:"Music Boxing Machine for Kid and Teen Adults, Trainer Equipment with Gloves",c:"Fashion",e:"👗",n:"50% off with code 7L9P9SVM",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0DCZ4TXVQ",img:"img/B0DCZ4TXVQ.jpg"},
 {t:"SODI Portable Bluetooth Keyboards",c:"Electronics",e:"🔌",n:"Use code MX8GP0RW",dt:"Dec 12",r:1797089419735,l:"https://www.amazon.com/dp/B0FX8JWT37",img:"img/B0FX8JWT37.jpg"},
-{t:"Mattel Games UNO Flip Attack Card Game, Ages 7+, 2-10 Players",c:"Home",e:"🏠",dt:"Dec 12",r:1797089419735,l:"https://www.amazon.com/dp/B0CPKM9RY4",img:"img/B0CPKM9RY4.jpg"},
 ];
