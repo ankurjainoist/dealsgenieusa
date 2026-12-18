@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hori Piranha Plant Camera for Nintendo Switch 2- Officially Licensed by Nintendo",c:"Games",e:"🎮",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F63XTRT8",img:"img/B0F63XTRT8.jpg"},
 {t:"Christmas Decorations - Indoor Christmas Village Set of 3 Lighted Ceramic HoUses with Trees",c:"Home",e:"🎄",n:"Use code EPTGNFS1",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FG78W1QQ",img:"img/B0FG78W1QQ.jpg"},
 {t:"100 LED C6 Solar Christmas Lights Outdoor 33FT String Lights Red White",c:"Home",e:"🎄",n:"Use code 5376C77L",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GXDR886R",img:"img/B0GXDR886R.jpg"},
 {t:"Gihuo Womens Fleece Pajamas Set Winter Warm Fluffy Pjs",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FPBCVRSZ",img:"img/B0FPBCVRSZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Wireless Baby Car Cameras",c:"Baby",e:"👶",n:"Use code GALYM0WH",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0GZ3Q9YCP",img:"img/B0GZ3Q9YCP.jpg"},
 {t:"Deep Fryers",c:"Home",e:"🏠",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0HC6N9N8V",img:"img/B0HC6N9N8V.jpg"},
 {t:"Nuoex Montessori Bookshelves",c:"Home",e:"🏠",n:"Use code 955BBKUA",dt:"Dec 12",r:1797136219441,l:"https://www.amazon.com/dp/B0CRR251CG",img:"img/B0CRR251CG.jpg"},
-{t:"Womens Workout Tops Racerback Athletic Tank Tops Loose Fit",c:"Fashion",e:"👗",dt:"Dec 12",r:1797136219441,l:"https://www.amazon.com/dp/B0GH6VKS3M",img:"img/B0GH6VKS3M.jpg"},
 ];
