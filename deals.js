@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cup Holder Expander for Car, 2 in 1 Cup Holder Phone Mount with Adjustable Base, Car Cupholder Insert for",c:"Auto",e:"🚗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DSKWJF29",img:"img/B0DSKWJF29.jpg"},
 {t:"Bath Tub Pillows with Suction Cups",c:"Home",e:"🏠",n:"Use code IO2ZAE8B",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FWWBX4MD",img:"img/B0FWWBX4MD.jpg"},
 {t:"Clay Sculpting Tools Kits",c:"Tools",e:"🔧",n:"50% off with code 2ITE02LI",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GK7J9CL8",img:"img/B0GK7J9CL8.jpg"},
 {t:"MOSIECH Ceramic Cookware Sets",c:"Kitchen",e:"🍳",n:"Use code MPDS711I",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GKP89893",img:"img/B0GKP89893.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AstroAI Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code 1BYM6KY4",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0GGGTLJ9F",img:"img/B0GGGTLJ9F.jpg"},
 {t:"Baby Shower Blocks, Wooden Decorating Kit for Party Activities",c:"Baby",e:"👶",n:"50% off with code ZS0XZHSD",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0HK31XVZR",img:"img/B0HK31XVZR.jpg"},
 {t:"Initial Little Girls Purse with Adjustable Shoulder Straps",c:"Home",e:"🏠",n:"50% off with code MGFEAZUG",dt:"Dec 12",r:1797085819500,l:"https://www.amazon.com/dp/B0H7LQ8BYK",img:"img/B0H7LQ8BYK.jpg"},
-{t:"Heated Double Camping Chair",c:"Home",e:"🏠",n:"50% off with code 7DBAT82I",dt:"Dec 12",r:1797085819500,l:"https://www.amazon.com/dp/B0G1BFB2YJ",img:"img/B0G1BFB2YJ.jpg"},
 ];
