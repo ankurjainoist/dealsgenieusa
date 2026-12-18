@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Inner Wish Luxury Flannel Plush Women Robe",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HD6VT9J8",img:"img/B0HD6VT9J8.jpg"},
 {t:"Mutant Angler Fish Building Set with Light-Up Lure",c:"Home",e:"🏠",n:"Use code 0GLNQ3GE",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3TYHYN8",img:"img/B0H3TYHYN8.jpg"},
 {t:"Gothic Skull Rose Flowers Building Blocks Set",c:"Toys",e:"🧸",n:"Use code IQ7ZAGHG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HGY649RX",img:"img/B0HGY649RX.jpg"},
 {t:"73pcs Magnetic Tiles Marble Run for Kids",c:"Kids",e:"🎨",n:"Use code PCAETF9N",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GWLM91F4",img:"img/B0GWLM91F4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dinosaur Dough Tool Sets",c:"Tools",e:"🔧",n:"Use code ONL4IL8J",dt:"Dec 12",r:1797134419609,l:"https://www.amazon.com/dp/B0GQMBFHR8",img:"img/B0GQMBFHR8.jpg"},
 {t:"Ionic High Speed Hair Dryers",c:"Beauty",e:"💄",n:"Use code B2JBU87O",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B0G13GZKPS",img:"img/B0G13GZKPS.jpg"},
 {t:"TL Care Cotton Toddler Sheet Sets",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B01BSH7NOY",img:"img/B01BSH7NOY.jpg"},
-{t:"Zeagoo Ribbed Short Sleeve Tops",c:"Home",e:"🏠",n:"Use code 49OV6P3V",dt:"Dec 12",r:1797132619648,l:"https://www.amazon.com/dp/B0HMP81GTW",img:"img/B0HMP81GTW.jpg"},
 ];
