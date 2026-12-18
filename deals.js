@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lighted Christmas Villages",c:"Home",e:"🎄",n:"Use code LH4IZGYW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FBWC4YGL",img:"img/B0FBWC4YGL.jpg"},
 {t:"Mahjong Mat",c:"Home",e:"🏠",n:"50% off with code Q30MBQPB",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H69TGP7T",img:"img/B0H69TGP7T.jpg"},
 {t:"Melissa & Doug Wooden Cleaning Toys",c:"Toys",e:"🧸",dt:"Dec 18",l:"https://www.amazon.com/dp/B07PBXRJ7G",img:"img/B07PBXRJ7G.jpg"},
 {t:"Construction Truck Excavator Blanket for Boys, Kids, Soft Cozy Fleece Throw for Bed, Sofa, Bedroom, Christmas",c:"Auto",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D5V525VC",img:"img/B0D5V525VC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christian Dior Sauvage Eau De Toilette Spray 2 Fl Oz/ 60 Ml for Men By Christian Dior",c:"Home",e:"🏠",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B07C1YNQDM",img:"img/B07C1YNQDM.jpg"},
 {t:"Wine Chiller Bucket & Champagne Bucket, Wood, Stainless Steel Liner, 750ml",c:"Home",e:"🏠",n:"Use code UC9LH4RH",dt:"Dec 13",r:1797139819374,l:"https://www.amazon.com/dp/B0HMLRMBKX",img:"img/B0HMLRMBKX.jpg"},
 {t:"Rudolph 8-Inch Nutcracker",c:"Home",e:"🏠",dt:"Dec 13",r:1797139819374,l:"https://www.amazon.com/dp/B08SBRKBSG",img:"img/B08SBRKBSG.jpg"},
-{t:"Big Sister Gifts for Girls Age 2-8, 12",c:"Home",e:"🏠",dt:"Dec 13",r:1797139819374,l:"https://www.amazon.com/dp/B0GLZNNZY7",img:"img/B0GLZNNZY7.jpg"},
 ];
