@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CRAFTSMAN V20 Cordless Oscillating Tool Kit Battery and Charger (CMCE501D1)",c:"Tools",e:"🔧",dt:"Dec 18",l:"https://www.amazon.com/dp/B092RM6HJF",img:"img/B092RM6HJF.jpg"},
 {t:"LUNA Bar Mash-Ups LemonZest + Blueberry, Gluten Free Snack Bars, 15ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B07VL6LJF8",img:"img/B07VL6LJF8.jpg"},
 {t:"SPOMUR Garage Floor Mats",c:"Home",e:"🏠",n:"40% off with code E0O9APMP",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HVTMJHVT",img:"img/B0HVTMJHVT.jpg"},
 {t:"Mud Pie Candy Cane LED Photo Frames",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H1NZ85CC",img:"img/B0H1NZ85CC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Hyperice Hypersphere Go Vibrating Ball Deep Tissue Massage Muscle Recovery",c:"Home",e:"🏠",dt:"Dec 12",r:1797069619876,l:"https://www.amazon.com/dp/B07T13X1BD",img:"img/B07T13X1BD.jpg"},
 {t:"Manukora Raw Manuka Honey MGO 50+ New Zealand Non-GMO Daily Support 500g",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797069619876,l:"https://www.amazon.com/dp/B07K8VRTXG",img:"img/B07K8VRTXG.jpg"},
 {t:"Miss Mouths Messy Eater Stain Treater - 32oz Refill - Newborn & Baby Essentials - No Dry Cleaning Food",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 12",r:1797069619876,l:"https://www.amazon.com/dp/B0FJMPHMBN",img:"img/B0FJMPHMBN.jpg"},
-{t:"Orgain Whey Protein Powder, Creamy Chocolate Fudge - 21g Grass Fed Dairy Protein, 5g BCAAs, 4g Prebiotic",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 12",r:1797067819656,l:"https://www.amazon.com/dp/B01AAFZYX2",img:"img/B01AAFZYX2.jpg"},
 ];
