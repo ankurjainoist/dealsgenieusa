@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kingstone Toddler Utensil Sets",c:"Baby",e:"👶",n:"47% off with code 799BABYSPOON",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H2HMHW46",img:"img/B0H2HMHW46.jpg"},
 {t:"OLANLY Area Rugs for Living Room and Bedroom, Machine Washable, 4x5.9 ft",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D9GFYJBV",img:"img/B0D9GFYJBV.jpg"},
 {t:"Furicher Waffle Bath Mats",c:"Home",e:"🏠",n:"Use code 2FCAYDOF",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DJ2VK4C8",img:"img/B0DJ2VK4C8.jpg"},
 {t:"AI Kids Digital Cameras with WiFi",c:"Electronics",e:"🔌",n:"Use code BK2FPO6A",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HJ7WGMCX",img:"img/B0HJ7WGMCX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"20 PCS Blue Velvet Christmas Ornaments 2.36 Inch Christmas Balls Set",c:"Home",e:"🎄",dt:"Dec 11",r:1797044419522,l:"https://www.amazon.com/dp/B0H2CSX11N",img:"img/B0H2CSX11N.jpg"},
 {t:"Barbie Dream Besties Festival Dolls",c:"Toys",e:"🧸",dt:"Dec 11",r:1797044419522,l:"https://www.amazon.com/dp/B0DMWCYPF8",img:"img/B0DMWCYPF8.jpg"},
 {t:"Outlet Extenders with USB Ports",c:"Home",e:"🏠",n:"Use code NS0LENEF",dt:"Dec 11",r:1797042619695,l:"https://www.amazon.com/dp/B0GKLZ2N3G",img:"img/B0GKLZ2N3G.jpg"},
-{t:"Leather Work Tote Bags",c:"Fashion",e:"👗",n:"Use code WC9PV9B1",dt:"Dec 11",r:1797042619695,l:"https://www.amazon.com/dp/B0HMLGV15C",img:"img/B0HMLGV15C.jpg"},
 ];
