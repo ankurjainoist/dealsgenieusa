@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Melissa & Doug PAW Patrol Dino Adventure Water WOW! Role Play Set Toy",c:"Toys",e:"🧸",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G4XMLWW1",img:"img/B0G4XMLWW1.jpg"},
 {t:"Lexibook, Unicorn Karaoke Bag, K102UNI",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C3GP2ZGP",img:"img/B0C3GP2ZGP.jpg"},
 {t:"NEROSUN Wooden Nativity Scene Sets",c:"Home",e:"🏠",n:"50% off with code D2IQFHB6",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F8HJH5KN",img:"img/B0F8HJH5KN.jpg"},
 {t:"Furinno FRANS Toolless 3-Tier Coffee Table with Open Shelf, French Oak",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B08H7HJPTS",img:"img/B08H7HJPTS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"E62 Professional Nail Drills",c:"Tools",e:"🔧",n:"Use code 9F68LDKW",dt:"Dec 12",r:1797080419573,l:"https://www.amazon.com/dp/B0H4Z7P4G5",img:"img/B0H4Z7P4G5.jpg"},
 {t:"Stroller Caddy Organizers",c:"Home",e:"🏠",n:"50% off with code Q753WFCU",dt:"Dec 12",r:1797080419573,l:"https://www.amazon.com/dp/B0H9948DNP",img:"img/B0H9948DNP.jpg"},
 {t:"Cutebeams 3-in-1 Baby Bassinets",c:"Baby",e:"👶",n:"Use code ZXFEV9YU",dt:"Dec 12",r:1797080419573,l:"https://www.amazon.com/dp/B0GJS925DS",img:"img/B0GJS925DS.jpg"},
-{t:"YeewayVeh Car Snow Brushes",c:"Auto",e:"🚗",n:"Use code IIIA5B7Z",dt:"Dec 12",r:1797080419573,l:"https://www.amazon.com/dp/B0H7HVPKDC",img:"img/B0H7HVPKDC.jpg"},
 ];
