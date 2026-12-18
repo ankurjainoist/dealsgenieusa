@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"medicube Deep Moisture Body Lotion, Creamy Vanilla, Kojic Acid, 16.9 fl.oz",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFX5GSHC",img:"img/B0HFX5GSHC.jpg"},
 {t:"JAKI Lucky Cat Building Sets",c:"Pets",e:"🐾",n:"Use code 9I3030GS",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H6JS16XD",img:"img/B0H6JS16XD.jpg"},
 {t:"Hori Piranha Plant Camera for Nintendo Switch 2- Officially Licensed by Nintendo",c:"Games",e:"🎮",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F63XTRT8",img:"img/B0F63XTRT8.jpg"},
 {t:"Christmas Decorations - Indoor Christmas Village Set of 3 Lighted Ceramic HoUses with Trees",c:"Home",e:"🎄",n:"Use code EPTGNFS1",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FG78W1QQ",img:"img/B0FG78W1QQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Nike Unisex Kids Stellar Ride Running Shoes - Boys and Girls Sneakers",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0FYCYC1B7",img:"img/B0FYCYC1B7.jpg"},
 {t:"Homelove Food Warming Mats",c:"Home",e:"🏠",n:"50% off with code A48PH78W",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0GY36K4KH",img:"img/B0GY36K4KH.jpg"},
 {t:"Wireless Baby Car Cameras",c:"Baby",e:"👶",n:"Use code GALYM0WH",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0GZ3Q9YCP",img:"img/B0GZ3Q9YCP.jpg"},
-{t:"Deep Fryers",c:"Home",e:"🏠",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0HC6N9N8V",img:"img/B0HC6N9N8V.jpg"},
 ];
