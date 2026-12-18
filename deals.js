@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Construction Truck Excavator Blanket for Boys, Kids, Soft Cozy Fleece Throw for Bed, Sofa, Bedroom, Christmas",c:"Auto",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D5V525VC",img:"img/B0D5V525VC.jpg"},
 {t:"medicube Deep Moisture Body Lotion, Creamy Vanilla, Kojic Acid, 16.9 fl.oz",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFX5GSHC",img:"img/B0HFX5GSHC.jpg"},
 {t:"JAKI Lucky Cat Building Sets",c:"Pets",e:"🐾",n:"Use code 9I3030GS",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H6JS16XD",img:"img/B0H6JS16XD.jpg"},
 {t:"Hori Piranha Plant Camera for Nintendo Switch 2- Officially Licensed by Nintendo",c:"Games",e:"🎮",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F63XTRT8",img:"img/B0F63XTRT8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Big Sister Gifts for Girls Age 2-8, 12",c:"Home",e:"🏠",dt:"Dec 13",r:1797139819374,l:"https://www.amazon.com/dp/B0GLZNNZY7",img:"img/B0GLZNNZY7.jpg"},
 {t:"Nike Unisex Kids Stellar Ride Running Shoes - Boys and Girls Sneakers",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0FYCYC1B7",img:"img/B0FYCYC1B7.jpg"},
 {t:"Homelove Food Warming Mats",c:"Home",e:"🏠",n:"50% off with code A48PH78W",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0GY36K4KH",img:"img/B0GY36K4KH.jpg"},
-{t:"Wireless Baby Car Cameras",c:"Baby",e:"👶",n:"Use code GALYM0WH",dt:"Dec 13",r:1797138019431,l:"https://www.amazon.com/dp/B0GZ3Q9YCP",img:"img/B0GZ3Q9YCP.jpg"},
 ];
