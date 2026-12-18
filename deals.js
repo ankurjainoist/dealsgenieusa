@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Melissa & Doug Fresh Mart Grocery Store Companion Pretend Play Food Set",c:"Toys",e:"🧸",dt:"Dec 18",l:"https://www.amazon.com/dp/B072PZKLX9",img:"img/B072PZKLX9.jpg"},
 {t:"Reebok Flash Smart Audio Sunglasses, Berry Polarized, Powered by Lucyd",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F53V65G3",img:"img/B0F53V65G3.jpg"},
 {t:"Cozy Bliss Deluxe Leakproof Cooling Blanket for Large Dogs Q-Max 0.5, Soft & Durable Washable Pet Cooling Mat",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G48B664Z",img:"img/B0G48B664Z.jpg"},
 {t:"Insulated Pizza Delivery Bags",c:"Home",e:"🏠",n:"50% off with code 3XS8BNDF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HSS4T2K1",img:"img/B0HSS4T2K1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BEMIGO Christmas Swag Valances Poinsettia Kitchen Decor Curtain Red White Rod Pocket Washable Window Curtains",c:"Kitchen",e:"🎄",dt:"Dec 12",r:1797075019476,l:"https://www.amazon.com/dp/B0CLXLRPKQ",img:"img/B0CLXLRPKQ.jpg"},
 {t:"JanSport Right Pack Backpack - Durable Daypack with Padded 15 in Laptop Sleeve, Spacious Main Compartment &",c:"Electronics",e:"🔌",dt:"Dec 12",r:1797075019476,l:"https://www.amazon.com/dp/B0D1LLGW6C",img:"img/B0D1LLGW6C.jpg"},
 {t:"LED Christmas Net Lights (2-Pack)",c:"Home",e:"🎄",n:"Use code 1R60Y9YH",dt:"Dec 12",r:1797075019476,l:"https://www.amazon.com/dp/B0H1C8G82K",img:"img/B0H1C8G82K.jpg"},
-{t:"Under Armour Unisex Hustle 5.0 Backpack",c:"Home",e:"🏠",dt:"Dec 12",r:1797075019476,l:"https://www.amazon.com/dp/B07Z79PDMJ",img:"img/B07Z79PDMJ.jpg"},
 ];
