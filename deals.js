@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ozone Generator 70,000mg/h, Portable Ozone Air Purifier & Odor Eliminator, Commercial Ozone Machine for Home",c:"Home",e:"🏠",n:"50% off with code ISRN1X8H",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3ZGDBQS",img:"img/B0H3ZGDBQS.jpg"},
 {t:"Guard Shield Heavy Duty Tarps",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D72VJ3F3",img:"img/B0D72VJ3F3.jpg"},
 {t:"Beekeepers Naturals Superfood Honeys",c:"Home",e:"🏠",n:"Use code TLOLALIKES20",dt:"Dec 17",l:"https://www.amazon.com/dp/B01N14UZ0T",img:"img/B01N14UZ0T.jpg"},
 {t:"16 in 1 Air Quality Monitor",c:"Electronics",e:"🔌",n:"50% off with code 4C9XDODO",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3NVK92B",img:"img/B0H3NVK92B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Womens Grey Canvas Sneakers",c:"Fashion",e:"👗",n:"45% off with code D9JSL66K",dt:"Dec 12",r:1797055219761,l:"https://www.amazon.com/dp/B08TM4ZDV9",img:"img/B08TM4ZDV9.jpg"},
 {t:"Christmas Cone Tree Lights",c:"Home",e:"🎄",n:"50% off with code KPYSUMAL",dt:"Dec 12",r:1797055219761,l:"https://www.amazon.com/dp/B0H61XJSMC",img:"img/B0H61XJSMC.jpg"},
 {t:"AUTOONE Toyota Tundra Tail Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797053419383,l:"https://www.amazon.com/dp/B0C7C56RQ3",img:"img/B0C7C56RQ3.jpg"},
-{t:"Heated Chicken Waterer",c:"Home",e:"🏠",n:"50% off with code OJL2502S (works on Blue))",dt:"Dec 12",r:1797053419383,l:"https://www.amazon.com/dp/B0HK37XYLK",img:"img/B0HK37XYLK.jpg"},
 ];
