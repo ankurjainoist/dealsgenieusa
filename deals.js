@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ninja Nutri Power Blender, 24oz, 110PW, Auto iQ, Blue, BQ401BL",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFTH226D",img:"img/B0HFTH226D.jpg"},
 {t:"aMagisn Magnetic Camera Mounts",c:"Electronics",e:"🔌",n:"Use code 66IJ9V0D",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FNC6YJST",img:"img/B0FNC6YJST.jpg"},
 {t:"Heated Electric Blankets",c:"Home",e:"🏠",n:"Use code DD8ZJ3GJ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H6K28473",img:"img/B0H6K28473.jpg"},
 {t:"Amazon Basics Wooden Toy Storage Chests",c:"Toys",e:"🧸",dt:"Dec 18",l:"https://www.amazon.com/dp/B08NY3G5LD",img:"img/B08NY3G5LD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Aquasonic Icon Micro-Vibrating Toothbrushes",c:"Home",e:"🏠",dt:"Dec 12",r:1797116419483,l:"https://www.amazon.com/dp/B0C111DZTK",img:"img/B0C111DZTK.jpg"},
 {t:"SHINE WELL Leg Massagers with Heat",c:"Health",e:"💊",n:"Use code VCRZXX79",dt:"Dec 12",r:1797114619588,l:"https://www.amazon.com/dp/B09MYT6CZ1",img:"img/B09MYT6CZ1.jpg"},
 {t:"Beferich 4K Dash Cams (Front and Rear)",c:"Home",e:"🏠",n:"Use code SSTY2465",dt:"Dec 12",r:1797114619588,l:"https://www.amazon.com/dp/B0G3NTB21W",img:"img/B0G3NTB21W.jpg"},
-{t:"Chfeila Magnetic Golf Phone Holders",c:"Home",e:"🏠",n:"50% off with code HNPQZ0O0",dt:"Dec 12",r:1797114619588,l:"https://www.amazon.com/dp/B0H5BTVLR3",img:"img/B0H5BTVLR3.jpg"},
 ];
