@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"38PCS Christmas Gift Bags: Assorted Sizes Holiday Reusable Santa Gift Bags",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDCG1C2R",img:"img/B0HDCG1C2R.jpg"},
 {t:"Yungyan 48 Pcs Christmas Gift Sets Bulk for Coworkers Women Party Favors",c:"Fashion",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HGPYVNH6",img:"img/B0HGPYVNH6.jpg"},
 {t:"HOMESPHERE Acacia Wood Cake Stand with Lid, 2-in-1 Charcuterie Board, 17x13",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BQNCXSRX",img:"img/B0BQNCXSRX.jpg"},
 {t:"VTech Touch and Swipe Baby Phone, Blue",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B00OC76MGS",img:"img/B00OC76MGS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ukulele Concert Spruce Top Rosewood Back Side Beginner Ukelele Kit",c:"Home",e:"🏠",n:"40% off with code QY8J8F5X (works on 23in-Rosewood,23in-MAD, 23in-Mahogany and 23in-Mahogany-Y))",dt:"Dec 12",r:1797125419377,l:"https://www.amazon.com/dp/B0FVRCH9YH",img:"img/B0FVRCH9YH.jpg"},
 {t:"Racing Car Building Block Sets",c:"Auto",e:"🚗",n:"50% off with code MKH75NIJ",dt:"Dec 12",r:1797125419377,l:"https://www.amazon.com/dp/B0F2TDYC4F",img:"img/B0F2TDYC4F.jpg"},
 {t:"Red Light Therapy Panels",c:"Health",e:"💊",n:"Use code J0LTC1QR",dt:"Dec 12",r:1797125419377,l:"https://www.amazon.com/dp/B0GGH67HHF",img:"img/B0GGH67HHF.jpg"},
-{t:"Neverland Car Sunshade Windshields",c:"Auto",e:"🚗",n:"45% off with code 57O6WU84",dt:"Dec 12",r:1797123619624,l:"https://www.amazon.com/dp/B0DP2NRJR5",img:"img/B0DP2NRJR5.jpg"},
 ];
