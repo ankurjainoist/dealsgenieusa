@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Travel Clothes Dryers",c:"Home",e:"🏠",n:"40% off with code HWAISEA",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H4QWJXKK",img:"img/B0H4QWJXKK.jpg"},
 {t:"Deye 75 Pint Dehumidifiers",c:"Home",e:"🏠",n:"Use code P71UBL6K",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GX4XZXDW",img:"img/B0GX4XZXDW.jpg"},
 {t:"PowerA Enhanced Wireless Controller for Nintendo Switch/Switch 2 / Switch Lite/OLED Model - Pokémon Blossom -",c:"Games",e:"🎮",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D79G8K7K",img:"img/B0D79G8K7K.jpg"},
 {t:"VOLLYC Vacuum Seal Bags",c:"Home",e:"🏠",n:"50% off with code ANBR3NCA",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G8HN6Y1L",img:"img/B0G8HN6Y1L.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Bath, Hand & Washcloth Towel Set, 3 Pack",c:"Home",e:"🎄",n:"Use code WU4ARPYK",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B0F63B2C7F",img:"img/B0F63B2C7F.jpg"},
 {t:"Hasbro Candy Land Board Games",c:"Grocery",e:"🛒",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B00000DMF5",img:"img/B00000DMF5.jpg"},
 {t:"BSIRI Wooden Tic Tac Toe Games",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B084RCCDXK",img:"img/B084RCCDXK.jpg"},
-{t:"LUXICE Bath Tub Water Filters",c:"Home",e:"🏠",n:"50% off with code WPMZ7EKH",dt:"Dec 11",r:1797037219597,l:"https://www.amazon.com/dp/B0H5NMNVG7",img:"img/B0H5NMNVG7.jpg"},
 ];
