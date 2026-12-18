@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Built-in GPS Military Smart Watch",c:"Electronics",e:"🔌",n:"50% off with code 2SMZFBON",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HMGLPRRN",img:"img/B0HMGLPRRN.jpg"},
 {t:"Solar Dog Statues with Lantern",c:"Pets",e:"🐾",n:"Use code SD8A1L4Z",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FMDGRBC1",img:"img/B0FMDGRBC1.jpg"},
 {t:"Topfeel Kitchen Knife Sets",c:"Kitchen",e:"🍳",n:"50% off with code BUA7BVHE",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GDXK8YT2",img:"img/B0GDXK8YT2.jpg"},
 {t:"Spray n Wash Stain Remover Spray, Laundry Pre-Treat, 22oz (6-Count)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B06Y3BKFFZ",img:"img/B06Y3BKFFZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Jean Skorts",c:"Home",e:"🏠",n:"50% off with code CLNHKZ4F",dt:"Dec 12",r:1797121819578,l:"https://www.amazon.com/dp/B0DMRX86P5",img:"img/B0DMRX86P5.jpg"},
 {t:"Women Tiered Maxi Skirt",c:"Fashion",e:"👗",n:"50% off with code HDL8YQHH",dt:"Dec 12",r:1797121819578,l:"https://www.amazon.com/dp/B0G143XD3F",img:"img/B0G143XD3F.jpg"},
 {t:"NIIMBOT Label Makers",c:"Home",e:"🏠",n:"Use code ZLPG4X42",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0D1CBDFP3",img:"img/B0D1CBDFP3.jpg"},
-{t:"Mens Slip On Canvas Loafers Arch Support Walking Orthopedic Shoes",c:"Fashion",e:"👗",n:"32% off with code D2G2LHAK",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0FGJDWXYC",img:"img/B0FGJDWXYC.jpg"},
 ];
