@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Viyafit Waist Trimmer Belts",c:"Beauty",e:"💄",n:"Use code Q230PVUS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BYKJ76Y6",img:"img/B0BYKJ76Y6.jpg"},
 {t:"PhoSwift Inkless Thermal Printers",c:"Home",e:"🏠",n:"Use code 6AX30LCH",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HV24M8TD",img:"img/B0HV24M8TD.jpg"},
 {t:"Sofoliana Infant Support Mats",c:"Baby",e:"👶",n:"50% off with code LJWBND3R",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GTMKY1P7",img:"img/B0GTMKY1P7.jpg"},
 {t:"Nissin Top Ramen Noodle Soup, Shrimp Flavor, 3 Ounce (Pack of 24)",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B079T6HZXK",img:"img/B079T6HZXK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Chico Chicory Coffee Subscribestitutes",c:"Kitchen",e:"🍳",n:"Coupon: 50% off",dt:"Dec 11",r:1797037219597,l:"https://www.amazon.com/dp/B0G48PJPW5",img:"img/B0G48PJPW5.jpg"},
 {t:"Creativity for Kids Sand Art Snowman Kit, Frosty Friend (Ages 6+)",c:"Kids",e:"🎨",dt:"Dec 11",r:1797035419453,l:"https://www.amazon.com/dp/B0DGLT8YJD",img:"img/B0DGLT8YJD.jpg"},
 {t:"Car Trash Cans with Bags",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 11",r:1797035419453,l:"https://www.amazon.com/dp/B0H5K1WQ4X",img:"img/B0H5K1WQ4X.jpg"},
-{t:"Melissa & Doug Yellowstone National Park Grizzly Bear Games and Pretend Play Set with Plush Bear Heads and",c:"Toys",e:"🧸",dt:"Dec 11",r:1797035419453,l:"https://www.amazon.com/dp/B0BW1W4HZ3",img:"img/B0BW1W4HZ3.jpg"},
 ];
