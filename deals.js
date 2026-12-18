@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ralph Lauren Polo Blue Eau de Toilette - Fresh Citrusy Cologne for Men",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H72CL5N6",img:"img/B0H72CL5N6.jpg"},
 {t:"BlueWood Toddler Travel Beds (Pink)",c:"Baby",e:"👶",n:"Use code JTELXE2F",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HGXW5Q3W",img:"img/B0HGXW5Q3W.jpg"},
 {t:"sishunhang 38PCS Christmas Gift Bags, Assorted Sizes Bulk S/M/L, Waterproof Holiday Gift Wrap with",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FKGXZ79N",img:"img/B0FKGXZ79N.jpg"},
 {t:"Waterproof Tattoo Cover Up Makeup",c:"Beauty",e:"💄",n:"Use code JQ237WKQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H4K2Z6KZ",img:"img/B0H4K2Z6KZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ultimate Ears Wonderboom 4 Speakers",c:"Electronics",e:"🔌",dt:"Dec 12",r:1797130819612,l:"https://www.amazon.com/dp/B0BRXL78DB",img:"img/B0BRXL78DB.jpg"},
 {t:"Air Quality Monitors",c:"Electronics",e:"🔌",n:"50% off with code IEPF6W26",dt:"Dec 12",r:1797129019500,l:"https://www.amazon.com/dp/B0HP22D468",img:"img/B0HP22D468.jpg"},
 {t:"Simply Organic Ground Vietnamese Cinnamon, 2.45-Ounce Jar (Pack of 3), Intense Hot Candy Flavor, Vibrant",c:"Grocery",e:"🛒",dt:"Dec 12",r:1797129019500,l:"https://www.amazon.com/dp/B07BRT25H1",img:"img/B07BRT25H1.jpg"},
-{t:"Ussybaby Musical Ball Drop Toys",c:"Toys",e:"🧸",n:"Use code HF82YUM3",dt:"Dec 12",r:1797129019500,l:"https://www.amazon.com/dp/B0FJKTRCL9",img:"img/B0FJKTRCL9.jpg"},
 ];
