@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wavytalk Red Light Therapy Mask for Face, ELLE Best Skin Care Tool 2026",c:"Tools",e:"🔧",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FSDMPGCW",img:"img/B0FSDMPGCW.jpg"},
 {t:"13L Humidifier for Bedroom Large Room Up to 100H Runtime, White",c:"Home",e:"🏠",n:"Use code S333RL77",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDB3NFYB",img:"img/B0HDB3NFYB.jpg"},
 {t:"Magnetic Drawing Board, Toddler Girl Toys for 1-3 Year Old",c:"Baby",e:"👶",n:"Use code DEALNEWSI51",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BZ4H7T9N",img:"img/B0BZ4H7T9N.jpg"},
 {t:"Curology Skincare Sets",c:"Beauty",e:"💄",n:"Coupon: 50% off",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D5PM6PR8",img:"img/B0D5PM6PR8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Alizeal Christmas Novelty Tie Sets",c:"Home",e:"🎄",n:"50% off with code HC5P0E9B",dt:"Dec 12",r:1797062419416,l:"https://www.amazon.com/dp/B0FPKPMYWR",img:"img/B0FPKPMYWR.jpg"},
 {t:"Dr. Groot Hair Thickening Shampoo, Korean Hair Care with Biotin, Rosemary Oil to Help Volumize Thinning",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 12",r:1797062419416,l:"https://www.amazon.com/dp/B0CGSLVL8T",img:"img/B0CGSLVL8T.jpg"},
 {t:"Dr. Groot Miracle in Shower Moisturizing Treatment for Hair Thinning",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 12",r:1797062419416,l:"https://www.amazon.com/dp/B0CGS2D8J8",img:"img/B0CGS2D8J8.jpg"},
-{t:"Calphalon Classic Stainless Steel Cookware Set, 10-Piece, Impact-Bonded Aluminum Base, Stay-Cool Handles",c:"Kitchen",e:"🍳",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B00HQWONBW",img:"img/B00HQWONBW.jpg"},
 ];
