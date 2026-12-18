@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cordless Vacuum Cleaners",c:"Home",e:"🏠",n:"Use code NAN29FUO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H41JWSNZ",img:"img/B0H41JWSNZ.jpg"},
 {t:"FeeMeFee Wild Yam Creams",c:"Beauty",e:"💄",n:"Use code K7A9CJPQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DQ1BT9NM",img:"img/B0DQ1BT9NM.jpg"},
 {t:"URMYWO Press-to-Go Car Toys",c:"Auto",e:"🚗",n:"40% off with code 8G069MWM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H62KT11K",img:"img/B0H62KT11K.jpg"},
 {t:"Pilates Reformer Boards",c:"Home",e:"🏠",n:"Use code JOZBXI7E",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HJHMMYVR",img:"img/B0HJHMMYVR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"NTONPOWER 25 ft Extension Cords",c:"Electronics",e:"🔌",n:"Use code 18AM0RFE",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0991TDTJC",img:"img/B0991TDTJC.jpg"},
 {t:"Fit King Air Compression Boots",c:"Health",e:"💊",n:"57% off with code 4Y559GMR",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0B62V291P",img:"img/B0B62V291P.jpg"},
 {t:"LISEN Magnetic Phone Holders",c:"Home",e:"🏠",n:"Use code V47ZOXNJ",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0FFSNWGX5",img:"img/B0FFSNWGX5.jpg"},
-{t:"Mini Kids Karaoke Machines",c:"Kids",e:"🎨",n:"Use code 3OU63KTG",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0DQKYWVP9",img:"img/B0DQKYWVP9.jpg"},
 ];
