@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"6 Pack Butter Squishy",c:"Kitchen",e:"🍳",n:"50% off with code QWFK1ACC",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HPTSJNWQ",img:"img/B0HPTSJNWQ.jpg"},
 {t:"Beetles Chrome Nail Powder Set 8 Colors Mirror Effect Metallic",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B07RQ8HY5X",img:"img/B07RQ8HY5X.jpg"},
 {t:"Lighted Christmas Villages",c:"Home",e:"🎄",n:"Use code LH4IZGYW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FBWC4YGL",img:"img/B0FBWC4YGL.jpg"},
 {t:"Mahjong Mat",c:"Home",e:"🏠",n:"50% off with code Q30MBQPB",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H69TGP7T",img:"img/B0H69TGP7T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"NBA Basketball Crossbody Bags",c:"Home",e:"🏠",n:"43% off with code 9AFN7J4G",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0H4P97GX7",img:"img/B0H4P97GX7.jpg"},
 {t:"JDIAG Automotive Test Lights",c:"Home",e:"🏠",n:"Use code 7S37XK8U",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B0F99M421R",img:"img/B0F99M421R.jpg"},
 {t:"Christian Dior Sauvage Eau De Toilette Spray 2 Fl Oz/ 60 Ml for Men By Christian Dior",c:"Home",e:"🏠",dt:"Dec 13",r:1797141619499,l:"https://www.amazon.com/dp/B07C1YNQDM",img:"img/B07C1YNQDM.jpg"},
-{t:"Wine Chiller Bucket & Champagne Bucket, Wood, Stainless Steel Liner, 750ml",c:"Home",e:"🏠",n:"Use code UC9LH4RH",dt:"Dec 13",r:1797139819374,l:"https://www.amazon.com/dp/B0HMLRMBKX",img:"img/B0HMLRMBKX.jpg"},
 ];
