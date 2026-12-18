@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Likuofiw iPhone 17 Cases (Pink)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GTL8ZKSG",img:"img/B0GTL8ZKSG.jpg"},
 {t:"Christmas Snowflakes Red Stair Treads for Wooden Steps Indoor Runner Rug Carpet, Winter Xmas Balls Pine",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D9N48YC7",img:"img/B0D9N48YC7.jpg"},
 {t:"Cup Holder Expander for Car, 2 in 1 Cup Holder Phone Mount with Adjustable Base, Car Cupholder Insert for",c:"Auto",e:"🚗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DSKWJF29",img:"img/B0DSKWJF29.jpg"},
 {t:"Bath Tub Pillows with Suction Cups",c:"Home",e:"🏠",n:"Use code IO2ZAE8B",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FWWBX4MD",img:"img/B0FWWBX4MD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Llano Multi Card Readers",c:"Home",e:"🏠",n:"40% off with code LLANOZW305",dt:"Dec 12",r:1797089419735,l:"https://www.amazon.com/dp/B0GSQSNXV8",img:"img/B0GSQSNXV8.jpg"},
 {t:"Gesture Sensing RC Stunt Car, Remote Control 2.4GHz 4WD Hand Controlled Car",c:"Auto",e:"🚗",n:"50% off with code 7BH2RUDW",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0FJLLD577",img:"img/B0FJLLD577.jpg"},
 {t:"AstroAI Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code 1BYM6KY4",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0GGGTLJ9F",img:"img/B0GGGTLJ9F.jpg"},
-{t:"Baby Shower Blocks, Wooden Decorating Kit for Party Activities",c:"Baby",e:"👶",n:"50% off with code ZS0XZHSD",dt:"Dec 12",r:1797087619727,l:"https://www.amazon.com/dp/B0HK31XVZR",img:"img/B0HK31XVZR.jpg"},
 ];
