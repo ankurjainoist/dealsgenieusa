@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"50% off with code VAKHYQR1",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FN4127SV",img:"img/B0FN4127SV.jpg"},
 {t:"Smart Watches for Women with 7 Interchangeable Bands,Gift Set",c:"Electronics",e:"🔌",n:"70% off with code TYDD3VBA",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HR52HK95",img:"img/B0HR52HK95.jpg"},
 {t:"Built-in GPS Military Smart Watch",c:"Electronics",e:"🔌",n:"50% off with code 2SMZFBON",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HMGLPRRN",img:"img/B0HMGLPRRN.jpg"},
 {t:"Solar Dog Statues with Lantern",c:"Pets",e:"🐾",n:"Use code SD8A1L4Z",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FMDGRBC1",img:"img/B0FMDGRBC1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"2 Piece Midi Skirt Set",c:"Home",e:"🏠",n:"71% off with code 50R1HK1D",dt:"Dec 12",r:1797123619624,l:"https://www.amazon.com/dp/B0HCYFPTNW",img:"img/B0HCYFPTNW.jpg"},
 {t:"Bermuda Shorts",c:"Home",e:"🏠",n:"50% off with code 8C27SXTZ",dt:"Dec 12",r:1797121819578,l:"https://www.amazon.com/dp/B0DKNQXSLW",img:"img/B0DKNQXSLW.jpg"},
 {t:"Jean Skorts",c:"Home",e:"🏠",n:"50% off with code CLNHKZ4F",dt:"Dec 12",r:1797121819578,l:"https://www.amazon.com/dp/B0DMRX86P5",img:"img/B0DMRX86P5.jpg"},
-{t:"Women Tiered Maxi Skirt",c:"Fashion",e:"👗",n:"50% off with code HDL8YQHH",dt:"Dec 12",r:1797121819578,l:"https://www.amazon.com/dp/B0G143XD3F",img:"img/B0G143XD3F.jpg"},
 ];
