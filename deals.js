@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cordless Heating Pads for Back Pain",c:"Home",e:"🏠",n:"40% off with code UHFK3MMP",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H82L4FLS",img:"img/B0H82L4FLS.jpg"},
 {t:"Ready America 70280 Emergency 2-Person 3-Day Survival Backpack",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B000FJQQVI",img:"img/B000FJQQVI.jpg"},
 {t:"Add 3",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CKFPF41F",img:"img/B0CKFPF41F.jpg"},
 {t:"BACKBONE Pro Gaming Controller",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DQM23MLZ",img:"img/B0DQM23MLZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Bezgar 4WD RC Trucks (Silver)",c:"Auto",e:"🚗",n:"50% off with code GU49O20K",dt:"Dec 12",r:1797078619567,l:"https://www.amazon.com/dp/B0G3WPDY2P",img:"img/B0G3WPDY2P.jpg"},
 {t:"Acaine Gel Seat Cushions",c:"Home",e:"🏠",n:"Use code FOSHUZFW",dt:"Dec 12",r:1797078619567,l:"https://www.amazon.com/dp/B0H9BF3K3P",img:"img/B0H9BF3K3P.jpg"},
 {t:"CGK Printed Flannel Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797078619567,l:"https://www.amazon.com/dp/B0DVCFRSG1",img:"img/B0DVCFRSG1.jpg"},
-{t:"Dog Fence Pens (24 Inch)",c:"Pets",e:"🐾",n:"40% off with code XEJLCNB4",dt:"Dec 12",r:1797076819626,l:"https://www.amazon.com/dp/B0HB3ZC1JB",img:"img/B0HB3ZC1JB.jpg"},
 ];
