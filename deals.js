@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Car Backseat Organizers (Black)",c:"Auto",e:"🚗",n:"Use code FASTAGEI12",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FHWSRB2Z",img:"img/B0FHWSRB2Z.jpg"},
 {t:"Waterspecialist LG Refrigerator Water Filters",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B07GYLKR46",img:"img/B07GYLKR46.jpg"},
 {t:"Skillmatics Snip Snip Christmas Craft Kits",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FCSLSH5G",img:"img/B0FCSLSH5G.jpg"},
 {t:"Ninja Nutri Power Blender, 24oz, 110PW, Auto iQ, Blue, BQ401BL",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFTH226D",img:"img/B0HFTH226D.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"DR.CLEAN Interdental Brushes",c:"Home",e:"🏠",n:"Use code 1T2WUBZW",dt:"Dec 12",r:1797116419483,l:"https://www.amazon.com/dp/B0H255HPJS",img:"img/B0H255HPJS.jpg"},
 {t:"Keenray Towel Warmer Buckets",c:"Home",e:"🏠",n:"Use code B41V50AS",dt:"Dec 12",r:1797116419483,l:"https://www.amazon.com/dp/B0FND3S551",img:"img/B0FND3S551.jpg"},
 {t:"Adjustable Basketball Hoops with LED Scoreboard",c:"Home",e:"🏠",dt:"Dec 12",r:1797116419483,l:"https://www.amazon.com/dp/B0HHMV2X7G",img:"img/B0HHMV2X7G.jpg"},
-{t:"Aquasonic Icon Micro-Vibrating Toothbrushes",c:"Home",e:"🏠",dt:"Dec 12",r:1797116419483,l:"https://www.amazon.com/dp/B0C111DZTK",img:"img/B0C111DZTK.jpg"},
 ];
