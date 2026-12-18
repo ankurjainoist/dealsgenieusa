@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"School Memory Scrapbook Albums",c:"Home",e:"🏠",n:"50% off with code JGVQE3PR",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVL2H249",img:"img/B0GVL2H249.jpg"},
 {t:"Water Bressvi GE Compatible Water Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HQC67TN2",img:"img/B0HQC67TN2.jpg"},
 {t:"Wooden Tea Party Sets",c:"Grocery",e:"🛒",n:"Use code 3HH45K5U",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GSZQNNKK",img:"img/B0GSZQNNKK.jpg"},
 {t:"EKU Dinosaur Toy Trucks",c:"Auto",e:"🚗",n:"40% off with code ZWEKUF104A",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H2Z9DRMP",img:"img/B0H2Z9DRMP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Sonic Basketball Arcade Games",c:"Home",e:"🏠",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0GT6RRX7R",img:"img/B0GT6RRX7R.jpg"},
 {t:"NY Threads Plush Fleece Robes",c:"Home",e:"🏠",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B083ZD2ZBT",img:"img/B083ZD2ZBT.jpg"},
 {t:"Womens Sweat Sets 2 Piece",c:"Fashion",e:"👗",n:"Use code WDISN02V",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B0HHHQWKLN",img:"img/B0HHHQWKLN.jpg"},
-{t:"Mrs. Meyers Gingerbread Cleaners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B0FJB8BXQ2",img:"img/B0FJB8BXQ2.jpg"},
 ];
