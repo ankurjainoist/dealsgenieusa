@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"sishunhang 38PCS Christmas Gift Bags, Assorted Sizes Bulk S/M/L, Waterproof Holiday Gift Wrap with",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FKGXZ79N",img:"img/B0FKGXZ79N.jpg"},
 {t:"Waterproof Tattoo Cover Up Makeup",c:"Beauty",e:"💄",n:"Use code JQ237WKQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H4K2Z6KZ",img:"img/B0H4K2Z6KZ.jpg"},
 {t:"Misskid Wearable Breast Pumps",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HG1KFN2X",img:"img/B0HG1KFN2X.jpg"},
 {t:"WOLFBOX Level 2 EV Chargers",c:"Electronics",e:"🔌",n:"Use code WOLFBOX42",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FFSP56YR",img:"img/B0FFSP56YR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Simply Organic Ground Vietnamese Cinnamon, 2.45-Ounce Jar (Pack of 3), Intense Hot Candy Flavor, Vibrant",c:"Grocery",e:"🛒",dt:"Dec 12",r:1797129019500,l:"https://www.amazon.com/dp/B07BRT25H1",img:"img/B07BRT25H1.jpg"},
 {t:"Ussybaby Musical Ball Drop Toys",c:"Toys",e:"🧸",n:"Use code HF82YUM3",dt:"Dec 12",r:1797129019500,l:"https://www.amazon.com/dp/B0FJKTRCL9",img:"img/B0FJKTRCL9.jpg"},
 {t:"Christmas Cedar Garlands",c:"Home",e:"🎄",n:"50% off with code DGEAEV9T",dt:"Dec 12",r:1797129019500,l:"https://www.amazon.com/dp/B0HBRCRZ7T",img:"img/B0HBRCRZ7T.jpg"},
-{t:"Mini Magnetic Letter Tiles--26 Pcs",c:"Home",e:"🏠",n:"63% off with code D8OAU2O1",dt:"Dec 12",r:1797127219644,l:"https://www.amazon.com/dp/B0HKS2675S",img:"img/B0HKS2675S.jpg"},
 ];
