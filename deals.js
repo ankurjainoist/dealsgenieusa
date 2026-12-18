@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CIARRA 30 Inch Range Hoods",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FV8HR2WP",img:"img/B0FV8HR2WP.jpg"},
 {t:"Premium Navigation SD Cards",c:"Home",e:"🏠",n:"50% off with code DS5OEC3H",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FCRS458D",img:"img/B0FCRS458D.jpg"},
 {t:"PUREVIA Shower Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY3YCL72",img:"img/B0GY3YCL72.jpg"},
 {t:"Campbells Chunky Soup, Creamy Chicken Noodle Soup, 18.8 Oz Can (Case of 12)",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 18",l:"https://www.amazon.com/dp/B01FNVHAX0",img:"img/B01FNVHAX0.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"1000 Pieces Jigsaw Puzzles for Adults",c:"Toys",e:"🧸",n:"40% off with code V4WSS8VN",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0DMSXYW1Z",img:"img/B0DMSXYW1Z.jpg"},
 {t:"The Children’s Place Baby Holiday Long Sleeve Pajama Sets, Cotton",c:"Baby",e:"👶",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0HC8FL8NW",img:"img/B0HC8FL8NW.jpg"},
 {t:"Civolox Wireless Security Cameras",c:"Electronics",e:"🔌",n:"Use code FQ8588AA",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0HF7SLF8J",img:"img/B0HF7SLF8J.jpg"},
-{t:"Music Boxing Machine for Kid and Teen Adults, Trainer Equipment with Gloves",c:"Fashion",e:"👗",n:"50% off with code 7L9P9SVM",dt:"Dec 12",r:1797091219430,l:"https://www.amazon.com/dp/B0DCZ4TXVQ",img:"img/B0DCZ4TXVQ.jpg"},
 ];
