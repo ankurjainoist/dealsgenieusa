@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Titanium Cutting Board",c:"Home",e:"🏠",n:"50% off with code ZVJPGVM3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FHQCS4FJ",img:"img/B0FHQCS4FJ.jpg"},
 {t:"Cordless Tire Inflators (180 PSI)",c:"Auto",e:"🚗",n:"Use code 7GRTEX02",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HNNDJSQ2",img:"img/B0HNNDJSQ2.jpg"},
 {t:"Nugget Ice Maker",c:"Home",e:"🏠",n:"72% off with code UGDJRX4I",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HSRGW9GH",img:"img/B0HSRGW9GH.jpg"},
 {t:"Air Wick Plug In Refills, Hawaii Papaya & Hibiscus, 10ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07QMQ8H5Q",img:"img/B07QMQ8H5Q.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Battery Operated Tea Light Candles",c:"Electronics",e:"🔌",n:"Use code 4MBEYOBI",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B0D7BYZ96Q",img:"img/B0D7BYZ96Q.jpg"},
 {t:"Wellness Complete Health Adult Dry Dog Food, Wholesome Grain Kibble, Natural, Chicken and Oatmeal Recipe, 5",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B01ADDG5NY",img:"img/B01ADDG5NY.jpg"},
 {t:"Hasbro Gaming Bop It Extreme Electronic Game for 1 or More Players, Fun Party Interactive Game for Kids Ages",c:"Kids",e:"🎨",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B09JDMZ8X4",img:"img/B09JDMZ8X4.jpg"},
-{t:"Kids Oversized Blanket Hoodie",c:"Fashion",e:"👗",n:"40% off with code 2T747MGM",dt:"Dec 12",r:1797055219761,l:"https://www.amazon.com/dp/B0D3TZPKD5",img:"img/B0D3TZPKD5.jpg"},
 ];
