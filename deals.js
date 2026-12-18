@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Cable Knit Sweater Sets",c:"Electronics",e:"🔌",n:"Use code YVLOM4A1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6XHJHL6",img:"img/B0H6XHJHL6.jpg"},
 {t:"Radio Flyer Delivery Vans",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BSVGFS6B",img:"img/B0BSVGFS6B.jpg"},
 {t:"MAREE Hair Oil Serums",c:"Beauty",e:"💄",n:"Use code MARSAVING20",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FGXG294L",img:"img/B0FGXG294L.jpg"},
 {t:"Stranger Things Varsity Zip Up Bomber Jacket Big Kid to Adult Sizes (10-12 - X-Large)",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G4N8W1KR",img:"img/B0G4N8W1KR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Moroccan Argan Hair Oil, Frizz Control & Heat Protectant, 3.4 FI Oz",c:"Beauty",e:"💄",n:"48% off with code RN50RUOI",dt:"Dec 12",r:1797051619488,l:"https://www.amazon.com/dp/B0H93ZFD9J",img:"img/B0H93ZFD9J.jpg"},
 {t:"Party Sweets Buttermints (250-Pack)",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0H5KR7HNF",img:"img/B0H5KR7HNF.jpg"},
 {t:"Pipe Cleaner Flower Kits",c:"Home",e:"🏠",n:"50% off with code GQD5EQ25",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0H8CJBWLT",img:"img/B0H8CJBWLT.jpg"},
-{t:"Waterproof Phone Pouches (2-Pack)",c:"Home",e:"🏠",n:"Use code YQ4N5BOB",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0CYX1YP43",img:"img/B0CYX1YP43.jpg"},
 ];
