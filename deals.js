@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Radio Flyer Delivery Vans",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BSVGFS6B",img:"img/B0BSVGFS6B.jpg"},
 {t:"MAREE Hair Oil Serums",c:"Beauty",e:"💄",n:"Use code MARSAVING20",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FGXG294L",img:"img/B0FGXG294L.jpg"},
 {t:"Stranger Things Varsity Zip Up Bomber Jacket Big Kid to Adult Sizes (10-12 - X-Large)",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G4N8W1KR",img:"img/B0G4N8W1KR.jpg"},
 {t:"Bimiti Soundproof Acoustic Blankets",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR4SFCM7",img:"img/B0GR4SFCM7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Party Sweets Buttermints (250-Pack)",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0H5KR7HNF",img:"img/B0H5KR7HNF.jpg"},
 {t:"Pipe Cleaner Flower Kits",c:"Home",e:"🏠",n:"50% off with code GQD5EQ25",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0H8CJBWLT",img:"img/B0H8CJBWLT.jpg"},
 {t:"Waterproof Phone Pouches (2-Pack)",c:"Home",e:"🏠",n:"Use code YQ4N5BOB",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0CYX1YP43",img:"img/B0CYX1YP43.jpg"},
-{t:"LifeTree Muslin Swaddle Blankets",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 11",r:1797048019447,l:"https://www.amazon.com/dp/B0FQMJQ19B",img:"img/B0FQMJQ19B.jpg"},
 ];
