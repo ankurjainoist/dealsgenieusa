@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wegear 30W GaN USB-C Chargers",c:"Electronics",e:"🔌",n:"Use code K8DZ2AI2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH4S2VK6",img:"img/B0FH4S2VK6.jpg"},
 {t:"MakarttPro Soft Gel Nail Tips",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D958Y327",img:"img/B0D958Y327.jpg"},
 {t:"Guohaoi Cooling Throw Blankets",c:"Home",e:"🏠",n:"50% off with code A32PSQCP",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GS959JCT",img:"img/B0GS959JCT.jpg"},
 {t:"Serenity Kids Organic Baby Food Pouches",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BHF28R6B",img:"img/B0BHF28R6B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Womens Satin BloUse Long Sleeve Button Front V Neck Shirt",c:"Fashion",e:"👗",n:"50% off with code ZPPLKXVX",dt:"Dec 12",r:1797094819603,l:"https://www.amazon.com/dp/B0FW3YYYCR",img:"img/B0FW3YYYCR.jpg"},
 {t:"Womens Plus Size Pants Wide Leg",c:"Fashion",e:"👗",n:"50% off with code KVOUF2BU",dt:"Dec 12",r:1797093019532,l:"https://www.amazon.com/dp/B0DQG2RYQH",img:"img/B0DQG2RYQH.jpg"},
 {t:"14.5 in Skort Skirts for Women with Shorts & 2 Pockets Tennis Skirt",c:"Fashion",e:"👗",n:"65% off with code 3EVE3ZOJ",dt:"Dec 12",r:1797093019532,l:"https://www.amazon.com/dp/B0D7RSZSSN",img:"img/B0D7RSZSSN.jpg"},
-{t:"JoyCat Water Coloring Book for Toddlers, Shapes & Transportation Theme",c:"Baby",e:"👶",dt:"Dec 12",r:1797093019532,l:"https://www.amazon.com/dp/B0GSZH5Z1F",img:"img/B0GSZH5Z1F.jpg"},
 ];
