@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"5% Minoxidil Hair Regrowth Kits",c:"Beauty",e:"💄",n:"Use code MINOX50OFF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GSKJ84CY",img:"img/B0GSKJ84CY.jpg"},
 {t:"MATT & HANN Inflatable Camping Tents",c:"Home",e:"🏠",n:"50% off with code 4RFV39TU",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJFQVMMT",img:"img/B0GJFQVMMT.jpg"},
 {t:"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Daffodil",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G789M7M2",img:"img/B0G789M7M2.jpg"},
 {t:"Honeywell M4 Table Lamps (Black)",c:"Home",e:"🏠",n:"Use code M4SALES",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GCMVRJQC",img:"img/B0GCMVRJQC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"La Roche-Posay Effaclar Duo+M Salicylic Acid Acne Treatment for Face",c:"Home",e:"🏠",dt:"Dec 12",r:1797067819656,l:"https://www.amazon.com/dp/B0GQY4T8KQ",img:"img/B0GQY4T8KQ.jpg"},
 {t:"Cloud b Sound Machine with White Noise Soothing Sounds, Adjustable Settings & Auto-Shutoff, Ideal for Travel",c:"Home",e:"🏠",dt:"Dec 12",r:1797066019373,l:"https://www.amazon.com/dp/B000J6CDY6",img:"img/B000J6CDY6.jpg"},
 {t:"Linkowin Rose Flower Bouquet Building Sets",c:"Home",e:"🏠",n:"50% off with code 585B5T4T",dt:"Dec 12",r:1797066019373,l:"https://www.amazon.com/dp/B0DFP75CP2",img:"img/B0DFP75CP2.jpg"},
-{t:"Cuisinart Food Processor, 14-Cup Vegetable Food Chopper for Mincing, Dicing, Shredding, Puree & Kneading",c:"Home",e:"🏠",dt:"Dec 12",r:1797066019373,l:"https://www.amazon.com/dp/B01AXM4WV2",img:"img/B01AXM4WV2.jpg"},
 ];
