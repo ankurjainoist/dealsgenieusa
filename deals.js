@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rectangular Plastic Trash Cans",c:"Home",e:"🏠",n:"50% off with code CDBDD7AJ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HTK34HX6",img:"img/B0HTK34HX6.jpg"},
 {t:"Ruby Kisses Matte Liquid Lipsticks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B08F951RH4",img:"img/B08F951RH4.jpg"},
 {t:"Exptmsn Apple Watch Bands (Gold)",c:"Electronics",e:"🔌",n:"Use code XNQ15YDF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FR2C329G",img:"img/B0FR2C329G.jpg"},
 {t:"Inner Wish Luxury Flannel Plush Women Robe",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HD6VT9J8",img:"img/B0HD6VT9J8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Sennheiser ACCENTUM Open Wireless Earbuds, Bluetooth, 28hr Battery, Sakura",c:"Electronics",e:"🔌",dt:"Dec 12",r:1797136219441,l:"https://www.amazon.com/dp/B0F4MKTZGM",img:"img/B0F4MKTZGM.jpg"},
 {t:"2 Pack Tabletop Gift Wrapping Paper Tool Tape Dispenser & Paper Cutter,Red",c:"Tools",e:"🔧",n:"Clip the coupon",dt:"Dec 12",r:1797134419609,l:"https://www.amazon.com/dp/B0FVS554P5",img:"img/B0FVS554P5.jpg"},
 {t:"Womens Winter Gloves --4 Pairs",c:"Fashion",e:"👗",n:"40% off with code SRJLHBN",dt:"Dec 12",r:1797134419609,l:"https://www.amazon.com/dp/B0FGJF7NK4",img:"img/B0FGJF7NK4.jpg"},
-{t:"Dinosaur Dough Tool Sets",c:"Tools",e:"🔧",n:"Use code ONL4IL8J",dt:"Dec 12",r:1797134419609,l:"https://www.amazon.com/dp/B0GQMBFHR8",img:"img/B0GQMBFHR8.jpg"},
 ];
