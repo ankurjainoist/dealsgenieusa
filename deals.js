@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Spray n Wash Stain Remover Spray, Laundry Pre-Treat, 22oz (6-Count)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B06Y3BKFFZ",img:"img/B06Y3BKFFZ.jpg"},
 {t:"6 pack in stock",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HP457NWV",img:"img/B0HP457NWV.jpg"},
 {t:"Elowen Rolling Laptop Desks",c:"Electronics",e:"🔌",n:"40% off with code QT9SO58V",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY8P878Q",img:"img/B0GY8P878Q.jpg"},
 {t:"MFish 140W USB-C Chargers",c:"Electronics",e:"🔌",n:"40% off with code LPU2BGN2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F2MM5XFB",img:"img/B0F2MM5XFB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mens Slip On Canvas Loafers Arch Support Walking Orthopedic Shoes",c:"Fashion",e:"👗",n:"32% off with code D2G2LHAK",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0FGJDWXYC",img:"img/B0FGJDWXYC.jpg"},
 {t:"Womens Walking Shoes Slip on Sneakers Cushion Running Nurse Tennis",c:"Fashion",e:"👗",n:"38% off with code ZT8NN2H0",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0H4PS4MGN",img:"img/B0H4PS4MGN.jpg"},
 {t:"Garmin Instinct 3 AMOLED, Rugged GPS Smartwatch, 45mm, Black",c:"Home",e:"🏠",dt:"Dec 12",r:1797120019496,l:"https://www.amazon.com/dp/B0DSC8JF59",img:"img/B0DSC8JF59.jpg"},
-{t:"Capri Sun Roarin Waters Variety Packs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B08TXZFR9K",img:"img/B08TXZFR9K.jpg"},
 ];
