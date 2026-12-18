@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Girls Trench Coat Double Breasted Outerwear Raincoat",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CKGQLD2W",img:"img/B0CKGQLD2W.jpg"},
 {t:"Michigan Wolverines Desk Pads",c:"Home",e:"🏠",n:"Clip the 45% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C6V36Y21",img:"img/B0C6V36Y21.jpg"},
 {t:"3 Pcs Hanukkah Platters Wood Decorative Trays, Food Plate Cookie Tray",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DD3M9GHM",img:"img/B0DD3M9GHM.jpg"},
 {t:"Singing Machine Karaoke Systems",c:"Home",e:"🏠",n:"50% off with code FF50MAX",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HSF42JPW",img:"img/B0HSF42JPW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Fisher-Price Imaginext DC Super Friends Toy Batgirl Hero Hideout Playset with 2 Figures & 5 Accessories",c:"Toys",e:"🧸",dt:"Dec 12",r:1797084019576,l:"https://www.amazon.com/dp/B0CSDZF74G",img:"img/B0CSDZF74G.jpg"},
 {t:"Permanent Outdoor Lights",c:"Home",e:"🏠",n:"Use code 1OS2XWVB",dt:"Dec 12",r:1797084019576,l:"https://www.amazon.com/dp/B0HF9BFZXR",img:"img/B0HF9BFZXR.jpg"},
 {t:"ZWILLING Sorrento 8-pc Double-Wall Glass Latte Cup Set",c:"Home",e:"🏠",dt:"Dec 12",r:1797082219481,l:"https://www.amazon.com/dp/B014RQY43Q",img:"img/B014RQY43Q.jpg"},
-{t:"sodastream Fizz & Refresh Sparkling Water Bottle, Black 1L (Twin Pack)",c:"Kitchen",e:"🍳",dt:"Dec 12",r:1797082219481,l:"https://www.amazon.com/dp/B0HNMCTBKX",img:"img/B0HNMCTBKX.jpg"},
 ];
