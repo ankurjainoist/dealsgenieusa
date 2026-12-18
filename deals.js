@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lee Womens Ultra Lux Comfort Pants",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C6L87WJJ",img:"img/B0C6L87WJJ.jpg"},
 {t:"Titanium Nonstick Skillet Pan with Lid",c:"Kitchen",e:"🍳",n:"49% off with code GVVII6PZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HP52ZKK4",img:"img/B0HP52ZKK4.jpg"},
 {t:"Ceramic Ramen Bowl Set--2 Pack",c:"Home",e:"🏠",n:"50% off with code 266WZW5J (works on Brown and Khaki and Brown and Khaki))",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F941ZY5L",img:"img/B0F941ZY5L.jpg"},
 {t:"Reusable Drink Carrier with Handle",c:"Home",e:"🏠",n:"Use code FS76C284",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HCNSRC7W",img:"img/B0HCNSRC7W.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"NOVSIGHT H11 Fog Light Bulbs",c:"Home",e:"🏠",n:"Use code NOVSIGHT1",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0FC1R7LWJ",img:"img/B0FC1R7LWJ.jpg"},
 {t:"Make It Real Swift Clicks Deluxe Bracelet Studio - DIY Friendship Kit",c:"Fashion",e:"👗",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B0F9FSC7WX",img:"img/B0F9FSC7WX.jpg"},
 {t:"​Barbie Boat with Puppy and Themed Accessories, Floats in Water",c:"Pets",e:"🐾",dt:"Dec 12",r:1797058819463,l:"https://www.amazon.com/dp/B08F7BMGGY",img:"img/B08F7BMGGY.jpg"},
-{t:"Fever-Tree Light Tonic Water Mixer, 24 Pack, 6.8 Fl Oz Bottles",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 12",r:1797057019651,l:"https://www.amazon.com/dp/B001XUO9EE",img:"img/B001XUO9EE.jpg"},
 ];
