@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"STANLEY Quencher H20 FlowState Tumbler, 40oz, Wintergreen Peppermint Stripe",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HM9GHXVS",img:"img/B0HM9GHXVS.jpg"},
 {t:"Apasiri Bacon Flavored Dog Chew Toys",c:"Pets",e:"🐾",n:"50% off with code K5Y5H3PZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H75LWRKH",img:"img/B0H75LWRKH.jpg"},
 {t:"Wireless Charging Stations for Apple Devices",c:"Home",e:"🏠",n:"Use code NRMZ906F",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDBQQWCD",img:"img/B0HDBQQWCD.jpg"},
 {t:"Pritech Dual Voltage Hair Dryer Brushes",c:"Beauty",e:"💄",n:"Use code 0JZJAVMM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HM33M4G9",img:"img/B0HM33M4G9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"SODI Wireless Charging Stations",c:"Home",e:"🏠",n:"Use code UV9ZSIAM",dt:"Dec 12",r:1797098419613,l:"https://www.amazon.com/dp/B0G41TR79V",img:"img/B0G41TR79V.jpg"},
 {t:"Cat Toys Kitten Interactive Cat Toys for Indoor Cats Assortments 3 Way Hole Cat Tunnel",c:"Pets",e:"🐾",n:"40% off with code 50ZLO0KS",dt:"Dec 12",r:1797096619391,l:"https://www.amazon.com/dp/B0FVS5F4RK",img:"img/B0FVS5F4RK.jpg"},
 {t:"Farm Animal Matching Toy for Toddlers, Interactive Montessori Learning Toy",c:"Baby",e:"👶",n:"40% off with code EHSBL1TK",dt:"Dec 12",r:1797096619391,l:"https://www.amazon.com/dp/B0H4TFGBQX",img:"img/B0H4TFGBQX.jpg"},
-{t:"Lenski 6-in-1 Diaper Backpacks",c:"Baby",e:"👶",n:"50% off with code 1S4Z42ZF",dt:"Dec 12",r:1797096619391,l:"https://www.amazon.com/dp/B0BTPB7XD5",img:"img/B0BTPB7XD5.jpg"},
 ];
