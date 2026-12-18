@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MFish 140W USB-C Chargers",c:"Electronics",e:"🔌",n:"40% off with code LPU2BGN2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F2MM5XFB",img:"img/B0F2MM5XFB.jpg"},
 {t:"Starayglo Nail Glue Kits",c:"Beauty",e:"💄",n:"Use code E82DP990",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKFKFX33",img:"img/B0HKFKFX33.jpg"},
 {t:"Tonyeee Diaper Bag Backpacks",c:"Baby",e:"👶",n:"Use code XP3HFL51",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GXZYK464",img:"img/B0GXZYK464.jpg"},
 {t:"Apple MacBook Air 15-inch Laptops",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GR1DVSQP",img:"img/B0GR1DVSQP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Capri Sun Roarin Waters Variety Packs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B08TXZFR9K",img:"img/B08TXZFR9K.jpg"},
 {t:"Womens Cotton Pajama Sets",c:"Fashion",e:"👗",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0HF48HTJL",img:"img/B0HF48HTJL.jpg"},
 {t:"Luxury Hybrid King Mattresses",c:"Home",e:"🏠",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0HT81LBN6",img:"img/B0HT81LBN6.jpg"},
-{t:"Putysenxi Ribbed Knit Sweater Dresses",c:"Fashion",e:"👗",dt:"Dec 12",r:1797118219594,l:"https://www.amazon.com/dp/B0H93WC7HD",img:"img/B0H93WC7HD.jpg"},
 ];
