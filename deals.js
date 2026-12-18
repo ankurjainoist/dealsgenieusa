@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JUOIFIP Foam Climbing Blocks",c:"Toys",e:"🧸",n:"Use code 55PPWJ1203",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G6RJKND7",img:"img/B0G6RJKND7.jpg"},
 {t:"CRAFTSMAN V20 Cordless Oscillating Tool Kit Battery and Charger (CMCE501D1)",c:"Tools",e:"🔧",dt:"Dec 18",l:"https://www.amazon.com/dp/B092RM6HJF",img:"img/B092RM6HJF.jpg"},
 {t:"LUNA Bar Mash-Ups LemonZest + Blueberry, Gluten Free Snack Bars, 15ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B07VL6LJF8",img:"img/B07VL6LJF8.jpg"},
 {t:"SPOMUR Garage Floor Mats",c:"Home",e:"🏠",n:"40% off with code E0O9APMP",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HVTMJHVT",img:"img/B0HVTMJHVT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Snacks Solutions Sprouted Cashews, Coffee, 2 oz (Pack of 8)",c:"Grocery",e:"🛒",dt:"Dec 12",r:1797071419555,l:"https://www.amazon.com/dp/B0GXGFW8SZ",img:"img/B0GXGFW8SZ.jpg"},
 {t:"Hyperice Hypersphere Go Vibrating Ball Deep Tissue Massage Muscle Recovery",c:"Home",e:"🏠",dt:"Dec 12",r:1797069619876,l:"https://www.amazon.com/dp/B07T13X1BD",img:"img/B07T13X1BD.jpg"},
 {t:"Manukora Raw Manuka Honey MGO 50+ New Zealand Non-GMO Daily Support 500g",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797069619876,l:"https://www.amazon.com/dp/B07K8VRTXG",img:"img/B07K8VRTXG.jpg"},
-{t:"Miss Mouths Messy Eater Stain Treater - 32oz Refill - Newborn & Baby Essentials - No Dry Cleaning Food",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 12",r:1797069619876,l:"https://www.amazon.com/dp/B0FJMPHMBN",img:"img/B0FJMPHMBN.jpg"},
 ];
