@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stranger Things Varsity Zip Up Bomber Jacket Big Kid to Adult Sizes (10-12 - X-Large)",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G4N8W1KR",img:"img/B0G4N8W1KR.jpg"},
 {t:"Bimiti Soundproof Acoustic Blankets",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR4SFCM7",img:"img/B0GR4SFCM7.jpg"},
 {t:"Kloium iPad Cases (11-inch)",c:"Home",e:"🏠",n:"40% off with code VR2OWVRZ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HFR3V59W",img:"img/B0HFR3V59W.jpg"},
 {t:"Orgain Organic Vegan 10g Protein Hot Cocoa Mix, Chocolate 0.78 oz (10 Pack)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HD966PNM",img:"img/B0HD966PNM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Waterproof Phone Pouches (2-Pack)",c:"Home",e:"🏠",n:"Use code YQ4N5BOB",dt:"Dec 11",r:1797049819623,l:"https://www.amazon.com/dp/B0CYX1YP43",img:"img/B0CYX1YP43.jpg"},
 {t:"LifeTree Muslin Swaddle Blankets",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 11",r:1797048019447,l:"https://www.amazon.com/dp/B0FQMJQ19B",img:"img/B0FQMJQ19B.jpg"},
 {t:"kate spade new york Women’s Duo Mini Shoulder Bag",c:"Fashion",e:"👗",dt:"Dec 11",r:1797048019447,l:"https://www.amazon.com/dp/B0H6NPDW75",img:"img/B0H6NPDW75.jpg"},
-{t:"3D Paint by Numbers Kits",c:"Home",e:"🏠",n:"Use code 47GVOACY",dt:"Dec 11",r:1797046219451,l:"https://www.amazon.com/dp/B0H555Z1X3",img:"img/B0H555Z1X3.jpg"},
 ];
