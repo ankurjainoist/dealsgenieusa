@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Magnetic Drawing Board, Toddler Girl Toys for 1-3 Year Old",c:"Baby",e:"👶",n:"Use code DEALNEWSI51",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BZ4H7T9N",img:"img/B0BZ4H7T9N.jpg"},
 {t:"Curology Skincare Sets",c:"Beauty",e:"💄",n:"Coupon: 50% off",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D5PM6PR8",img:"img/B0D5PM6PR8.jpg"},
 {t:"Lymphatic Drainage Massagers",c:"Health",e:"💊",n:"50% off with code RYRZUBZZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GHYK6L6Y",img:"img/B0GHYK6L6Y.jpg"},
 {t:"Purina Pro Plan Wet Puppy Food Pate, Chicken & Rice Entree, (12) 13 oz Cans",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B000HBAJ4O",img:"img/B000HBAJ4O.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dr. Groot Miracle in Shower Moisturizing Treatment for Hair Thinning",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 12",r:1797062419416,l:"https://www.amazon.com/dp/B0CGS2D8J8",img:"img/B0CGS2D8J8.jpg"},
 {t:"Calphalon Classic Stainless Steel Cookware Set, 10-Piece, Impact-Bonded Aluminum Base, Stay-Cool Handles",c:"Kitchen",e:"🍳",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B00HQWONBW",img:"img/B00HQWONBW.jpg"},
 {t:"The Childrens Place baby boys Button Long Sleeve Top and Pants Snug Fit 100% Cotton 2 Piece Pajama Set",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B0C2686BJY",img:"img/B0C2686BJY.jpg"},
-{t:"The ChildrenS Place Baby-Boys And Toddler Basic Long Sleeve Tee",c:"Baby",e:"👶",dt:"Dec 12",r:1797060619485,l:"https://www.amazon.com/dp/B08HMJ9JXV",img:"img/B08HMJ9JXV.jpg"},
 ];
