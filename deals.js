@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wooden Tea Party Sets",c:"Grocery",e:"🛒",n:"Use code 3HH45K5U",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GSZQNNKK",img:"img/B0GSZQNNKK.jpg"},
 {t:"EKU Dinosaur Toy Trucks",c:"Auto",e:"🚗",n:"40% off with code ZWEKUF104A",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H2Z9DRMP",img:"img/B0H2Z9DRMP.jpg"},
 {t:"Silver Buffalo Harry Potter Crest, Stainless Steel Water Bottle, 27oz",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B099MFGZ38",img:"img/B099MFGZ38.jpg"},
 {t:"FIT KING Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code 5E2LQM4G",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C7CL7TGQ",img:"img/B0C7CL7TGQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Womens Sweat Sets 2 Piece",c:"Fashion",e:"👗",n:"Use code WDISN02V",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B0HHHQWKLN",img:"img/B0HHHQWKLN.jpg"},
 {t:"Mrs. Meyers Gingerbread Cleaners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B0FJB8BXQ2",img:"img/B0FJB8BXQ2.jpg"},
 {t:"TULA Prebiotic Skincare Sets",c:"Beauty",e:"💄",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B0C3TFD84V",img:"img/B0C3TFD84V.jpg"},
-{t:"Bliss Face Mask Trio, Mighty Marshmallow, Drench+Quench, Pumpkin PowerhoUse",c:"Beauty",e:"🎃",dt:"Dec 12",r:1797098419613,l:"https://www.amazon.com/dp/B0H7Z5JWHX",img:"img/B0H7Z5JWHX.jpg"},
 ];
