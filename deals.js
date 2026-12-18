@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Grace Karin Bodycon Work Dresses",c:"Fashion",e:"👗",n:"50% off with code 48T2PE9Q",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GXVKPZWZ",img:"img/B0GXVKPZWZ.jpg"},
 {t:"Redreeer Cordless Snow Blowers",c:"Home",e:"🏠",n:"50% off with code GC7OOAWH",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HV34TZFX",img:"img/B0HV34TZFX.jpg"},
 {t:"21.5 Inch Smart Calendar Displays",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJ54RCK2",img:"img/B0GJ54RCK2.jpg"},
 {t:"Thymes Frasier Fir Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B01KIH4W6W",img:"img/B01KIH4W6W.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Baby Delight Beside Me Dreamer Bassinet, GOTS-Certified, Organic Oat",c:"Baby",e:"👶",dt:"Dec 12",r:1797066019373,l:"https://www.amazon.com/dp/B0C47KFMB8",img:"img/B0C47KFMB8.jpg"},
 {t:"Size XS",c:"Home",e:"🏠",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0GMYDWSCR",img:"img/B0GMYDWSCR.jpg"},
 {t:"12 little kid but check all",c:"Home",e:"🏠",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0CLB7XPLW",img:"img/B0CLB7XPLW.jpg"},
-{t:"Airtight Food Storage Containers, 12-Piece Kitchen Storage Set",c:"Kitchen",e:"🍳",dt:"Dec 12",r:1797064219451,l:"https://www.amazon.com/dp/B0GS1BSB1C",img:"img/B0GS1BSB1C.jpg"},
 ];
