@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AECHY Dual Color Highlighter Pens",c:"Home",e:"🏠",n:"Use code J87QTLSF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H5K9R53Z",img:"img/B0H5K9R53Z.jpg"},
 {t:"Auccutro 35 in Snow Brushes & Ice Scrapers",c:"Home",e:"🏠",n:"Use code 7LWXK5DN",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FGHZJG18",img:"img/B0FGHZJG18.jpg"},
 {t:"School Memory Scrapbook Albums",c:"Home",e:"🏠",n:"50% off with code JGVQE3PR",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVL2H249",img:"img/B0GVL2H249.jpg"},
 {t:"Water Bressvi GE Compatible Water Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HQC67TN2",img:"img/B0HQC67TN2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"eufy Permanent Outdoor Lights E22, 100ft with 60 Triple-LED Lights",c:"Home",e:"🏠",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0FD3PBJQ5",img:"img/B0FD3PBJQ5.jpg"},
 {t:"VAVA Color-Changing Night Lights",c:"Home",e:"🏠",n:"Use code A4XCP53Z",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0HSP9J5SS",img:"img/B0HSP9J5SS.jpg"},
 {t:"Sonic Basketball Arcade Games",c:"Home",e:"🏠",dt:"Dec 12",r:1797102019833,l:"https://www.amazon.com/dp/B0GT6RRX7R",img:"img/B0GT6RRX7R.jpg"},
-{t:"NY Threads Plush Fleece Robes",c:"Home",e:"🏠",dt:"Dec 12",r:1797100219496,l:"https://www.amazon.com/dp/B083ZD2ZBT",img:"img/B083ZD2ZBT.jpg"},
 ];
