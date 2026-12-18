@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"URMYWO Press-to-Go Car Toys",c:"Auto",e:"🚗",n:"40% off with code 8G069MWM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H62KT11K",img:"img/B0H62KT11K.jpg"},
 {t:"Pilates Reformer Boards",c:"Home",e:"🏠",n:"Use code JOZBXI7E",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HJHMMYVR",img:"img/B0HJHMMYVR.jpg"},
 {t:"Rectangle Tablecloths (60x120)",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H7HRY7W9",img:"img/B0H7HRY7W9.jpg"},
 {t:"Casual Lounge Sets",c:"Home",e:"🏠",n:"Use code BZK054DG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GDXPVPPP",img:"img/B0GDXPVPPP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LISEN Magnetic Phone Holders",c:"Home",e:"🏠",n:"Use code V47ZOXNJ",dt:"Dec 12",r:1797111019723,l:"https://www.amazon.com/dp/B0FFSNWGX5",img:"img/B0FFSNWGX5.jpg"},
 {t:"Mini Kids Karaoke Machines",c:"Kids",e:"🎨",n:"Use code 3OU63KTG",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0DQKYWVP9",img:"img/B0DQKYWVP9.jpg"},
 {t:"LAURA GELLER Cold Cream Makeup Removing Cleanser",c:"Beauty",e:"💄",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0F9BCRQDJ",img:"img/B0F9BCRQDJ.jpg"},
-{t:"LAURA GELLER NEW YORK Chromatic Water Lip Tint, Holographic Lip Color, Water-Based Formula to Hydrate Dry",c:"Home",e:"🏠",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0CTFFKBYN",img:"img/B0CTFFKBYN.jpg"},
 ];
