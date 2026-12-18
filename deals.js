@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PowerA Enhanced Wireless Controller for Nintendo Switch/Switch 2 / Switch Lite/OLED Model - Pokémon Blossom -",c:"Games",e:"🎮",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D79G8K7K",img:"img/B0D79G8K7K.jpg"},
 {t:"VOLLYC Vacuum Seal Bags",c:"Home",e:"🏠",n:"50% off with code ANBR3NCA",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G8HN6Y1L",img:"img/B0G8HN6Y1L.jpg"},
 {t:"Arboleaf Smart Body Fat Scales",c:"Electronics",e:"🔌",n:"50% off with code 4PYG8GE3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H372SPKP",img:"img/B0H372SPKP.jpg"},
 {t:"98 OZ Small Dehumidifier for Home 1000 Sq Ft, Quiet Dehumidifier with Drain Hose, Auto Shut-Off, Sleep Mode",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HGYKP99B",img:"img/B0HGYKP99B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BSIRI Wooden Tic Tac Toe Games",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 11",r:1797039019750,l:"https://www.amazon.com/dp/B084RCCDXK",img:"img/B084RCCDXK.jpg"},
 {t:"LUXICE Bath Tub Water Filters",c:"Home",e:"🏠",n:"50% off with code WPMZ7EKH",dt:"Dec 11",r:1797037219597,l:"https://www.amazon.com/dp/B0H5NMNVG7",img:"img/B0H5NMNVG7.jpg"},
 {t:"YILLOG Pickleball Paddle Sets",c:"Home",e:"🏠",n:"Use code YH6K3HDA",dt:"Dec 11",r:1797037219597,l:"https://www.amazon.com/dp/B0C1NYLYXJ",img:"img/B0C1NYLYXJ.jpg"},
-{t:"hand2mind Calming Moments Projector, Mindfulness Tools, Ages 3+",c:"Tools",e:"🔧",dt:"Dec 11",r:1797037219597,l:"https://www.amazon.com/dp/B0FJPNSWBP",img:"img/B0FJPNSWBP.jpg"},
 ];
