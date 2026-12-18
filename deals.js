@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rectangle Tablecloths (60x120)",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H7HRY7W9",img:"img/B0H7HRY7W9.jpg"},
 {t:"Casual Lounge Sets",c:"Home",e:"🏠",n:"Use code BZK054DG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GDXPVPPP",img:"img/B0GDXPVPPP.jpg"},
 {t:"Cordless Pressure Washers",c:"Home",e:"🏠",n:"Use code 9UNNMF6H",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HTXYJN94",img:"img/B0HTXYJN94.jpg"},
 {t:"Guess Who Board Games",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B00S732WJE",img:"img/B00S732WJE.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LAURA GELLER Cold Cream Makeup Removing Cleanser",c:"Beauty",e:"💄",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0F9BCRQDJ",img:"img/B0F9BCRQDJ.jpg"},
 {t:"LAURA GELLER NEW YORK Chromatic Water Lip Tint, Holographic Lip Color, Water-Based Formula to Hydrate Dry",c:"Home",e:"🏠",dt:"Dec 12",r:1797109219398,l:"https://www.amazon.com/dp/B0CTFFKBYN",img:"img/B0CTFFKBYN.jpg"},
 {t:"Neck Heating Pads",c:"Home",e:"🏠",n:"Use code W08DY6Z7",dt:"Dec 12",r:1797107419503,l:"https://www.amazon.com/dp/B0H2WZZBT6",img:"img/B0H2WZZBT6.jpg"},
-{t:"Funtopia FUse Beads Kits",c:"Home",e:"🏠",n:"Use code GRYTKG7Q",dt:"Dec 12",r:1797107419503,l:"https://www.amazon.com/dp/B0GXFL6X9P",img:"img/B0GXFL6X9P.jpg"},
 ];
