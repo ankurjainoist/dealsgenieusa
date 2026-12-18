@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bath & Body Works eGift Card",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FQN642DD",img:"img/B0FQN642DD.jpg"},
 {t:"Berkshire Snoopy Plush Throw Blankets",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CDLQP396",img:"img/B0CDLQP396.jpg"},
 {t:"Renegade Game Studios Lanterns: The Harvest Festival, Harvest Board Game, Abstract Strategy Tile Placement",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B00UG238LK",img:"img/B00UG238LK.jpg"},
 {t:"60TH Gift Set",c:"Home",e:"🏠",n:"45% off with code O3HIEZZU",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GZVFWHB4",img:"img/B0GZVFWHB4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Espresso Tamper Kits (51mm)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 13",r:1797145219519,l:"https://www.amazon.com/dp/B0HLDFCX8M",img:"img/B0HLDFCX8M.jpg"},
 {t:"YESPER Portable Car Battery Jump Starters",c:"Auto",e:"🚗",n:"41% off with code MULLTR4S",dt:"Dec 13",r:1797145219519,l:"https://www.amazon.com/dp/B09Q15SPZJ",img:"img/B09Q15SPZJ.jpg"},
 {t:"Electric Spin Scrubbers",c:"Home",e:"🏠",n:"Use code H3X239XB",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B0H4KSMWHH",img:"img/B0H4KSMWHH.jpg"},
-{t:"MANSCAPED The Lawn Mower 3.0 Plus Groin & Body Hair Trimmer, Tuxedo Black",c:"Beauty",e:"💄",dt:"Dec 13",r:1797143419478,l:"https://www.amazon.com/dp/B0GWK7LLGD",img:"img/B0GWK7LLGD.jpg"},
 ];
