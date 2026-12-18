@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Waterproof Motion Sensor Shower Lights",c:"Home",e:"🏠",n:"Use code QKKBH9OX",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HTP1GV6H",img:"img/B0HTP1GV6H.jpg"},
 {t:"Nose Wax Kits",c:"Home",e:"🏠",n:"Use code EXDLV3E6",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHJ8JH2C",img:"img/B0HHJ8JH2C.jpg"},
 {t:"Kingstone Toddler Utensil Sets",c:"Baby",e:"👶",n:"47% off with code 799BABYSPOON",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H2HMHW46",img:"img/B0H2HMHW46.jpg"},
 {t:"OLANLY Area Rugs for Living Room and Bedroom, Machine Washable, 4x5.9 ft",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D9GFYJBV",img:"img/B0D9GFYJBV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"3 Set Girls Cotton Thermal Underwear Set Kids Base Layer Long Johns",c:"Fashion",e:"👗",dt:"Dec 11",r:1797044419522,l:"https://www.amazon.com/dp/B0H2GYVKW2",img:"img/B0H2GYVKW2.jpg"},
 {t:"Foldable Airtight Pet Food Containers",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 11",r:1797044419522,l:"https://www.amazon.com/dp/B0GTLK63GF",img:"img/B0GTLK63GF.jpg"},
 {t:"20 PCS Blue Velvet Christmas Ornaments 2.36 Inch Christmas Balls Set",c:"Home",e:"🎄",dt:"Dec 11",r:1797044419522,l:"https://www.amazon.com/dp/B0H2CSX11N",img:"img/B0H2CSX11N.jpg"},
-{t:"Barbie Dream Besties Festival Dolls",c:"Toys",e:"🧸",dt:"Dec 11",r:1797044419522,l:"https://www.amazon.com/dp/B0DMWCYPF8",img:"img/B0DMWCYPF8.jpg"},
 ];
