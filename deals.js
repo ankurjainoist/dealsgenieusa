@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Soap Dish Bar Soap Holders",c:"Home",e:"🏠",n:"Use code P2FQ568D",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4RT61NH",img:"img/B0H4RT61NH.jpg"},
 {t:"Zvaiv Cat Water Fountains",c:"Pets",e:"🐾",n:"50% off with code RC2KGKOD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GC63SGKK",img:"img/B0GC63SGKK.jpg"},
 {t:"Backless Maxi Dresses",c:"Fashion",e:"👗",n:"Use code QKDJMUQJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BSC54J4K",img:"img/B0BSC54J4K.jpg"},
 {t:"Purple Teeth Whitening Strips",c:"Home",e:"🏠",n:"Use code OWY24UEQ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GXFQFFZN",img:"img/B0GXFQFFZN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Thymes Noir Woods Scented Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DN2SSCSN",img:"img/B0DN2SSCSN.jpg"},
 {t:"or less reg",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B01M0J84GQ",img:"img/B01M0J84GQ.jpg"},
 {t:"Foldable Dog Ramps & Stairs",c:"Pets",e:"🐾",n:"Use code VHOT59TL",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GZL1F3ZV",img:"img/B0GZL1F3ZV.jpg"},
-{t:"6PCS Acrylic Buffet Risers with 6 Dry Erase Signs and 2 Markers For Dessert Table",c:"Kids",e:"🎨",n:"50% off with code CESXDXS7",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H7BZV3S4",img:"img/B0H7BZV3S4.jpg"},
 ];
