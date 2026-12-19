@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"8-Pack Large Hexagon Felt Bulletin Board Tiles #ad",c:"Home",e:"🏠",n:"50% off with code WI0KNDWA",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9X6ZWCK",img:"img/B0H9X6ZWCK.jpg"},
 {t:"KISS Retinol Under Eye Patches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GZ4W7TFK",img:"img/B0GZ4W7TFK.jpg"},
 {t:"Automatic Nail Trimmer #ad",c:"Beauty",e:"💄",n:"50% off with code S0JPPFYB",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HBWKD3XY",img:"img/B0HBWKD3XY.jpg"},
 {t:"Lemme Fiber & Probiotic Gummies for Adults, 30-Day Supply",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DY2RJS2Q",img:"img/B0DY2RJS2Q.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Food Warmers for Parties Buffet, 4 Pack Rectangular Chafing Dishes",c:"Kitchen",e:"🍳",n:"35% off with code 9D5ME9KV (works on Silver-4 and Silver-4pk)",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H719CWBG",img:"img/B0H719CWBG.jpg"},
 {t:"V410 OBD2 Scanners",c:"Home",e:"🏠",n:"50% off with code DOR2BN53",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GX679P8J",img:"img/B0GX679P8J.jpg"},
 {t:"AOC Portable Bluetooth Speakers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HJ7Y23ZC",img:"img/B0HJ7Y23ZC.jpg"},
-{t:"Christmas Gnome Decorations Resin Statue Set of 2",c:"Home",e:"🎄",n:"50% off with code H36H6NL3",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H2LM3K2L",img:"img/B0H2LM3K2L.jpg"},
 ];
