@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Baby Snowsuit for Boys Girls, Bear Ear Hooded Winter Romper, 0-3Y",c:"Baby",e:"👶",n:"Use code KX3C8FZ0",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FDVHRJ1Z",img:"img/B0FDVHRJ1Z.jpg"},
 {t:"Slushie Machine for Home, Ice Cream Maker, 6 Presets, Black, 1 Pack",c:"Beauty",e:"💄",n:"Use code 9YVSJ215",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJDNGP6D",img:"img/B0HJDNGP6D.jpg"},
 {t:"Pastel Scalloped Bulletin Board Borders",c:"Home",e:"🏠",n:"Use code NSQWVEMM",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQ6PKLYL",img:"img/B0FQ6PKLYL.jpg"},
 {t:"Sharpie S-Note Highlighters",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GP8QMQG7",img:"img/B0GP8QMQG7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Bible Bag With Study Supplies Accessories",c:"Home",e:"🏠",n:"50% off with code B0JA6YQ0",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GKF6QFY1",img:"img/B0GKF6QFY1.jpg"},
 {t:"Amazon Basics Storage Cubes",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B09TTS4WKJ",img:"img/B09TTS4WKJ.jpg"},
 {t:"Foot Warmer Pads",c:"Home",e:"🏠",n:"Use code CM21VJK8",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HTF5BWQL",img:"img/B0HTF5BWQL.jpg"},
-{t:"grace & stella Face Towels Disposable XL- Travel Essentials (60 Count)",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DQ17J5YW",img:"img/B0DQ17J5YW.jpg"},
 ];
