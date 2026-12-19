@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Clear Plastic Cups--300 Pcs",c:"Home",e:"🏠",n:"50% off with code GG8LRSNL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDCPN3DK",img:"img/B0HDCPN3DK.jpg"},
 {t:"Bluetooth Speaker, Magnetic CLIP-On #ad",c:"Electronics",e:"🔌",n:"75% off with code GWAJR9J8",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H9KQ6SSX",img:"img/B0H9KQ6SSX.jpg"},
 {t:"Travel Neck Pillow with Massage & Heat",c:"Home",e:"🏠",n:"51% off with code K8DPB933",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDT39FVV",img:"img/B0HDT39FVV.jpg"},
 {t:"Metal-Cylinder #ad",c:"Home",e:"🏠",n:"70% off with code LUU0IRJO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH6QD8M6",img:"img/B0FH6QD8M6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ceramic Slow Feeder Cat Bowls 6 Inch Cute Bone Slow Feeding Dog Food Bowl,Whisker-Friendly, Anti-Vomiting",c:"Pets",e:"🐾",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FDQCBXJF",img:"img/B0FDQCBXJF.jpg"},
 {t:"SAIMON Baby Swaddle Sleep Sacks",c:"Baby",e:"👶",n:"Clip the 40% coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GQQJQ7LN",img:"img/B0GQQJQ7LN.jpg"},
 {t:"Eastpak Duffel Pack Wheel",c:"Home",e:"🏠",dt:"Dec 13",r:1797168619429,l:"https://www.amazon.com/dp/B0FHLWTNB2",img:"img/B0FHLWTNB2.jpg"},
-{t:"Wet Dry Vacuum Cleaner, Cordless Vacuum Mop",c:"Home",e:"🏠",n:"50% off with code HE8SYVHR",dt:"Dec 13",r:1797166819547,l:"https://www.amazon.com/dp/B0FR8PBRHC",img:"img/B0FR8PBRHC.jpg"},
 ];
