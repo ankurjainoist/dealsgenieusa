@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"XSSNVV Red Light Therapy Eye Masks",c:"Beauty",e:"💄",n:"67% off with code 2SDNVQUW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY7YXWLK",img:"img/B0GY7YXWLK.jpg"},
 {t:"NETGEAR Nighthawk 5-Stream AX5 WiFi 6 Router (RAX43) AX4200 Wireless Speed (Up to 4.2 Gbps), 2,000 sq. ft.",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B08T1Z4PD1",img:"img/B08T1Z4PD1.jpg"},
 {t:"PAIHOME Battery Wall Sconces",c:"Electronics",e:"🔌",n:"Use code YTBLACK888",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F89YC1V1",img:"img/B0F89YC1V1.jpg"},
 {t:"Lectron Level 2 Tesla EV Chargers",c:"Electronics",e:"🔌",n:"40% off with code WB0FXQYM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HMW3X5J5",img:"img/B0HMW3X5J5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Chirp Wheel+ Foam Roller 3-Pack, Back & Neck Pain Relief, Mint",c:"Home",e:"🏠",dt:"Dec 13",r:1797156019558,l:"https://www.amazon.com/dp/B0848PNH1J",img:"img/B0848PNH1J.jpg"},
 {t:"Babelio 26-40 in Pressure Mounted Baby Gate for Stairs, PressGuard Dog Gate",c:"Pets",e:"🐾",dt:"Dec 13",r:1797154219767,l:"https://www.amazon.com/dp/B08PBBTBGD",img:"img/B08PBBTBGD.jpg"},
 {t:"Ninja DualZone Air Fryer, 10 Qt Smart, 6-in-1, Grey, DZ950",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797154219767,l:"https://www.amazon.com/dp/B0HBCWRTJC",img:"img/B0HBCWRTJC.jpg"},
-{t:"Ultra Soft Muslin Baby Blankets",c:"Baby",e:"👶",n:"40% off with code 0WUZ2WEK",dt:"Dec 13",r:1797154219767,l:"https://www.amazon.com/dp/B0F1XM4BWJ",img:"img/B0F1XM4BWJ.jpg"},
 ];
