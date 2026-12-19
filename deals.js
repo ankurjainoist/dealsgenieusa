@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"Use code 4W3A3EFG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FJXT8JLF",img:"img/B0FJXT8JLF.jpg"},
 {t:"4 PK Christmas Hat",c:"Home",e:"🎄",n:"40% off with code HOC2IO8H",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HV2BSF38",img:"img/B0HV2BSF38.jpg"},
 {t:"Waterless Cold Air Scent DiffUser Kit",c:"Home",e:"🏠",n:"45% off with code GN2VU1NA",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GHTRF1MK",img:"img/B0GHTRF1MK.jpg"},
 {t:"6FT Pop Up Valentines Day Tree",c:"Home",e:"🏠",n:"50% off with code 46J0GZD8",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HQTLVPBT",img:"img/B0HQTLVPBT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STSVZORR Orthopedic Arch Support Insoles",c:"Home",e:"🏠",n:"Use code LKCGUFD1",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0CRV5D97L",img:"img/B0CRV5D97L.jpg"},
 {t:"Gydom Smart Watches with Bluetooth",c:"Electronics",e:"🔌",n:"66% off with code LJPHICWC",dt:"Dec 13",r:1797157819457,l:"https://www.amazon.com/dp/B0GZ2BNW4D",img:"img/B0GZ2BNW4D.jpg"},
 {t:"Kids Dart Board 26 in Large with 20 Sticky Balls, Foldable Double-Sided Indoor Outdoor Sport Party Play Game",c:"Toys",e:"🧸",n:"Use code AF6WPWEK",dt:"Dec 13",r:1797157819457,l:"https://www.amazon.com/dp/B0FF329DQZ",img:"img/B0FF329DQZ.jpg"},
-{t:"Dont miss",c:"Home",e:"🏠",dt:"Dec 13",r:1797157819457,l:"https://www.amazon.com/dp/B0FGDV33GM",img:"img/B0FGDV33GM.jpg"},
 ];
