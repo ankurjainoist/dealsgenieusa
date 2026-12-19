@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Homicozy Magnetic Fraction Playbooks",c:"Home",e:"🏠",n:"50% off with code EZRFKXGX",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H1RBQQ7F",img:"img/B0H1RBQQ7F.jpg"},
 {t:"Horizon Group USA Slimygloop Gelli Gels, Hershey",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9M8V3NM",img:"img/B0H9M8V3NM.jpg"},
 {t:"80 Inch LED Display Screens",c:"Home",e:"🏠",n:"Use code TI0AB88Q",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F6C246W9",img:"img/B0F6C246W9.jpg"},
 {t:"Annie & Mia Egg Cookers",c:"Home",e:"🏠",n:"Use code 202612DEAL30",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DP2MN5XT",img:"img/B0DP2MN5XT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STANLEY Quencher H2.0 Tumbler with Handle and Straw 40 oz, Flowstate 3-Position Lid, Cup Holder Compatible",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DYQZWCM3",img:"img/B0DYQZWCM3.jpg"},
 {t:"Handheld Game Console for Kids, 300 Preloaded Retro Games, 3-Inch LCD Screen",c:"Kids",e:"🎨",n:"53% off with code O9286PWK",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HMBJJTWN",img:"img/B0HMBJJTWN.jpg"},
 {t:"Beet Root Energy Gummies",c:"Home",e:"🏠",n:"Use code TLKDAGPP",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FMF5HH69",img:"img/B0FMF5HH69.jpg"},
-{t:"Electric Scooter, 500W/1200W Peak Motor, 28-21 Miles, 10 in-8.5 in Tires",c:"Auto",e:"🚗",n:"50% off with code 1QD0HD5T",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H2YPFYRY",img:"img/B0H2YPFYRY.jpg"},
 ];
