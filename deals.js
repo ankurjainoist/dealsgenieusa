@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Russell Athletic Pullover Hoodies",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B007JPMMM8",img:"img/B007JPMMM8.jpg"},
 {t:"Frida 3-in-1 Infrared Thermometer for Ear, Forehead & Touchless",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B08NYPPQ85",img:"img/B08NYPPQ85.jpg"},
 {t:"Pets Couch Covers (Brown)",c:"Pets",e:"🐾",n:"Use code RBAPCL41",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FC6KGB8L",img:"img/B0FC6KGB8L.jpg"},
 {t:"Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"Use code 4W3A3EFG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FJXT8JLF",img:"img/B0FJXT8JLF.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Snktiny 2027 Nature Wall Calendars",c:"Home",e:"🏠",n:"Use code 4JZS3FAQ",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0HJWBDDPV",img:"img/B0HJWBDDPV.jpg"},
 {t:"Metal Detectors for Kids",c:"Kids",e:"🎨",n:"40% off with code H9E8YQ8V",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0FJQNQJ8D",img:"img/B0FJQNQJ8D.jpg"},
 {t:"WTZ 3 Tier Bamboo Bookshelves with LED",c:"Home",e:"🏠",n:"Use code P9VZS82H",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0GSVTRHDN",img:"img/B0GSVTRHDN.jpg"},
-{t:"STSVZORR Orthopedic Arch Support Insoles",c:"Home",e:"🏠",n:"Use code LKCGUFD1",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0CRV5D97L",img:"img/B0CRV5D97L.jpg"},
 ];
