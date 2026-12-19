@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Razer BlackShark V2 HyperSpeed Wireless PC Gaming Headset, 2.4GHz, Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CF3LHQSM",img:"img/B0CF3LHQSM.jpg"},
 {t:"Razer USB 4 Dock, 14 Ports, Windows & Mac Compatible, Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DKB3GQBM",img:"img/B0DKB3GQBM.jpg"},
 {t:"DJI Mic Mini (1 TX + 1 RX), Ultralight, Detail-Rich Audio",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DDLCLFFX",img:"img/B0DDLCLFFX.jpg"},
 {t:"Urban Skin Rx Collagen Lip Balms",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G7L1T2J7",img:"img/B0G7L1T2J7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dora Pop N Go Treat Cart with 15-Piece Pretend Play Food & Storage",c:"Toys",e:"🧸",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FM8M9MQ3",img:"img/B0FM8M9MQ3.jpg"},
 {t:"Melissa & Doug Emergency Vehicle Carrier Wooden Toy Truck & Rescue Vehicles",c:"Auto",e:"🚗",dt:"Dec 15",l:"https://www.amazon.com/dp/B074NJZK3W",img:"img/B074NJZK3W.jpg"},
 {t:"ANUA Peach Niacinamide Cream, 1.69 fl.oz",c:"Beauty",e:"💄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CQ55WK8L",img:"img/B0CQ55WK8L.jpg"},
-{t:"Fishing Tool Kits (7-Piece)",c:"Tools",e:"🔧",n:"Use code JM9TPFBA",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FNK1S4X7",img:"img/B0FNK1S4X7.jpg"},
 ];
