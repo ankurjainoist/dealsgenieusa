@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Urban Skin Rx Collagen Lip Balms",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G7L1T2J7",img:"img/B0G7L1T2J7.jpg"},
 {t:"DYPER Charcoal Enhanced Diapers, Baby Diapers from Plant-Based* & Honest Materials, Day & Overnight Diapers",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CSQL3SRM",img:"img/B0CSQL3SRM.jpg"},
 {t:"Hitch Mount Cargo Carrier Luggage Bag Waterproof 16 Cubic Feet Luggage Rack",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B09PMSL69J",img:"img/B09PMSL69J.jpg"},
 {t:"Thames & Kosmos Tasty Labs: Pinball Machine Maker",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CRJVYWK1",img:"img/B0CRJVYWK1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Fishing Tool Kits (7-Piece)",c:"Tools",e:"🔧",n:"Use code JM9TPFBA",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FNK1S4X7",img:"img/B0FNK1S4X7.jpg"},
 {t:"Blueys Happy Snaps: Deluxe Edition, AMAZON EXCLUSIVE - Nintendo Switch",c:"Games",e:"🎮",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GW9K31LY",img:"img/B0GW9K31LY.jpg"},
 {t:"GlocUsent LED Music Stand Lights",c:"Home",e:"🏠",n:"47% off with code ONDYU6D7",dt:"Dec 15",l:"https://www.amazon.com/dp/B09YRWWW7L",img:"img/B09YRWWW7L.jpg"},
-{t:"Melissa & Doug Sunny Patch Giddy Buggy Bowling Action Game - 6 Bug Pins, 1 Plastic Ball",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B01AYCU5EE",img:"img/B01AYCU5EE.jpg"},
 ];
