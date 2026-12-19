@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Thames & Kosmos Tasty Labs: Pinball Machine Maker",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CRJVYWK1",img:"img/B0CRJVYWK1.jpg"},
 {t:"Truly Beauty The Viral Edit, TikTok Viral 4-Piece Glow & Hydration Set",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GQ5C21KF",img:"img/B0GQ5C21KF.jpg"},
 {t:"Ring Front Door Security Essentials Kit, Battery Doorbell 2K, Speckled Gray with entry & motion alerts for",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GGLGV5VZ",img:"img/B0GGLGV5VZ.jpg"},
 {t:"Size M",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GBY3J2VJ",img:"img/B0GBY3J2VJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Melissa & Doug Sunny Patch Giddy Buggy Bowling Action Game - 6 Bug Pins, 1 Plastic Ball",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B01AYCU5EE",img:"img/B01AYCU5EE.jpg"},
 {t:"Mud Pie Santa Rooftop Glass Platters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H34SLLW9",img:"img/B0H34SLLW9.jpg"},
 {t:"amika signature saviors essential trial set",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D384QQ9W",img:"img/B0D384QQ9W.jpg"},
-{t:"MALACASA Large 9x13 Ceramic Baking Dish with Handles, 4.8 Qt, Khaki & Grey-w/o Rack",c:"Home",e:"🏠",n:"50% off with code YZZQZ985",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F7QZTHPW",img:"img/B0F7QZTHPW.jpg"},
 ];
