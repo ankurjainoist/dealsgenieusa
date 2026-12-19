@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Projector Screen With Stand Set",c:"Electronics",e:"🔌",n:"50% off with code KDWY62JW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G44NHJ5M",img:"img/B0G44NHJ5M.jpg"},
 {t:"BEZGAR 3 Pack Monster Truck Toys",c:"Auto",e:"🚗",n:"Use code 88N1MEJ9",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVJ895C4",img:"img/B0GVJ895C4.jpg"},
 {t:"Sol de Janeiro Cheirosa Hair & Body Perfume Mist",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DPTKS8SD",img:"img/B0DPTKS8SD.jpg"},
 {t:"Ponek Label Maker Machines",c:"Home",e:"🏠",n:"42% off with code OO6F3WYL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DHP8LQH7",img:"img/B0DHP8LQH7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Apple USB-C Charger Bundles",c:"Electronics",e:"🔌",n:"Use code 4WCKA1TJ",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0G6KN4J3S",img:"img/B0G6KN4J3S.jpg"},
 {t:"Charlotte Tilbury Cosmic Power Eau De Parfum - Pheromone Enhancing Amber Perfume with Naturally-Derived Oils",c:"Beauty",e:"💄",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0FGLFYGQW",img:"img/B0FGLFYGQW.jpg"},
 {t:"Nioxin Hair Fall Defense Serum Leave-In Scalp Treatment For Hair Fall",c:"Beauty",e:"💄",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0F3MQJJLX",img:"img/B0F3MQJJLX.jpg"},
-{t:"AT-A-GLANCE Academic Planners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 13",r:1797145219519,l:"https://www.amazon.com/dp/B0GD454XYL",img:"img/B0GD454XYL.jpg"},
 ];
