@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Roomena Titanium Frying Pans",c:"Kitchen",e:"🍳",n:"50% off with code 56RV8DTB",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H1N5T2FH",img:"img/B0H1N5T2FH.jpg"},
 {t:"Christmas Cat Throw Blanket- Ultra Soft,Fleece,Lightweight,Cute Festive Kitten,Santa Hat,Scarve,Snowflake and",c:"Pets",e:"🎄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D9QBL28B",img:"img/B0D9QBL28B.jpg"},
 {t:"FROGG TOGGS Mens WayPoint Angler Waterproof Jacket",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B09P4BS4K9",img:"img/B09P4BS4K9.jpg"},
 {t:"FIT KING Leg Massager Recovery Boots",c:"Health",e:"💊",n:"64% off with code H21AT7PB",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F5QHCSN2",img:"img/B0F5QHCSN2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Squeeze Toy Stress Balls",c:"Toys",e:"🧸",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HGXFT3GK",img:"img/B0HGXFT3GK.jpg"},
 {t:"Smart Cupping Sets",c:"Electronics",e:"🔌",n:"Use code 1JMO8DM4",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H868WDFM",img:"img/B0H868WDFM.jpg"},
 {t:"Melissa & Doug Cookie Sets",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B00146K0I6",img:"img/B00146K0I6.jpg"},
-{t:"Swig Life Insulated Mega Mugs",c:"Kitchen",e:"🍳",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F2WNWQMX",img:"img/B0F2WNWQMX.jpg"},
 ];
