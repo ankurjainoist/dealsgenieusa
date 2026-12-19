@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"adidas Men’s Dayready Open Hem Trackpants",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F8YQ1KLJ",img:"img/B0F8YQ1KLJ.jpg"},
 {t:"The North Face Women’s Osito Full Zip Fleece Jacket (Standard & Plus Size) - Soft Lightweight Fleece Coat",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FX3BK8ZF",img:"img/B0FX3BK8ZF.jpg"},
 {t:"Keurig K-Express Coffee Makers",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B09715G57M",img:"img/B09715G57M.jpg"},
 {t:"HUGO, Everett Big Front Pocket Backpack, brindle, One Size",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FXHK4J2B",img:"img/B0FXHK4J2B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Red Light Therapy Wraps",c:"Health",e:"💊",n:"Use code SDVAQLSF",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VPVYGP",img:"img/B0H5VPVYGP.jpg"},
 {t:"270°Flip Screen Digital Camera",c:"Electronics",e:"🔌",n:"35% off with code A2PJJELY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H3P4MQF1",img:"img/B0H3P4MQF1.jpg"},
 {t:"Boho Queen Comforter Sets",c:"Home",e:"🏠",n:"40% off with code QJNB1WS1",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHMYGRVL",img:"img/B0GHMYGRVL.jpg"},
-{t:"Hugo Boss Rollerball Pen Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G2M7FYRY",img:"img/B0G2M7FYRY.jpg"},
 ];
