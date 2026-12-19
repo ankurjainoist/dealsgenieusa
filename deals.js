@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KERRAM Acoustic Wall Panels",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GDFFWZN9",img:"img/B0GDFFWZN9.jpg"},
 {t:"Gardenora Wooden Ring Toss Games",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HCSWFLGY",img:"img/B0HCSWFLGY.jpg"},
 {t:"Invera Chin Compression Garments",c:"Health",e:"💊",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B08PYTMQSH",img:"img/B08PYTMQSH.jpg"},
 {t:"Thymes Frasier Fir Reed DiffUsers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B074KL8KPP",img:"img/B074KL8KPP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"WIHOLL Womens Boat Neck & Off Shoulder Tops Bell Sleeves Shirts Trendy 2027",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HPKHQZVQ",img:"img/B0HPKHQZVQ.jpg"},
 {t:"Aveeno Daily Moisturizing Body Oil Mist, 6.7 fl. oz",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B08D43LHYP",img:"img/B08D43LHYP.jpg"},
 {t:"Hand Warmers Rechargeable, Digital Display,3 Heat Settings",c:"Home",e:"🏠",n:"Use code YQP97BMY",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HF4KPKB8",img:"img/B0HF4KPKB8.jpg"},
-{t:"Squishy Wigglos Stress Toys - 3 Pack Slow Rising Squishy Wigglos",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GBY6LYJJ",img:"img/B0GBY6LYJJ.jpg"},
 ];
