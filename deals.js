@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Brown Dragonfly Stained Glass Sun Catchers",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVSFM4VJ",img:"img/B0GVSFM4VJ.jpg"},
 {t:"Portable Waist CLIP Fans",c:"Home",e:"🏠",n:"Use code L8888MWL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F9Y89VCL",img:"img/B0F9Y89VCL.jpg"},
 {t:"Levtex Home - Pine & Plaid Comforter Set - King Comforter (106x94in.) + Two Shams (20x36in.) - Holiday",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FKPG9N2B",img:"img/B0FKPG9N2B.jpg"},
 {t:"QOOMO Pink Bow Comforter Set Full Size,Bowknot Bedding Set for Kids",c:"Kids",e:"🎨",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F66L8CNJ",img:"img/B0F66L8CNJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 13",r:1797163219406,l:"https://www.amazon.com/dp/B0DZ54Y6SP",img:"img/B0DZ54Y6SP.jpg"},
 {t:"Hasbro Games The Game of Life: Barbie Edition Board Game",c:"Home",e:"🏠",dt:"Dec 13",r:1797163219406,l:"https://www.amazon.com/dp/B0D94Y1Y8B",img:"img/B0D94Y1Y8B.jpg"},
 {t:"49pc 6 Sets Christmas Kitchen Gift Acacia Wood Cutting Board Utensil Women",c:"Fashion",e:"🎄",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0HHJPNZJ1",img:"img/B0HHJPNZJ1.jpg"},
-{t:"Vancasso Bohemian Dinnerware Sets",c:"Home",e:"🏠",n:"Use code KRVI50DEC1",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0G2XN9BBB",img:"img/B0G2XN9BBB.jpg"},
 ];
