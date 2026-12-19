@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Silver",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F3QJLD3B",img:"img/B0F3QJLD3B.jpg"},
 {t:"Soap Dish Bar Soap Holders",c:"Home",e:"🏠",n:"Use code P2FQ568D",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4RT61NH",img:"img/B0H4RT61NH.jpg"},
 {t:"Zvaiv Cat Water Fountains",c:"Pets",e:"🐾",n:"50% off with code RC2KGKOD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GC63SGKK",img:"img/B0GC63SGKK.jpg"},
 {t:"Backless Maxi Dresses",c:"Fashion",e:"👗",n:"Use code QKDJMUQJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BSC54J4K",img:"img/B0BSC54J4K.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"20-Piece Cocktail Shaker Set",c:"Home",e:"🏠",n:"50% off with code CFL00350",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FFGLMYRH",img:"img/B0FFGLMYRH.jpg"},
 {t:"Thymes Noir Woods Scented Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DN2SSCSN",img:"img/B0DN2SSCSN.jpg"},
 {t:"or less reg",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B01M0J84GQ",img:"img/B01M0J84GQ.jpg"},
-{t:"Foldable Dog Ramps & Stairs",c:"Pets",e:"🐾",n:"Use code VHOT59TL",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GZL1F3ZV",img:"img/B0GZL1F3ZV.jpg"},
 ];
