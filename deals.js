@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"check all",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJRFRW9Z",img:"img/B0GJRFRW9Z.jpg"},
 {t:"Galaxy Projector Night Light",c:"Electronics",e:"🔌",n:"36% off with code LTAL5U1N",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FRLT8Q7Q",img:"img/B0FRLT8Q7Q.jpg"},
 {t:"Levoit Superior 6000S Humidifier Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FXGLJ3YN",img:"img/B0FXGLJ3YN.jpg"},
 {t:"Extendable Red White C9 Christmas Lights",c:"Home",e:"🎄",n:"50% off with code CC5NC3XW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H691Z5S7",img:"img/B0H691Z5S7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"GUND Disney The Lion King Oh So Snuggly Nala 12.5-Inch Plush Toy, Ages 0+",c:"Toys",e:"🧸",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0DBLQQ776",img:"img/B0DBLQQ776.jpg"},
 {t:"SHOKZ OpenRun Pro 2 Bone Conduction Sport Headphones, Rose Gold Gift Edition, Amazon Exclusive Rose Gold;",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0H7RJD7QZ",img:"img/B0H7RJD7QZ.jpg"},
 {t:"Portable Power Bank Stations",c:"Home",e:"🏠",n:"50% off with code 7MEZMOKA",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0D8W35DKX",img:"img/B0D8W35DKX.jpg"},
-{t:"Canon EOS R6 Mark II Mirrorless Camera (Body Only)",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0BL7ZVY78",img:"img/B0BL7ZVY78.jpg"},
 ];
