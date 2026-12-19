@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WESTHEY Digital Shipping Scales",c:"Home",e:"🏠",n:"Use code W9RSY4V2",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DFLTVGP7",img:"img/B0DFLTVGP7.jpg"},
 {t:"adidas Men’s Dayready Open Hem Trackpants",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F8YQ1KLJ",img:"img/B0F8YQ1KLJ.jpg"},
 {t:"The North Face Women’s Osito Full Zip Fleece Jacket (Standard & Plus Size) - Soft Lightweight Fleece Coat",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FX3BK8ZF",img:"img/B0FX3BK8ZF.jpg"},
 {t:"Keurig K-Express Coffee Makers",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B09715G57M",img:"img/B09715G57M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"16 oz Plastic Cups with Lids and Straws 100 Pack for Cold Drink",c:"Home",e:"🏠",n:"Use code 7K8TLZ2S",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DZMTCKTC",img:"img/B0DZMTCKTC.jpg"},
 {t:"Red Light Therapy Wraps",c:"Health",e:"💊",n:"Use code SDVAQLSF",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VPVYGP",img:"img/B0H5VPVYGP.jpg"},
 {t:"270°Flip Screen Digital Camera",c:"Electronics",e:"🔌",n:"35% off with code A2PJJELY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H3P4MQF1",img:"img/B0H3P4MQF1.jpg"},
-{t:"Boho Queen Comforter Sets",c:"Home",e:"🏠",n:"40% off with code QJNB1WS1",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHMYGRVL",img:"img/B0GHMYGRVL.jpg"},
 ];
