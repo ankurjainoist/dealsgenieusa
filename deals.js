@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Owala FreeSip Stainless Steel Water Bottle 32 oz Sweet Talk",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HD8THRRT",img:"img/B0HD8THRRT.jpg"},
 {t:"Marshall Acton III Bluetooth Home Speaker - Cream",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BBYF2SXX",img:"img/B0BBYF2SXX.jpg"},
 {t:"Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CTJ8BSWN",img:"img/B0CTJ8BSWN.jpg"},
 {t:"Harrys Plus Shaving Kit for Men - 5 Razor Blade Cartridges, 2 oz Shave Gel",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FHQX45XJ",img:"img/B0FHQX45XJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Tree Dishwasher Magnets",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FH4XXPF4",img:"img/B0FH4XXPF4.jpg"},
 {t:"National Tree Company 6ft Pre-Lit Flocked Acacia Slim Christmas Tree",c:"Home",e:"🎄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0BKB4JT91",img:"img/B0BKB4JT91.jpg"},
 {t:"Solar Christmas Pathway Lights",c:"Home",e:"🎄",n:"63% off with code BDKK6OT6",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HFVJPMTK",img:"img/B0HFVJPMTK.jpg"},
-{t:"Toniebox Lite Starter Set - Screen-Free Audio Player for Kids 1-12+",c:"Kids",e:"🎨",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GP97BRL2",img:"img/B0GP97BRL2.jpg"},
 ];
