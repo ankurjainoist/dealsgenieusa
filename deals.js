@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Billie Eilish No. 2 Perfumes",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FC469PC7",img:"img/B0FC469PC7.jpg"},
 {t:"Light Therapy Sun Lamp",c:"Health",e:"💊",n:"Use code U83ENG3V",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY8V6CR3",img:"img/B0GY8V6CR3.jpg"},
 {t:"Crayola Magic Light Up Stamper Sets",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DTB3742V",img:"img/B0DTB3742V.jpg"},
 {t:"Digital Torque Wrenches (1/2 Drive)",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FX23MGXX",img:"img/B0FX23MGXX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"ASUS Zenbook 14 OLED Laptops",c:"Electronics",e:"🔌",n:"Clip the 41% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HLFG3R9F",img:"img/B0HLFG3R9F.jpg"},
 {t:"Linkind Smart Edison Bulbs",c:"Electronics",e:"🔌",n:"Use code U4KFWTKE",dt:"Dec 16",l:"https://www.amazon.com/dp/B0B87L8JGG",img:"img/B0B87L8JGG.jpg"},
 {t:"Poise Daily Liners, Incontinence Panty Liners, 2 Drop, Long, 176 ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0154QERNA",img:"img/B0154QERNA.jpg"},
-{t:"Califia Farms - Pumpkin Spice Oat Barista Blend Oat Milk, 32 Oz (Pack of 6), Shelf Stable, Dairy Free, Plant",c:"Home",e:"🎃",dt:"Dec 16",l:"https://www.amazon.com/dp/B09YGGBKC8",img:"img/B09YGGBKC8.jpg"},
 ];
