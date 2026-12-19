@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TONYMOLY Tako Blackhead Scrub Stick Ornament, Charcoal + Sea Salt Pore Care",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HD2MF4T5",img:"img/B0HD2MF4T5.jpg"},
 {t:"WESTHEY Digital Shipping Scales",c:"Home",e:"🏠",n:"Use code W9RSY4V2",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DFLTVGP7",img:"img/B0DFLTVGP7.jpg"},
 {t:"adidas Men’s Dayready Open Hem Trackpants",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F8YQ1KLJ",img:"img/B0F8YQ1KLJ.jpg"},
 {t:"The North Face Women’s Osito Full Zip Fleece Jacket (Standard & Plus Size) - Soft Lightweight Fleece Coat",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FX3BK8ZF",img:"img/B0FX3BK8ZF.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AOC Wireless Headsets with Mic",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HQNFKSW2",img:"img/B0HQNFKSW2.jpg"},
 {t:"16 oz Plastic Cups with Lids and Straws 100 Pack for Cold Drink",c:"Home",e:"🏠",n:"Use code 7K8TLZ2S",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DZMTCKTC",img:"img/B0DZMTCKTC.jpg"},
 {t:"Red Light Therapy Wraps",c:"Health",e:"💊",n:"Use code SDVAQLSF",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VPVYGP",img:"img/B0H5VPVYGP.jpg"},
-{t:"270°Flip Screen Digital Camera",c:"Electronics",e:"🔌",n:"35% off with code A2PJJELY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H3P4MQF1",img:"img/B0H3P4MQF1.jpg"},
 ];
