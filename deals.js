@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Donut Pillow Seat Cushions",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G7Y6KT4T",img:"img/B0G7Y6KT4T.jpg"},
 {t:"Charlotte Tilbury Beauty Light Wand Liquid Highlighter Makeup - Soft-Focus Highlighter & Blush for Cheeks -",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4SCGNRJ",img:"img/B0H4SCGNRJ.jpg"},
 {t:"Lip Gloss Making Kits",c:"Home",e:"🏠",n:"Use code OHLF1YIP",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DQXRFS3C",img:"img/B0DQXRFS3C.jpg"},
 {t:"WD_Black 1TB C50 Storage Expansion Card, Officially Licensed for Xbox – Quick Resume, Plug & Play, NVMe SSD",c:"Games",e:"🎮",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C44XVWCH",img:"img/B0C44XVWCH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Play-Doh Hair Styling Salons",c:"Beauty",e:"💄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0C34RZ84M",img:"img/B0C34RZ84M.jpg"},
 {t:"Cococare Vitamin E Lip Balms (5 Pack)",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GX3161Q8",img:"img/B0GX3161Q8.jpg"},
 {t:"S5 Mini Rechargeable Flashlights",c:"Home",e:"🏠",n:"25% off with code TX27I3EI",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HJW7B4KK",img:"img/B0HJW7B4KK.jpg"},
-{t:"Foldable Convertible High Chairs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GZYKB3WJ",img:"img/B0GZYKB3WJ.jpg"},
 ];
