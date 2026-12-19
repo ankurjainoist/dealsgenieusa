@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Waist CLIP Fans",c:"Home",e:"🏠",n:"Use code L8888MWL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F9Y89VCL",img:"img/B0F9Y89VCL.jpg"},
 {t:"Levtex Home - Pine & Plaid Comforter Set - King Comforter (106x94in.) + Two Shams (20x36in.) - Holiday",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FKPG9N2B",img:"img/B0FKPG9N2B.jpg"},
 {t:"QOOMO Pink Bow Comforter Set Full Size,Bowknot Bedding Set for Kids",c:"Kids",e:"🎨",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F66L8CNJ",img:"img/B0F66L8CNJ.jpg"},
 {t:"USKEYVISION Vlogging Kits",c:"Home",e:"🏠",n:"Use code 5DV2B4ZM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G4GCYBKF",img:"img/B0G4GCYBKF.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Hasbro Games The Game of Life: Barbie Edition Board Game",c:"Home",e:"🏠",dt:"Dec 13",r:1797163219406,l:"https://www.amazon.com/dp/B0D94Y1Y8B",img:"img/B0D94Y1Y8B.jpg"},
 {t:"49pc 6 Sets Christmas Kitchen Gift Acacia Wood Cutting Board Utensil Women",c:"Fashion",e:"🎄",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0HHJPNZJ1",img:"img/B0HHJPNZJ1.jpg"},
 {t:"Vancasso Bohemian Dinnerware Sets",c:"Home",e:"🏠",n:"Use code KRVI50DEC1",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0G2XN9BBB",img:"img/B0G2XN9BBB.jpg"},
-{t:"48 Pcs Christmas Crafts Kits for Kids Pink Gingerbread HoUse",c:"Kids",e:"🎄",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0DD4BWM3S",img:"img/B0DD4BWM3S.jpg"},
 ];
