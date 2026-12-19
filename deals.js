@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Digital & disk restocked",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FRGMYJMG",img:"img/B0FRGMYJMG.jpg"},
 {t:"Kids Instant Print Cameras (Pink)",c:"Electronics",e:"🔌",n:"Use code 364MQ7FJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HFWYQ8RD",img:"img/B0HFWYQ8RD.jpg"},
 {t:"JBL Live Pro 2 Earbuds (Blue)",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B09V9ZZTYY",img:"img/B09V9ZZTYY.jpg"},
 {t:"Miisso Ultra Slim Power Banks",c:"Home",e:"🏠",n:"50% off with code PNHNYSP9",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H3NL4HG3",img:"img/B0H3NL4HG3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Electric Nail CLIPpers",c:"Beauty",e:"💄",n:"Use code 3Y1ZZT3G",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HD7NYC6T",img:"img/B0HD7NYC6T.jpg"},
 {t:"Tilswall Paint Sprayers",c:"Home",e:"🏠",n:"Use code 7A4LRS2Q",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HSP6WRYD",img:"img/B0HSP6WRYD.jpg"},
 {t:"Solar String Lights Outdoor",c:"Home",e:"🏠",n:"Use code BBNOLFE4",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQNMN7SW",img:"img/B0FQNMN7SW.jpg"},
-{t:"EagleStone Bubble Machines",c:"Home",e:"🏠",n:"40% off with code BP7QF9VD",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H6QD4VQV",img:"img/B0H6QD4VQV.jpg"},
 ];
