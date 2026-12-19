@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HUIPUSHE 2-Burner Electric Cooktops",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHHPDDNX",img:"img/B0HHHPDDNX.jpg"},
 {t:"Cmokifuly Jet75 Gaming Keyboards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F4JZ1YGN",img:"img/B0F4JZ1YGN.jpg"},
 {t:"LED Drawing Tablets",c:"Home",e:"🏠",n:"Use code 47XGKWZM",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9YLFRDC",img:"img/B0H9YLFRDC.jpg"},
 {t:"HOSOM Passage Door Knobs",c:"Home",e:"🏠",n:"Use code XJMVM05R",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY8727C5",img:"img/B0GY8727C5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"John Deere Sandbox Playset with Protective Cover, Includes 5 Realistic Trucks & Tractors, Perfect Outdoor",c:"Auto",e:"🚗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FDSH979K",img:"img/B0FDSH979K.jpg"},
 {t:"Warming Mats for Food",c:"Home",e:"🏠",n:"45% off with code PYVQZRZ4",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HK14RR7S",img:"img/B0HK14RR7S.jpg"},
 {t:"Bear Bottle Sterilizers and Dryers",c:"Kitchen",e:"🍳",n:"Use code YVHSGNC7",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DXQ3MKQ2",img:"img/B0DXQ3MKQ2.jpg"},
-{t:"Sonicore Pickleball Paddle Sets",c:"Home",e:"🏠",n:"Use code SG0O04G9",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G35L9H7G",img:"img/B0G35L9H7G.jpg"},
 ];
