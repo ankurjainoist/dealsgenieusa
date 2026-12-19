@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Remote Control Foam Airplanes",c:"Home",e:"🏠",n:"Use code TUGLH5CL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HHF6FSLF",img:"img/B0HHF6FSLF.jpg"},
 {t:"Invisalign Cleaning Crystals",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B07HCQ8LKV",img:"img/B07HCQ8LKV.jpg"},
 {t:"Degree Men UltraClear Antiperspirant Deodorant, 4 Count, 2.7 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B072J2ZBPY",img:"img/B072J2ZBPY.jpg"},
 {t:"FULFIL Chocolate Salted Caramel, 20g Protein (12ct)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DNTZKVQ3",img:"img/B0DNTZKVQ3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"KitchenAid 6 Speed Hand Mixer w/Flex Edge Beaters, KHM6118, Ice Blue",c:"Kitchen",e:"🍳",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B09JV8DBX5",img:"img/B09JV8DBX5.jpg"},
 {t:"BRODARK Serrated Steak Knives",c:"Home",e:"🏠",n:"40% off with code M9OBVA9D",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B0DC66B3RH",img:"img/B0DC66B3RH.jpg"},
 {t:"Monopoly Deal: Hello Kitty and Friends Edition Card Game",c:"Home",e:"🏠",dt:"Dec 13",r:1797163219406,l:"https://www.amazon.com/dp/B0FJBHJYF1",img:"img/B0FJBHJYF1.jpg"},
-{t:"Noahlink 2K Indoor Security Cameras",c:"Electronics",e:"🔌",n:"Use code MJTWPCDW",dt:"Dec 13",r:1797163219406,l:"https://www.amazon.com/dp/B0H1HZVXNQ",img:"img/B0H1HZVXNQ.jpg"},
 ];
