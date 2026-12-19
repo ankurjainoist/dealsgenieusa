@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Levoit Superior 6000S Humidifier Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FXGLJ3YN",img:"img/B0FXGLJ3YN.jpg"},
 {t:"Extendable Red White C9 Christmas Lights",c:"Home",e:"🎄",n:"50% off with code CC5NC3XW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H691Z5S7",img:"img/B0H691Z5S7.jpg"},
 {t:"Acacia Wood Serving Tray",c:"Home",e:"🏠",n:"50% off with code DPLSY2MZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FPF3JWK2",img:"img/B0FPF3JWK2.jpg"},
 {t:"Taliska Flannel Fleece Throw Blanket for Couch",c:"Home",e:"🏠",n:"Use code L71RY5HY",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKRSSX65",img:"img/B0HKRSSX65.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Portable Power Bank Stations",c:"Home",e:"🏠",n:"50% off with code 7MEZMOKA",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0D8W35DKX",img:"img/B0D8W35DKX.jpg"},
 {t:"Canon EOS R6 Mark II Mirrorless Camera (Body Only)",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0BL7ZVY78",img:"img/B0BL7ZVY78.jpg"},
 {t:"Beyn Food Warming Mats",c:"Home",e:"🏠",n:"43% off with code R6M9Q909",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0H5R9XP85",img:"img/B0H5R9XP85.jpg"},
-{t:"Handi-Snacks OREO Cookie Sticks N Creme Dip Snack Packs, 20 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0CJ25GVFG",img:"img/B0CJ25GVFG.jpg"},
 ];
