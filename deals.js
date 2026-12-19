@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LISEN Portable Power Banks",c:"Home",e:"🏠",n:"Use code CDP4GADD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H6M5YQFZ",img:"img/B0H6M5YQFZ.jpg"},
 {t:"Ordovibe Over-Door Storage Organizers",c:"Home",e:"🏠",n:"Use code WMF9Z08O",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJQG32Z7",img:"img/B0HJQG32Z7.jpg"},
 {t:"Victorinox Swiss Army Super Tinker Pocket Tool - Red",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B073FWNVRD",img:"img/B073FWNVRD.jpg"},
 {t:"Homicozy Magnetic Fraction Playbooks",c:"Home",e:"🏠",n:"50% off with code EZRFKXGX",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H1RBQQ7F",img:"img/B0H1RBQQ7F.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Women’s Quilted Barn Jacket Lightweight Button Down Puffer Shacket",c:"Fashion",e:"👗",n:"60% off with code 55MOID6I",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H83127D9",img:"img/B0H83127D9.jpg"},
 {t:"Cordless Heating Pad",c:"Home",e:"🏠",n:"Use code 2ZPYUS0F",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HTHSC82H",img:"img/B0HTHSC82H.jpg"},
 {t:"Burgundy Rose Bouquet Building Set for Adults Women, Christmas Decor",c:"Fashion",e:"🎄",n:"67% off with code F4OQVGJ0",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H6BGJFXM",img:"img/B0H6BGJFXM.jpg"},
-{t:"STANLEY Quencher H2.0 Tumbler with Handle and Straw 40 oz, Flowstate 3-Position Lid, Cup Holder Compatible",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DYQZWCM3",img:"img/B0DYQZWCM3.jpg"},
 ];
