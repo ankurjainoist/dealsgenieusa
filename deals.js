@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CRAFTSMAN V20 Cordless Ratchet Wrench, Multi-Size 3/8 Ratchet, 1/4 and 1/2 Interchangeable Anvils, LED Light",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GX7P68PK",img:"img/B0GX7P68PK.jpg"},
 {t:"CRAFTSMAN V204 In. Cordless Handheld Grass Trimmer and 8 In. Mini Hedge Trimmer, Battery and Charger",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B08T6DRR3R",img:"img/B08T6DRR3R.jpg"},
 {t:"CRAFTSMAN V20 Cordless Drill/Driver Kit, 1/2 inch, Battery and Charger Included (CMCD700C1)",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B07KKGXFF5",img:"img/B07KKGXFF5.jpg"},
 {t:"Rubbermaid EasyStore Food Storage Containers, Stacking",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FD6Y1LVP",img:"img/B0FD6Y1LVP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"RMS Beauty Kakadu Vitamin C Body Oils",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H62TF43N",img:"img/B0H62TF43N.jpg"},
 {t:"OlarHike Twin Air Mattress with Built in Pump, 18 inH Inflatable Bed, 400lb",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G5P957TV",img:"img/B0G5P957TV.jpg"},
 {t:"Electric Face Massagers with LED Light",c:"Health",e:"💊",n:"40% off with code 3Z4ZR69P",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FRSDL24S",img:"img/B0FRSDL24S.jpg"},
-{t:"Portable Water Storage Bags",c:"Home",e:"🏠",n:"Use code 42ZPRCL7",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HSS3PB76",img:"img/B0HSS3PB76.jpg"},
 ];
