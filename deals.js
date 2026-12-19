@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cottonelle Ultra Soft Toilet Paper, 32 Family Mega Rolls=144 Regular Rolls",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CM4NY91V",img:"img/B0CM4NY91V.jpg"},
 {t:"Winter Snow Duck Boots",c:"Home",e:"🏠",n:"Use code C5YNT9DD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC3RHSQV",img:"img/B0HC3RHSQV.jpg"},
 {t:"Moissanite Wedding Bands",c:"Home",e:"🏠",n:"Use code I82LKFJV",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BJNVGTVW",img:"img/B0BJNVGTVW.jpg"},
 {t:"Mens Snow Boots",c:"Fashion",e:"👗",n:"58% off with code 6122M6IT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HM7Z2SK6",img:"img/B0HM7Z2SK6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Workout Sets for Women Fitness Clothing 2 Piece Sets Leggings with Pockets",c:"Fashion",e:"👗",n:"58% off with code PENMM6SM",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H94T3Y87",img:"img/B0H94T3Y87.jpg"},
 {t:"Womens 2 Piece Mock Neck Sweater Skirt Set Matching Winter Outfit",c:"Fashion",e:"👗",n:"40% off with code 2Y0TLV6P",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HJPZKC6N",img:"img/B0HJPZKC6N.jpg"},
 {t:"VTech SoundBeat Noise Cancelling Headphones",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HHRXP4PX",img:"img/B0HHRXP4PX.jpg"},
-{t:"Womens Two Piece Airport Outfits Matching Skirt Sets",c:"Fashion",e:"👗",n:"55% off with code LVWL746L",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H5W7XZP3",img:"img/B0H5W7XZP3.jpg"},
 ];
