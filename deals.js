@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"THE NORTH FACE Jester Lumbar Pack, Fanny Pack With Water Repellent Finish, 2.2 Liters, Crossbody Adjustable",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F98N1ZNY",img:"img/B0F98N1ZNY.jpg"},
 {t:"Satechi 7-in-1 USB-C Hubs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BV4BVSGR",img:"img/B0BV4BVSGR.jpg"},
 {t:"Wheel Lock Lug Nuts",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY4F9Y2P",img:"img/B0GY4F9Y2P.jpg"},
 {t:"Beistle Flying Saucer Whirls & Galaxy Backdrop Set – 12 UFO Hanging Swirl Decorations and 4 x 30 Space Scene",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4SPXG67",img:"img/B0G4SPXG67.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Enameled Cast Iron Dutch Oven Pot with Lid, 6QT Dutch Oven for Bread Baking",c:"Kitchen",e:"🍳",n:"30% off with code PN940VCI",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F32DLZL5",img:"img/B0F32DLZL5.jpg"},
 {t:"Vibration Plate Exercise Machine, Whole-Body Fitness Vibration Platform with Remote Control, Foot Massage",c:"Home",e:"🏠",n:"60% off with code M4Q1LX6B",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HPJBP8R9",img:"img/B0HPJBP8R9.jpg"},
 {t:"Fisher-Price Learning Chairs",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D6X9RPZZ",img:"img/B0D6X9RPZZ.jpg"},
-{t:"Cute Castle Hooded Baby Towels",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0933MC989",img:"img/B0933MC989.jpg"},
 ];
