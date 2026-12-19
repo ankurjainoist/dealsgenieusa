@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The North Face Osito Fleece Jackets",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CMRZNP49",img:"img/B0CMRZNP49.jpg"},
 {t:"Amazon Essentials Mens Regular-Fit Short-Sleeve T-Shirt, Pack of 6",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F9FMTXNX",img:"img/B0F9FMTXNX.jpg"},
 {t:"Handheld Game Consoles for Kids",c:"Kids",e:"🎨",n:"Use code ERWPRFA3",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FWJJGMCJ",img:"img/B0FWJJGMCJ.jpg"},
 {t:"Loungefly Universal Monsters: Invisible Man - Mini Backpack - Exclusive in-HoUse Artwork - Collectible Bags",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G63R6CGX",img:"img/B0G63R6CGX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BESTEK 300W Power Inverters",c:"Home",e:"🏠",n:"Use code WAUN3110",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CR3T9QGT",img:"img/B0CR3T9QGT.jpg"},
 {t:"60 Pairs Christmas Earrings for Women, Holiday Earrings Bulk for Women",c:"Fashion",e:"🎄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H6PVTG59",img:"img/B0H6PVTG59.jpg"},
 {t:"Thermal Underwear Sets for Women Long Johns Fleece Lined Top Bottom",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HDHHVXBJ",img:"img/B0HDHHVXBJ.jpg"},
-{t:"Thymes Hand Wash Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B084BWYD1M",img:"img/B084BWYD1M.jpg"},
 ];
