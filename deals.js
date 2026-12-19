@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Moissanite Wedding Bands",c:"Home",e:"🏠",n:"Use code I82LKFJV",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BJNVGTVW",img:"img/B0BJNVGTVW.jpg"},
 {t:"Mens Snow Boots",c:"Fashion",e:"👗",n:"58% off with code 6122M6IT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HM7Z2SK6",img:"img/B0HM7Z2SK6.jpg"},
 {t:"Mens Button Down Shirt",c:"Fashion",e:"👗",n:"50% off with code MX2U7O7P",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FNMQK569",img:"img/B0FNMQK569.jpg"},
 {t:"Heated Electric Socks",c:"Home",e:"🏠",n:"Use code Z8VPJMY1",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GFNNXHFY",img:"img/B0GFNNXHFY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"VTech SoundBeat Noise Cancelling Headphones",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HHRXP4PX",img:"img/B0HHRXP4PX.jpg"},
 {t:"Womens Two Piece Airport Outfits Matching Skirt Sets",c:"Fashion",e:"👗",n:"55% off with code LVWL746L",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H5W7XZP3",img:"img/B0H5W7XZP3.jpg"},
 {t:"LED Drawing Boards with Markers",c:"Kids",e:"🎨",n:"Use code KAYR5041",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DSBQN5GJ",img:"img/B0DSBQN5GJ.jpg"},
-{t:"Paper Food Trays (1 lb)",c:"Home",e:"🏠",n:"Clip the 49% coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B09MJQ55VR",img:"img/B09MJQ55VR.jpg"},
 ];
