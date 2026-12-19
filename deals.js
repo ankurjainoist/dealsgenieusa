@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Kids Dirt Bikes",c:"Kids",e:"🎨",n:"Use code AEADN4D5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HM7W8PKS",img:"img/B0HM7W8PKS.jpg"},
 {t:"MulWark 63-Piece Impact Driver Bit Sets",c:"Tools",e:"🔧",n:"Use code EQQD3ICZ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GL89Y3ZM",img:"img/B0GL89Y3ZM.jpg"},
 {t:"LEXA 12 inch Handcrafted Bamboo Serving Plates, Set of 4 Spun Bamboo Platters for Snacks, Tea, Coffee",c:"Grocery",e:"🛒",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G44VNC48",img:"img/B0G44VNC48.jpg"},
 {t:"Fshyos Portable Folding Stools",c:"Home",e:"🏠",n:"40% off with code 61DWG5LW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HS11GWL4",img:"img/B0HS11GWL4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lifewit Over-Door Organizers",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FYF5MW1F",img:"img/B0FYF5MW1F.jpg"},
 {t:"One4all Happy Holidays Dining Gift Cards",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FXWN8ZYW",img:"img/B0FXWN8ZYW.jpg"},
 {t:"TRIP Calm Drink, Non-Alcoholic Adaptogen Mocktail Citrus Berry Variety 12pk",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FN9PSSXB",img:"img/B0FN9PSSXB.jpg"},
-{t:"FlyMeaning 5-Subscribeject Spiral Notebooks",c:"Home",e:"🏠",n:"Use code QLDCABJ1",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GXF2YVHN",img:"img/B0GXF2YVHN.jpg"},
 ];
