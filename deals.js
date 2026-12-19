@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"FIT KING Cordless Calf Massagers",c:"Health",e:"💊",n:"Use code C35567OI",dt:"Dec 19",l:"https://www.amazon.com/dp/B091Y7TKSX",img:"img/B091Y7TKSX.jpg"},
 {t:"Dzrige Rotating Necklace Stands",c:"Fashion",e:"👗",n:"50% off with code CACPCAU5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H5WRZBBM",img:"img/B0H5WRZBBM.jpg"},
 {t:"BlessLiving Pumpkin Fall Quilts",c:"Home",e:"🎃",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D6RG6VDD",img:"img/B0D6RG6VDD.jpg"},
 {t:"Sonos Era 300 Wireless Smart Speaker with Dolby Atmos - White",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BW28GFZ2",img:"img/B0BW28GFZ2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Physicians CHOICE Probiotics 60 Billion CFU - 10 Strains + Organic Prebiotics - Immune, Digestive & Gut",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B079H53D2B",img:"img/B079H53D2B.jpg"},
 {t:"Dbsono Wireless Noise Cancelling Headphones",c:"Electronics",e:"🔌",n:"Coupon: 50% off",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HMRBDY1Q",img:"img/B0HMRBDY1Q.jpg"},
 {t:"Robitussin Maximum Strength Elderberry Cough Plus Chest Congestion DM, 8 fl oz (2 Pack",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B09CL7HS94",img:"img/B09CL7HS94.jpg"},
-{t:"Winter Thermal Work Gloves",c:"Fashion",e:"👗",n:"Use code Y9LJ3YCX",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQCSFHF6",img:"img/B0FQCSFHF6.jpg"},
 ];
