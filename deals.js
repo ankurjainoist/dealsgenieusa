@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Flexispot L-Shaped Standing Desks",c:"Home",e:"🏠",n:"Use code 7YPCCC16",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HNK9FVYG",img:"img/B0HNK9FVYG.jpg"},
 {t:"Magnetic Mini Selfie Sticks with Light",c:"Home",e:"🏠",n:"50% off with code UGXB819K",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FPLFC6W4",img:"img/B0FPLFC6W4.jpg"},
 {t:"Thymes Pura DiffUser Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BWBVM5HJ",img:"img/B0BWBVM5HJ.jpg"},
 {t:"Check for stock",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DV4BCCHV",img:"img/B0DV4BCCHV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Acer A7404K Webcams",c:"Home",e:"🏠",n:"Use code ACER740BF",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H94TVP9S",img:"img/B0H94TVP9S.jpg"},
 {t:"15.6-inch Digital Calendar",c:"Home",e:"🏠",n:"50% off with code GOGO123",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H6B3XVZL",img:"img/B0H6B3XVZL.jpg"},
 {t:"Gyroor Electric Scooters with Seat",c:"Home",e:"🏠",n:"41% off with code PL4FPHLP",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D5D75FP9",img:"img/B0D5D75FP9.jpg"},
-{t:"Mini Projector with WiFi and Bluetooth, 4K Support Android Projector",c:"Electronics",e:"🔌",n:"50% off with code 7BQ1SQT9",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G1GDWL1N",img:"img/B0G1GDWL1N.jpg"},
 ];
