@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"QOOMO Pink Bow Comforter Set Full Size,Bowknot Bedding Set for Kids",c:"Kids",e:"🎨",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F66L8CNJ",img:"img/B0F66L8CNJ.jpg"},
 {t:"USKEYVISION Vlogging Kits",c:"Home",e:"🏠",n:"Use code 5DV2B4ZM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G4GCYBKF",img:"img/B0G4GCYBKF.jpg"},
 {t:"Russell Athletic Pullover Hoodies",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B007JPMMM8",img:"img/B007JPMMM8.jpg"},
 {t:"Frida 3-in-1 Infrared Thermometer for Ear, Forehead & Touchless",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B08NYPPQ85",img:"img/B08NYPPQ85.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Vancasso Bohemian Dinnerware Sets",c:"Home",e:"🏠",n:"Use code KRVI50DEC1",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0G2XN9BBB",img:"img/B0G2XN9BBB.jpg"},
 {t:"48 Pcs Christmas Crafts Kits for Kids Pink Gingerbread HoUse",c:"Kids",e:"🎄",dt:"Dec 13",r:1797161419545,l:"https://www.amazon.com/dp/B0DD4BWM3S",img:"img/B0DD4BWM3S.jpg"},
 {t:"Snktiny 2027 Nature Wall Calendars",c:"Home",e:"🏠",n:"Use code 4JZS3FAQ",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0HJWBDDPV",img:"img/B0HJWBDDPV.jpg"},
-{t:"Metal Detectors for Kids",c:"Kids",e:"🎨",n:"40% off with code H9E8YQ8V",dt:"Dec 13",r:1797159619568,l:"https://www.amazon.com/dp/B0FJQNQJ8D",img:"img/B0FJQNQJ8D.jpg"},
 ];
