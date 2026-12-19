@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Beats Studio Pro Premium Wireless Over-Ear Headphones- Up to 40-Hour Battery Life, Active Noise Cancelling",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H7YZHZ4C",img:"img/B0H7YZHZ4C.jpg"},
 {t:"Ulta Beauty eGift Card",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQN9WCBT",img:"img/B0FQN9WCBT.jpg"},
 {t:"Telena Travel Backpacks for Women",c:"Fashion",e:"👗",n:"Use code Y68ATPVP",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D54JKGJ9",img:"img/B0D54JKGJ9.jpg"},
 {t:"GAP Options(Multibrand) Physical Gift Card",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FKGN5NV5",img:"img/B0FKGN5NV5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"VXMXFTE Abstract Landscape Canvas Paintings",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GVJFGQJZ",img:"img/B0GVJFGQJZ.jpg"},
 {t:"Girls Sweatpants Kids Fleece Joggers Athletic Pants With Pockets",c:"Fashion",e:"👗",n:"52% off with code IZM6PN27",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H71PK7P3",img:"img/B0H71PK7P3.jpg"},
 {t:"Vince Camuto Terra Extreme Eau de Parfum Spray Cologne for Men",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DKB4SFFN",img:"img/B0DKB4SFFN.jpg"},
-{t:"Mens Polar Fleece Vest Sleeveless Jacket Warm Zip Up Outerwear",c:"Fashion",e:"👗",n:"54% off with code 3OELYIM1",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HBC3G1Y8",img:"img/B0HBC3G1Y8.jpg"},
 ];
