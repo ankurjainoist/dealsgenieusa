@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Desktop Punching Bags",c:"Home",e:"🏠",n:"Use code ZEOE7HIM",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D227QNCP",img:"img/B0D227QNCP.jpg"},
 {t:"Promise Jennifer Lopez Perfumes",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C46R5FRT",img:"img/B0C46R5FRT.jpg"},
 {t:"Gain Flings Laundry Detergent Pods",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HBZGRPDD",img:"img/B0HBZGRPDD.jpg"},
 {t:"Astercook 15-Piece Knife Sets",c:"Kitchen",e:"🍳",n:"Use code G7W4QXFW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4LV352H",img:"img/B0G4LV352H.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Kids Baseball Pitching Machine Toy",c:"Toys",e:"🧸",n:"50% off with code Y21Y3TYU",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HHF3JFQ7",img:"img/B0HHF3JFQ7.jpg"},
 {t:"FGRLJFGLK Wireless Lavalier Microphones",c:"Home",e:"🏠",n:"40% off with code MJXRCGAX",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GV8XPQ3P",img:"img/B0GV8XPQ3P.jpg"},
 {t:"SOTY PS VR2 Charging Stations",c:"Home",e:"🏠",n:"Use code 9H2KSS3Y",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G8CTXF6K",img:"img/B0G8CTXF6K.jpg"},
-{t:"Womens Winter Ribbed Beanies",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B07LG3GBVF",img:"img/B07LG3GBVF.jpg"},
 ];
