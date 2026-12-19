@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Taliska Flannel Fleece Throw Blanket for Couch",c:"Home",e:"🏠",n:"Use code L71RY5HY",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKRSSX65",img:"img/B0HKRSSX65.jpg"},
 {t:"Vacuum Bags for Travel with Electric Pump, 21 Pack",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY8XWN39",img:"img/B0GY8XWN39.jpg"},
 {t:"Projector Screen With Stand Set",c:"Electronics",e:"🔌",n:"50% off with code KDWY62JW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G44NHJ5M",img:"img/B0G44NHJ5M.jpg"},
 {t:"BEZGAR 3 Pack Monster Truck Toys",c:"Auto",e:"🚗",n:"Use code 88N1MEJ9",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVJ895C4",img:"img/B0GVJ895C4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Handi-Snacks OREO Cookie Sticks N Creme Dip Snack Packs, 20 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0CJ25GVFG",img:"img/B0CJ25GVFG.jpg"},
 {t:"AINAVI Single Din Car Stereos",c:"Auto",e:"🚗",n:"Use code U70P4WP2",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0H82DZWRC",img:"img/B0H82DZWRC.jpg"},
 {t:"Apple USB-C Charger Bundles",c:"Electronics",e:"🔌",n:"Use code 4WCKA1TJ",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0G6KN4J3S",img:"img/B0G6KN4J3S.jpg"},
-{t:"Charlotte Tilbury Cosmic Power Eau De Parfum - Pheromone Enhancing Amber Perfume with Naturally-Derived Oils",c:"Beauty",e:"💄",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0FGLFYGQW",img:"img/B0FGLFYGQW.jpg"},
 ];
