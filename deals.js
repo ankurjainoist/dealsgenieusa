@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PHF Diamond Pattern Luxury Velvet Quilt Set Twin Size, Sand",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DT93MFMY",img:"img/B0DT93MFMY.jpg"},
 {t:"Cordless Automatic Curling Irons",c:"Home",e:"🏠",n:"Use code 1LDIRIGJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G3X52YGH",img:"img/B0G3X52YGH.jpg"},
 {t:"Spigen Metal Armor Pro Apple Watch Cases",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CTRXP3R4",img:"img/B0CTRXP3R4.jpg"},
 {t:"HUIPUSHE 2-Burner Electric Cooktops",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHHPDDNX",img:"img/B0HHHPDDNX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Snow Globe Kit, Santa Claus, Mason Jar Table Decorations",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HFX1VZ93",img:"img/B0HFX1VZ93.jpg"},
 {t:"Melissa & Doug Deluxe Wood Lacing Sneaker Skill Building Montessori Toy",c:"Toys",e:"🧸",dt:"Dec 15",l:"https://www.amazon.com/dp/B000F9ISX2",img:"img/B000F9ISX2.jpg"},
 {t:"Thymes Moisturizing Hand Lotions (Lemon Leaf)",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B084BTV8FY",img:"img/B084BTV8FY.jpg"},
-{t:"John Deere Sandbox Playset with Protective Cover, Includes 5 Realistic Trucks & Tractors, Perfect Outdoor",c:"Auto",e:"🚗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FDSH979K",img:"img/B0FDSH979K.jpg"},
 ];
