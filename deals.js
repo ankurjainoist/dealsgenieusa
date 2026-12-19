@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SMOCEN Golf Cart Seat Covers",c:"Home",e:"🏠",n:"Use code 3NE4JBWO",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC2SR5FX",img:"img/B0HC2SR5FX.jpg"},
 {t:"Salt and Pepper Grinder Set, Acrylic Pepper Mill with Adjustable",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FCS23N3Y",img:"img/B0FCS23N3Y.jpg"},
 {t:"KERRAM Acoustic Wall Panels",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GDFFWZN9",img:"img/B0GDFFWZN9.jpg"},
 {t:"Gardenora Wooden Ring Toss Games",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HCSWFLGY",img:"img/B0HCSWFLGY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Hersheys Chocolate Syrup Bulk Jug, Ice Cream & Coffee Topping, 7.5 lb",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B001SGZ5VO",img:"img/B001SGZ5VO.jpg"},
 {t:"amFilm Nintendo Switch 2 Screen Protectors",c:"Games",e:"🎮",n:"Use code JGGE4HUK",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DRY2VVHP",img:"img/B0DRY2VVHP.jpg"},
 {t:"WIHOLL Womens Boat Neck & Off Shoulder Tops Bell Sleeves Shirts Trendy 2027",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HPKHQZVQ",img:"img/B0HPKHQZVQ.jpg"},
-{t:"Aveeno Daily Moisturizing Body Oil Mist, 6.7 fl. oz",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B08D43LHYP",img:"img/B08D43LHYP.jpg"},
 ];
