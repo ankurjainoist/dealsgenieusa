@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PURITO Retinol 0.1% + Retinal 0.1% Serum for Sensitive Skin, 1.01 fl.oz",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GWLKCFSM",img:"img/B0GWLKCFSM.jpg"},
 {t:"Shark SpeedStyle Pro Ionic Hair Dryer, Scalp Shield, Curly-Coily, HD732",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DDZ87H4P",img:"img/B0DDZ87H4P.jpg"},
 {t:"Owala FreeSip Stainless Steel Water Bottle 32 oz Sweet Talk",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HD8THRRT",img:"img/B0HD8THRRT.jpg"},
 {t:"Marshall Acton III Bluetooth Home Speaker - Cream",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BBYF2SXX",img:"img/B0BBYF2SXX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"PureDomic Car Push Retainer CLIPs Kits",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H41DYFTC",img:"img/B0H41DYFTC.jpg"},
 {t:"M15-Gallon Betta Fish Tanks",c:"Home",e:"🏠",n:"40% off with code PE7442FP",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GVQQ5NYH",img:"img/B0GVQQ5NYH.jpg"},
 {t:"Christmas Tree Dishwasher Magnets",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FH4XXPF4",img:"img/B0FH4XXPF4.jpg"},
-{t:"National Tree Company 6ft Pre-Lit Flocked Acacia Slim Christmas Tree",c:"Home",e:"🎄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0BKB4JT91",img:"img/B0BKB4JT91.jpg"},
 ];
