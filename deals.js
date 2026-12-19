@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fair Harbor Kids SeaBreeze Hoodie –– Kids Classic Lightweight Hoodie –– Incredibly Soft and Breathable, UPF 50",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DCKWWKM4",img:"img/B0DCKWWKM4.jpg"},
 {t:"Cozy Bliss Leopard Print Throw Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D632WS9J",img:"img/B0D632WS9J.jpg"},
 {t:"Fair Harbor The Anchor –– Men’s Swimsuits with BreezeKnit Liner, 8-inch Inseam –– Anti- Chafe, Performance",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F9HN84F5",img:"img/B0F9HN84F5.jpg"},
 {t:"Tydse Rechargeable Hand Warmers",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DG91RWW1",img:"img/B0DG91RWW1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Arvana LED Drawing Boards (White)",c:"Home",e:"🏠",n:"Use code IOM1Z4K3",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F7H5F3R4",img:"img/B0F7H5F3R4.jpg"},
 {t:"HERSHEYS Miniatures Assorted Chocolate Candy Variety Pack, 30 oz",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FTZPSXLS",img:"img/B0FTZPSXLS.jpg"},
 {t:"Carhartt Mens Iconic K288 Logo Sweatshirt",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B09KT85B9W",img:"img/B09KT85B9W.jpg"},
-{t:"Soccer 3D USB-C Charging Cables",c:"Electronics",e:"🔌",n:"45% off with code H0OVX9K6",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GR8BCDZV",img:"img/B0GR8BCDZV.jpg"},
 ];
