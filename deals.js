@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Globlazer S74G Sturdy Heavy Duty Cat Tree for Large Cats, 74in, Beige",c:"Pets",e:"🐾",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GQPPN48F",img:"img/B0GQPPN48F.jpg"},
 {t:"Dove Men+Care Deodorant Sticks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B00NKSTRAI",img:"img/B00NKSTRAI.jpg"},
 {t:"Seventh Generation Disinfecting Wipes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B01GJKFKTK",img:"img/B01GJKFKTK.jpg"},
 {t:"Hasbro Games Junior Collection (Amazon Exclusive) - Nintendo Switch 2",c:"Games",e:"🎮",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H6H1RPRM",img:"img/B0H6H1RPRM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Medicube Exosome Shot Serums",c:"Beauty",e:"💄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D16L5F2M",img:"img/B0D16L5F2M.jpg"},
 {t:"ZAP IT! Rechargeable Electric Fly Swatter Racket - 4,000-Volt Mosquito Zapper with USB Charging Cable and",c:"Electronics",e:"🔌",dt:"Dec 15",l:"https://www.amazon.com/dp/B06WW6831F",img:"img/B06WW6831F.jpg"},
 {t:"Dr. Scholls Joplin Knee High Boots",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F74T7M2D",img:"img/B0F74T7M2D.jpg"},
-{t:"Laptop Bag",c:"Electronics",e:"🔌",n:"40% off with code WJ70X7RJ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HMHH488R",img:"img/B0HMHH488R.jpg"},
 ];
