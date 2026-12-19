@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sharpie S-Note Highlighters",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GP8QMQG7",img:"img/B0GP8QMQG7.jpg"},
 {t:"Digital & disk restocked",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FRGMYJMG",img:"img/B0FRGMYJMG.jpg"},
 {t:"Kids Instant Print Cameras (Pink)",c:"Electronics",e:"🔌",n:"Use code 364MQ7FJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HFWYQ8RD",img:"img/B0HFWYQ8RD.jpg"},
 {t:"JBL Live Pro 2 Earbuds (Blue)",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B09V9ZZTYY",img:"img/B09V9ZZTYY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"grace & stella Face Towels Disposable XL- Travel Essentials (60 Count)",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DQ17J5YW",img:"img/B0DQ17J5YW.jpg"},
 {t:"Electric Nail CLIPpers",c:"Beauty",e:"💄",n:"Use code 3Y1ZZT3G",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HD7NYC6T",img:"img/B0HD7NYC6T.jpg"},
 {t:"Tilswall Paint Sprayers",c:"Home",e:"🏠",n:"Use code 7A4LRS2Q",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HSP6WRYD",img:"img/B0HSP6WRYD.jpg"},
-{t:"Solar String Lights Outdoor",c:"Home",e:"🏠",n:"Use code BBNOLFE4",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQNMN7SW",img:"img/B0FQNMN7SW.jpg"},
 ];
