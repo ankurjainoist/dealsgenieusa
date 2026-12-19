@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"FYY Warming Mats for Food",c:"Home",e:"🏠",n:"50% off with code AUQ33189",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DJY3RXMD",img:"img/B0DJY3RXMD.jpg"},
 {t:"Wegear 100W USB-C Chargers",c:"Electronics",e:"🔌",n:"47% off with code 3UZ9EIR3",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FDPNHKKV",img:"img/B0FDPNHKKV.jpg"},
 {t:"Pringles Potato Crisps Chips, Lunch Snacks, Office and Kids Snacks, Grab N Go, Sour Cream and Onion (12 Cans)",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B00C3YAF7O",img:"img/B00C3YAF7O.jpg"},
 {t:"CRAFTSMAN V20 Cordless Ratchet Wrench, Multi-Size 3/8 Ratchet, 1/4 and 1/2 Interchangeable Anvils, LED Light",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GX7P68PK",img:"img/B0GX7P68PK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"NESCAFÉ Clasico Instant Coffee Sticks, 12 Boxes 84 Sticks",c:"Kitchen",e:"🍳",dt:"Dec 15",l:"https://www.amazon.com/dp/B00ME8PH4U",img:"img/B00ME8PH4U.jpg"},
 {t:"Compact 20 Bar Espresso Machine with Milk Frother & Touch Screen",c:"Home",e:"🏠",n:"34% off with code GQO8NSNX",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H2F46DCF",img:"img/B0H2F46DCF.jpg"},
 {t:"Offset Extension Wrench,0° Swing Extender for Tight Space Fasteners",c:"Tools",e:"🔧",n:"50% off with code IDZTY12P",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D7P6KYSN",img:"img/B0D7P6KYSN.jpg"},
-{t:"RMS Beauty Kakadu Vitamin C Body Oils",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H62TF43N",img:"img/B0H62TF43N.jpg"},
 ];
