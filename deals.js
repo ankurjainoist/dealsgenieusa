@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hydro Flask Micro Bottle - Insulated Mini Leak Proof Flask for Purse or Pocket in 400 mL Gloss Winterberry",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HCPFXCS8",img:"img/B0HCPFXCS8.jpg"},
 {t:"Utopia Towels Luxury 100% Cotton 600 GSM Plush Bath Towel Set, 8 Piece Grey",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B00GQP0XTQ",img:"img/B00GQP0XTQ.jpg"},
 {t:"grace & stella Lip Balm Butter Trio, 3 Lip Balms & Moisturizers in 1 Set",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HF969S9R",img:"img/B0HF969S9R.jpg"},
 {t:"Flexispot L-Shaped Standing Desks",c:"Home",e:"🏠",n:"Use code 7YPCCC16",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HNK9FVYG",img:"img/B0HNK9FVYG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"XTEND Sport BCAA Powder Blue Raspberry Ice - Electrolyte Powder for Recovery & Hydration with Amino Acids -",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B07BV6Y72J",img:"img/B07BV6Y72J.jpg"},
 {t:"Bathroom Exhaust Fan with RGB Light",c:"Home",e:"🏠",n:"33% off with code E0YCIPF3",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GQ6V8WT1",img:"img/B0GQ6V8WT1.jpg"},
 {t:"12-Pack Solar Christmas Pathway Lights",c:"Home",e:"🎄",n:"Use code D7B3HMDL",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HB31V4V7",img:"img/B0HB31V4V7.jpg"},
-{t:"Acer A7404K Webcams",c:"Home",e:"🏠",n:"Use code ACER740BF",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H94TVP9S",img:"img/B0H94TVP9S.jpg"},
 ];
