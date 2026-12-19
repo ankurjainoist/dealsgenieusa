@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Satechi 7-in-1 USB-C Hubs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BV4BVSGR",img:"img/B0BV4BVSGR.jpg"},
 {t:"Wheel Lock Lug Nuts",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY4F9Y2P",img:"img/B0GY4F9Y2P.jpg"},
 {t:"Beistle Flying Saucer Whirls & Galaxy Backdrop Set – 12 UFO Hanging Swirl Decorations and 4 x 30 Space Scene",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4SPXG67",img:"img/B0G4SPXG67.jpg"},
 {t:"Electric Kids Dirt Bikes",c:"Kids",e:"🎨",n:"Use code AEADN4D5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HM7W8PKS",img:"img/B0HM7W8PKS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Vibration Plate Exercise Machine, Whole-Body Fitness Vibration Platform with Remote Control, Foot Massage",c:"Home",e:"🏠",n:"60% off with code M4Q1LX6B",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HPJBP8R9",img:"img/B0HPJBP8R9.jpg"},
 {t:"Fisher-Price Learning Chairs",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D6X9RPZZ",img:"img/B0D6X9RPZZ.jpg"},
 {t:"Cute Castle Hooded Baby Towels",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0933MC989",img:"img/B0933MC989.jpg"},
-{t:"Lifewit Over-Door Organizers",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FYF5MW1F",img:"img/B0FYF5MW1F.jpg"},
 ];
