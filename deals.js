@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Size M",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GBY3J2VJ",img:"img/B0GBY3J2VJ.jpg"},
 {t:"Dr.Jart+ Cryo Sorbet Icy Face Mask 4 Pack to Visibly Depuff, Stocking Stuffers, Korean Skin Care",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H8FK2MDW",img:"img/B0H8FK2MDW.jpg"},
 {t:"FYY Warming Mats for Food",c:"Home",e:"🏠",n:"50% off with code AUQ33189",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DJY3RXMD",img:"img/B0DJY3RXMD.jpg"},
 {t:"Wegear 100W USB-C Chargers",c:"Electronics",e:"🔌",n:"47% off with code 3UZ9EIR3",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FDPNHKKV",img:"img/B0FDPNHKKV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MALACASA Large 9x13 Ceramic Baking Dish with Handles, 4.8 Qt, Khaki & Grey-w/o Rack",c:"Home",e:"🏠",n:"50% off with code YZZQZ985",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F7QZTHPW",img:"img/B0F7QZTHPW.jpg"},
 {t:"Meteor Shower Christmas Lights (2-Pack)",c:"Home",e:"🎄",n:"Use code GMRN4ZTQ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F8BCZC69",img:"img/B0F8BCZC69.jpg"},
 {t:"NESCAFÉ Clasico Instant Coffee Sticks, 12 Boxes 84 Sticks",c:"Kitchen",e:"🍳",dt:"Dec 15",l:"https://www.amazon.com/dp/B00ME8PH4U",img:"img/B00ME8PH4U.jpg"},
-{t:"Compact 20 Bar Espresso Machine with Milk Frother & Touch Screen",c:"Home",e:"🏠",n:"34% off with code GQO8NSNX",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H2F46DCF",img:"img/B0H2F46DCF.jpg"},
 ];
