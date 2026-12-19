@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Body Shop Mango Holiday Essentials, 3-Piece Bodycare Giftset",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HG9PTWT7",img:"img/B0HG9PTWT7.jpg"},
 {t:"24-Day Christmas Advent Calendar with 24 Unique Accessories, Jewelry, Hair Accessories, Stickers, Keychains",c:"Beauty",e:"🎄",n:"Use code GM2QJIS7",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HJ22RFNN",img:"img/B0HJ22RFNN.jpg"},
 {t:"SKG Heated Knee Massagers",c:"Health",e:"💊",n:"Use code VKX3S8TM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FLDXBB8N",img:"img/B0FLDXBB8N.jpg"},
 {t:"Funny Cutting Board, Funny Charcuterie Board, Funny HoUsewarming Gifts, Funny Kitchen Decor, Funny Kitchen",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DDL5LWKQ",img:"img/B0DDL5LWKQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Snow Tube with Backrest, Heavy Duty Inflatable Snow Sled for Adults",c:"Home",e:"🏠",n:"45% off with code EKPLOO4G",dt:"Dec 13",r:1797166819547,l:"https://www.amazon.com/dp/B0HJ5W8ZFC",img:"img/B0HJ5W8ZFC.jpg"},
 {t:"PINDODO Vintage Pendant Lights",c:"Home",e:"🏠",n:"Use code MUX1WMOU",dt:"Dec 13",r:1797166819547,l:"https://www.amazon.com/dp/B0GX58JHVC",img:"img/B0GX58JHVC.jpg"},
 {t:"Rihero Mens Dress Tuxedo Shoes Formal Patent Classic Velvet Oxford",c:"Fashion",e:"👗",n:"52% off with code GBZD56EI",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B0FPLNZX7G",img:"img/B0FPLNZX7G.jpg"},
-{t:"Mens Hiking Boots Fashion Casual Chukka Work Booties for Men",c:"Fashion",e:"👗",n:"48% off with code 69TGXX7Z",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B0GQ8MJY77",img:"img/B0GQ8MJY77.jpg"},
 ];
