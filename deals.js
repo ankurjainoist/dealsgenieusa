@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CTJ8BSWN",img:"img/B0CTJ8BSWN.jpg"},
 {t:"Harrys Plus Shaving Kit for Men - 5 Razor Blade Cartridges, 2 oz Shave Gel",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FHQX45XJ",img:"img/B0FHQX45XJ.jpg"},
 {t:"Razer BlackShark V2 HyperSpeed Wireless PC Gaming Headset, 2.4GHz, Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CF3LHQSM",img:"img/B0CF3LHQSM.jpg"},
 {t:"Razer USB 4 Dock, 14 Ports, Windows & Mac Compatible, Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DKB3GQBM",img:"img/B0DKB3GQBM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Solar Christmas Pathway Lights",c:"Home",e:"🎄",n:"63% off with code BDKK6OT6",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HFVJPMTK",img:"img/B0HFVJPMTK.jpg"},
 {t:"Toniebox Lite Starter Set - Screen-Free Audio Player for Kids 1-12+",c:"Kids",e:"🎨",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GP97BRL2",img:"img/B0GP97BRL2.jpg"},
 {t:"Dora Pop N Go Treat Cart with 15-Piece Pretend Play Food & Storage",c:"Toys",e:"🧸",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FM8M9MQ3",img:"img/B0FM8M9MQ3.jpg"},
-{t:"Melissa & Doug Emergency Vehicle Carrier Wooden Toy Truck & Rescue Vehicles",c:"Auto",e:"🚗",dt:"Dec 15",l:"https://www.amazon.com/dp/B074NJZK3W",img:"img/B074NJZK3W.jpg"},
 ];
