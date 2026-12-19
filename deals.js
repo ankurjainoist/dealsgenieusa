@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wheel Lock Lug Nuts",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY4F9Y2P",img:"img/B0GY4F9Y2P.jpg"},
 {t:"Beistle Flying Saucer Whirls & Galaxy Backdrop Set – 12 UFO Hanging Swirl Decorations and 4 x 30 Space Scene",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4SPXG67",img:"img/B0G4SPXG67.jpg"},
 {t:"Electric Kids Dirt Bikes",c:"Kids",e:"🎨",n:"Use code AEADN4D5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HM7W8PKS",img:"img/B0HM7W8PKS.jpg"},
 {t:"MulWark 63-Piece Impact Driver Bit Sets",c:"Tools",e:"🔧",n:"Use code EQQD3ICZ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GL89Y3ZM",img:"img/B0GL89Y3ZM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Fisher-Price Learning Chairs",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D6X9RPZZ",img:"img/B0D6X9RPZZ.jpg"},
 {t:"Cute Castle Hooded Baby Towels",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0933MC989",img:"img/B0933MC989.jpg"},
 {t:"Lifewit Over-Door Organizers",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FYF5MW1F",img:"img/B0FYF5MW1F.jpg"},
-{t:"One4all Happy Holidays Dining Gift Cards",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FXWN8ZYW",img:"img/B0FXWN8ZYW.jpg"},
 ];
