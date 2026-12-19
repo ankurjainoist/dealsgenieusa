@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dzrige Rotating Necklace Stands",c:"Fashion",e:"👗",n:"50% off with code CACPCAU5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H5WRZBBM",img:"img/B0H5WRZBBM.jpg"},
 {t:"BlessLiving Pumpkin Fall Quilts",c:"Home",e:"🎃",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D6RG6VDD",img:"img/B0D6RG6VDD.jpg"},
 {t:"Sonos Era 300 Wireless Smart Speaker with Dolby Atmos - White",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BW28GFZ2",img:"img/B0BW28GFZ2.jpg"},
 {t:"Swarovski Ariana Grande Heart All-Around Tennis Style Crystal Necklace in Rhodium Finish - Part of the Ariana",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DQ54X5XM",img:"img/B0DQ54X5XM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dbsono Wireless Noise Cancelling Headphones",c:"Electronics",e:"🔌",n:"Coupon: 50% off",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HMRBDY1Q",img:"img/B0HMRBDY1Q.jpg"},
 {t:"Robitussin Maximum Strength Elderberry Cough Plus Chest Congestion DM, 8 fl oz (2 Pack",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B09CL7HS94",img:"img/B09CL7HS94.jpg"},
 {t:"Winter Thermal Work Gloves",c:"Fashion",e:"👗",n:"Use code Y9LJ3YCX",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQCSFHF6",img:"img/B0FQCSFHF6.jpg"},
-{t:"12 Pack Christmas Cookie Boxes",c:"Home",e:"🎄",n:"50% off with code OTDE5E8O",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HGRC4SFP",img:"img/B0HGRC4SFP.jpg"},
 ];
