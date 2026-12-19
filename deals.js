@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Degree Men UltraClear Antiperspirant Deodorant, 4 Count, 2.7 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B072J2ZBPY",img:"img/B072J2ZBPY.jpg"},
 {t:"FULFIL Chocolate Salted Caramel, 20g Protein (12ct)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DNTZKVQ3",img:"img/B0DNTZKVQ3.jpg"},
 {t:"Brown Dragonfly Stained Glass Sun Catchers",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVSFM4VJ",img:"img/B0GVSFM4VJ.jpg"},
 {t:"Portable Waist CLIP Fans",c:"Home",e:"🏠",n:"Use code L8888MWL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F9Y89VCL",img:"img/B0F9Y89VCL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Monopoly Deal: Hello Kitty and Friends Edition Card Game",c:"Home",e:"🏠",dt:"Dec 13",r:1797163219406,l:"https://www.amazon.com/dp/B0FJBHJYF1",img:"img/B0FJBHJYF1.jpg"},
 {t:"Noahlink 2K Indoor Security Cameras",c:"Electronics",e:"🔌",n:"Use code MJTWPCDW",dt:"Dec 13",r:1797163219406,l:"https://www.amazon.com/dp/B0H1HZVXNQ",img:"img/B0H1HZVXNQ.jpg"},
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 13",r:1797163219406,l:"https://www.amazon.com/dp/B0DZ54Y6SP",img:"img/B0DZ54Y6SP.jpg"},
-{t:"Hasbro Games The Game of Life: Barbie Edition Board Game",c:"Home",e:"🏠",dt:"Dec 13",r:1797163219406,l:"https://www.amazon.com/dp/B0D94Y1Y8B",img:"img/B0D94Y1Y8B.jpg"},
 ];
