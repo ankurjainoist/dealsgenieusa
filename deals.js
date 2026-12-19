@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JBL Live Pro 2 Earbuds (Blue)",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B09V9ZZTYY",img:"img/B09V9ZZTYY.jpg"},
 {t:"Miisso Ultra Slim Power Banks",c:"Home",e:"🏠",n:"50% off with code PNHNYSP9",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H3NL4HG3",img:"img/B0H3NL4HG3.jpg"},
 {t:"Travel Makeup Bag",c:"Beauty",e:"💄",n:"50% off with code POU3A241",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HKG3JC6P",img:"img/B0HKG3JC6P.jpg"},
 {t:"FIT KING Cordless Calf Massagers",c:"Health",e:"💊",n:"Use code C35567OI",dt:"Dec 19",l:"https://www.amazon.com/dp/B091Y7TKSX",img:"img/B091Y7TKSX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Solar String Lights Outdoor",c:"Home",e:"🏠",n:"Use code BBNOLFE4",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQNMN7SW",img:"img/B0FQNMN7SW.jpg"},
 {t:"EagleStone Bubble Machines",c:"Home",e:"🏠",n:"40% off with code BP7QF9VD",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H6QD4VQV",img:"img/B0H6QD4VQV.jpg"},
 {t:"Uineer Wireless Mice",c:"Home",e:"🏠",n:"Use code 3CO0985J",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GK6FBNZP",img:"img/B0GK6FBNZP.jpg"},
-{t:"Physicians CHOICE Probiotics 60 Billion CFU - 10 Strains + Organic Prebiotics - Immune, Digestive & Gut",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B079H53D2B",img:"img/B079H53D2B.jpg"},
 ];
