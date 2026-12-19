@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tydse Rechargeable Hand Warmers",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DG91RWW1",img:"img/B0DG91RWW1.jpg"},
 {t:"11 Inch Android Tablets with Keyboard",c:"Home",e:"🏠",n:"Use code QOEQVMD5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HDSCJ7QC",img:"img/B0HDSCJ7QC.jpg"},
 {t:"Tailwag Turtle Tanks",c:"Home",e:"🏠",n:"40% off with code 4N9FN6XN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC64HCN3",img:"img/B0HC64HCN3.jpg"},
 {t:"AI Translation Earbuds",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HN7NQ3NQ",img:"img/B0HN7NQ3NQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Soccer 3D USB-C Charging Cables",c:"Electronics",e:"🔌",n:"45% off with code H0OVX9K6",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GR8BCDZV",img:"img/B0GR8BCDZV.jpg"},
 {t:"Marvel Spiderman Pool Slides for Boys, Blue, Size 2/3",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GGL38J5R",img:"img/B0GGL38J5R.jpg"},
 {t:"Disney Stitch Toddler Girls Clogs, Pool Water Shoes",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GFPRG2BP",img:"img/B0GFPRG2BP.jpg"},
-{t:"Paw Patrol Water Shoes for Toddlers - Marshall Open Toe Clogs for Kids",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GL9C3DGF",img:"img/B0GL9C3DGF.jpg"},
 ];
