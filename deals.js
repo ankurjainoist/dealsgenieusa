@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Butane Kitchen Torches",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FBGM6ZFD",img:"img/B0FBGM6ZFD.jpg"},
 {t:"Oregano Oil Softgels",c:"Health",e:"💊",n:"Use code 53UYGJJG",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F83KTBJN",img:"img/B0F83KTBJN.jpg"},
 {t:"THE NORTH FACE Jester Lumbar Pack, Fanny Pack With Water Repellent Finish, 2.2 Liters, Crossbody Adjustable",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F98N1ZNY",img:"img/B0F98N1ZNY.jpg"},
 {t:"Satechi 7-in-1 USB-C Hubs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BV4BVSGR",img:"img/B0BV4BVSGR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Capybara Strawberry Pajamas Sets Cute Summer Shorts Set for Nightwears",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FDQJWGB6",img:"img/B0FDQJWGB6.jpg"},
 {t:"Bahomu Anime Blind Box Figures",c:"Home",e:"🏠",n:"Use code KASAZW261211",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DMR1NN21",img:"img/B0DMR1NN21.jpg"},
 {t:"Enameled Cast Iron Dutch Oven Pot with Lid, 6QT Dutch Oven for Bread Baking",c:"Kitchen",e:"🍳",n:"30% off with code PN940VCI",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F32DLZL5",img:"img/B0F32DLZL5.jpg"},
-{t:"Vibration Plate Exercise Machine, Whole-Body Fitness Vibration Platform with Remote Control, Foot Massage",c:"Home",e:"🏠",n:"60% off with code M4Q1LX6B",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HPJBP8R9",img:"img/B0HPJBP8R9.jpg"},
 ];
