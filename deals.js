@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Seenda Wireless Bluetooth MoUses (Pink)",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GDF9RBK1",img:"img/B0GDF9RBK1.jpg"},
 {t:"Portable Sound Machines with Cry Detection",c:"Home",e:"🏠",n:"67% off with code WZE7HM4P",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4V35Y2M",img:"img/B0H4V35Y2M.jpg"},
 {t:"Dual Port USB-C Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4GBV36D",img:"img/B0H4GBV36D.jpg"},
 {t:"PHF Diamond Pattern Luxury Velvet Quilt Set Twin Size, Sand",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DT93MFMY",img:"img/B0DT93MFMY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Bracelet Making Kit for Girls 4-12, Bracelet Maker Machine for Kids Purple",c:"Fashion",e:"👗",n:"Use code XYBRP4SD",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HBXB9M2L",img:"img/B0HBXB9M2L.jpg"},
 {t:"SheaMoisture Shea Sugar Body Scrub Coconut Hibiscus 12 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DDWB77QB",img:"img/B0DDWB77QB.jpg"},
 {t:"Finish Quantum Dishwasher Pods, Dish Detergent, Fresh Scent, 84ct",c:"Grocery",e:"🛒",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CN86DV9L",img:"img/B0CN86DV9L.jpg"},
-{t:"Christmas Snow Globe Kit, Santa Claus, Mason Jar Table Decorations",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HFX1VZ93",img:"img/B0HFX1VZ93.jpg"},
 ];
