@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WD_Black 1TB C50 Storage Expansion Card, Officially Licensed for Xbox – Quick Resume, Plug & Play, NVMe SSD",c:"Games",e:"🎮",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C44XVWCH",img:"img/B0C44XVWCH.jpg"},
 {t:"The North Face Osito Fleece Jackets",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CMRZNP49",img:"img/B0CMRZNP49.jpg"},
 {t:"Amazon Essentials Mens Regular-Fit Short-Sleeve T-Shirt, Pack of 6",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F9FMTXNX",img:"img/B0F9FMTXNX.jpg"},
 {t:"Handheld Game Consoles for Kids",c:"Kids",e:"🎨",n:"Use code ERWPRFA3",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FWJJGMCJ",img:"img/B0FWJJGMCJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Foldable Convertible High Chairs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GZYKB3WJ",img:"img/B0GZYKB3WJ.jpg"},
 {t:"BESTEK 300W Power Inverters",c:"Home",e:"🏠",n:"Use code WAUN3110",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CR3T9QGT",img:"img/B0CR3T9QGT.jpg"},
 {t:"60 Pairs Christmas Earrings for Women, Holiday Earrings Bulk for Women",c:"Fashion",e:"🎄",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H6PVTG59",img:"img/B0H6PVTG59.jpg"},
-{t:"Thermal Underwear Sets for Women Long Johns Fleece Lined Top Bottom",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HDHHVXBJ",img:"img/B0HDHHVXBJ.jpg"},
 ];
