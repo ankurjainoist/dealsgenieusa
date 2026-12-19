@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Toy Storage Organizer",c:"Toys",e:"🧸",n:"50% off with code Q4J7YQAQ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJTGL88Z",img:"img/B0HJTGL88Z.jpg"},
 {t:"Magnetic Impact Driver Socket Sets",c:"Home",e:"🏠",n:"Use code GMZ5NGHW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DKSRR1Z2",img:"img/B0DKSRR1Z2.jpg"},
 {t:"3 Pack 20W USB-C Fast Wall Charger",c:"Electronics",e:"🔌",n:"57% off with code JT66AT7H",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CLNKND2H",img:"img/B0CLNKND2H.jpg"},
 {t:"Beats Studio Pro Premium Wireless Over-Ear Headphones- Up to 40-Hour Battery Life, Active Noise Cancelling",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H7YZHZ4C",img:"img/B0H7YZHZ4C.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Jungle Animals Bulletin Board Cutouts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0BZ3GDT39",img:"img/B0BZ3GDT39.jpg"},
 {t:"Aromatherapy DiffUser Bracelets",c:"Fashion",e:"👗",n:"50% off with code Q9J3BL2I",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D5CTGWFR",img:"img/B0D5CTGWFR.jpg"},
 {t:"3 in 1 Fast Charging Station",c:"Home",e:"🏠",n:"50% off with code 23JHB82K",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GXK8JBCL",img:"img/B0GXK8JBCL.jpg"},
-{t:"VXMXFTE Abstract Landscape Canvas Paintings",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GVJFGQJZ",img:"img/B0GVJFGQJZ.jpg"},
 ];
