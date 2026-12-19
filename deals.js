@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Whirlpool Refrigerator Door Shelves",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HC62R97F",img:"img/B0HC62R97F.jpg"},
 {t:"Sony WH-CH520 Wireless On-Ear Bluetooth Headphones with Microphone, Black",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BS1PRC4L",img:"img/B0BS1PRC4L.jpg"},
 {t:"XSSNVV Red Light Therapy Eye Masks",c:"Beauty",e:"💄",n:"67% off with code 2SDNVQUW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY7YXWLK",img:"img/B0GY7YXWLK.jpg"},
 {t:"NETGEAR Nighthawk 5-Stream AX5 WiFi 6 Router (RAX43) AX4200 Wireless Speed (Up to 4.2 Gbps), 2,000 sq. ft.",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B08T1Z4PD1",img:"img/B08T1Z4PD1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Physicians CHOICE Psyllium Husk Fiber, GLP-1 Friendly, Vegan, 300 Capsules",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 13",r:1797156019558,l:"https://www.amazon.com/dp/B0HC91MNK2",img:"img/B0HC91MNK2.jpg"},
 {t:"Toniebox Lite Audio Player Bluey Bundle for Kids 3+ - Arctic Blue",c:"Kids",e:"🎨",dt:"Dec 13",r:1797156019558,l:"https://www.amazon.com/dp/B0HTXBDLB9",img:"img/B0HTXBDLB9.jpg"},
 {t:"Chirp Wheel+ Foam Roller 3-Pack, Back & Neck Pain Relief, Mint",c:"Home",e:"🏠",dt:"Dec 13",r:1797156019558,l:"https://www.amazon.com/dp/B0848PNH1J",img:"img/B0848PNH1J.jpg"},
-{t:"Babelio 26-40 in Pressure Mounted Baby Gate for Stairs, PressGuard Dog Gate",c:"Pets",e:"🐾",dt:"Dec 13",r:1797154219767,l:"https://www.amazon.com/dp/B08PBBTBGD",img:"img/B08PBBTBGD.jpg"},
 ];
