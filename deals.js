@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tailwag Turtle Tanks",c:"Home",e:"🏠",n:"40% off with code 4N9FN6XN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC64HCN3",img:"img/B0HC64HCN3.jpg"},
 {t:"AI Translation Earbuds",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HN7NQ3NQ",img:"img/B0HN7NQ3NQ.jpg"},
 {t:"GUEOQTC Heated Chicken Waterers",c:"Home",e:"🏠",n:"50% off with code CALPVHZG",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D97KPYLC",img:"img/B0D97KPYLC.jpg"},
 {t:"Breville Espresso Cleaning Tablets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HSMQV8HV",img:"img/B0HSMQV8HV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Disney Stitch Toddler Girls Clogs, Pool Water Shoes",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GFPRG2BP",img:"img/B0GFPRG2BP.jpg"},
 {t:"Paw Patrol Water Shoes for Toddlers - Marshall Open Toe Clogs for Kids",c:"Baby",e:"👶",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GL9C3DGF",img:"img/B0GL9C3DGF.jpg"},
 {t:"Thymes Olive Leaf Body Lotions",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B073Z3VMFX",img:"img/B073Z3VMFX.jpg"},
-{t:"Knitus Rainbow Rope Storage Baskets",c:"Home",e:"🏠",n:"Use code KNTFB50X",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GZVH9HBP",img:"img/B0GZVH9HBP.jpg"},
 ];
