@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Listerine Cool Mint Mouthwashes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B08MFWB9DY",img:"img/B08MFWB9DY.jpg"},
 {t:"Electric Nail CLIPpers (White)",c:"Beauty",e:"💄",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HMBH5P33",img:"img/B0HMBH5P33.jpg"},
 {t:"Desktop Punching Bags",c:"Home",e:"🏠",n:"Use code ZEOE7HIM",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D227QNCP",img:"img/B0D227QNCP.jpg"},
 {t:"Promise Jennifer Lopez Perfumes",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C46R5FRT",img:"img/B0C46R5FRT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"3 Wheel Kids Scooter",c:"Kids",e:"🎨",n:"50% off with code R2EXOWNS",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HCBMPJPS",img:"img/B0HCBMPJPS.jpg"},
 {t:"7-in-1 Toddler Truck Toys",c:"Baby",e:"👶",n:"30% off with code 1YBQIHZE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQP8CHWN",img:"img/B0FQP8CHWN.jpg"},
 {t:"Kids Baseball Pitching Machine Toy",c:"Toys",e:"🧸",n:"50% off with code Y21Y3TYU",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HHF3JFQ7",img:"img/B0HHF3JFQ7.jpg"},
-{t:"FGRLJFGLK Wireless Lavalier Microphones",c:"Home",e:"🏠",n:"40% off with code MJXRCGAX",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GV8XPQ3P",img:"img/B0GV8XPQ3P.jpg"},
 ];
