@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"10Pack 2.36 x 3.54Colorful Acrylic Magnetic Fram",c:"Home",e:"🏠",n:"40% off with code EO88TAA4",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FS5QDX2B",img:"img/B0FS5QDX2B.jpg"},
 {t:"125W USB-C Car Chargers",c:"Auto",e:"🚗",n:"Use code YIJ5B0C2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C53MKFMY",img:"img/B0C53MKFMY.jpg"},
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJRFRW9Z",img:"img/B0GJRFRW9Z.jpg"},
 {t:"Galaxy Projector Night Light",c:"Electronics",e:"🔌",n:"36% off with code LTAL5U1N",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FRLT8Q7Q",img:"img/B0FRLT8Q7Q.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Hills Science Diet Adult Urinary & Hairball Control Wet Cat Food, 12-Pack",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B07T17KVHQ",img:"img/B07T17KVHQ.jpg"},
 {t:"Play-Doh Barbie Ruffles and Bows Set, Make Doll Clothes with Modeling Compound & 9 Fashion Accessories, Arts",c:"Toys",e:"🧸",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0DNTSK3S3",img:"img/B0DNTSK3S3.jpg"},
 {t:"GUND Disney The Lion King Oh So Snuggly Nala 12.5-Inch Plush Toy, Ages 0+",c:"Toys",e:"🧸",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0DBLQQ776",img:"img/B0DBLQQ776.jpg"},
-{t:"SHOKZ OpenRun Pro 2 Bone Conduction Sport Headphones, Rose Gold Gift Edition, Amazon Exclusive Rose Gold;",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797150619563,l:"https://www.amazon.com/dp/B0H7RJD7QZ",img:"img/B0H7RJD7QZ.jpg"},
 ];
