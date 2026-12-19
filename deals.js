@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NTONPOWER Surge Protector Power Strips",c:"Electronics",e:"🔌",n:"Use code DHF58PGN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G2BRX3JZ",img:"img/B0G2BRX3JZ.jpg"},
 {t:"Military Helicopter Building Kit--1486 Pcs",c:"Home",e:"🏠",n:"50% off with code BZH8UNLN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GCZTL6KW",img:"img/B0GCZTL6KW.jpg"},
 {t:"Sticker Bracelet Making Kit--100 or 1000 Pcs",c:"Fashion",e:"👗",n:"50% off with code YABJ0E8M",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GQZLNZSB",img:"img/B0GQZLNZSB.jpg"},
 {t:"OxyEnergy Gut Probiotic Powders",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY4XXL9R",img:"img/B0GY4XXL9R.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"NBCP Wireless PC Controllers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HKH6HPYY",img:"img/B0HKH6HPYY.jpg"},
 {t:"VEVOR Drywall Knife Set, 6 PCS Drywall Tools, Stainless Steel Spackle Tool",c:"Tools",e:"🔧",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DN63LHXS",img:"img/B0DN63LHXS.jpg"},
 {t:"LEGO Speed Champions Porsche 911 GT3 RS Super Car 77239",c:"Auto",e:"🚗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DRW5TL43",img:"img/B0DRW5TL43.jpg"},
-{t:"JUQU Electric Train Sets",c:"Home",e:"🏠",n:"Use code K30F6PWS",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D9PZNL7H",img:"img/B0D9PZNL7H.jpg"},
 ];
