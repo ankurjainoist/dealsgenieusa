@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Seventh Generation Disinfecting Wipes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B01GJKFKTK",img:"img/B01GJKFKTK.jpg"},
 {t:"Hasbro Games Junior Collection (Amazon Exclusive) - Nintendo Switch 2",c:"Games",e:"🎮",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H6H1RPRM",img:"img/B0H6H1RPRM.jpg"},
 {t:"Baby Snowsuit for Boys Girls, Bear Ear Hooded Winter Romper, 0-3Y",c:"Baby",e:"👶",n:"Use code KX3C8FZ0",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FDVHRJ1Z",img:"img/B0FDVHRJ1Z.jpg"},
 {t:"Slushie Machine for Home, Ice Cream Maker, 6 Presets, Black, 1 Pack",c:"Beauty",e:"💄",n:"Use code 9YVSJ215",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJDNGP6D",img:"img/B0HJDNGP6D.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dr. Scholls Joplin Knee High Boots",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F74T7M2D",img:"img/B0F74T7M2D.jpg"},
 {t:"Laptop Bag",c:"Electronics",e:"🔌",n:"40% off with code WJ70X7RJ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HMHH488R",img:"img/B0HMHH488R.jpg"},
 {t:"Bible Bag With Study Supplies Accessories",c:"Home",e:"🏠",n:"50% off with code B0JA6YQ0",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GKF6QFY1",img:"img/B0GKF6QFY1.jpg"},
-{t:"Amazon Basics Storage Cubes",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B09TTS4WKJ",img:"img/B09TTS4WKJ.jpg"},
 ];
