@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Check for stock",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DV4BCCHV",img:"img/B0DV4BCCHV.jpg"},
 {t:"Contigo SnapSeal Travel Mugs",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B09RNC6BB9",img:"img/B09RNC6BB9.jpg"},
 {t:"Candle Warmer Lamps with Timer",c:"Home",e:"🏠",n:"Use code 0WV7R1DW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D25XZ6J6",img:"img/B0D25XZ6J6.jpg"},
 {t:"Listerine Cool Mint Mouthwashes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B08MFWB9DY",img:"img/B08MFWB9DY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mini Projector with WiFi and Bluetooth, 4K Support Android Projector",c:"Electronics",e:"🔌",n:"50% off with code 7BQ1SQT9",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G1GDWL1N",img:"img/B0G1GDWL1N.jpg"},
 {t:"Solar Bird Feeder with Camera 2K HD AI Smart Identify",c:"Electronics",e:"🔌",n:"50% off with code LC35T1XE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DWWJ7PYT",img:"img/B0DWWJ7PYT.jpg"},
 {t:"Heated Winter Socks",c:"Home",e:"🏠",n:"Use code QUF022C9",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HV7TPJY3",img:"img/B0HV7TPJY3.jpg"},
-{t:"3 Wheel Kids Scooter",c:"Kids",e:"🎨",n:"50% off with code R2EXOWNS",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HCBMPJPS",img:"img/B0HCBMPJPS.jpg"},
 ];
