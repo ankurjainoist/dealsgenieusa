@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Led Mask Light Up Mask",c:"Beauty",e:"💄",n:"40% off with code XHONT8HE",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DGC9G7GH",img:"img/B0DGC9G7GH.jpg"},
 {t:"2 IN 1 Kids Scooter",c:"Kids",e:"🎨",n:"50% off with code X50GLAMUP (works on 1003-1A-Purple and 1007-Purple2))",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHSN9H9V",img:"img/B0HHSN9H9V.jpg"},
 {t:"NTONPOWER Surge Protector Power Strips",c:"Electronics",e:"🔌",n:"Use code DHF58PGN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G2BRX3JZ",img:"img/B0G2BRX3JZ.jpg"},
 {t:"Military Helicopter Building Kit--1486 Pcs",c:"Home",e:"🏠",n:"50% off with code BZH8UNLN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GCZTL6KW",img:"img/B0GCZTL6KW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STYPOP Christmas Gift Bags",c:"Home",e:"🎄",n:"Use code MQXM5JI6",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DB5NFZHD",img:"img/B0DB5NFZHD.jpg"},
 {t:"Obligz Solar Security Cameras",c:"Electronics",e:"🔌",n:"50% off with code OBLIGZ654",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FND54GT1",img:"img/B0FND54GT1.jpg"},
 {t:"NBCP Wireless PC Controllers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HKH6HPYY",img:"img/B0HKH6HPYY.jpg"},
-{t:"VEVOR Drywall Knife Set, 6 PCS Drywall Tools, Stainless Steel Spackle Tool",c:"Tools",e:"🔧",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DN63LHXS",img:"img/B0DN63LHXS.jpg"},
 ];
