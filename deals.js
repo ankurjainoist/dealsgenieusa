@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SKG Heated Knee Massagers",c:"Health",e:"💊",n:"Use code VKX3S8TM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FLDXBB8N",img:"img/B0FLDXBB8N.jpg"},
 {t:"Funny Cutting Board, Funny Charcuterie Board, Funny HoUsewarming Gifts, Funny Kitchen Decor, Funny Kitchen",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DDL5LWKQ",img:"img/B0DDL5LWKQ.jpg"},
 {t:"Remote Control Foam Airplanes",c:"Home",e:"🏠",n:"Use code TUGLH5CL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HHF6FSLF",img:"img/B0HHF6FSLF.jpg"},
 {t:"Invisalign Cleaning Crystals",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B07HCQ8LKV",img:"img/B07HCQ8LKV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Rihero Mens Dress Tuxedo Shoes Formal Patent Classic Velvet Oxford",c:"Fashion",e:"👗",n:"52% off with code GBZD56EI",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B0FPLNZX7G",img:"img/B0FPLNZX7G.jpg"},
 {t:"Mens Hiking Boots Fashion Casual Chukka Work Booties for Men",c:"Fashion",e:"👗",n:"48% off with code 69TGXX7Z",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B0GQ8MJY77",img:"img/B0GQ8MJY77.jpg"},
 {t:"KitchenAid 6 Speed Hand Mixer w/Flex Edge Beaters, KHM6118, Ice Blue",c:"Kitchen",e:"🍳",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B09JV8DBX5",img:"img/B09JV8DBX5.jpg"},
-{t:"BRODARK Serrated Steak Knives",c:"Home",e:"🏠",n:"40% off with code M9OBVA9D",dt:"Dec 13",r:1797165019614,l:"https://www.amazon.com/dp/B0DC66B3RH",img:"img/B0DC66B3RH.jpg"},
 ];
