@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fshyos Portable Folding Stools",c:"Home",e:"🏠",n:"40% off with code 61DWG5LW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HS11GWL4",img:"img/B0HS11GWL4.jpg"},
 {t:"Educational Insights Hot Dots Kindergarten Reading Set",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B00GFCHMIK",img:"img/B00GFCHMIK.jpg"},
 {t:"Every Man Jack Beard + Face Washes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G3Y34VZM",img:"img/B0G3Y34VZM.jpg"},
 {t:"FRIXCHUR Crystal Chandeliers",c:"Home",e:"🏠",n:"Use code 6TEEE7IX",dt:"Dec 19",l:"https://www.amazon.com/dp/B08F4VRLRJ",img:"img/B08F4VRLRJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"FlyMeaning 5-Subscribeject Spiral Notebooks",c:"Home",e:"🏠",n:"Use code QLDCABJ1",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GXF2YVHN",img:"img/B0GXF2YVHN.jpg"},
 {t:"Luminous Game Backpacks",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F4K55P6P",img:"img/B0F4K55P6P.jpg"},
 {t:"Capybara Fluffy Animal Slippers",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GKZ8J3B3",img:"img/B0GKZ8J3B3.jpg"},
-{t:"Charlotte Tilbury Lip and Cheek Sets",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G2YQSWJ5",img:"img/B0G2YQSWJ5.jpg"},
 ];
