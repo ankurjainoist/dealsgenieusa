@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"2-in-1 Kids Lego Table with Storage Under Flip Top Lid for Playroom",c:"Toys",e:"🧸",n:"50% off with code FGCJ50",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFRKSLXP",img:"img/B0HFRKSLXP.jpg"},
 {t:"Physicians CHOICE Colostrum Gold Powder, Gut & Immune Support, 30 Servings",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GZ5984NC",img:"img/B0GZ5984NC.jpg"},
 {t:"6 Pack Clear Stackable Storage Bins with Lids and Handles",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKWFDS39",img:"img/B0HKWFDS39.jpg"},
 {t:"10Pack 2.36 x 3.54Colorful Acrylic Magnetic Fram",c:"Home",e:"🏠",n:"40% off with code EO88TAA4",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FS5QDX2B",img:"img/B0FS5QDX2B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Anker Prime TB5 Docking Station, 14-in-1 Thunderbolt 5 Dock for Laptops",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B0DSVVJXK5",img:"img/B0DSVVJXK5.jpg"},
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B0HG9YGX91",img:"img/B0HG9YGX91.jpg"},
 {t:"Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Black, Clear Lenses",c:"Electronics",e:"🔌",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B0FLYD7G7D",img:"img/B0FLYD7G7D.jpg"},
-{t:"Hills Science Diet Adult Urinary & Hairball Control Wet Cat Food, 12-Pack",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 13",r:1797152419577,l:"https://www.amazon.com/dp/B07T17KVHQ",img:"img/B07T17KVHQ.jpg"},
 ];
