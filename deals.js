@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Acacia Wood Serving Tray",c:"Home",e:"🏠",n:"50% off with code DPLSY2MZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FPF3JWK2",img:"img/B0FPF3JWK2.jpg"},
 {t:"Taliska Flannel Fleece Throw Blanket for Couch",c:"Home",e:"🏠",n:"Use code L71RY5HY",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKRSSX65",img:"img/B0HKRSSX65.jpg"},
 {t:"Vacuum Bags for Travel with Electric Pump, 21 Pack",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY8XWN39",img:"img/B0GY8XWN39.jpg"},
 {t:"Projector Screen With Stand Set",c:"Electronics",e:"🔌",n:"50% off with code KDWY62JW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G44NHJ5M",img:"img/B0G44NHJ5M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Beyn Food Warming Mats",c:"Home",e:"🏠",n:"43% off with code R6M9Q909",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0H5R9XP85",img:"img/B0H5R9XP85.jpg"},
 {t:"Handi-Snacks OREO Cookie Sticks N Creme Dip Snack Packs, 20 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 13",r:1797148819706,l:"https://www.amazon.com/dp/B0CJ25GVFG",img:"img/B0CJ25GVFG.jpg"},
 {t:"AINAVI Single Din Car Stereos",c:"Auto",e:"🚗",n:"Use code U70P4WP2",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0H82DZWRC",img:"img/B0H82DZWRC.jpg"},
-{t:"Apple USB-C Charger Bundles",c:"Electronics",e:"🔌",n:"Use code 4WCKA1TJ",dt:"Dec 13",r:1797147019626,l:"https://www.amazon.com/dp/B0G6KN4J3S",img:"img/B0G6KN4J3S.jpg"},
 ];
