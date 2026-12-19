@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rechargeable Camping Lanterns",c:"Home",e:"🏠",n:"50% off with code 2NRFJ7QP",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FD9RKP11",img:"img/B0FD9RKP11.jpg"},
 {t:"NTONPOWER 8-Outlet Power Strips",c:"Electronics",e:"🔌",n:"Use code ZYIOPFI4",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BP245YVM",img:"img/B0BP245YVM.jpg"},
 {t:"Toy Storage Organizer",c:"Toys",e:"🧸",n:"50% off with code Q4J7YQAQ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJTGL88Z",img:"img/B0HJTGL88Z.jpg"},
 {t:"Magnetic Impact Driver Socket Sets",c:"Home",e:"🏠",n:"Use code GMZ5NGHW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DKSRR1Z2",img:"img/B0DKSRR1Z2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Climbing Toys for Toddlers 1-3, Foam Climb Blocks for Baby，4-Piece Baby Climbing Crawling Toys Soft Foam",c:"Baby",e:"👶",n:"Use code Q9V5TBGE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DSHXDNY6",img:"img/B0DSHXDNY6.jpg"},
 {t:"MagSafe Car Cup Phone Holder",c:"Auto",e:"🚗",n:"52% off with code JKTT30HT",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H1GWF1XP",img:"img/B0H1GWF1XP.jpg"},
 {t:"Jungle Animals Bulletin Board Cutouts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0BZ3GDT39",img:"img/B0BZ3GDT39.jpg"},
-{t:"Aromatherapy DiffUser Bracelets",c:"Fashion",e:"👗",n:"50% off with code Q9J3BL2I",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D5CTGWFR",img:"img/B0D5CTGWFR.jpg"},
 ];
