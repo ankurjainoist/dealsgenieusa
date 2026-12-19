@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Candle Warmer Lamps with Timer",c:"Home",e:"🏠",n:"Use code 0WV7R1DW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D25XZ6J6",img:"img/B0D25XZ6J6.jpg"},
 {t:"Listerine Cool Mint Mouthwashes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B08MFWB9DY",img:"img/B08MFWB9DY.jpg"},
 {t:"Electric Nail CLIPpers (White)",c:"Beauty",e:"💄",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HMBH5P33",img:"img/B0HMBH5P33.jpg"},
 {t:"Desktop Punching Bags",c:"Home",e:"🏠",n:"Use code ZEOE7HIM",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D227QNCP",img:"img/B0D227QNCP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Heated Winter Socks",c:"Home",e:"🏠",n:"Use code QUF022C9",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HV7TPJY3",img:"img/B0HV7TPJY3.jpg"},
 {t:"3 Wheel Kids Scooter",c:"Kids",e:"🎨",n:"50% off with code R2EXOWNS",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HCBMPJPS",img:"img/B0HCBMPJPS.jpg"},
 {t:"7-in-1 Toddler Truck Toys",c:"Baby",e:"👶",n:"30% off with code 1YBQIHZE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FQP8CHWN",img:"img/B0FQP8CHWN.jpg"},
-{t:"Kids Baseball Pitching Machine Toy",c:"Toys",e:"🧸",n:"50% off with code Y21Y3TYU",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HHF3JFQ7",img:"img/B0HHF3JFQ7.jpg"},
 ];
