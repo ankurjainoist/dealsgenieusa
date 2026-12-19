@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HUGO, Everett Big Front Pocket Backpack, brindle, One Size",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FXHK4J2B",img:"img/B0FXHK4J2B.jpg"},
 {t:"CirKa GameCube Controllers (Black)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BPDWLHZY",img:"img/B0BPDWLHZY.jpg"},
 {t:"Bamboo Cutting Boards",c:"Home",e:"🏠",n:"Use code QY8CR0OT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HBQ3K927",img:"img/B0HBQ3K927.jpg"},
 {t:"Beekeepers Naturals Saline Nasal Mists",c:"Home",e:"🏠",n:"Use code JEMFOWLER20",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DNRCWJ5Z",img:"img/B0DNRCWJ5Z.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Hugo Boss Rollerball Pen Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G2M7FYRY",img:"img/B0G2M7FYRY.jpg"},
 {t:"Merry Christmas Sweatshirt",c:"Fashion",e:"🎄",n:"40% off with code ZBZNZ3AG",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HDGZHFHL",img:"img/B0HDGZHFHL.jpg"},
 {t:"Auto Face Tracking Tripods",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0F63CGBTF",img:"img/B0F63CGBTF.jpg"},
-{t:"JOYIN Christmas Kraft Gift Bags",c:"Home",e:"🎄",dt:"Dec 15",l:"https://www.amazon.com/dp/B076MCZBN5",img:"img/B076MCZBN5.jpg"},
 ];
