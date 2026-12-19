@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ulta Beauty eGift Card",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQN9WCBT",img:"img/B0FQN9WCBT.jpg"},
 {t:"Telena Travel Backpacks for Women",c:"Fashion",e:"👗",n:"Use code Y68ATPVP",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D54JKGJ9",img:"img/B0D54JKGJ9.jpg"},
 {t:"GAP Options(Multibrand) Physical Gift Card",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FKGN5NV5",img:"img/B0FKGN5NV5.jpg"},
 {t:"LISEN Portable Power Banks",c:"Home",e:"🏠",n:"Use code CDP4GADD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H6M5YQFZ",img:"img/B0H6M5YQFZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Girls Sweatpants Kids Fleece Joggers Athletic Pants With Pockets",c:"Fashion",e:"👗",n:"52% off with code IZM6PN27",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H71PK7P3",img:"img/B0H71PK7P3.jpg"},
 {t:"Vince Camuto Terra Extreme Eau de Parfum Spray Cologne for Men",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DKB4SFFN",img:"img/B0DKB4SFFN.jpg"},
 {t:"Mens Polar Fleece Vest Sleeveless Jacket Warm Zip Up Outerwear",c:"Fashion",e:"👗",n:"54% off with code 3OELYIM1",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HBC3G1Y8",img:"img/B0HBC3G1Y8.jpg"},
-{t:"Women’s Quilted Barn Jacket Lightweight Button Down Puffer Shacket",c:"Fashion",e:"👗",n:"60% off with code 55MOID6I",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H83127D9",img:"img/B0H83127D9.jpg"},
 ];
