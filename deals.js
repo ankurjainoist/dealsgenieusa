@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Tree Picture Frame Building Set",c:"Home",e:"🎄",n:"50% off with code ETCAZDFS",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HCV4BVKW",img:"img/B0HCV4BVKW.jpg"},
 {t:"Christmas Gift SET",c:"Home",e:"🎄",n:"50% off with code BRLVGOZO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HCV8SVVC",img:"img/B0HCV8SVVC.jpg"},
 {t:"Clear Plastic Cups--300 Pcs",c:"Home",e:"🏠",n:"50% off with code GG8LRSNL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDCPN3DK",img:"img/B0HDCPN3DK.jpg"},
 {t:"Bluetooth Speaker, Magnetic CLIP-On #ad",c:"Electronics",e:"🔌",n:"75% off with code GWAJR9J8",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H9KQ6SSX",img:"img/B0H9KQ6SSX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BONGFUN Donut Seat Cushions",c:"Home",e:"🏠",n:"Use code TPIMF6UE",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D89VV9NR",img:"img/B0D89VV9NR.jpg"},
 {t:"IdealhoUse Lighted Christmas Wreaths",c:"Home",e:"🎄",n:"Use code TZTK2MKH",dt:"Dec 15",l:"https://www.amazon.com/dp/B0HGLDVPZ4",img:"img/B0HGLDVPZ4.jpg"},
 {t:"Ceramic Slow Feeder Cat Bowls 6 Inch Cute Bone Slow Feeding Dog Food Bowl,Whisker-Friendly, Anti-Vomiting",c:"Pets",e:"🐾",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FDQCBXJF",img:"img/B0FDQCBXJF.jpg"},
-{t:"SAIMON Baby Swaddle Sleep Sacks",c:"Baby",e:"👶",n:"Clip the 40% coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GQQJQ7LN",img:"img/B0GQQJQ7LN.jpg"},
 ];
