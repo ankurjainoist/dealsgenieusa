@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Tinytrek Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code ND887L1F",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FHK2KS2R",img:"img/B0FHK2KS2R.jpg"},
 {t:"Plantar Fasciitis Relief Arch Support Insert",c:"Home",e:"🏠",n:"40% off with code GD6FSP51",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DZ6FR7SN",img:"img/B0DZ6FR7SN.jpg"},
 {t:"Chelsea Boots",c:"Home",e:"🏠",n:"50% off with code 6L5PC2WF",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H36QZRDH",img:"img/B0H36QZRDH.jpg"},
 {t:"Cottonelle Ultra Soft Toilet Paper, 32 Family Mega Rolls=144 Regular Rolls",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CM4NY91V",img:"img/B0CM4NY91V.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Hoverboard G13 All-Terrain Off-Road Bluetooth LED Lights for Kids",c:"Electronics",e:"🔌",n:"42% off with code H4I8XXUX (works on Pink and Blue)",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CBC925PR",img:"img/B0CBC925PR.jpg"},
 {t:"GobiDex Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code 7KMVSC5Y",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FK9GYM3X",img:"img/B0FK9GYM3X.jpg"},
 {t:"Womens 2 Piece Sweat Set Casual Fall Outfits",c:"Fashion",e:"👗",n:"67% off with code ME2LM0WQ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GWMCZTKY",img:"img/B0GWMCZTKY.jpg"},
-{t:"Workout Sets for Women Fitness Clothing 2 Piece Sets Leggings with Pockets",c:"Fashion",e:"👗",n:"58% off with code PENMM6SM",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H94T3Y87",img:"img/B0H94T3Y87.jpg"},
 ];
