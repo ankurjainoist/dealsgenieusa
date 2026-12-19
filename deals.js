@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lemme Fiber & Probiotic Gummies for Adults, 30-Day Supply",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DY2RJS2Q",img:"img/B0DY2RJS2Q.jpg"},
 {t:"Tinytrek Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code ND887L1F",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FHK2KS2R",img:"img/B0FHK2KS2R.jpg"},
 {t:"Plantar Fasciitis Relief Arch Support Insert",c:"Home",e:"🏠",n:"40% off with code GD6FSP51",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DZ6FR7SN",img:"img/B0DZ6FR7SN.jpg"},
 {t:"Chelsea Boots",c:"Home",e:"🏠",n:"50% off with code 6L5PC2WF",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H36QZRDH",img:"img/B0H36QZRDH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Gnome Decorations Resin Statue Set of 2",c:"Home",e:"🎄",n:"50% off with code H36H6NL3",dt:"Dec 15",l:"https://www.amazon.com/dp/B0H2LM3K2L",img:"img/B0H2LM3K2L.jpg"},
 {t:"Hoverboard G13 All-Terrain Off-Road Bluetooth LED Lights for Kids",c:"Electronics",e:"🔌",n:"42% off with code H4I8XXUX (works on Pink and Blue)",dt:"Dec 15",l:"https://www.amazon.com/dp/B0CBC925PR",img:"img/B0CBC925PR.jpg"},
 {t:"GobiDex Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code 7KMVSC5Y",dt:"Dec 15",l:"https://www.amazon.com/dp/B0FK9GYM3X",img:"img/B0FK9GYM3X.jpg"},
-{t:"Womens 2 Piece Sweat Set Casual Fall Outfits",c:"Fashion",e:"👗",n:"67% off with code ME2LM0WQ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GWMCZTKY",img:"img/B0GWMCZTKY.jpg"},
 ];
