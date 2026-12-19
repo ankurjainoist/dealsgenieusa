@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mens Button Down Shirt",c:"Fashion",e:"👗",n:"50% off with code MX2U7O7P",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FNMQK569",img:"img/B0FNMQK569.jpg"},
 {t:"Heated Electric Socks",c:"Home",e:"🏠",n:"Use code Z8VPJMY1",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GFNNXHFY",img:"img/B0GFNNXHFY.jpg"},
 {t:"Business & Pleasure Co. Rio Umbrella Scalloped Brim For Beach, Patio or Picnic - 6 Boho Beach Umbrella, 7",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DFKD111P",img:"img/B0DFKD111P.jpg"},
 {t:"Led Mask Light Up Mask",c:"Beauty",e:"💄",n:"40% off with code XHONT8HE",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DGC9G7GH",img:"img/B0DGC9G7GH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LED Drawing Boards with Markers",c:"Kids",e:"🎨",n:"Use code KAYR5041",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DSBQN5GJ",img:"img/B0DSBQN5GJ.jpg"},
 {t:"Paper Food Trays (1 lb)",c:"Home",e:"🏠",n:"Clip the 49% coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B09MJQ55VR",img:"img/B09MJQ55VR.jpg"},
 {t:"Brodark Serrated Steak Knives",c:"Home",e:"🏠",n:"Use code A232J5QJ",dt:"Dec 15",l:"https://www.amazon.com/dp/B0D6BL823Y",img:"img/B0D6BL823Y.jpg"},
-{t:"STYPOP Christmas Gift Bags",c:"Home",e:"🎄",n:"Use code MQXM5JI6",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DB5NFZHD",img:"img/B0DB5NFZHD.jpg"},
 ];
