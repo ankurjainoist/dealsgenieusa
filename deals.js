@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Every Man Jack Beard + Face Washes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G3Y34VZM",img:"img/B0G3Y34VZM.jpg"},
 {t:"FRIXCHUR Crystal Chandeliers",c:"Home",e:"🏠",n:"Use code 6TEEE7IX",dt:"Dec 19",l:"https://www.amazon.com/dp/B08F4VRLRJ",img:"img/B08F4VRLRJ.jpg"},
 {t:"SMOCEN Golf Cart Seat Covers",c:"Home",e:"🏠",n:"Use code 3NE4JBWO",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC2SR5FX",img:"img/B0HC2SR5FX.jpg"},
 {t:"Salt and Pepper Grinder Set, Acrylic Pepper Mill with Adjustable",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FCS23N3Y",img:"img/B0FCS23N3Y.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Capybara Fluffy Animal Slippers",c:"Fashion",e:"👗",dt:"Dec 15",l:"https://www.amazon.com/dp/B0GKZ8J3B3",img:"img/B0GKZ8J3B3.jpg"},
 {t:"Charlotte Tilbury Lip and Cheek Sets",c:"Home",e:"🏠",dt:"Dec 15",l:"https://www.amazon.com/dp/B0G2YQSWJ5",img:"img/B0G2YQSWJ5.jpg"},
 {t:"Hersheys Chocolate Syrup Bulk Jug, Ice Cream & Coffee Topping, 7.5 lb",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 15",l:"https://www.amazon.com/dp/B001SGZ5VO",img:"img/B001SGZ5VO.jpg"},
-{t:"amFilm Nintendo Switch 2 Screen Protectors",c:"Games",e:"🎮",n:"Use code JGGE4HUK",dt:"Dec 15",l:"https://www.amazon.com/dp/B0DRY2VVHP",img:"img/B0DRY2VVHP.jpg"},
 ];
