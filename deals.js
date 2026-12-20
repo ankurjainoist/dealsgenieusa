@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WVVOU Kids Goalkeeper Gloves",c:"Fashion",e:"👗",n:"Use code UUKRMLYD",dt:"Dec 20",l:"https://www.amazon.com/dp/B09PTNYZMD",img:"img/B09PTNYZMD.jpg"},
 {t:"Numbers Magic Notebooks",c:"Home",e:"🏠",n:"Use code BGXNJM58",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DK4V7M11",img:"img/B0DK4V7M11.jpg"},
 {t:"McCormick Grinder Essentials Variety Pack, 6.47 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B07BQ4KKLR",img:"img/B07BQ4KKLR.jpg"},
 {t:"Summer Dresses for Women Casual Boho Maxi Dress Vacation Outfits",c:"Fashion",e:"👗",n:"70% off with code 9AH4WAO3",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HN847M3X",img:"img/B0HN847M3X.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Learning Resources MathLink Cubes Kindergarten Math Activity Set",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B09SVVDZLP",img:"img/B09SVVDZLP.jpg"},
 {t:"FYDEE Electric Spin Scrubbers",c:"Home",e:"🏠",n:"50% off with code EX2QHSGP",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHMXSCNL",img:"img/B0HHMXSCNL.jpg"},
 {t:"Portable Electric Espresso Machines",c:"Home",e:"🏠",n:"Use code C7Q8XXLF",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FQBRR74M",img:"img/B0FQBRR74M.jpg"},
-{t:"CYMBIOTIKA Irish Sea Moss Supplements",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FC9TWSJV",img:"img/B0FC9TWSJV.jpg"},
 ];
