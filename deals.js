@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Jump Starters",c:"Home",e:"🏠",n:"Use code FKLRC8BX",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HP1562QT",img:"img/B0HP1562QT.jpg"},
 {t:"ENEPHE Wall Climbing RC Cars",c:"Auto",e:"🚗",n:"Use code WR2LCRVD",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H8S5SRCQ",img:"img/B0H8S5SRCQ.jpg"},
 {t:"PawView Leather Dog Collars with AirTag Holder",c:"Pets",e:"🐾",n:"40% off with code KRM4RZNA",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GG7LY53B",img:"img/B0GG7LY53B.jpg"},
 {t:"Colibri Butane Refill Cans",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B00A8MRW2E",img:"img/B00A8MRW2E.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Chinese Moon Palace Micro Building Blocks Set（4288 PCS",c:"Toys",e:"🧸",n:"Use code DHMVX79X",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FLVJBXH8",img:"img/B0FLVJBXH8.jpg"},
 {t:"BOBLOV Mini Body Cameras",c:"Electronics",e:"🔌",n:"Use code UMTGAE3T",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GSFR1K5V",img:"img/B0GSFR1K5V.jpg"},
 {t:"Waterless Aroma DiffUsers with Sky Projector",c:"Electronics",e:"🔌",n:"50% off with code 1BXWY3JZ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HKNC51QW",img:"img/B0HKNC51QW.jpg"},
-{t:"Senvok Emergency First Aid Kits",c:"Home",e:"🏠",n:"Use code OCH85Z6R",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FW3NHXKZ",img:"img/B0FW3NHXKZ.jpg"},
 ];
