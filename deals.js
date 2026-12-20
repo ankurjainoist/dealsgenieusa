@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Halloween Pumpkin Handprint Keepsake Cards",c:"Home",e:"🎃",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FJRX9FGT",img:"img/B0FJRX9FGT.jpg"},
 {t:"Dolce&Gabbana Light Blue, Eau De Toilette, For Women",c:"Fashion",e:"👗",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F6NS2R28",img:"img/B0F6NS2R28.jpg"},
 {t:"Skillmatics Bluey Foil Art Crafts",c:"Kids",e:"🎨",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GL8C179D",img:"img/B0GL8C179D.jpg"},
 {t:"XSSNVV Red Light Therapy Masks",c:"Beauty",e:"💄",n:"Use code MGY6LJN7",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H1H2RRJQ",img:"img/B0H1H2RRJQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Magic Water Elf DIY Squishy Kits",c:"Toys",e:"🧸",n:"Use code ZBNC5YG6",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3T5FZ69",img:"img/B0H3T5FZ69.jpg"},
 {t:"Drunk Elephant Virgin Marula Luxury Facial Oil - 15 ml/.5 fl oz - Face Oil - Clean Clinical Skincare -",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0764N3QN1",img:"img/B0764N3QN1.jpg"},
 {t:"Bathtub Faucet Water Filters",c:"Home",e:"🏠",n:"Use code BYG40LUZ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GY82F8KN",img:"img/B0GY82F8KN.jpg"},
-{t:"HP OmniBook X Flip AI Laptops",c:"Electronics",e:"🔌",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HS816FG4",img:"img/B0HS816FG4.jpg"},
 ];
