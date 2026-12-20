@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mens Fleece Lined Golf Pants 30 in/32 in",c:"Fashion",e:"👗",n:"57% off with code KM6H9RK6",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FHB9X92J",img:"img/B0FHB9X92J.jpg"},
 {t:"Spigen Apple Watch Ultra Bands",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HCDHN36T",img:"img/B0HCDHN36T.jpg"},
 {t:"Womens Summer 2027 Casual Maxi Dresses Lightweight Short Sleeve Dress",c:"Fashion",e:"👗",n:"63% off with code 60CIXUDG",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DHWXK1WJ",img:"img/B0DHWXK1WJ.jpg"},
 {t:"Women Summer Strapless Bodycon Formal Cocktail Wedding Guest Dress",c:"Fashion",e:"👗",n:"69% off with code 50SIUPWX",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HDNHVVXJ",img:"img/B0HDNHVVXJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"60 PCS Magnetic Building Tiles Kids Toys STEM",c:"Toys",e:"🧸",n:"42% off with code 58P2WXQJ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BVFMWMVP",img:"img/B0BVFMWMVP.jpg"},
 {t:"Kids Borescope",c:"Kids",e:"🎨",n:"38% off with code D6W78VT2",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHRQWF8J",img:"img/B0HHRQWF8J.jpg"},
 {t:"3-in-1 Trash Bag Dispensers",c:"Home",e:"🏠",n:"Use code U2R4XEHL",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HLDZ6QT9",img:"img/B0HLDZ6QT9.jpg"},
-{t:"Wooden Peg Puzzles for Toddlers 2-4, 6 Pack Educational Peg Puzzles Montessori Toys, Learning Puzzles for",c:"Baby",e:"👶",n:"40% off with code T16F6A5Z",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D4M3N63R",img:"img/B0D4M3N63R.jpg"},
 ];
