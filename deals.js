@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"36 Color Acrylic Paint Markers",c:"Kids",e:"🎨",n:"Use code 43C3SV1E",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G344484F",img:"img/B0G344484F.jpg"},
 {t:"Taygeer TSA Carry-On Backpacks",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B09MQWWP87",img:"img/B09MQWWP87.jpg"},
 {t:"Honey Lip Balm Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DG5TH9NT",img:"img/B0DG5TH9NT.jpg"},
 {t:"Candy Shop Cocoa YORK Peppermint Iced Cocoa Mix, 1.25 oz, 8 Pack",c:"Grocery",e:"🛒",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DZ328XS5",img:"img/B0DZ328XS5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Board Game Dining Tables",c:"Home",e:"🏠",n:"Use code QVWURGZ4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F5HM4RJW",img:"img/B0F5HM4RJW.jpg"},
 {t:"PowerStep Pinnacle Orthotics (Pink)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B00QGB3F8G",img:"img/B00QGB3F8G.jpg"},
 {t:"Barbie Pizza Shop Playset",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G43VV6DL",img:"img/B0G43VV6DL.jpg"},
-{t:"Manscaped Aftershave Serums",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DG6WCFQX",img:"img/B0DG6WCFQX.jpg"},
 ];
