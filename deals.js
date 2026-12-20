@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Military Helicopter Building Block Sets",c:"Home",e:"🏠",n:"50% off with code BFBZQT45",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GX5XYC6M",img:"img/B0GX5XYC6M.jpg"},
 {t:"Snow Sleds",c:"Home",e:"🏠",n:"Use code DE5LB0EF",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HW25W2PZ",img:"img/B0HW25W2PZ.jpg"},
 {t:"Talking Flash Cards SET",c:"Home",e:"🏠",n:"50% off with code 5I5BLB0J",dt:"Dec 20",l:"https://www.amazon.com/dp/B09DKS28YX",img:"img/B09DKS28YX.jpg"},
 {t:"28 Pack Animal Building Blocks Set",c:"Toys",e:"🧸",n:"40% off with code ONIMVVCE",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BMVTCVP2",img:"img/B0BMVTCVP2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"VioletEverGarden Valentine’s Day Wreath 18 Inch Valentines Day Door Wreath with White Pink Red Tulip Berry",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CKN1F6J8",img:"img/B0CKN1F6J8.jpg"},
 {t:"65 in Interactive Digital Signage Displays",c:"Home",e:"🏠",n:"Use code SDW3EAQ9",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CZ9GH372",img:"img/B0CZ9GH372.jpg"},
 {t:"HFLYJPYW Kitchen Scissors Sets",c:"Kitchen",e:"🍳",n:"Use code CPL99BW1",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GTH9R28B",img:"img/B0GTH9R28B.jpg"},
-{t:"LEGO Pokmon Training HoUses",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHYFH499",img:"img/B0GHYFH499.jpg"},
 ];
