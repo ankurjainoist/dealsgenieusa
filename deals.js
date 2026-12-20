@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Little Tikes Huge Inflatable Backyard Soccer & Basketball Court for Multiple Kids, Blower with GFCI Plug",c:"Kids",e:"🎨",dt:"Dec 20",l:"https://www.amazon.com/dp/B08L72DR2F",img:"img/B08L72DR2F.jpg"},
 {t:"Cozila Portable Dog Crates",c:"Pets",e:"🐾",n:"40% off with code HJH92FTQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GFCQ58GK",img:"img/B0GFCQ58GK.jpg"},
 {t:"Ms. Rachel Sing & Learn Tractor, Interactive Toy with Sounds & Figure",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GH2SV5Z1",img:"img/B0GH2SV5Z1.jpg"},
 {t:"JBL Tune 680NC (2026): Wireless on-ear Noise Cancelling headphones (Black)",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GV1X9P2J",img:"img/B0GV1X9P2J.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Refrigerator Magnets",c:"Home",e:"🎄",n:"Use code WOWCKKO4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CLXZDMMT",img:"img/B0CLXZDMMT.jpg"},
 {t:"Legion Prenatal Sport Multivitamins",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GR6W4GFD",img:"img/B0GR6W4GFD.jpg"},
 {t:"Melissa & Doug Wooden Vending Machine Play Set",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CLM4KL2Q",img:"img/B0CLM4KL2Q.jpg"},
-{t:"Wireless Induction Speakers",c:"Electronics",e:"🔌",n:"50% off with code 78MGDE2P",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FCFZ7L4T",img:"img/B0FCFZ7L4T.jpg"},
 ];
