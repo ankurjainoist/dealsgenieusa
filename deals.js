@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Creativity for Kids Grow N Glow Terrarium Kit - Educational STEM Science Kit for Kids, for Boys and Girls",c:"Kids",e:"🎨",dt:"Dec 20",l:"https://www.amazon.com/dp/B00I9KDFK0",img:"img/B00I9KDFK0.jpg"},
 {t:"Flamingo Glow Shave",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FHHZ43SH",img:"img/B0FHHZ43SH.jpg"},
 {t:"True Fresh Washing Machine Cleaner Tablets, Washer Cleaner, Deep Cleaning",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B08P3HF1H7",img:"img/B08P3HF1H7.jpg"},
 {t:"JBL Quantum Stream Wireless USB-C - Wireless Streaming Microphone - Black",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CW4PKBH9",img:"img/B0CW4PKBH9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Electric Train Sets for Kids",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H93QC5RP",img:"img/B0H93QC5RP.jpg"},
 {t:"Florielle Artificial Christmas Hanging Baskets",c:"Home",e:"🎄",n:"40% off with code FLORIELLE30",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FP4Q9QQT",img:"img/B0FP4Q9QQT.jpg"},
 {t:"Rotary Cheese Graters (Green)",c:"Home",e:"🏠",n:"Use code 7F15HHWO",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FSXDCKQ6",img:"img/B0FSXDCKQ6.jpg"},
-{t:"Cotton Waffle Blankets",c:"Home",e:"🏠",n:"Use code ZIADHSL4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CTXXJN7Z",img:"img/B0CTXXJN7Z.jpg"},
 ];
