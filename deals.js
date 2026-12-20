@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Front Closure Jelly Bras for Women, Wireless Mesh V-Neck Bra",c:"Fashion",e:"👗",n:"50% off with code CPZMTYE0",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HD6S7LF6",img:"img/B0HD6S7LF6.jpg"},
 {t:"6Pcs Christmas Drawstring Gift Bags 20x16/12x16 in Assorted Sizes",c:"Home",e:"🎄",n:"40% off with code JEEVKCR5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DFGTMHGV",img:"img/B0DFGTMHGV.jpg"},
 {t:"Baby Soft Stuffed Animal Toys with Multi Textures,Rattle,Crinkle, Green",c:"Baby",e:"👶",n:"45% off with code UJWIE9N5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BKKVP55P",img:"img/B0BKKVP55P.jpg"},
 {t:"Platform Heels for Women Block Chunky High Heeled Open Toe Sandals",c:"Fashion",e:"👗",n:"50% off with code SDXTKUYA",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2BZ57HP",img:"img/B0G2BZ57HP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"URATOT Winter Warm Sets Knitted Scarf Beanie Pompom Hat Touch Screen Gloves and Winter Ear Warmer Set for Men",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B09Z21PHP8",img:"img/B09Z21PHP8.jpg"},
 {t:"Bissell CleanView Max Allergen Upright Vacuum, 4377",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GFXNFHNP",img:"img/B0GFXNFHNP.jpg"},
 {t:"JuviPerpric Automotive Cable Trackers",c:"Electronics",e:"🔌",n:"Use code MSYGTU8U",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHH8KV1R",img:"img/B0FHH8KV1R.jpg"},
-{t:"Adjustable Kids Basketball Hoops",c:"Kids",e:"🎨",dt:"Dec 16",l:"https://www.amazon.com/dp/B09MFPNGLL",img:"img/B09MFPNGLL.jpg"},
 ];
