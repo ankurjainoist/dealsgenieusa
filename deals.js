@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rainbow High Jr. High Bestie Babysitters – Iris Bow, 9” Fashion Doll",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GCC4K27N",img:"img/B0GCC4K27N.jpg"},
 {t:"Gecko Run: Marble Run - Starter Set, Construction Set",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CRCKNN51",img:"img/B0CRCKNN51.jpg"},
 {t:"Anne Klein Bracelet Watches",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B08G1XQ99P",img:"img/B08G1XQ99P.jpg"},
 {t:"Osteo Bi-Flex Ease Mini Tablet Triple Action UC-II Collagen Supplement",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B07CZ5TRT1",img:"img/B07CZ5TRT1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Nawahev Adjustable Bedside Bassinets",c:"Home",e:"🏠",n:"Use code AH0OXC91",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HTQ7KF9V",img:"img/B0HTQ7KF9V.jpg"},
 {t:"Ligency Smart Neon Rope Lights",c:"Electronics",e:"🔌",n:"50% off with code 4P43LGIO",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GS7RC26T",img:"img/B0GS7RC26T.jpg"},
 {t:"Fragralley Waterproof Winter Dog Coats",c:"Pets",e:"🐾",n:"50% off with code XUNTC2058",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HMRHP6K4",img:"img/B0HMRHP6K4.jpg"},
-{t:"TioyFiuy Bike Lights (4-Pack)",c:"Home",e:"🏠",n:"Use code YMHU7UMD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HKVSNYDB",img:"img/B0HKVSNYDB.jpg"},
 ];
