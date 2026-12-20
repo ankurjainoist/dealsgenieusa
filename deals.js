@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"28 Pack Animal Building Blocks Set",c:"Toys",e:"🧸",n:"40% off with code ONIMVVCE",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BMVTCVP2",img:"img/B0BMVTCVP2.jpg"},
 {t:"Countertop Water Filtration System",c:"Home",e:"🏠",n:"35% off with code WSZYIA9T",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HP1KY5CQ",img:"img/B0HP1KY5CQ.jpg"},
 {t:"2 Pack Sonic Electric Toothbrush Sets",c:"Home",e:"🏠",n:"77% off with code HEY56FJ9",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HMWFNTK5",img:"img/B0HMWFNTK5.jpg"},
 {t:"Stove Gap Covers",c:"Home",e:"🏠",n:"50% off with code LSJ3RI1I",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H2CTCVMM",img:"img/B0H2CTCVMM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LEGO Pokmon Training HoUses",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHYFH499",img:"img/B0GHYFH499.jpg"},
 {t:"Womens Sweaters V‑Neck Pullover Long Sleeve Knit Sweaters",c:"Fashion",e:"👗",n:"Use code EXE3GBWE",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6W25XPK",img:"img/B0H6W25XPK.jpg"},
 {t:"Bedsure Fleece Blankets (Queen)",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B08BC7J6BS",img:"img/B08BC7J6BS.jpg"},
-{t:"Blue Marble Light-Up Snow Globes",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DSM2KHZ4",img:"img/B0DSM2KHZ4.jpg"},
 ];
