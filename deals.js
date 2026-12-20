@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NS209W Platter, 9-1/2 in x 6-3/4 in, Rectangular, Break-Resistant, Dishwasher Safe, BPA Free, Melamine",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DV1QGJM9",img:"img/B0DV1QGJM9.jpg"},
 {t:"Cremo Cologne for Men, Spice & Black Vanilla, Gift for Men, 3.4 fl oz",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B079C2P64T",img:"img/B079C2P64T.jpg"},
 {t:"Creativity for Kids Grow N Glow Terrarium Kit - Educational STEM Science Kit for Kids, for Boys and Girls",c:"Kids",e:"🎨",dt:"Dec 20",l:"https://www.amazon.com/dp/B00I9KDFK0",img:"img/B00I9KDFK0.jpg"},
 {t:"Flamingo Glow Shave",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FHHZ43SH",img:"img/B0FHHZ43SH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MERACH Booty Resistance Bands",c:"Home",e:"🏠",n:"Use code OYWQ205C",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H2VH5592",img:"img/B0H2VH5592.jpg"},
 {t:"ABC Life Plastic File Folders",c:"Home",e:"🏠",n:"Use code OHZ8VSAM",dt:"Dec 16",l:"https://www.amazon.com/dp/B0865X2J41",img:"img/B0865X2J41.jpg"},
 {t:"Electric Train Sets for Kids",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H93QC5RP",img:"img/B0H93QC5RP.jpg"},
-{t:"Florielle Artificial Christmas Hanging Baskets",c:"Home",e:"🎄",n:"40% off with code FLORIELLE30",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FP4Q9QQT",img:"img/B0FP4Q9QQT.jpg"},
 ];
