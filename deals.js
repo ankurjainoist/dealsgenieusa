@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HLXY Squishy Fidget Toys",c:"Toys",e:"🧸",n:"Use code XPWNVQZD",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H949RLXG",img:"img/B0H949RLXG.jpg"},
 {t:"DKNY Be Delicious Eau de Parfum Perfume Spray For Women, 3.4 Fl. Oz.",c:"Beauty",e:"💄",dt:"Dec 20",l:"https://www.amazon.com/dp/B000E7STLQ",img:"img/B000E7STLQ.jpg"},
 {t:"+ amazon giftcard",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GXLJ9N66",img:"img/B0GXLJ9N66.jpg"},
 {t:"XINIFOOT Carbon Fiber Arch Support Insoles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GVS89F7M",img:"img/B0GVS89F7M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lifewit Kitchen Cabinet Organizers",c:"Kitchen",e:"🍳",n:"Use code JMYJBMUQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HF8GWF3G",img:"img/B0HF8GWF3G.jpg"},
 {t:"Bluetooth Label Maker Machine with 1Tape",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D3YSJ9GP",img:"img/B0D3YSJ9GP.jpg"},
 {t:"Waterless Essential Oil DiffUsers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GJT1D6GW",img:"img/B0GJT1D6GW.jpg"},
-{t:"Electric Dental Flossers",c:"Home",e:"🏠",n:"50% off with code 8AF8K3NB",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6F7DK2W",img:"img/B0H6F7DK2W.jpg"},
 ];
