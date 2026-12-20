@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Honey Lip Balm Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DG5TH9NT",img:"img/B0DG5TH9NT.jpg"},
 {t:"Candy Shop Cocoa YORK Peppermint Iced Cocoa Mix, 1.25 oz, 8 Pack",c:"Grocery",e:"🛒",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DZ328XS5",img:"img/B0DZ328XS5.jpg"},
 {t:"HonestBaby Family Matching Holiday Pajamas 100% Organic Cotton for Men, Women, Kids, Toddlers, Baby Boys",c:"Baby",e:"👶",dt:"Dec 20",l:"https://www.amazon.com/dp/B08L8GHZFH",img:"img/B08L8GHZFH.jpg"},
 {t:"Marsauto HID Xenon Bulbs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2X3J117",img:"img/B0G2X3J117.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Barbie Pizza Shop Playset",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G43VV6DL",img:"img/B0G43VV6DL.jpg"},
 {t:"Manscaped Aftershave Serums",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DG6WCFQX",img:"img/B0DG6WCFQX.jpg"},
 {t:"Nabisco Sweet Treats Cookie Variety Pack OREO & CHIPS AHOY!, 30 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B071XHP12B",img:"img/B071XHP12B.jpg"},
-{t:"Klewo iPhone 17 Pro Max Screen Protectors",c:"Home",e:"🏠",n:"50% off with code 4BEGT3RR",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H8D5G3GY",img:"img/B0H8D5G3GY.jpg"},
 ];
