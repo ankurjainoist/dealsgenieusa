@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Add to cart",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC425594",img:"img/B0HC425594.jpg"},
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4F2Y397",img:"img/B0G4F2Y397.jpg"},
 {t:"Permanent Match Infinity Lighters",c:"Home",e:"🏠",n:"Use code FFLOQ08Z",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4VW7CPQ",img:"img/B0G4VW7CPQ.jpg"},
 {t:"Rapoo MT760 Pro Wireless Mice",c:"Home",e:"🏠",n:"Use code SGRNLY0A",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F1YHS5T1",img:"img/B0F1YHS5T1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"OREO, CHIPS AHOY! & NUTTER BUTTER Cookie Snacks Variety Pack, 56 ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0872ZMXBG",img:"img/B0872ZMXBG.jpg"},
 {t:"BEAR Fruit Rolls Strawberry 20g (Pack of 18) – Made with Real Fruit",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CQ67YSQQ",img:"img/B0CQ67YSQQ.jpg"},
 {t:"​Hot Wheels Sprint Race Circuit Track Set with 3 Toy Cars",c:"Auto",e:"🚗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G43WNX6Q",img:"img/B0G43WNX6Q.jpg"},
-{t:"Winter Holiday Wreaths",c:"Home",e:"🏠",n:"50% off with code B7QU92X2",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HN7RRLM3",img:"img/B0HN7RRLM3.jpg"},
 ];
