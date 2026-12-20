@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"National Tree Company 6.5ft Pre-Lit Norwegian Spruce Christmas Tree",c:"Home",e:"🎄",dt:"Dec 20",l:"https://www.amazon.com/dp/B07GB5G15Y",img:"img/B07GB5G15Y.jpg"},
 {t:"National Tree Company Pre-Lit Artificial Crystal Holy Family Nativity",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B07GB5C4PX",img:"img/B07GB5C4PX.jpg"},
 {t:"WVVOU Kids Goalkeeper Gloves",c:"Fashion",e:"👗",n:"Use code UUKRMLYD",dt:"Dec 20",l:"https://www.amazon.com/dp/B09PTNYZMD",img:"img/B09PTNYZMD.jpg"},
 {t:"Numbers Magic Notebooks",c:"Home",e:"🏠",n:"Use code BGXNJM58",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DK4V7M11",img:"img/B0DK4V7M11.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Grand Theft Auto VI: The Album",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HJSSV2WB",img:"img/B0HJSSV2WB.jpg"},
 {t:"Voova Clear Drawer Organizer Trays",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D2Q68L23",img:"img/B0D2Q68L23.jpg"},
 {t:"Learning Resources MathLink Cubes Kindergarten Math Activity Set",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B09SVVDZLP",img:"img/B09SVVDZLP.jpg"},
-{t:"FYDEE Electric Spin Scrubbers",c:"Home",e:"🏠",n:"50% off with code EX2QHSGP",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHMXSCNL",img:"img/B0HHMXSCNL.jpg"},
 ];
