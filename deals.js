@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"+ amazon giftcard",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GXLJ9N66",img:"img/B0GXLJ9N66.jpg"},
 {t:"XINIFOOT Carbon Fiber Arch Support Insoles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GVS89F7M",img:"img/B0GVS89F7M.jpg"},
 {t:"Fire Truck Toy for Kids 3+, 22-Piece Set with Water Spray & Lights",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HCNSLY1P",img:"img/B0HCNSLY1P.jpg"},
 {t:"Solar Patriotic Garden Gnomes",c:"Home",e:"🏠",n:"50% off with code ISWLQM4Y",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GWCV1V64",img:"img/B0GWCV1V64.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Waterless Essential Oil DiffUsers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GJT1D6GW",img:"img/B0GJT1D6GW.jpg"},
 {t:"Electric Dental Flossers",c:"Home",e:"🏠",n:"50% off with code 8AF8K3NB",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6F7DK2W",img:"img/B0H6F7DK2W.jpg"},
 {t:"Energizer Rugged Bluetooth Speakers",c:"Electronics",e:"🔌",n:"Use code SJHSPKJU",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6B8N77K",img:"img/B0H6B8N77K.jpg"},
-{t:"JLab Go Air Pop Earbuds",c:"Electronics",e:"🔌",n:"Use code HERD2026",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CYNMYHYX",img:"img/B0CYNMYHYX.jpg"},
 ];
