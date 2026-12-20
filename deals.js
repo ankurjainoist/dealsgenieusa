@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"10X Travel Makeup Mirror with Lights",c:"Beauty",e:"💄",n:"Use code PI62YNT4",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HFWK5XLZ"},
 {t:"Womens Striped Oversized Sweaters",c:"Fashion",e:"👗",n:"Use code ZJHTG7F9",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H8RCFKN9"},
 {t:"Womens Striped Polo Sweater",c:"Fashion",e:"👗",n:"35% off with code 2BBJY60C",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HLDLRCCM"},
 {t:"Womens Oversized Jean Jacket",c:"Fashion",e:"👗",n:"63% off with code VF8U2026",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4ZRCTFT"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Liliful 15 Pcs Velvet Christmas Balls, Brown",c:"Home",e:"🎄",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CHJPR6GR",img:"img/B0CHJPR6GR.jpg"},
 {t:"Mini Christmas Tree Decorations",c:"Home",e:"🎄",n:"Use code ASKW9MYP",dt:"Dec 16",l:"https://www.amazon.com/dp/B0C7R1BXPQ",img:"img/B0C7R1BXPQ.jpg"},
 {t:"Ntrlv Mens Hoodies Pullover Fleece Sweatshirts Casual Oversized Hoodie",c:"Fashion",e:"👗",n:"Use code Y35CRQSE",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HC6LMWYQ",img:"img/B0HC6LMWYQ.jpg"},
-{t:"Front Door Mat Outside Entrance 17 inx29 in Doormat Mud Dirt Trapper",c:"Home",e:"🏠",n:"Use code B9SXV51R",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HBWK62KN",img:"img/B0HBWK62KN.jpg"},
 ];
