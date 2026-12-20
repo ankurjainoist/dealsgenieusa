@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Summer Dresses for Women Casual Boho Maxi Dress Vacation Outfits",c:"Fashion",e:"👗",n:"70% off with code 9AH4WAO3",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HN847M3X",img:"img/B0HN847M3X.jpg"},
 {t:"Summer Dresses for Women Spring Fashion Maxi Tank Dress Ruffle Hem",c:"Fashion",e:"👗",n:"68% off with code DYK1B7ZD",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HP8TNP42",img:"img/B0HP8TNP42.jpg"},
 {t:"Maternity Flare Leggings Pregnancy Dress Pants for Work",c:"Fashion",e:"👗",n:"50% off with code 0R0Q3N9X",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FHHSNXM8",img:"img/B0FHHSNXM8.jpg"},
 {t:"ICYMI!",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GXLLC1W7",img:"img/B0GXLLC1W7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CYMBIOTIKA Irish Sea Moss Supplements",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FC9TWSJV",img:"img/B0FC9TWSJV.jpg"},
 {t:"Baby Bath Sprayer",c:"Baby",e:"👶",n:"50% off with code E4P7V5XW",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H1RB3WJY",img:"img/B0H1RB3WJY.jpg"},
 {t:"Bean Bag Toss Game for Kids Set",c:"Kids",e:"🎨",n:"50% off with code EP7OVZFD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F634F9QZ",img:"img/B0F634F9QZ.jpg"},
-{t:"Manscaped Crop Cleansers (6oz)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B09G5DX4D5",img:"img/B09G5DX4D5.jpg"},
 ];
