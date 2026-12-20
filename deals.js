@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"360 Photo Booth Machines",c:"Home",e:"🏠",n:"50% off with code RIJSOKUB",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F5BP133Y",img:"img/B0F5BP133Y.jpg"},
 {t:"Legami Daily Diaries 2024",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B08PV97W36",img:"img/B08PV97W36.jpg"},
 {t:"DeWalt 20V Cordless Drill Sets",c:"Tools",e:"🔧",dt:"Dec 20",l:"https://www.amazon.com/dp/B0C3TGRLLM",img:"img/B0C3TGRLLM.jpg"},
 {t:"Heavy Duty Toenail CLIPpers",c:"Home",e:"🏠",n:"45% off with code KQY45OFF",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GG9C5KQY",img:"img/B0GG9C5KQY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Silicone Cooking Spoon Spatulas (Grey)",c:"Home",e:"🏠",n:"Use code LGOCR2Z5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H8HFBF6C",img:"img/B0H8HFBF6C.jpg"},
 {t:"STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Chili Red",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DQY7FHQ1",img:"img/B0DQY7FHQ1.jpg"},
 {t:"PhoSwift Inkless Thermal Printers",c:"Home",e:"🏠",n:"50% off with code 5BP9FE8N",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HV1ZYVWM",img:"img/B0HV1ZYVWM.jpg"},
-{t:"medicube Rosemary PDRN Korean Hair Care Set - Shampoo, Conditioner & Serum",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GN2BK41M",img:"img/B0GN2BK41M.jpg"},
 ];
