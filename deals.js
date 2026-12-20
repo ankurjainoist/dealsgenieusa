@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Upside Down Challenge Games",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B087XXTXBZ",img:"img/B087XXTXBZ.jpg"},
 {t:"Lindt Lindor Chocolate Truffles",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G1CXCFKZ",img:"img/B0G1CXCFKZ.jpg"},
 {t:"36 Color Acrylic Paint Markers",c:"Kids",e:"🎨",n:"Use code 43C3SV1E",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G344484F",img:"img/B0G344484F.jpg"},
 {t:"Taygeer TSA Carry-On Backpacks",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B09MQWWP87",img:"img/B09MQWWP87.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Depend Fresh Protection Adult Diapers for Women, XL, 26 Count",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B004M379W8",img:"img/B004M379W8.jpg"},
 {t:"PINOZE Propane Torch Weed Burners",c:"Home",e:"🏠",n:"40% off with code 1NV9XVE8",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DQYGVTXT",img:"img/B0DQYGVTXT.jpg"},
 {t:"Board Game Dining Tables",c:"Home",e:"🏠",n:"Use code QVWURGZ4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F5HM4RJW",img:"img/B0F5HM4RJW.jpg"},
-{t:"PowerStep Pinnacle Orthotics (Pink)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B00QGB3F8G",img:"img/B00QGB3F8G.jpg"},
 ];
