@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Satechi Mac Mini Hubs & Stands",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DV6WJ88D",img:"img/B0DV6WJ88D.jpg"},
 {t:"The Beard Club Derma Roller and Biotin Beard Balm Bundle - Mens Grooming Kit with 540 Titanium Microneedle",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC89RRJ5",img:"img/B0HC89RRJ5.jpg"},
 {t:"Bump Boxes 2nd Trimester Gift Set, Complete Pregnancy Care Package with Belly Butter, Bath Soak, Baby Footed",c:"Baby",e:"👶",dt:"Dec 19",l:"https://www.amazon.com/dp/B06XBHF42Q",img:"img/B06XBHF42Q.jpg"},
 {t:"Mini 4K WiFi Projectors",c:"Electronics",e:"🔌",n:"Use code H9MCVA9F",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G1GDWL1N",img:"img/B0G1GDWL1N.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Thymes Kimono Rose Hand Creams",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B002WJHL04",img:"img/B002WJHL04.jpg"},
 {t:"Preserved Red Real Rose With 4 Leaf Clover Necklace,To My Daughter Necklace Flowers Rose Birthday Gifts for",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F5HPJHRH",img:"img/B0F5HPJHRH.jpg"},
 {t:"Privacy Screen Protectors for iPhone 18 Pro Max",c:"Home",e:"🏠",n:"50% off with code 7CF3WJQJ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HL8CT9KQ",img:"img/B0HL8CT9KQ.jpg"},
-{t:"Stageek Electric Pencil Sharpeners",c:"Kids",e:"🎨",n:"Use code L1ZETPQI",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DK6TML61",img:"img/B0DK6TML61.jpg"},
 ];
