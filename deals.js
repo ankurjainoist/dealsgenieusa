@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHG2SP93",img:"img/B0HHG2SP93.jpg"},
 {t:"Bliss Fabgirl Firm Firming & Contouring Body Cream with Caffeine, 6 oz",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GM32GLRB",img:"img/B0GM32GLRB.jpg"},
 {t:"Fever-Tree Ginger Beer Mixer, 3-Ginger Blend, 24 Pack, 6.8 Fl Oz Bottles",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B002NVZDR4",img:"img/B002NVZDR4.jpg"},
 {t:"SweeTARTS Original Candy Roll, Sweet & Tart, 1.8 oz, 36 Ct",c:"Grocery",e:"🛒",dt:"Dec 19",l:"https://www.amazon.com/dp/B000E5C1YE",img:"img/B000E5C1YE.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STYPOP Christmas Gift Bags",c:"Home",e:"🎄",n:"Use code JH53ASJQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DB5L56HK",img:"img/B0DB5L56HK.jpg"},
 {t:"KHQ 1080P Mini Projectors",c:"Electronics",e:"🔌",n:"Use code 23GNW3L9",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HPLTZ7T5",img:"img/B0HPLTZ7T5.jpg"},
 {t:"JU JIAN TEC Torx Bit Socket Sets",c:"Home",e:"🏠",n:"50% off with code E3XW8PIR",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GC3TT2NZ",img:"img/B0GC3TT2NZ.jpg"},
-{t:"JUOVI CLIP Wireless Portable Bluetooth Speaker 24H Playtime",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DTK1QDS7",img:"img/B0DTK1QDS7.jpg"},
 ];
