@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stoneware Dinnerware Sets for 4",c:"Home",e:"🏠",n:"Use code S4O3UUD7",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H2VJWNJH",img:"img/B0H2VJWNJH.jpg"},
 {t:"Sol de Janeiro Travel Shower Kits",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0B4HKNDLQ",img:"img/B0B4HKNDLQ.jpg"},
 {t:"Nekteck Shiatsu Neck Massagers with Heat",c:"Health",e:"💊",dt:"Dec 20",l:"https://www.amazon.com/dp/B01BZOKLOO",img:"img/B01BZOKLOO.jpg"},
 {t:"Calphalon 10-Piece Non-Stick Kitchen Cookware Set Black Pots & Pans with Stay-Cool Stainless Steel Handles",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B001AS94TY",img:"img/B001AS94TY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"100FT Outdoor RGB Eave Lights",c:"Home",e:"🏠",n:"40% off with code 59VLHFE5",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VZKN5M",img:"img/B0H5VZKN5M.jpg"},
 {t:"YaFex Adjustable Curtain Rods",c:"Home",e:"🏠",n:"Use code 4RTZFMCD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F6LM8VH3",img:"img/B0F6LM8VH3.jpg"},
 {t:"TCL 4K Smart Projectors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FD3CGH9P",img:"img/B0FD3CGH9P.jpg"},
-{t:"Curology Pimple Patches (Variety Bundle)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DF72FF6F",img:"img/B0DF72FF6F.jpg"},
 ];
