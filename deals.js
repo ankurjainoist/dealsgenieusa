@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wellness Healthy Indulgence Morsels Adult Wet Cat Food, Natural, Protein Rich, Grain Free, Chicken and Salmon",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B01BF15728",img:"img/B01BF15728.jpg"},
 {t:"Woolite Darks Liquid Laundry Detergent for Black Clothes,100 Oz 66 loads",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B004S6C0I2",img:"img/B004S6C0I2.jpg"},
 {t:"Crest Teeth Whitening Strips, Crest 3D Whitestrips Professional Effects, Enamel Safe Teeth Whitening Kit, 22",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B00AHAWWO0",img:"img/B00AHAWWO0.jpg"},
 {t:"Halloween Pumpkin Handprint Keepsake Cards",c:"Home",e:"🎃",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FJRX9FGT",img:"img/B0FJRX9FGT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"SensaJoy Baby Fruit Feeders with Teethers",c:"Baby",e:"👶",n:"40% off with code SBZDJKZ3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HKRDGMZD",img:"img/B0HKRDGMZD.jpg"},
 {t:"CAROTE 15-Piece Knife Set, Kitchen Knife Set with Block Sharpener, Cream",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DB7Y69T4",img:"img/B0DB7Y69T4.jpg"},
 {t:"Crawling Crab Baby Toys",c:"Baby",e:"👶",n:"50% off with code 2X6ZGH2J",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GWR2ZF6B",img:"img/B0GWR2ZF6B.jpg"},
-{t:"Magic Water Elf DIY Squishy Kits",c:"Toys",e:"🧸",n:"Use code ZBNC5YG6",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3T5FZ69",img:"img/B0H3T5FZ69.jpg"},
 ];
