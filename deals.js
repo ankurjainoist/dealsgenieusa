@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Spa Gift Basket 11pcs",c:"Home",e:"🏠",n:"60% off with code DCJJ1IOS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GTHWV143",img:"img/B0GTHWV143.jpg"},
 {t:"16 Pairs Toddler Knit Mittens Magic Stretch Gloves Winter Warm Kids Knit Gloves for Girls and Boys",c:"Baby",e:"👶",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HF1BPD44",img:"img/B0HF1BPD44.jpg"},
 {t:"Vibrating Alarm Wristband",c:"Home",e:"🏠",n:"54% off with code 5XFH57U5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HNJZD488",img:"img/B0HNJZD488.jpg"},
 {t:"Parmedu Small Paper Gift Bags with Handles, 6 Colors, 30 Pack",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FNWRWB8H",img:"img/B0FNWRWB8H.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Kleenex Ultra Soft Facial Tissues",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G1V9DWP5",img:"img/B0G1V9DWP5.jpg"},
 {t:"Yoo-hoo Chocolate Flavored Drink, 6.5 fl oz Boxes 40 Pack",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B003ZS6CXS",img:"img/B003ZS6CXS.jpg"},
 {t:"Amazon Echo Spot Smart Alarms",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BFC7WQ6R",img:"img/B0BFC7WQ6R.jpg"},
-{t:"Chillax Baby Monitors with Camera",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHKVPGSG",img:"img/B0FHKVPGSG.jpg"},
 ];
