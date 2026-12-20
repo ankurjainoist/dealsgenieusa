@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vibration Plate Exercise Machine",c:"Home",e:"🏠",n:"50% off with code V9199P5Y",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F8R1HYVZ",img:"img/B0F8R1HYVZ.jpg"},
 {t:"CINCOM Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code TXGZEZTQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BNKBTFJM",img:"img/B0BNKBTFJM.jpg"},
 {t:"2-Pack 5-Tier Metal Storage Shelves, 18.4 inx12.6 inx57.4 in, Black",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DPBW3G4G",img:"img/B0DPBW3G4G.jpg"},
 {t:"Fit King Compression Recovery Boots",c:"Health",e:"💊",n:"57% off with code ECUWHWX5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G19XP9MX",img:"img/B0G19XP9MX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BESTEK Car Power Adapters",c:"Auto",e:"🚗",n:"Use code PLD4DWXH",dt:"Dec 16",l:"https://www.amazon.com/dp/B003YJ8TVQ",img:"img/B003YJ8TVQ.jpg"},
 {t:"Starbucks Peppermint Mocha Pods",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GS9C74W6",img:"img/B0GS9C74W6.jpg"},
 {t:"RESARE Natural Cotton Door Mats",c:"Home",e:"🏠",n:"Use code VZBLSV8H",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6ZZHP5B",img:"img/B0H6ZZHP5B.jpg"},
-{t:"BEBASIA Fingerprint Door Locks",c:"Home",e:"🏠",n:"Use code XA68O8I2",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D56RGRF4",img:"img/B0D56RGRF4.jpg"},
 ];
