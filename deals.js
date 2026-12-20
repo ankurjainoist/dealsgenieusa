@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kids Basketball Hoop Outdoor 4-8.5ft Adjustable Height 33 in Shatterproof Backboard Fillable Base & Extra",c:"Kids",e:"🎨",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GDDTHW6X",img:"img/B0GDDTHW6X.jpg"},
 {t:"Ligency Smart Recessed Lights",c:"Electronics",e:"🔌",n:"50% off with code 6EHXFKNS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0C65BS9C4",img:"img/B0C65BS9C4.jpg"},
 {t:"Heated Blanket Electric Twin Size - 62 inx84 in",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H6V64X6D",img:"img/B0H6V64X6D.jpg"},
 {t:"Smiry Spandex Tablecloths (Black)",c:"Home",e:"🏠",n:"Use code L289QRR9",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DPMVRBH4",img:"img/B0DPMVRBH4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CAROTE Non-Stick Cookware Sets",c:"Kitchen",e:"🍳",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HKFBL144",img:"img/B0HKFBL144.jpg"},
 {t:"LEGO Pokemon Eevees",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FMYXQVSQ",img:"img/B0FMYXQVSQ.jpg"},
 {t:"PRICE DROP+ CLIP COUPON",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G34BCGW4",img:"img/B0G34BCGW4.jpg"},
-{t:"Birthday Christmas Gifts for Women #ad",c:"Fashion",e:"🎄",n:"50% off with code I2W5FAQ3",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GKDN87TP",img:"img/B0GKDN87TP.jpg"},
 ];
