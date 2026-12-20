@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CRAFTSMAN CMXEVBE175909 Gallon 4.25 Peak HP Wet Dry Shop Vacuum",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B07BZSZLBM",img:"img/B07BZSZLBM.jpg"},
 {t:"POSADINA Beaded Stone Phone Charms",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HJCVVRCV",img:"img/B0HJCVVRCV.jpg"},
 {t:"VAVA Night Lights for Kids",c:"Kids",e:"🎨",n:"61% off with code JSL5UYFR",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HSNWKRHK",img:"img/B0HSNWKRHK.jpg"},
 {t:"ALFHEIM Coffee Hair Care Sets",c:"Beauty",e:"💄",n:"Use code 5R72YSZY",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DZ2D2DQY",img:"img/B0DZ2D2DQY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Skillmatics Peelies Unicorn Sticker Books",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GZJYKL9H",img:"img/B0GZJYKL9H.jpg"},
 {t:"LUXMOM Emergency Survival Kit and First Aid Kit",c:"Home",e:"🏠",n:"Use code UX5VG9CQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B09CDCRKNZ",img:"img/B09CDCRKNZ.jpg"},
 {t:"PRETTYGARDEN Women 2 Piece Lounge Casual Pant Set",c:"Fashion",e:"👗",n:"Use code JRGE1PDK",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FQMVZ5Z4",img:"img/B0FQMVZ5Z4.jpg"},
-{t:"Odoland Ski Helmet & Goggles Set, Snowboard Helmet for Adult, Men, Women",c:"Fashion",e:"👗",n:"Use code JXOIIQCQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H2HHB9XT",img:"img/B0H2HHB9XT.jpg"},
 ];
