@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Checkered Nylon Wristlet Wallets for Women RFID Blocking Purse With Credit Card Holder & Crossbody Strap",c:"Fashion",e:"👗",n:"50% off with code 09EP1MEP",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FCG3LH1D",img:"img/B0FCG3LH1D.jpg"},
 {t:"Leather Buckle Punk Hobo Clutch Purses Bags for Ladies",c:"Home",e:"🏠",n:"50% off with code BRV9M1UQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GHQ59DNB",img:"img/B0GHQ59DNB.jpg"},
 {t:"Cotton Underwear for Women High Waisted Stretch Briefs Full Coverage Soft Ladies Panties 4 Pack",c:"Fashion",e:"👗",n:"40% off with code LMN9KHU5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3GJYWCN",img:"img/B0H3GJYWCN.jpg"},
 {t:"Portable Jump Starters",c:"Home",e:"🏠",n:"Use code FKLRC8BX",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HP1562QT",img:"img/B0HP1562QT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Baby Starters Musical Light-Up Plush Toys",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D74W87TF",img:"img/B0D74W87TF.jpg"},
 {t:"Dance Mats for Girls",c:"Home",e:"🏠",n:"Use code B1PA0GZS",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HPSYG6GL",img:"img/B0HPSYG6GL.jpg"},
 {t:"G Gradual Fleece Lined Pants",c:"Fashion",e:"👗",n:"Use code MZJQ24YH",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H724NMG8",img:"img/B0H724NMG8.jpg"},
-{t:"Chinese Moon Palace Micro Building Blocks Set（4288 PCS",c:"Toys",e:"🧸",n:"Use code DHMVX79X",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FLVJBXH8",img:"img/B0FLVJBXH8.jpg"},
 ];
