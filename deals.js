@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Satechi 8-in-1 USB-C Hubs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B075FW7H5J",img:"img/B075FW7H5J.jpg"},
 {t:"Apple AirPods 5 with Active Noise Cancellation and Wireless Charging Case",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HJB76H2V",img:"img/B0HJB76H2V.jpg"},
 {t:"Scruff A Luvs Unicorn Plush Toys",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GBZ8VTD6",img:"img/B0GBZ8VTD6.jpg"},
 {t:"H2O Stainless Steel Water Bottles",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GDM4WDVT",img:"img/B0GDM4WDVT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Electric Heating Pad",c:"Home",e:"🏠",n:"40% off with code DJAKW9XY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HCYNY7J4",img:"img/B0HCYNY7J4.jpg"},
 {t:"45W Fast USB-C Chargers",c:"Electronics",e:"🔌",n:"Use code IWD834ZH",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CNGVPT22",img:"img/B0CNGVPT22.jpg"},
 {t:"DKNY Columba Flat Sandals",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GL3XK4R1",img:"img/B0GL3XK4R1.jpg"},
-{t:"Dinosaur LED Headlamps",c:"Home",e:"🏠",n:"Use code O5J2UFH8",dt:"Dec 16",l:"https://www.amazon.com/dp/B0956WTN6L",img:"img/B0956WTN6L.jpg"},
 ];
