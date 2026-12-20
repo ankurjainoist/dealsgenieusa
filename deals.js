@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Seed Daily Multivitamins",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FHYNSJ6M",img:"img/B0FHYNSJ6M.jpg"},
 {t:"Mentos Pure Fresh Sugar Free Gum 10 Pieces (Pack of 10)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GFP5L2FN",img:"img/B0GFP5L2FN.jpg"},
 {t:"YETI Silo Half Gallon Insulated Chug Cap Water Jug – Leakproof, Lightweight Sports Bottle with Fence Hook",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3CC41YL",img:"img/B0H3CC41YL.jpg"},
 {t:"MANE Wood Car Air Fresheners",c:"Auto",e:"🚗",n:"50% off with code M6PRKN79",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G6K98JCR",img:"img/B0G6K98JCR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Telescoping Back Scratcher #ad",c:"Home",e:"🏠",n:"60% off with code NO8E32XJ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D69NZ3ZP",img:"img/B0D69NZ3ZP.jpg"},
 {t:"Electric Warming Tray #ad",c:"Home",e:"🏠",n:"50% off with code UAOQTITI",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HCPLDZ41",img:"img/B0HCPLDZ41.jpg"},
 {t:"8 Pairs No Show Socks #ad",c:"Home",e:"🏠",n:"50% off with code 1R9UGO2C",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FJ1XF4QL",img:"img/B0FJ1XF4QL.jpg"},
-{t:"NBA 2K27 Games",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H9Z71PJK",img:"img/B0H9Z71PJK.jpg"},
 ];
