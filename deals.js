@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"True Fresh Washing Machine Cleaner Tablets, Washer Cleaner, Deep Cleaning",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B08P3HF1H7",img:"img/B08P3HF1H7.jpg"},
 {t:"JBL Quantum Stream Wireless USB-C - Wireless Streaming Microphone - Black",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CW4PKBH9",img:"img/B0CW4PKBH9.jpg"},
 {t:"Smart Bird Feeder with Camera Solar, Auto Capture Bird Videos & Motion Detection, Birds Watching Camera",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CJY378QD",img:"img/B0CJY378QD.jpg"},
 {t:"Baby Rattles & Teethers Sets",c:"Baby",e:"👶",n:"50% off with code TSG0HKVV",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HDSM9X2F",img:"img/B0HDSM9X2F.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Rotary Cheese Graters (Green)",c:"Home",e:"🏠",n:"Use code 7F15HHWO",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FSXDCKQ6",img:"img/B0FSXDCKQ6.jpg"},
 {t:"Cotton Waffle Blankets",c:"Home",e:"🏠",n:"Use code ZIADHSL4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CTXXJN7Z",img:"img/B0CTXXJN7Z.jpg"},
 {t:"Womens Lightweight Zip-Up Sweatshirts",c:"Fashion",e:"👗",n:"Use code UBX9YH51",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FJXYN2L6",img:"img/B0FJXYN2L6.jpg"},
-{t:"Easy@Home Wireless Blood Pressure Monitors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FFTC85Z3",img:"img/B0FFTC85Z3.jpg"},
 ];
