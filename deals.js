@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sol de Janeiro Travel Shower Kits",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0B4HKNDLQ",img:"img/B0B4HKNDLQ.jpg"},
 {t:"Nekteck Shiatsu Neck Massagers with Heat",c:"Health",e:"💊",dt:"Dec 20",l:"https://www.amazon.com/dp/B01BZOKLOO",img:"img/B01BZOKLOO.jpg"},
 {t:"Calphalon 10-Piece Non-Stick Kitchen Cookware Set Black Pots & Pans with Stay-Cool Stainless Steel Handles",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B001AS94TY",img:"img/B001AS94TY.jpg"},
 {t:"Nesugar Dual-Head Fabric Shavers",c:"Home",e:"🏠",n:"50% off with code K3LDESIH",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GXDW665J",img:"img/B0GXDW665J.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"YaFex Adjustable Curtain Rods",c:"Home",e:"🏠",n:"Use code 4RTZFMCD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F6LM8VH3",img:"img/B0F6LM8VH3.jpg"},
 {t:"TCL 4K Smart Projectors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FD3CGH9P",img:"img/B0FD3CGH9P.jpg"},
 {t:"Curology Pimple Patches (Variety Bundle)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DF72FF6F",img:"img/B0DF72FF6F.jpg"},
-{t:"KERRAM Acoustic Wall Panels",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GDFMNV63",img:"img/B0GDFMNV63.jpg"},
 ];
