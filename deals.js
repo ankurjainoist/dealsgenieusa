@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lewhoo Interchangeable Circular Knitting Needles",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FY34H2L8",img:"img/B0FY34H2L8.jpg"},
 {t:"Lemme Creatine Monohydrate Gummies, Blue Raspberry (60 Gummies)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H1NS5Y6R",img:"img/B0H1NS5Y6R.jpg"},
 {t:"Primal Hatch Megalodon Hatching Shark Egg Interactive Toy",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GHBKG64Q",img:"img/B0GHBKG64Q.jpg"},
 {t:"STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Rouge Bows",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HJB42Q2X",img:"img/B0HJB42Q2X.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Thymes Frasier Fir Gift Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FK9MCZYG",img:"img/B0FK9MCZYG.jpg"},
 {t:"Seat Cover and Bed Mat",c:"Home",e:"🏠",n:"50% off with code U73DCSC13",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HW6HKX7D",img:"img/B0HW6HKX7D.jpg"},
 {t:"Bedsure Chew Proof Dog Bed for Large Dogs, 35x22 Inch, Black",c:"Pets",e:"🐾",n:"50% off with code 34SUQORT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FYDK7WFM",img:"img/B0FYDK7WFM.jpg"},
-{t:"FliKEZE Back Massagers with Red Light",c:"Health",e:"💊",n:"42% off with code D9FYJ7UT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GF86PSNH",img:"img/B0GF86PSNH.jpg"},
 ];
