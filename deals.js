@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SweeTARTS Original Candy Roll, Sweet & Tart, 1.8 oz, 36 Ct",c:"Grocery",e:"🛒",dt:"Dec 19",l:"https://www.amazon.com/dp/B000E5C1YE",img:"img/B000E5C1YE.jpg"},
 {t:"Quican Smart Watches",c:"Electronics",e:"🔌",n:"Use code Z4BM9VQL",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GWZWP979",img:"img/B0GWZWP979.jpg"},
 {t:"SMINDER Microfiber Car Drying Towels",c:"Auto",e:"🚗",n:"50% off with code XDV9AQ3X",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GTV36KV7",img:"img/B0GTV36KV7.jpg"},
 {t:"The Elf on the Shelf Harry Potter Hogwarts Great Hall Pop-Up Prop Set",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GMKYSBQY",img:"img/B0GMKYSBQY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"JUOVI CLIP Wireless Portable Bluetooth Speaker 24H Playtime",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DTK1QDS7",img:"img/B0DTK1QDS7.jpg"},
 {t:"Dream Reach Fixed Blade Knives",c:"Tools",e:"🔧",n:"Clip the 50% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B09J3D7MFC",img:"img/B09J3D7MFC.jpg"},
 {t:"Arspura Smart Range Hoods",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GSZ1MHBD",img:"img/B0GSZ1MHBD.jpg"},
-{t:"ATK Blazing Sky Gaming Mice",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHYDK31L",img:"img/B0GHYDK31L.jpg"},
 ];
