@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"2027 Upgraded Portable Foldable Silicone Aluminum",c:"Home",e:"🏠",n:"Use code BL3N3J72",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H5QTQPWR",img:"img/B0H5QTQPWR.jpg"},
 {t:"LifeTree Muslin Swaddle Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FQMVJ369",img:"img/B0FQMVJ369.jpg"},
 {t:"Kids Basketball Hoop Outdoor 4-8.5ft Adjustable Height 33 in Shatterproof Backboard Fillable Base & Extra",c:"Kids",e:"🎨",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GDDTHW6X",img:"img/B0GDDTHW6X.jpg"},
 {t:"Ligency Smart Recessed Lights",c:"Electronics",e:"🔌",n:"50% off with code 6EHXFKNS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0C65BS9C4",img:"img/B0C65BS9C4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"NovaMatrix 2-in-1 Ice Makers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HMKM6ZBC",img:"img/B0HMKM6ZBC.jpg"},
 {t:"43 in Grabber Reacher Tool for Seniors 2 Pack, Foldable Reacher Grabbers Pickup Stick with Anti-Slip 90°",c:"Tools",e:"🔧",n:"41% off with code OQUYVAGS",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FX4X3HPR",img:"img/B0FX4X3HPR.jpg"},
 {t:"CAROTE Non-Stick Cookware Sets",c:"Kitchen",e:"🍳",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HKFBL144",img:"img/B0HKFBL144.jpg"},
-{t:"LEGO Pokemon Eevees",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FMYXQVSQ",img:"img/B0FMYXQVSQ.jpg"},
 ];
