@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LEPESTORY Cordless Cat Water Fountains",c:"Pets",e:"🐾",n:"50% off with code IU94YQOT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GSVFKZGK",img:"img/B0GSVFKZGK.jpg"},
 {t:"KISS WOW Concealers",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CVHFFJ3X",img:"img/B0CVHFFJ3X.jpg"},
 {t:"Add to cart",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC425594",img:"img/B0HC425594.jpg"},
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4F2Y397",img:"img/B0G4F2Y397.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"APHELION: Pioneer Edition - PlayStation 5",c:"Games",e:"🎮",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G4ZLNN7R",img:"img/B0G4ZLNN7R.jpg"},
 {t:"Christmas Norfolk Pine Garlands",c:"Home",e:"🎄",n:"50% off with code FGU7635Y",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GVH9TCXD",img:"img/B0GVH9TCXD.jpg"},
 {t:"OREO, CHIPS AHOY! & NUTTER BUTTER Cookie Snacks Variety Pack, 56 ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0872ZMXBG",img:"img/B0872ZMXBG.jpg"},
-{t:"BEAR Fruit Rolls Strawberry 20g (Pack of 18) – Made with Real Fruit",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CQ67YSQQ",img:"img/B0CQ67YSQQ.jpg"},
 ];
