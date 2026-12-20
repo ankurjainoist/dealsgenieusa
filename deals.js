@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Little Tikes Cozy E-Charging Station with Interactive Lights, Sounds for Pretend Play for Kids, Children",c:"Toys",e:"🧸",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BN4TX47G",img:"img/B0BN4TX47G.jpg"},
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code YX5OZ7Q4",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HTBK2WPQ",img:"img/B0HTBK2WPQ.jpg"},
 {t:"Skillmatics Foil Fun Animal Crafts",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H7B8KX7K",img:"img/B0H7B8KX7K.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHG2SP93",img:"img/B0HHG2SP93.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"GOOLOO GT160 Tire Inflators",c:"Auto",e:"🚗",n:"43% off with code I233VB37",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FG73LCR9",img:"img/B0FG73LCR9.jpg"},
 {t:"Cordless Handheld Snow Blowers",c:"Home",e:"🏠",n:"Use code 39TEH06N",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HVBS975G",img:"img/B0HVBS975G.jpg"},
 {t:"Gyroor S1 Electric Balance Bikes",c:"Home",e:"🏠",n:"Use code 5EYE66BI",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G14G4JC4",img:"img/B0G14G4JC4.jpg"},
-{t:"STYPOP Christmas Gift Bags",c:"Home",e:"🎄",n:"Use code JH53ASJQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DB5L56HK",img:"img/B0DB5L56HK.jpg"},
 ];
