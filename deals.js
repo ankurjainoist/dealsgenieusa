@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Scruff A Luvs Unicorn Plush Toys",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GBZ8VTD6",img:"img/B0GBZ8VTD6.jpg"},
 {t:"H2O Stainless Steel Water Bottles",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GDM4WDVT",img:"img/B0GDM4WDVT.jpg"},
 {t:"Upside Down Challenge Games",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B087XXTXBZ",img:"img/B087XXTXBZ.jpg"},
 {t:"Lindt Lindor Chocolate Truffles",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G1CXCFKZ",img:"img/B0G1CXCFKZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"DKNY Columba Flat Sandals",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GL3XK4R1",img:"img/B0GL3XK4R1.jpg"},
 {t:"Dinosaur LED Headlamps",c:"Home",e:"🏠",n:"Use code O5J2UFH8",dt:"Dec 16",l:"https://www.amazon.com/dp/B0956WTN6L",img:"img/B0956WTN6L.jpg"},
 {t:"Depend Fresh Protection Adult Diapers for Women, XL, 26 Count",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B004M379W8",img:"img/B004M379W8.jpg"},
-{t:"PINOZE Propane Torch Weed Burners",c:"Home",e:"🏠",n:"40% off with code 1NV9XVE8",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DQYGVTXT",img:"img/B0DQYGVTXT.jpg"},
 ];
