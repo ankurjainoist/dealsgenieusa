@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Striped Polo Sweater",c:"Fashion",e:"👗",n:"35% off with code 2BBJY60C",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HLDLRCCM"},
 {t:"Womens Oversized Jean Jacket",c:"Fashion",e:"👗",n:"63% off with code VF8U2026",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4ZRCTFT"},
 {t:"Beekeepers Naturals Raw Bee Pollen Sticks",c:"Home",e:"🏠",n:"Use code PAULY20",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D44NH5H4",img:"img/B0D44NH5H4.jpg"},
 {t:"Keurig K-Supreme Gen 2 Customizable Iced & Hot Single Serve Coffee Maker, Warm Stone",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H88C9MD7",img:"img/B0H88C9MD7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ntrlv Mens Hoodies Pullover Fleece Sweatshirts Casual Oversized Hoodie",c:"Fashion",e:"👗",n:"Use code Y35CRQSE",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HC6LMWYQ",img:"img/B0HC6LMWYQ.jpg"},
 {t:"Front Door Mat Outside Entrance 17 inx29 in Doormat Mud Dirt Trapper",c:"Home",e:"🏠",n:"Use code B9SXV51R",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HBWK62KN",img:"img/B0HBWK62KN.jpg"},
 {t:"Womens 2 Piece Sets Lounge Fall Outfits Matching Clothing Clothes",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HCTXW1V7",img:"img/B0HCTXW1V7.jpg"},
-{t:"Bedsure ComfyFleece Orthopedic Dog Couch Bed Large, Cozy Fluffy Side 35",c:"Pets",e:"🐾",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DTH4195V",img:"img/B0DTH4195V.jpg"},
 ];
