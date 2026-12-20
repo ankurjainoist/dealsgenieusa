@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Elf on the Shelf Harry Potter Hogwarts Great Hall Pop-Up Prop Set",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GMKYSBQY",img:"img/B0GMKYSBQY.jpg"},
 {t:"Bezgar RC Boats (Red)",c:"Home",e:"🏠",n:"40% off with code H1Q9QVRR",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DBLFXX37",img:"img/B0DBLFXX37.jpg"},
 {t:"KUZARO Pedal Resistance Bands",c:"Home",e:"🏠",n:"Use code 7F41AG2J",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FZG3NSBL",img:"img/B0FZG3NSBL.jpg"},
 {t:"Massage Guns with Heat & Cold",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQ5PLP9Y",img:"img/B0FQ5PLP9Y.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"ATK Blazing Sky Gaming Mice",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHYDK31L",img:"img/B0GHYDK31L.jpg"},
 {t:"Vinyl Record Shelf Wall Mount,Record Album Display Holder,6 Pack",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DMZNVVH2",img:"img/B0DMZNVVH2.jpg"},
 {t:"Loyparner Christmas Goose Outfits",c:"Home",e:"🎄",n:"50% off with code NXXM17YZ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FR9LDQKP",img:"img/B0FR9LDQKP.jpg"},
-{t:"Wide Braid Headband with Teeth Synthetic Hair Braid Headband Hair Band Plaited Hairband For Women (Brunette",c:"Beauty",e:"💄",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DFW9QCRR",img:"img/B0DFW9QCRR.jpg"},
 ];
