@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Scalloped Non-Slip Kitchen Rugs for Floor, 1-2pcs",c:"Kitchen",e:"🍳",n:"50% off with code RJ76EFMS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H32V9CPC",img:"img/B0H32V9CPC.jpg"},
 {t:"MIHEAL UV LED Black Light Floodlights",c:"Home",e:"🏠",n:"Use code Z0CXW2N4",dt:"Dec 20",l:"https://www.amazon.com/dp/B09VXKNTQL",img:"img/B09VXKNTQL.jpg"},
 {t:"Disposable Forks and Spoons--150 or 300 Pcs",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GZT7J88V",img:"img/B0GZT7J88V.jpg"},
 {t:"Mens Fleece Lined Golf Pants 30 in/32 in",c:"Fashion",e:"👗",n:"57% off with code KM6H9RK6",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FHB9X92J",img:"img/B0FHB9X92J.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"30PCS Wooden Toddler Play Purse for Little Girl with Pretend Makeup",c:"Baby",e:"👶",n:"40% off with code 57RMULEY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GBTGZHFF",img:"img/B0GBTGZHFF.jpg"},
 {t:"Remote Control Car for boy Transforming Toy 360° Rotating Christmas",c:"Auto",e:"🎄",n:"50% off with code CUAHNVXZ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VRHF44",img:"img/B0H5VRHF44.jpg"},
 {t:"Drone for Kids",c:"Kids",e:"🎨",n:"50% off with code 6QGCOP9W",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HTDX5L4R",img:"img/B0HTDX5L4R.jpg"},
-{t:"60 PCS Magnetic Building Tiles Kids Toys STEM",c:"Toys",e:"🧸",n:"42% off with code 58P2WXQJ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BVFMWMVP",img:"img/B0BVFMWMVP.jpg"},
 ];
