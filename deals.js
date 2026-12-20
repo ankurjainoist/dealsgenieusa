@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JINGUS Ceramic Soup Bowls (Blue & White)",c:"Home",e:"🏠",n:"Use code XLDWQ8N7",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G1BRL1DF",img:"img/B0G1BRL1DF.jpg"},
 {t:"TruSkin Vitamin C Serums",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B01EKUBU5Y",img:"img/B01EKUBU5Y.jpg"},
 {t:"Pibkay Vehicle Repair Kits",c:"Home",e:"🏠",n:"Use code D45XW1PF",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQN9RT88",img:"img/B0FQN9RT88.jpg"},
 {t:"PSVR2 Headset Protective Covers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FV4NWDKC",img:"img/B0FV4NWDKC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Memory Foam Wedge Seat Cushions",c:"Home",e:"🏠",n:"50% off with code V0EX5MIS",dt:"Dec 16",l:"https://www.amazon.com/dp/B09XV454KL",img:"img/B09XV454KL.jpg"},
 {t:"Educational Insights Pluffle Mini 8-pack",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B08WBVQ779",img:"img/B08WBVQ779.jpg"},
 {t:"Oreo Mini Cookies, Chips Ahoy! Mini Cookies, Sour Patch Kids Candy & Nutter Butter Bites Variety Pack, 32",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0872ZS2Y2",img:"img/B0872ZS2Y2.jpg"},
-{t:"Eight Saints Skincare Cloud Whip Vitamin C Face Moisturizer, Day Cream For Women, Anti Aging Cream To Reduce",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B08YZ8219S",img:"img/B08YZ8219S.jpg"},
 ];
