@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable food vacuum sealer,Handheld Vacuum Sealer, Compact Food Storage System, 15 Reusable Sous Vide Bags",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FRG2JMR8",img:"img/B0FRG2JMR8.jpg"},
 {t:"Travel Vacuum Seal Bags",c:"Home",e:"🏠",n:"40% off with code 5S398HEH",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2L3J3RV",img:"img/B0G2L3J3RV.jpg"},
 {t:"NS209W Platter, 9-1/2 in x 6-3/4 in, Rectangular, Break-Resistant, Dishwasher Safe, BPA Free, Melamine",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DV1QGJM9",img:"img/B0DV1QGJM9.jpg"},
 {t:"Cremo Cologne for Men, Spice & Black Vanilla, Gift for Men, 3.4 fl oz",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B079C2P64T",img:"img/B079C2P64T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Yofidra Magnifying Lamps with Stand",c:"Home",e:"🏠",n:"50% off with code FDJTDD08",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6JMDC6W",img:"img/B0H6JMDC6W.jpg"},
 {t:"OPT7 Redline Tailgate Light Bars",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DD6YNQDL",img:"img/B0DD6YNQDL.jpg"},
 {t:"MERACH Booty Resistance Bands",c:"Home",e:"🏠",n:"Use code OYWQ205C",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H2VH5592",img:"img/B0H2VH5592.jpg"},
-{t:"ABC Life Plastic File Folders",c:"Home",e:"🏠",n:"Use code OHZ8VSAM",dt:"Dec 16",l:"https://www.amazon.com/dp/B0865X2J41",img:"img/B0865X2J41.jpg"},
 ];
