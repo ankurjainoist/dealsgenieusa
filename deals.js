@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ekouaer Womens Pajama Sets Sexy Lounge Sets Side Split Short Pj Sets",c:"Fashion",e:"👗",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HCZQSNR4",img:"img/B0HCZQSNR4.jpg"},
 {t:"65W USB-C Laptop Chargers",c:"Electronics",e:"🔌",n:"Use code UEHFN5C5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F6TJJP9N",img:"img/B0F6TJJP9N.jpg"},
 {t:"VelaStyle RFID Blocking Wallets",c:"Home",e:"🏠",n:"45% off with code OW11XSC6",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FQNBNTJK",img:"img/B0FQNBNTJK.jpg"},
 {t:"Candy Shop Cocoa HERSHEYS Milk Iced Cocoa Mix, 1.25oz, 8 Pack",c:"Grocery",e:"🛒",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DZ2ZQ1XQ",img:"img/B0DZ2ZQ1XQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Black Mirror Frame Border Wood Grain Peel and Stick #ad",c:"Home",e:"🏠",n:"60% off with code BADKAWIV",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H38YP1TC",img:"img/B0H38YP1TC.jpg"},
 {t:"Sneaker Cleaner Kits",c:"Home",e:"🏠",n:"Use code JMJ2XBSV",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H2B9KN1V",img:"img/B0H2B9KN1V.jpg"},
 {t:"Bezgar RC Speed Boats",c:"Home",e:"🏠",n:"Use code HZB5155D",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DDTGLR3B",img:"img/B0DDTGLR3B.jpg"},
-{t:"Set of 6 French Gold Candlestick Holders Table Centerpieces",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GHPDX6WX",img:"img/B0GHPDX6WX.jpg"},
 ];
