@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CLIF BAR Protein Energy Bars, Variety Pack, 4 Flavors, 12ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DWHQ3F39",img:"img/B0DWHQ3F39.jpg"},
 {t:"Blink Outdoor XR+ — Extended Range Wireless Outdoor 4 Camera with 10x security coverage powered by Blinks",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GGDF1M6P",img:"img/B0GGDF1M6P.jpg"},
 {t:"3 Tier Bamboo Bookshelves with LED Lights",c:"Home",e:"🏠",n:"Use code 0UKHELPU",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GSVTRHDN",img:"img/B0GSVTRHDN.jpg"},
 {t:"Milk Makeup Pore ECLIPse Mattifying Primer – Blurs Pores, Controls Shine + Holds Makeup for Up to 12 Hours –",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GDW4X6LL",img:"img/B0GDW4X6LL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Jellyfish Essential Oil DiffUsers",c:"Home",e:"🏠",n:"Use code ORN42S8L",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F21TNKW7",img:"img/B0F21TNKW7.jpg"},
 {t:"RORRY Portable Power Banks",c:"Home",e:"🏠",n:"Use code RORRYYCB4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GD7PVPCM",img:"img/B0GD7PVPCM.jpg"},
 {t:"Bikini Trimmers for Women",c:"Beauty",e:"💄",n:"40% off with code VC6SBQC0",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G238X3Z3",img:"img/B0G238X3Z3.jpg"},
-{t:"2K Indoor Clock Cameras",c:"Electronics",e:"🔌",n:"50% off with code NNJWX2V5",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HR8W81VT",img:"img/B0HR8W81VT.jpg"},
 ];
