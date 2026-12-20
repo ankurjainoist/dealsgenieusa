@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JBL Quantum Stream Wireless USB-C - Wireless Streaming Microphone - Black",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CW4PKBH9",img:"img/B0CW4PKBH9.jpg"},
 {t:"Smart Bird Feeder with Camera Solar, Auto Capture Bird Videos & Motion Detection, Birds Watching Camera",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CJY378QD",img:"img/B0CJY378QD.jpg"},
 {t:"Baby Rattles & Teethers Sets",c:"Baby",e:"👶",n:"50% off with code TSG0HKVV",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HDSM9X2F",img:"img/B0HDSM9X2F.jpg"},
 {t:"Heavy Duty Tow Straps",c:"Home",e:"🏠",n:"40% off with code XY5JC0LP",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H69VS839",img:"img/B0H69VS839.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Cotton Waffle Blankets",c:"Home",e:"🏠",n:"Use code ZIADHSL4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CTXXJN7Z",img:"img/B0CTXXJN7Z.jpg"},
 {t:"Womens Lightweight Zip-Up Sweatshirts",c:"Fashion",e:"👗",n:"Use code UBX9YH51",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FJXYN2L6",img:"img/B0FJXYN2L6.jpg"},
 {t:"Easy@Home Wireless Blood Pressure Monitors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FFTC85Z3",img:"img/B0FFTC85Z3.jpg"},
-{t:"TCL PlayCube Portable Projectors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHW1CXDG",img:"img/B0FHW1CXDG.jpg"},
 ];
