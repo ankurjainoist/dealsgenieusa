@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Throw Blanket for Couch",c:"Home",e:"🎄",n:"60% off with code UBES1SK1",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CBNBZGQK",img:"img/B0CBNBZGQK.jpg"},
 {t:"Smart Watch for Women, Bluetooth Calling, Alexa built-in, iOS Android",c:"Electronics",e:"🔌",n:"60% off with code 0U5DDM65",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GL21PPL3",img:"img/B0GL21PPL3.jpg"},
 {t:"SET OF 8 STEAK KNIVES",c:"Home",e:"🏠",n:"Use code 4VFOC0QC",dt:"Dec 20",l:"https://www.amazon.com/dp/B07TC8WMPZ",img:"img/B07TC8WMPZ.jpg"},
 {t:"WIFI FINGERPRINT DOOR LOCK SET",c:"Electronics",e:"🔌",n:"Use code 53O5ZGYI",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FMRJDW81",img:"img/B0FMRJDW81.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"HP Film & Slide Scanners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F8D5LXQ3",img:"img/B0F8D5LXQ3.jpg"},
 {t:"Christmas Tree Diamond Painting Kits",c:"Home",e:"🎄",n:"50% off with code 4DM1UZ5Q",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHNMP9GN",img:"img/B0HHNMP9GN.jpg"},
 {t:"Netin 20 in Outdoor Ceiling Fans with Lights",c:"Home",e:"🏠",n:"40% off with code 74EE6GD4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GGZY14MZ",img:"img/B0GGZY14MZ.jpg"},
-{t:"OHFLY Portable Baby Bassinets",c:"Baby",e:"👶",n:"Use code CJP7Y0G0",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DP8S85J9",img:"img/B0DP8S85J9.jpg"},
 ];
