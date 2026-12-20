@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Full Body Bath Pillow for Tub Luxury Bathtub Cushion Christmas Gifts",c:"Home",e:"🎄",n:"50% off with code BP50OFF",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CDL1CBW9",img:"img/B0CDL1CBW9.jpg"},
 {t:"WGHNXT Memory Foam Seat Cushions",c:"Home",e:"🏠",n:"50% off with code IWV73OI6",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GYWBWY9W",img:"img/B0GYWBWY9W.jpg"},
 {t:"Scalloped Non-Slip Kitchen Rugs for Floor, 1-2pcs",c:"Kitchen",e:"🍳",n:"50% off with code RJ76EFMS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H32V9CPC",img:"img/B0H32V9CPC.jpg"},
 {t:"MIHEAL UV LED Black Light Floodlights",c:"Home",e:"🏠",n:"Use code Z0CXW2N4",dt:"Dec 20",l:"https://www.amazon.com/dp/B09VXKNTQL",img:"img/B09VXKNTQL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"EVERFUN Hiking Hydration Backpacks",c:"Home",e:"🏠",n:"Use code HE9M6PD3",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BZ2Z118M",img:"img/B0BZ2Z118M.jpg"},
 {t:"ELEMUse Twin Black Mattress Toppers",c:"Home",e:"🏠",n:"Use code 2QL21ARG",dt:"Dec 16",l:"https://www.amazon.com/dp/B09G3647S2",img:"img/B09G3647S2.jpg"},
 {t:"30PCS Wooden Toddler Play Purse for Little Girl with Pretend Makeup",c:"Baby",e:"👶",n:"40% off with code 57RMULEY",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GBTGZHFF",img:"img/B0GBTGZHFF.jpg"},
-{t:"Remote Control Car for boy Transforming Toy 360° Rotating Christmas",c:"Auto",e:"🎄",n:"50% off with code CUAHNVXZ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VRHF44",img:"img/B0H5VRHF44.jpg"},
 ];
