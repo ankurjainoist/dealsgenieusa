@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ralph Lauren Polo Eau de Toilette - Woody Spicy Cologne for Men",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C9KPBSV2",img:"img/B0C9KPBSV2.jpg"},
 {t:"True Wireless in-Ear Bluetooth",c:"Electronics",e:"🔌",n:"50% off with code 4NPJ4V0T",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9Y2JXZN",img:"img/B0H9Y2JXZN.jpg"},
 {t:"Billie Eilish No. 2 Perfumes",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FC469PC7",img:"img/B0FC469PC7.jpg"},
 {t:"Light Therapy Sun Lamp",c:"Health",e:"💊",n:"Use code U83ENG3V",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY8V6CR3",img:"img/B0GY8V6CR3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Viaptus Retainer Cases (Pink)",c:"Home",e:"🏠",n:"50% off with code AFRW8AQV",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHMR9XVD",img:"img/B0HHMR9XVD.jpg"},
 {t:"LEGO Technic 2 Fast 2 Furious Nissan Skyline GT-R (R34) Car 42210",c:"Auto",e:"🚗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DRW6C13X",img:"img/B0DRW6C13X.jpg"},
 {t:"ASUS Zenbook 14 OLED Laptops",c:"Electronics",e:"🔌",n:"Clip the 41% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HLFG3R9F",img:"img/B0HLFG3R9F.jpg"},
-{t:"Linkind Smart Edison Bulbs",c:"Electronics",e:"🔌",n:"Use code U4KFWTKE",dt:"Dec 16",l:"https://www.amazon.com/dp/B0B87L8JGG",img:"img/B0B87L8JGG.jpg"},
 ];
