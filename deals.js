@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"XSSNVV Red Light Therapy Masks",c:"Beauty",e:"💄",n:"Use code MGY6LJN7",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H1H2RRJQ",img:"img/B0H1H2RRJQ.jpg"},
 {t:"Rihero Flat Sandals Women Dressy Comfortable Slip On Leather Slide",c:"Fashion",e:"👗",n:"Use code XA821CF8",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CNR2X2JD",img:"img/B0CNR2X2JD.jpg"},
 {t:"BISSELL Portable Carpet Cleaners",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0016HF5GK",img:"img/B0016HF5GK.jpg"},
 {t:"360 Photo Booth Machines",c:"Home",e:"🏠",n:"50% off with code RIJSOKUB",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F5BP133Y",img:"img/B0F5BP133Y.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"HP OmniBook X Flip AI Laptops",c:"Electronics",e:"🔌",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HS816FG4",img:"img/B0HS816FG4.jpg"},
 {t:"Wet Ones Singles Antibacterial Hand Wipes, Fresh Scent, 24 ct (6 Pack)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07YP7V4KX",img:"img/B07YP7V4KX.jpg"},
 {t:"Kynstar Golf Training Aids",c:"Home",e:"🏠",n:"50% off with code K1SS8IE3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GY8PS2FY",img:"img/B0GY8PS2FY.jpg"},
-{t:"Silicone Cooking Spoon Spatulas (Grey)",c:"Home",e:"🏠",n:"Use code LGOCR2Z5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H8HFBF6C",img:"img/B0H8HFBF6C.jpg"},
 ];
