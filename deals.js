@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"DRALYTHIO Glutathione Supplement Sticks",c:"Health",e:"💊",n:"Use code P3I6LF4Z",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GYS4YV8R",img:"img/B0GYS4YV8R.jpg"},
 {t:"Ninja Professional Plus Kitchen Systems",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B08559K7CN",img:"img/B08559K7CN.jpg"},
 {t:"Juicy Couture Printed Microfiber Sheet Set, 3-Piece Twin, Butterfly Script",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GWNB6JGD",img:"img/B0GWNB6JGD.jpg"},
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CQ2XNQ79",img:"img/B0CQ2XNQ79.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Phomemo D30 Label Makers",c:"Home",e:"🏠",n:"Use code D0E5XLNQ",dt:"Dec 16",l:"https://www.amazon.com/dp/B08HV3MPFD",img:"img/B08HV3MPFD.jpg"},
 {t:"COZYCOCO Beeswax Bread Bags",c:"Home",e:"🏠",n:"Use code CZMBD899",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GK761Y91",img:"img/B0GK761Y91.jpg"},
 {t:"easy@Home Blood Pressure Monitors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CSSQZLG7",img:"img/B0CSSQZLG7.jpg"},
-{t:"LADYSPOT SpinDuo Electric Bikini Trimmers",c:"Beauty",e:"💄",n:"Use code LADYSPOT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5WQ1GNQ",img:"img/B0H5WQ1GNQ.jpg"},
 ];
