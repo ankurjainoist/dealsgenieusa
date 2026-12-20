@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vest Pants Suits",c:"Fashion",e:"👗",n:"50% off with code R6GO5YAT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DJW6TG1P"},
 {t:"2 Piece Sets for Women Matching Lounge Spring Summer Outfits Casual",c:"Fashion",e:"👗",n:"69% off with code F16AJMHJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HLNWMQPX"},
 {t:"2 Piece Striped Short Lounge Set",c:"Home",e:"🏠",n:"Use code MW7HX27O",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HGFWCF9Y"},
 {t:"JINGUS Ceramic Soup Bowls (Blue & White)",c:"Home",e:"🏠",n:"Use code XLDWQ8N7",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G1BRL1DF",img:"img/B0G1BRL1DF.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Professional Hair Cutting Scissors",c:"Beauty",e:"💄",n:"50% off with code 8D52IA4F",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F614DBVP",img:"img/B0F614DBVP.jpg"},
 {t:"Bosch 300 Series Fully Auto Espresso Machine with Grinder and Steam Wand",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DGWL13JM",img:"img/B0DGWL13JM.jpg"},
 {t:"eKids Pokemon Pikachu Wired Kids Headphones, Adjustable, Stereo Sound, 3.5Mm Jack, Tangle-Free, Volume",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B07CB2C2TK",img:"img/B07CB2C2TK.jpg"},
-{t:"Memory Foam Wedge Seat Cushions",c:"Home",e:"🏠",n:"50% off with code V0EX5MIS",dt:"Dec 16",l:"https://www.amazon.com/dp/B09XV454KL",img:"img/B09XV454KL.jpg"},
 ];
