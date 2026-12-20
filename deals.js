@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fire Truck Toy for Kids 3+, 22-Piece Set with Water Spray & Lights",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HCNSLY1P",img:"img/B0HCNSLY1P.jpg"},
 {t:"Solar Patriotic Garden Gnomes",c:"Home",e:"🏠",n:"50% off with code ISWLQM4Y",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GWCV1V64",img:"img/B0GWCV1V64.jpg"},
 {t:"Satechi Mac Mini Hubs & Stands",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DV6WJ88D",img:"img/B0DV6WJ88D.jpg"},
 {t:"The Beard Club Derma Roller and Biotin Beard Balm Bundle - Mens Grooming Kit with 540 Titanium Microneedle",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC89RRJ5",img:"img/B0HC89RRJ5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Energizer Rugged Bluetooth Speakers",c:"Electronics",e:"🔌",n:"Use code SJHSPKJU",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6B8N77K",img:"img/B0H6B8N77K.jpg"},
 {t:"JLab Go Air Pop Earbuds",c:"Electronics",e:"🔌",n:"Use code HERD2026",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CYNMYHYX",img:"img/B0CYNMYHYX.jpg"},
 {t:"Thymes Kimono Rose Hand Creams",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B002WJHL04",img:"img/B002WJHL04.jpg"},
-{t:"Preserved Red Real Rose With 4 Leaf Clover Necklace,To My Daughter Necklace Flowers Rose Birthday Gifts for",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F5HPJHRH",img:"img/B0F5HPJHRH.jpg"},
 ];
