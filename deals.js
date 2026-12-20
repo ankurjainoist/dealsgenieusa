@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HonestBaby Family Matching Holiday Pajamas 100% Organic Cotton for Men, Women, Kids, Toddlers, Baby Boys",c:"Baby",e:"👶",dt:"Dec 20",l:"https://www.amazon.com/dp/B08L8GHZFH",img:"img/B08L8GHZFH.jpg"},
 {t:"Marsauto HID Xenon Bulbs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2X3J117",img:"img/B0G2X3J117.jpg"},
 {t:"National Tree Company 6.5ft Pre-Lit Norwegian Spruce Christmas Tree",c:"Home",e:"🎄",dt:"Dec 20",l:"https://www.amazon.com/dp/B07GB5G15Y",img:"img/B07GB5G15Y.jpg"},
 {t:"National Tree Company Pre-Lit Artificial Crystal Holy Family Nativity",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B07GB5C4PX",img:"img/B07GB5C4PX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Nabisco Sweet Treats Cookie Variety Pack OREO & CHIPS AHOY!, 30 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B071XHP12B",img:"img/B071XHP12B.jpg"},
 {t:"Klewo iPhone 17 Pro Max Screen Protectors",c:"Home",e:"🏠",n:"50% off with code 4BEGT3RR",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H8D5G3GY",img:"img/B0H8D5G3GY.jpg"},
 {t:"Grand Theft Auto VI: The Album",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HJSSV2WB",img:"img/B0HJSSV2WB.jpg"},
-{t:"Voova Clear Drawer Organizer Trays",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D2Q68L23",img:"img/B0D2Q68L23.jpg"},
 ];
