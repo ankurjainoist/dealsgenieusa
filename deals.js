@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Heavy Duty Toenail CLIPpers",c:"Home",e:"🏠",n:"45% off with code KQY45OFF",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GG9C5KQY",img:"img/B0GG9C5KQY.jpg"},
 {t:"Gerber Organic Fruit Pouches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0090DY3K6",img:"img/B0090DY3K6.jpg"},
 {t:"Seed Daily Multivitamins",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FHYNSJ6M",img:"img/B0FHYNSJ6M.jpg"},
 {t:"Mentos Pure Fresh Sugar Free Gum 10 Pieces (Pack of 10)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GFP5L2FN",img:"img/B0GFP5L2FN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"medicube Rosemary PDRN Korean Hair Care Set - Shampoo, Conditioner & Serum",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GN2BK41M",img:"img/B0GN2BK41M.jpg"},
 {t:"Christmas Cat Jigsaw Puzzle #ad",c:"Pets",e:"🎄",n:"50% off with code VSTFOK9L",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FVL1V2T2",img:"img/B0FVL1V2T2.jpg"},
 {t:"Telescoping Back Scratcher #ad",c:"Home",e:"🏠",n:"60% off with code NO8E32XJ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D69NZ3ZP",img:"img/B0D69NZ3ZP.jpg"},
-{t:"Electric Warming Tray #ad",c:"Home",e:"🏠",n:"50% off with code UAOQTITI",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HCPLDZ41",img:"img/B0HCPLDZ41.jpg"},
 ];
