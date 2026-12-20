@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Anne Klein Bracelet Watches",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B08G1XQ99P",img:"img/B08G1XQ99P.jpg"},
 {t:"Osteo Bi-Flex Ease Mini Tablet Triple Action UC-II Collagen Supplement",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B07CZ5TRT1",img:"img/B07CZ5TRT1.jpg"},
 {t:"Silent Hill 2 (PS5)",c:"Games",e:"🎮",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CMC3C3Z9",img:"img/B0CMC3C3Z9.jpg"},
 {t:"Stoneware Dinnerware Sets for 4",c:"Home",e:"🏠",n:"Use code S4O3UUD7",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H2VJWNJH",img:"img/B0H2VJWNJH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Fragralley Waterproof Winter Dog Coats",c:"Pets",e:"🐾",n:"50% off with code XUNTC2058",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HMRHP6K4",img:"img/B0HMRHP6K4.jpg"},
 {t:"TioyFiuy Bike Lights (4-Pack)",c:"Home",e:"🏠",n:"Use code YMHU7UMD",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HKVSNYDB",img:"img/B0HKVSNYDB.jpg"},
 {t:"Merryking AI Smartwatches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HK871CMH",img:"img/B0HK871CMH.jpg"},
-{t:"100FT Outdoor RGB Eave Lights",c:"Home",e:"🏠",n:"40% off with code 59VLHFE5",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H5VZKN5M",img:"img/B0H5VZKN5M.jpg"},
 ];
