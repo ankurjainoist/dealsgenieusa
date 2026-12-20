@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vibrating Alarm Wristband",c:"Home",e:"🏠",n:"54% off with code 5XFH57U5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HNJZD488",img:"img/B0HNJZD488.jpg"},
 {t:"Parmedu Small Paper Gift Bags with Handles, 6 Colors, 30 Pack",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FNWRWB8H",img:"img/B0FNWRWB8H.jpg"},
 {t:"Electric Warming Trays",c:"Home",e:"🏠",n:"50% off with code 1HKG7QHZ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H54CDDXB",img:"img/B0H54CDDXB.jpg"},
 {t:"Portable food vacuum sealer,Handheld Vacuum Sealer, Compact Food Storage System, 15 Reusable Sous Vide Bags",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FRG2JMR8",img:"img/B0FRG2JMR8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Amazon Echo Spot Smart Alarms",c:"Electronics",e:"🔌",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BFC7WQ6R",img:"img/B0BFC7WQ6R.jpg"},
 {t:"Chillax Baby Monitors with Camera",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHKVPGSG",img:"img/B0FHKVPGSG.jpg"},
 {t:"dev",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B07TYQZPNP",img:"img/B07TYQZPNP.jpg"},
-{t:"Yofidra Magnifying Lamps with Stand",c:"Home",e:"🏠",n:"50% off with code FDJTDD08",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6JMDC6W",img:"img/B0H6JMDC6W.jpg"},
 ];
