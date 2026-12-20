@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3-Wheel Kids Scooters",c:"Kids",e:"🎨",n:"Use code RWLXY1Y3",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HCBMPJPS",img:"img/B0HCBMPJPS.jpg"},
 {t:"Play-Doh TMNT Pizza Playsets",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DNGDRNLS",img:"img/B0DNGDRNLS.jpg"},
 {t:"NERDS Rainbow Gummy Clusters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B08MJRDP7D",img:"img/B08MJRDP7D.jpg"},
 {t:"Light Therapy Lamps",c:"Health",e:"💊",n:"Use code 24SWV2KQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H7CCJWXJ",img:"img/B0H7CCJWXJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Fluffy Faux Rabbit Comforter Set",c:"Home",e:"🏠",n:"40% off with code 4UW6FSLX",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FNZXHK1Z",img:"img/B0FNZXHK1Z.jpg"},
 {t:"Heated Blanket",c:"Home",e:"🏠",n:"40% off with code OC9YLL48",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H6N3VDPP",img:"img/B0H6N3VDPP.jpg"},
 {t:"Ceramic Baking Dishes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GFMX56GC",img:"img/B0GFMX56GC.jpg"},
-{t:"Lighted Musical Christmas Villages",c:"Home",e:"🎄",n:"Use code 8L3L8OK2",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FBWCLL6J",img:"img/B0FBWCLL6J.jpg"},
 ];
