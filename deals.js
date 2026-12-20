@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ms. Rachel Sing & Learn Tractor, Interactive Toy with Sounds & Figure",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GH2SV5Z1",img:"img/B0GH2SV5Z1.jpg"},
 {t:"JBL Tune 680NC (2026): Wireless on-ear Noise Cancelling headphones (Black)",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GV1X9P2J",img:"img/B0GV1X9P2J.jpg"},
 {t:"Rechargeable Magnetic Headlamps",c:"Home",e:"🏠",n:"Use code I9OF678K",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H6MDZT2B",img:"img/B0H6MDZT2B.jpg"},
 {t:"CLIF BAR Protein Energy Bars, Variety Pack, 4 Flavors, 12ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DWHQ3F39",img:"img/B0DWHQ3F39.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Melissa & Doug Wooden Vending Machine Play Set",c:"Toys",e:"🧸",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CLM4KL2Q",img:"img/B0CLM4KL2Q.jpg"},
 {t:"Wireless Induction Speakers",c:"Electronics",e:"🔌",n:"50% off with code 78MGDE2P",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FCFZ7L4T",img:"img/B0FCFZ7L4T.jpg"},
 {t:"Vofolen Samsung Galaxy S26 FE Wallet Cases",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHD1K9P6",img:"img/B0HHD1K9P6.jpg"},
-{t:"Jellyfish Essential Oil DiffUsers",c:"Home",e:"🏠",n:"Use code ORN42S8L",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F21TNKW7",img:"img/B0F21TNKW7.jpg"},
 ];
