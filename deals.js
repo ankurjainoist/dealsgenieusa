@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini 4K WiFi Projectors",c:"Electronics",e:"🔌",n:"Use code H9MCVA9F",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G1GDWL1N",img:"img/B0G1GDWL1N.jpg"},
 {t:"Nature Made Prenatal Multivitamin + Folic Acid Tablets for Women, 250 Count",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B001F1G6SI",img:"img/B001F1G6SI.jpg"},
 {t:"Little Tikes Cozy E-Charging Station with Interactive Lights, Sounds for Pretend Play for Kids, Children",c:"Toys",e:"🧸",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BN4TX47G",img:"img/B0BN4TX47G.jpg"},
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code YX5OZ7Q4",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HTBK2WPQ",img:"img/B0HTBK2WPQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Stageek Electric Pencil Sharpeners",c:"Kids",e:"🎨",n:"Use code L1ZETPQI",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DK6TML61",img:"img/B0DK6TML61.jpg"},
 {t:"loatme Silicone Night Lights",c:"Home",e:"🏠",n:"Use code 7RD2SNSA",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D9JCSXKX",img:"img/B0D9JCSXKX.jpg"},
 {t:"GOOLOO GT160 Tire Inflators",c:"Auto",e:"🚗",n:"43% off with code I233VB37",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FG73LCR9",img:"img/B0FG73LCR9.jpg"},
-{t:"Cordless Handheld Snow Blowers",c:"Home",e:"🏠",n:"Use code 39TEH06N",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HVBS975G",img:"img/B0HVBS975G.jpg"},
 ];
