@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Keurig K-Supreme Gen 2 Customizable Iced & Hot Single Serve Coffee Maker, Warm Stone",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H88C9MD7",img:"img/B0H88C9MD7.jpg"},
 {t:"Ussybaby Musical Crawling Toys",c:"Toys",e:"🧸",n:"Use code XQ19J6Q9",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BX43Z8LV",img:"img/B0BX43Z8LV.jpg"},
 {t:"Ralph Lauren Polo Eau de Toilette - Woody Spicy Cologne for Men",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C9KPBSV2",img:"img/B0C9KPBSV2.jpg"},
 {t:"True Wireless in-Ear Bluetooth",c:"Electronics",e:"🔌",n:"50% off with code 4NPJ4V0T",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9Y2JXZN",img:"img/B0H9Y2JXZN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Bedsure ComfyFleece Orthopedic Dog Couch Bed Large, Cozy Fluffy Side 35",c:"Pets",e:"🐾",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DTH4195V",img:"img/B0DTH4195V.jpg"},
 {t:"Joyroom Portable Power Banks",c:"Home",e:"🏠",n:"Use code HJ0T0SBR",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FX9QCMBL",img:"img/B0FX9QCMBL.jpg"},
 {t:"Viaptus Retainer Cases (Pink)",c:"Home",e:"🏠",n:"50% off with code AFRW8AQV",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHMR9XVD",img:"img/B0HHMR9XVD.jpg"},
-{t:"LEGO Technic 2 Fast 2 Furious Nissan Skyline GT-R (R34) Car 42210",c:"Auto",e:"🚗",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DRW6C13X",img:"img/B0DRW6C13X.jpg"},
 ];
