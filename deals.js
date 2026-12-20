@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Simple Modern Disney Princess Kids Water Bottle & Toddler Cup 14oz",c:"Baby",e:"👶",dt:"Dec 20",l:"https://www.amazon.com/dp/B094W9TGQG",img:"img/B094W9TGQG.jpg"},
 {t:"Trendy Striped Sweaters Lightweight Waffle Knit Tops for Women",c:"Fashion",e:"👗",n:"Use code TXR05OS0",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GZVYN1YN",img:"img/B0GZVYN1YN.jpg"},
 {t:"Wellness Healthy Indulgence Morsels Adult Wet Cat Food, Natural, Protein Rich, Grain Free, Chicken and Salmon",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B01BF15728",img:"img/B01BF15728.jpg"},
 {t:"Woolite Darks Liquid Laundry Detergent for Black Clothes,100 Oz 66 loads",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B004S6C0I2",img:"img/B004S6C0I2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Comfy Cubs Silicone Baby Spoons Set 6-Pack Blush - Flexible Baby Spoons",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GGDKB9R6",img:"img/B0GGDKB9R6.jpg"},
 {t:"Anysun Smart Robot Dogs",c:"Pets",e:"🐾",n:"Use code F13P4M7D",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HDT1NJNW",img:"img/B0HDT1NJNW.jpg"},
 {t:"SensaJoy Baby Fruit Feeders with Teethers",c:"Baby",e:"👶",n:"40% off with code SBZDJKZ3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HKRDGMZD",img:"img/B0HKRDGMZD.jpg"},
-{t:"CAROTE 15-Piece Knife Set, Kitchen Knife Set with Block Sharpener, Cream",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DB7Y69T4",img:"img/B0DB7Y69T4.jpg"},
 ];
