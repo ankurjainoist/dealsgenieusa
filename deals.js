@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Primal Hatch Megalodon Hatching Shark Egg Interactive Toy",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GHBKG64Q",img:"img/B0GHBKG64Q.jpg"},
 {t:"STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Rouge Bows",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HJB42Q2X",img:"img/B0HJB42Q2X.jpg"},
 {t:"Mini Brands Mini Masterpieces Advent Calendar Series 1 By ZURU",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GCGSPB8K",img:"img/B0GCGSPB8K.jpg"},
 {t:"Little Tikes Huge Inflatable Backyard Soccer & Basketball Court for Multiple Kids, Blower with GFCI Plug",c:"Kids",e:"🎨",dt:"Dec 20",l:"https://www.amazon.com/dp/B08L72DR2F",img:"img/B08L72DR2F.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Bedsure Chew Proof Dog Bed for Large Dogs, 35x22 Inch, Black",c:"Pets",e:"🐾",n:"50% off with code 34SUQORT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FYDK7WFM",img:"img/B0FYDK7WFM.jpg"},
 {t:"FliKEZE Back Massagers with Red Light",c:"Health",e:"💊",n:"42% off with code D9FYJ7UT",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GF86PSNH",img:"img/B0GF86PSNH.jpg"},
 {t:"Nature Republic Blue Aloe Calming Mists",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GZT358LB",img:"img/B0GZT358LB.jpg"},
-{t:"Christmas Refrigerator Magnets",c:"Home",e:"🎄",n:"Use code WOWCKKO4",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CLXZDMMT",img:"img/B0CLXZDMMT.jpg"},
 ];
