@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Light Therapy Lamps",c:"Health",e:"💊",n:"Use code 24SWV2KQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H7CCJWXJ",img:"img/B0H7CCJWXJ.jpg"},
 {t:"DUMOS Nightstand with 2 Fabric Drawers, Small Bedside Table for Bedroom",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HMVQDJDR",img:"img/B0HMVQDJDR.jpg"},
 {t:"Kristin Ess Styling Bundle, Hydrating Salon Leave In Conditioner Spray for Strength + Shine - Lightweight",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FK7QJMGX",img:"img/B0FK7QJMGX.jpg"},
 {t:"Monster Jam SmashBot Playset with Exclusive 1:64 Scale Truck",c:"Auto",e:"🚗",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DTBZR5YX",img:"img/B0DTBZR5YX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lighted Musical Christmas Villages",c:"Home",e:"🎄",n:"Use code 8L3L8OK2",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FBWCLL6J",img:"img/B0FBWCLL6J.jpg"},
 {t:"This is the Ass of a Killer Bella, Funny Humorous Office Coffee Mug",c:"Kitchen",e:"🍳",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GVJRGRLY",img:"img/B0GVJRGRLY.jpg"},
 {t:"Long Sleeve Ribbed Tops",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CYZLWNL6",img:"img/B0CYZLWNL6.jpg"},
-{t:"Womens Fuzzy Slippers",c:"Fashion",e:"👗",n:"Use code AAA9092",dt:"Dec 16",l:"https://www.amazon.com/dp/B0C853F7JX",img:"img/B0C853F7JX.jpg"},
 ];
