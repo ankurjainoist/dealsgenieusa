@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WIFI FINGERPRINT DOOR LOCK SET",c:"Electronics",e:"🔌",n:"Use code 53O5ZGYI",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FMRJDW81",img:"img/B0FMRJDW81.jpg"},
 {t:"MagSafe 3-in-1 Wireless Chargers",c:"Electronics",e:"🔌",n:"Use code LWMSVBU1",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GT949V5P",img:"img/B0GT949V5P.jpg"},
 {t:"Vibration Plate Exercise Machine",c:"Home",e:"🏠",n:"50% off with code V9199P5Y",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F8R1HYVZ",img:"img/B0F8R1HYVZ.jpg"},
 {t:"CINCOM Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code TXGZEZTQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BNKBTFJM",img:"img/B0BNKBTFJM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"OHFLY Portable Baby Bassinets",c:"Baby",e:"👶",n:"Use code CJP7Y0G0",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DP8S85J9",img:"img/B0DP8S85J9.jpg"},
 {t:"Campbell’s Chunky Soup, Spicy Chicken & Sausage Gumbo Soup, 15.25 oz Microwavable Bowl (Case of 8)",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0CT625899",img:"img/B0CT625899.jpg"},
 {t:"BESTEK Car Power Adapters",c:"Auto",e:"🚗",n:"Use code PLD4DWXH",dt:"Dec 16",l:"https://www.amazon.com/dp/B003YJ8TVQ",img:"img/B003YJ8TVQ.jpg"},
-{t:"Starbucks Peppermint Mocha Pods",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GS9C74W6",img:"img/B0GS9C74W6.jpg"},
 ];
