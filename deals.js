@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bezgar RC Boats (Red)",c:"Home",e:"🏠",n:"40% off with code H1Q9QVRR",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DBLFXX37",img:"img/B0DBLFXX37.jpg"},
 {t:"KUZARO Pedal Resistance Bands",c:"Home",e:"🏠",n:"Use code 7F41AG2J",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FZG3NSBL",img:"img/B0FZG3NSBL.jpg"},
 {t:"Massage Guns with Heat & Cold",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQ5PLP9Y",img:"img/B0FQ5PLP9Y.jpg"},
 {t:"Google Fitbit Inspire 3 Smartwatches",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0B5F9SZW7",img:"img/B0B5F9SZW7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Vinyl Record Shelf Wall Mount,Record Album Display Holder,6 Pack",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DMZNVVH2",img:"img/B0DMZNVVH2.jpg"},
 {t:"Loyparner Christmas Goose Outfits",c:"Home",e:"🎄",n:"50% off with code NXXM17YZ",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FR9LDQKP",img:"img/B0FR9LDQKP.jpg"},
 {t:"Wide Braid Headband with Teeth Synthetic Hair Braid Headband Hair Band Plaited Hairband For Women (Brunette",c:"Beauty",e:"💄",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DFW9QCRR",img:"img/B0DFW9QCRR.jpg"},
-{t:"Amazon Grocery, Complete Mashed Potatoes, Homestyle Buttery, 4 oz",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GXVZWVMC",img:"img/B0GXVZWVMC.jpg"},
 ];
