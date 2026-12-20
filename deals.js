@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rapoo MT760 Pro Wireless Mice",c:"Home",e:"🏠",n:"Use code SGRNLY0A",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F1YHS5T1",img:"img/B0F1YHS5T1.jpg"},
 {t:"Hammered Ceramic Dinnerware Sets",c:"Home",e:"🏠",n:"Use code IHX5QOG8",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GHY8BTWN",img:"img/B0GHY8BTWN.jpg"},
 {t:"Berkshire Reversible Microfiber Comforter Sets",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GGHJ44VW",img:"img/B0GGHJ44VW.jpg"},
 {t:"Apple 3-in-1 Wireless Charging Stations (Silver)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F9PDBDSS",img:"img/B0F9PDBDSS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Winter Holiday Wreaths",c:"Home",e:"🏠",n:"50% off with code B7QU92X2",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HN7RRLM3",img:"img/B0HN7RRLM3.jpg"},
 {t:"roborock F25 Ultra Steam Wet Dry Vacuum Mop, 356°F Steam, 187°F Hot Water",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FHHRXJ56",img:"img/B0FHHRXJ56.jpg"},
 {t:"Cuisinart Coffee Maker, Programmable, 14-Cup Glass Carafe, DCC-3200",c:"Kitchen",e:"🍳",dt:"Dec 16",l:"https://www.amazon.com/dp/B00MVWGQX0",img:"img/B00MVWGQX0.jpg"},
-{t:"hahaland Baby Sensory Toys 6-12 Months Montessori Toys 1 Year Old Play Food",c:"Baby",e:"👶",dt:"Dec 16",l:"https://www.amazon.com/dp/B0DMVXR942",img:"img/B0DMVXR942.jpg"},
 ];
