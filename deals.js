@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Freeman 14 Piece Love To Mask Variety Pack, Face Masks",c:"Beauty",e:"💄",dt:"Dec 20",l:"https://www.amazon.com/dp/B092LL4FXX",img:"img/B092LL4FXX.jpg"},
 {t:"Finish Ultimate Quantum Dishwasher Pods, Dish Detergent, Fresh Scent, 70ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G3C95X54",img:"img/B0G3C95X54.jpg"},
 {t:"LEGO Christmas Table Decoration 40743",c:"Toys",e:"🎄",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DRW88QG9",img:"img/B0DRW88QG9.jpg"},
 {t:"Bathroom Floating Shelves for Wall (Brown, Set of 2, 15.7 in)",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B094FPRBQ6",img:"img/B094FPRBQ6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dreame LED Light Strips",c:"Home",e:"🏠",n:"Use code DMLIGHT50",dt:"Dec 16",l:"https://www.amazon.com/dp/B0G91X587J",img:"img/B0G91X587J.jpg"},
 {t:"Yeego 15-Inch Beverage Refrigerators",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HRZ27BV7",img:"img/B0HRZ27BV7.jpg"},
 {t:"Party Sweets Hanukkah Buttermints",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0BK2XG7BM",img:"img/B0BK2XG7BM.jpg"},
-{t:"Wooden Baby Playpen",c:"Baby",e:"👶",n:"40% off with code 55YXWL12151",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H2RNDYXR",img:"img/B0H2RNDYXR.jpg"},
 ];
