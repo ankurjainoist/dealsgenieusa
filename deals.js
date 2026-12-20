@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Summer 2027 Casual Maxi Dresses Lightweight Short Sleeve Dress",c:"Fashion",e:"👗",n:"63% off with code 60CIXUDG",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DHWXK1WJ",img:"img/B0DHWXK1WJ.jpg"},
 {t:"Women Summer Strapless Bodycon Formal Cocktail Wedding Guest Dress",c:"Fashion",e:"👗",n:"69% off with code 50SIUPWX",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HDNHVVXJ",img:"img/B0HDNHVVXJ.jpg"},
 {t:"Front Closure Jelly Bras for Women, Wireless Mesh V-Neck Bra",c:"Fashion",e:"👗",n:"50% off with code CPZMTYE0",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HD6S7LF6",img:"img/B0HD6S7LF6.jpg"},
 {t:"6Pcs Christmas Drawstring Gift Bags 20x16/12x16 in Assorted Sizes",c:"Home",e:"🎄",n:"40% off with code JEEVKCR5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DFGTMHGV",img:"img/B0DFGTMHGV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"3-in-1 Trash Bag Dispensers",c:"Home",e:"🏠",n:"Use code U2R4XEHL",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HLDZ6QT9",img:"img/B0HLDZ6QT9.jpg"},
 {t:"Wooden Peg Puzzles for Toddlers 2-4, 6 Pack Educational Peg Puzzles Montessori Toys, Learning Puzzles for",c:"Baby",e:"👶",n:"40% off with code T16F6A5Z",dt:"Dec 16",l:"https://www.amazon.com/dp/B0D4M3N63R",img:"img/B0D4M3N63R.jpg"},
 {t:"URATOT Winter Warm Sets Knitted Scarf Beanie Pompom Hat Touch Screen Gloves and Winter Ear Warmer Set for Men",c:"Fashion",e:"👗",dt:"Dec 16",l:"https://www.amazon.com/dp/B09Z21PHP8",img:"img/B09Z21PHP8.jpg"},
-{t:"Bissell CleanView Max Allergen Upright Vacuum, 4377",c:"Home",e:"🏠",dt:"Dec 16",l:"https://www.amazon.com/dp/B0GFXNFHNP",img:"img/B0GFXNFHNP.jpg"},
 ];
