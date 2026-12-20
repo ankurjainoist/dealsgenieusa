@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Colibri Butane Refill Cans",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B00A8MRW2E",img:"img/B00A8MRW2E.jpg"},
 {t:"Musical Toddler Ball Drop Montessori Toy",c:"Baby",e:"👶",n:"50% off with code XR04GR4B",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F5W5R4TM",img:"img/B0F5W5R4TM.jpg"},
 {t:"Christmas Throw Blanket for Couch",c:"Home",e:"🎄",n:"60% off with code UBES1SK1",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CBNBZGQK",img:"img/B0CBNBZGQK.jpg"},
 {t:"Smart Watch for Women, Bluetooth Calling, Alexa built-in, iOS Android",c:"Electronics",e:"🔌",n:"60% off with code 0U5DDM65",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GL21PPL3",img:"img/B0GL21PPL3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Senvok Emergency First Aid Kits",c:"Home",e:"🏠",n:"Use code OCH85Z6R",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FW3NHXKZ",img:"img/B0FW3NHXKZ.jpg"},
 {t:"Marc Jacobs Daisy Wild Eau de Parfum - Adventurous Floral Women’s Perfume - With Notes of Banana Blossom",c:"Beauty",e:"💄",dt:"Dec 16",l:"https://www.amazon.com/dp/B0H8ZZKMBD",img:"img/B0H8ZZKMBD.jpg"},
 {t:"HP Film & Slide Scanners",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 16",l:"https://www.amazon.com/dp/B0F8D5LXQ3",img:"img/B0F8D5LXQ3.jpg"},
-{t:"Christmas Tree Diamond Painting Kits",c:"Home",e:"🎄",n:"50% off with code 4DM1UZ5Q",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HHNMP9GN",img:"img/B0HHNMP9GN.jpg"},
 ];
