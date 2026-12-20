@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Phydge Portable Bottle Warmers",c:"Kitchen",e:"🍳",n:"Use code KV7QQFD8",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HVBY6NHX",img:"img/B0HVBY6NHX.jpg"},
 {t:"Coffee Gator Moka Pot Aluminum - 6 Cup, 12oz Stovetop Espresso Maker",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B07DW1J5BV",img:"img/B07DW1J5BV.jpg"},
 {t:"Shower Filters with 25 Stages (Gold)",c:"Home",e:"🏠",n:"Use code U6OE0VHM",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FMJJWGJK",img:"img/B0FMJJWGJK.jpg"},
 {t:"KIRUNDO Cardigan Sweaters for Women 2026 Fall Knit Jackets",c:"Fashion",e:"👗",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DBPSF545",img:"img/B0DBPSF545.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"WHALL Full Touch Screen Toaster 4 Slice, Smart",c:"Electronics",e:"🔌",n:"Use code 9Y09SWKU",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HSQWMPCJ",img:"img/B0HSQWMPCJ.jpg"},
 {t:"LongBay Womens Slipper Boots Warm Winter Gift",c:"Fashion",e:"👗",n:"Use code HMRUS028",dt:"Dec 16",l:"https://www.amazon.com/dp/B07WJB98ST",img:"img/B07WJB98ST.jpg"},
 {t:"Electric Christmas Train Set Battery-Powered Toy Train",c:"Electronics",e:"🎄",n:"Use code 0YA0GL69",dt:"Dec 16",l:"https://www.amazon.com/dp/B0HQGVKF8X",img:"img/B0HQGVKF8X.jpg"},
-{t:"Cordless Leg Air Compression Massager with Heat",c:"Health",e:"💊",n:"Use code 2LJY88OS",dt:"Dec 16",l:"https://www.amazon.com/dp/B0FCMG99M2",img:"img/B0FCMG99M2.jpg"},
 ];
