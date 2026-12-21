@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Heated Socks 2 Pack",c:"Home",e:"🏠",n:"50% off with code X7M7BNXM",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G1Y53S5L",img:"img/B0G1Y53S5L.jpg"},
 {t:"Compression Socks",c:"Health",e:"💊",n:"60% off with code 7GOX3WAW",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GTT3MYS2",img:"img/B0GTT3MYS2.jpg"},
 {t:"Travel Jewelry Organizer Case",c:"Fashion",e:"👗",n:"50% off with code 4SHXSFOU",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FBWKJH78",img:"img/B0FBWKJH78.jpg"},
 {t:"Wallet for Men",c:"Home",e:"🏠",n:"50% off with code WNFFC0TW",dt:"Dec 21",l:"https://www.amazon.com/dp/B09M3Z63QP",img:"img/B09M3Z63QP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AI Kids Digital Cameras with WiFi",c:"Electronics",e:"🔌",n:"Use code BK2FPO6A",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HJ7WGMCX",img:"img/B0HJ7WGMCX.jpg"},
 {t:"AMAZINGthing iPhone Cases (Clear)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FNDV7CFK",img:"img/B0FNDV7CFK.jpg"},
 {t:"Russell Athletic Men’s Pullover Hoodie, Moisture Wicking Dri-Power Fleece",c:"Fashion",e:"👗",dt:"Dec 17",l:"https://www.amazon.com/dp/B004IZYF90",img:"img/B004IZYF90.jpg"},
-{t:"Every Man Jack Antiperspirant Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HM2FQP62",img:"img/B0HM2FQP62.jpg"},
 ];
