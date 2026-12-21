@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LISEN Retractable Car Chargers",c:"Auto",e:"🚗",n:"Use code LL7C8UIZ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DQJ6LWLR",img:"img/B0DQJ6LWLR.jpg"},
 {t:"Vancasso Ceramic Kitchen Canisters",c:"Kitchen",e:"🍳",n:"50% off with code H9BFSTVQ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0B79JG2BL",img:"img/B0B79JG2BL.jpg"},
 {t:"Dreamon Walking Robot Puppies",c:"Home",e:"🏠",n:"Use code PYUGVNY1",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GQSW9J38",img:"img/B0GQSW9J38.jpg"},
 {t:"Veise Smart Door Locks",c:"Electronics",e:"🔌",n:"Use code TVG52ZDO",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FMS4R372",img:"img/B0FMS4R372.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LC-dolida Open-Ear CLIP-On Earbuds",c:"Electronics",e:"🔌",n:"Use code BGSNCPAB",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HN7FFKLH",img:"img/B0HN7FFKLH.jpg"},
 {t:"Baby Boys Girls Winter Coats",c:"Baby",e:"👶",n:"Use code I6IS6ANL",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CDWPDC58",img:"img/B0CDWPDC58.jpg"},
 {t:"Apple AirPods Pro 3",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FQFB8FMG",img:"img/B0FQFB8FMG.jpg"},
-{t:"SEYTUFU Montessori Busy Boards",c:"Home",e:"🏠",n:"Use code BIG50CODE",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G1C9JKR1",img:"img/B0G1C9JKR1.jpg"},
 ];
