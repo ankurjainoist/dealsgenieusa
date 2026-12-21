@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NeilMed Eustachi Eustachian Tube Exerciser for Ear Pressure",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BT8GCZGD",img:"img/B0BT8GCZGD.jpg"},
 {t:"Wooden Step Stools",c:"Home",e:"🏠",n:"Use code 66O37TTB",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H5J96YPY",img:"img/B0H5J96YPY.jpg"},
 {t:"Touchland Peanuts Hand Sanitizers",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GV693J4T",img:"img/B0GV693J4T.jpg"},
 {t:"GORGLITTER Off-Shoulder Dresses",c:"Fashion",e:"👗",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GSQXZXZN",img:"img/B0GSQXZXZN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"YEQOO Kids Smart Phones (Blue)",c:"Electronics",e:"🔌",n:"Use code 9X22YXX1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G3W3HGDN",img:"img/B0G3W3HGDN.jpg"},
 {t:"SAPITAL Drop Safes",c:"Home",e:"🏠",n:"Use code 9A08BUT6",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CRGYG4C7",img:"img/B0CRGYG4C7.jpg"},
 {t:"MiroPure Curling Iron Wands (Pink)",c:"Home",e:"🏠",n:"48% off with code UOS7QFZQ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FJL5BTBZ",img:"img/B0FJL5BTBZ.jpg"},
-{t:"WestinghoUse Roku TV Projectors",c:"Electronics",e:"🔌",n:"Use code WH3Q10IS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMGQ6ZV",img:"img/B0HHMGQ6ZV.jpg"},
 ];
