@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Summer Tank Tops for Women",c:"Fashion",e:"👗",n:"74% off with code 50EHPLNT",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HDCCCLWF",img:"img/B0HDCCCLWF.jpg"},
 {t:"Shooting Games Toys Moving Target Set",c:"Toys",e:"🧸",n:"Use code 3S0M9UN3",dt:"Dec 21",l:"https://www.amazon.com/dp/B093KMSXH3",img:"img/B093KMSXH3.jpg"},
 {t:"Womens Lounge Sets",c:"Fashion",e:"👗",n:"67% off with code 23RUDZ86",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HNWKY112",img:"img/B0HNWKY112.jpg"},
 {t:"Womens Halter Neck Dresses",c:"Fashion",e:"👗",n:"65% off with code IGKE0SRM",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HQN4QYVS",img:"img/B0HQN4QYVS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mud Pie Candy Cane LED Photo Frames",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H1NZ85CC",img:"img/B0H1NZ85CC.jpg"},
 {t:"Baseus USB-C Fast Charging Cables",c:"Electronics",e:"🔌",n:"Use code K6Z7IEXK",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CZD5MNKT",img:"img/B0CZD5MNKT.jpg"},
 {t:"AOCHUAN Smart XE Phone Gimbals",c:"Electronics",e:"🔌",n:"Use code VRWL8GNS",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CKBPV5JD",img:"img/B0CKBPV5JD.jpg"},
-{t:"5% Minoxidil Hair Regrowth Kits",c:"Beauty",e:"💄",n:"Use code MINOX50OFF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GSKJ84CY",img:"img/B0GSKJ84CY.jpg"},
 ];
