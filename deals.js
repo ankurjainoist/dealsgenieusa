@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ZONIVC Red Light Therapy Neck Massagers",c:"Health",e:"💊",n:"Use code WNRWWKL6",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HMBY61TP",img:"img/B0HMBY61TP.jpg"},
 {t:"Smart Watches for Women",c:"Electronics",e:"🔌",n:"Use code SK8RDDRC",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HP1NQ99M",img:"img/B0HP1NQ99M.jpg"},
 {t:"Weighted Heating Pads for Pain Relief",c:"Home",e:"🏠",n:"40% off with code GQAM8MWR",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FRRTYPGT",img:"img/B0FRRTYPGT.jpg"},
 {t:"Coop Home Goods Maternity Pillows",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BGT4XYHR",img:"img/B0BGT4XYHR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Filtered Rain Shower Head with Handheld Combo High Pressure 12 Rainfall Shower Heads & Hidden Detachable Wand",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H9QRSWH3",img:"img/B0H9QRSWH3.jpg"},
 {t:"Energizer AAA Alkaline Batteries",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B09RTVN5GN",img:"img/B09RTVN5GN.jpg"},
 {t:"Calvin Klein Womens Bubble Lamb Organization Satchel Handbag",c:"Fashion",e:"👗",dt:"Dec 17",l:"https://www.amazon.com/dp/B097NMKCXY",img:"img/B097NMKCXY.jpg"},
-{t:"Gatorade Thirst Quencher Sports Drink, Variety Pack, 20oz Bottles, 12 Pack, Electrolytes for Rehydration",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B00HC767P6",img:"img/B00HC767P6.jpg"},
 ];
