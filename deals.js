@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Monster Persona 5th ANC-Wireless Bluetooth Over-Ear Headphones with Microphone, 70H Playtime, Foldable",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FSKRH8ML",img:"img/B0FSKRH8ML.jpg"},
 {t:"Tribesigns 3x5 Christmas Rug for Bedroom, Non-Slip Washable Small Entryway Bathroom Area Rugs, Low Pile Soft",c:"Home",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HBKDZYT3",img:"img/B0HBKDZYT3.jpg"},
 {t:"Cheetos 2 Ounce (Pack of 64)",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B000R7TE9Y",img:"img/B000R7TE9Y.jpg"},
 {t:"CUSHIONAIRE Hana Cork Footbed Clogs for Women, Adjustable Buckle Clog Mules",c:"Fashion",e:"👗",dt:"Dec 21",l:"https://www.amazon.com/dp/B08Z7GGFBX",img:"img/B08Z7GGFBX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Radio Flyer Delivery Vans",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BSVGFS6B",img:"img/B0BSVGFS6B.jpg"},
 {t:"MAREE Hair Oil Serums",c:"Beauty",e:"💄",n:"Use code MARSAVING20",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FGXG294L",img:"img/B0FGXG294L.jpg"},
 {t:"Stranger Things Varsity Zip Up Bomber Jacket Big Kid to Adult Sizes (10-12 - X-Large)",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G4N8W1KR",img:"img/B0G4N8W1KR.jpg"},
-{t:"Bimiti Soundproof Acoustic Blankets",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR4SFCM7",img:"img/B0GR4SFCM7.jpg"},
 ];
