@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GuruNanda Natural Top Blend Essential Oils Set, 6x10 mL Each",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B07CSFM3VH",img:"img/B07CSFM3VH.jpg"},
 {t:"Adidas Vibes Get Comfy Eau de Parfum 1.6 fl oz (Pack of 1), Notes of Amber Floral, Mandarin, and Vanilla",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0D681TMR1",img:"img/B0D681TMR1.jpg"},
 {t:"Push Pop Gummy Roll Christmas Variety Pack, 8 Count, Candy Party Favors",c:"Grocery",e:"🎄",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0839Y1DWZ",img:"img/B0839Y1DWZ.jpg"},
 {t:"HOVERAir X1 PROMAX Cycling Combo, 8K Action Flying Camera, Foldable Drone",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DGTC2HF8",img:"img/B0DGTC2HF8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Arboleaf Smart Scales with Tape Measure",c:"Electronics",e:"🔌",n:"50% off with code QMRBFS0F",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DZCM7NSJ",img:"img/B0DZCM7NSJ.jpg"},
 {t:"65W USB-C Fast Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HH8VG13V",img:"img/B0HH8VG13V.jpg"},
 {t:"MANSCAPED Power Shave Gels",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DG9PVTC5",img:"img/B0DG9PVTC5.jpg"},
-{t:"Melissa & Doug Blockables Town Connectable Wooden Building Blocks",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D7NKNJDG",img:"img/B0D7NKNJDG.jpg"},
 ];
