@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kitchen Knife Set, 15 Piece Knife Block Set with Built-In Sharpener",c:"Kitchen",e:"🍳",n:"68% off with code 5OJJ71LR",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HL92FD9H",img:"img/B0HL92FD9H.jpg"},
 {t:"Melissa & Doug Play Money Set - Educational Toy with Paper Bills and Plastic Coins (50 of Each Denomination)",c:"Toys",e:"🧸",dt:"Dec 21",l:"https://www.amazon.com/dp/1223080439",img:"img/1223080439.jpg"},
 {t:"CVLIFE Fixed Blade Camping Knives",c:"Tools",e:"🔧",n:"Use code H55WH5MF",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FVFG15C5",img:"img/B0FVFG15C5.jpg"},
 {t:"COOSHADE Pop Up Canopy Tents",c:"Home",e:"🏠",n:"Clip the 46% coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B08L7NJKH5",img:"img/B08L7NJKH5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Wooden Train Set, Magnetic Pink Unicorn Toys Train Track",c:"Toys",e:"🧸",n:"50% off with code C6T3UZVQ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR43D36M",img:"img/B0GR43D36M.jpg"},
 {t:"Papablic Glass Breastmilk Pitchers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GVCLPZT2",img:"img/B0GVCLPZT2.jpg"},
 {t:"3 Pack Pee Pads & Puppy Blanket",c:"Pets",e:"🐾",n:"50% off with code TCU6WZW0",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HB4PS45V",img:"img/B0HB4PS45V.jpg"},
-{t:"Thymes Electric Oil DiffUser Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B08CVRZJQZ",img:"img/B08CVRZJQZ.jpg"},
 ];
