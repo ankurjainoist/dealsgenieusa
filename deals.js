@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Body Shop Body Butter Trio 3-Piece Travel Size Moisturizing Set",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GP1GPG6M",img:"img/B0GP1GPG6M.jpg"},
 {t:"Haruharu Wonder Glow Trial Kits",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FSCD86D3",img:"img/B0FSCD86D3.jpg"},
 {t:"Electric Nail CLIPpers",c:"Beauty",e:"💄",n:"Use code KYDSVUMZ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FQVDLZLZ",img:"img/B0FQVDLZLZ.jpg"},
 {t:"Bepuo 2-Tier Egg Holders",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HFF81F95",img:"img/B0HFF81F95.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Tnight Motion Sensor Ceiling Lights",c:"Home",e:"🏠",n:"Use code ZBBJ89K9",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HD6KWZ6T",img:"img/B0HD6KWZ6T.jpg"},
 {t:"Maple Leaf String Lights Thanksgiving Decorations, Fall Garland Lights String with 35 LED Orange Yellow Green",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D56M66K1",img:"img/B0D56M66K1.jpg"},
 {t:"Jinbla Interactive Cat Ferris Wheels (Pink)",c:"Pets",e:"🐾",n:"50% off with code RKW0Z43M",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H1N9VTM1",img:"img/B0H1N9VTM1.jpg"},
-{t:"Orthotic Arch Support Insoles",c:"Home",e:"🏠",n:"Use code OG9PPSQY",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H82NS522",img:"img/B0H82NS522.jpg"},
 ];
