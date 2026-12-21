@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Karaoke Machines for Kids",c:"Kids",e:"🎨",n:"40% off with code 7OETD4Z9",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3ZYM6SZ",img:"img/B0H3ZYM6SZ.jpg"},
 {t:"SNOWER Ski/Snowboard Goggles",c:"Home",e:"🏠",n:"Use code 58M7QOQ6",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H87PZFK9",img:"img/B0H87PZFK9.jpg"},
 {t:"Karsyon Bible Bag Covers",c:"Home",e:"🏠",n:"50% off with code PCGK07V5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FSKJ4NKF",img:"img/B0FSKJ4NKF.jpg"},
 {t:"Colorful Calming Corner Posters",c:"Home",e:"🏠",n:"Use code S18DPQJ3",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CXZ2VS1D",img:"img/B0CXZ2VS1D.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"tarte maracuja juicy lip & cheek shift – pH-Powered Lip Gloss Balm with Vitamin E & Hyaluronic Acid for",c:"Health",e:"💊",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DPDP7LQ2",img:"img/B0DPDP7LQ2.jpg"},
 {t:"Cedar Christmas Tree Stakes",c:"Home",e:"🎄",n:"50% off with code 0YS3P0A5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HR9B1JQK",img:"img/B0HR9B1JQK.jpg"},
 {t:"Kenneth Cole Black All Over Body Spray for Men, 6.0 Fl. Oz",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B00RZUO1W6",img:"img/B00RZUO1W6.jpg"},
-{t:"Drunk Elephant Lippe Balm - 3.7 g/.13 oz - Nourishing Lip Balm - Clean Clinical Skincare - Cruelty-Free -",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CN3QNN3T",img:"img/B0CN3QNN3T.jpg"},
 ];
