@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Baby Wipe Warmers",c:"Baby",e:"👶",n:"75% off with code 9JUS2WNZ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HTSZCPFP",img:"img/B0HTSZCPFP.jpg"},
 {t:"LED Drawing Board Set",c:"Home",e:"🏠",n:"50% off with code KHDHKRV7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H1FW2NGL",img:"img/B0H1FW2NGL.jpg"},
 {t:"Cordless Vacuum Cleaner Set",c:"Home",e:"🏠",n:"Use code 49JO88SM",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H5BWNXMJ",img:"img/B0H5BWNXMJ.jpg"},
 {t:"XpiriLab Sealed Bearing Bike Pedals",c:"Home",e:"🏠",n:"40% off with code KNR0Z7XA",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FKNF83MJ",img:"img/B0FKNF83MJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AMANEER RGB Outdoor LED Lights",c:"Home",e:"🏠",n:"50% off with code V0VCM8D5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HC7CM7Z3",img:"img/B0HC7CM7Z3.jpg"},
 {t:"Personalized Knit Christmas Stockings",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0B8YYCHRW",img:"img/B0B8YYCHRW.jpg"},
 {t:"Melissa & Doug Forest Friends Touch & Feel Wooden Puzzle, 5-Piece Chunky Toddler Puzzles with Animals &",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FJV13V7Y",img:"img/B0FJV13V7Y.jpg"},
-{t:"NUKALO Reusable K Cups (4 Pack)",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GJS4N5XY",img:"img/B0GJS4N5XY.jpg"},
 ];
