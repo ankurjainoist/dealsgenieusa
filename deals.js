@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wonderful Fluffy Queen Comforter Sets",c:"Home",e:"🏠",n:"40% off with code YFK36MG5",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FNZXHK1Z",img:"img/B0FNZXHK1Z.jpg"},
 {t:"LAURA GELLER NEW YORK Tuscan Sun Perfume - Full Size - 1.69 Fl. Oz",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H8DYYHV6",img:"img/B0H8DYYHV6.jpg"},
 {t:"LAURA GELLER Ideal Fix Eye Concealer for Mature Skin - Fair",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B09TMBX1V3",img:"img/B09TMBX1V3.jpg"},
 {t:"Billie Eilish Eau de Parfum Perfume for Women",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BTQSVR7B",img:"img/B0BTQSVR7B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BLACK+DECKER Rice Cookers",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B016Y8JSK4",img:"img/B016Y8JSK4.jpg"},
 {t:"ADMD Sweet Romantic Perfumes",c:"Beauty",e:"💄",n:"Use code TKQR5521",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FZ1WZ96S",img:"img/B0FZ1WZ96S.jpg"},
 {t:"Taco Cat Holiday Card Games",c:"Pets",e:"🐾",dt:"Dec 17",l:"https://www.amazon.com/dp/B07TWBS42T",img:"img/B07TWBS42T.jpg"},
-{t:"Vacuum Storage Bags with Pump",c:"Home",e:"🏠",n:"50% off with code HTTX7FDV",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FQNJ7Q7R",img:"img/B0FQNJ7Q7R.jpg"},
 ];
