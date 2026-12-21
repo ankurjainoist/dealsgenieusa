@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Barbie DreamhoUses",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FXYDLXXG",img:"img/B0FXYDLXXG.jpg"},
 {t:"e.l.f. SKIN Holy Hydration! Hydrated Ever After Mini Kit",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B08T7DSZYD",img:"img/B08T7DSZYD.jpg"},
 {t:"National Geographic Crystal Tree Growing Science Craft Kit for Ages 8-12",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BHTVH1LC",img:"img/B0BHTVH1LC.jpg"},
 {t:"Bluetooth Beanie Hat with Light",c:"Electronics",e:"🔌",n:"50% off with code 4F33ZLR8",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FBWHFW8F",img:"img/B0FBWHFW8F.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"86-Piece Acrylic Painting Kit",c:"Home",e:"🏠",n:"50% off with code 8NAIW229",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FCFJJSVX",img:"img/B0FCFJJSVX.jpg"},
 {t:"Waterproof Motion Sensor Shower Lights",c:"Home",e:"🏠",n:"Use code QKKBH9OX",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HTP1GV6H",img:"img/B0HTP1GV6H.jpg"},
 {t:"Nose Wax Kits",c:"Home",e:"🏠",n:"Use code EXDLV3E6",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHJ8JH2C",img:"img/B0HHJ8JH2C.jpg"},
-{t:"Kingstone Toddler Utensil Sets",c:"Baby",e:"👶",n:"47% off with code 799BABYSPOON",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H2HMHW46",img:"img/B0H2HMHW46.jpg"},
 ];
