@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Men Linen Suit 3 Piece Vintage Retro Wedding Suits Slim Fit Tuxedo",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B097SX5HQV",img:"img/B097SX5HQV.jpg"},
 {t:"hand2mind See My Feelings Mirror, Feelings and Emotions Toys",c:"Toys",e:"🧸",dt:"Dec 21",l:"https://www.amazon.com/dp/B07YCQNNLM",img:"img/B07YCQNNLM.jpg"},
 {t:"Barbie The Movie Ken Collectible Dolls, 4 Hours Later Campfire Scene from Movie, Wearing Beach Fashions",c:"Toys",e:"🧸",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GXWP63YJ",img:"img/B0GXWP63YJ.jpg"},
 {t:"LAURA GELLER Kajal Longwear Mascara – Black & Brown Duo – Lengthen & Define",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FMHTV83P",img:"img/B0FMHTV83P.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"KAWAHOME Sherpa Fleece Throws",c:"Home",e:"🏠",n:"Clip the 60% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B078XR41ZN",img:"img/B078XR41ZN.jpg"},
 {t:"Innerking Ski Goggles",c:"Home",e:"🏠",n:"Use code 8HVBYCUU",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FJLR5PRL",img:"img/B0FJLR5PRL.jpg"},
 {t:"Mud Pie Black Marble Dip Trays",c:"Home",e:"🏠",n:"Clip the 41% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CN853MK8",img:"img/B0CN853MK8.jpg"},
-{t:"Ninja Blast Portable Blenders",c:"Kitchen",e:"🍳",dt:"Dec 17",l:"https://www.amazon.com/dp/B0C2FRWBD6",img:"img/B0C2FRWBD6.jpg"},
 ];
