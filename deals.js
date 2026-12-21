@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Women Criss Cross Waist Maxi Dress Casual Elegant",c:"Fashion",e:"👗",n:"65% off with code IGGA6SX1",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HN45M8QJ",img:"img/B0HN45M8QJ.jpg"},
 {t:"Science STEM Kits--41 or 66 Pcs",c:"Home",e:"🏠",n:"50% off with code 5RFWEDQF",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FGNTYYY2",img:"img/B0FGNTYYY2.jpg"},
 {t:"Silicone Sink Protector Mats",c:"Home",e:"🏠",n:"Use code IAKWKX18",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FBX5191S",img:"img/B0FBX5191S.jpg"},
 {t:"Christmas Tree Building Set",c:"Home",e:"🎄",n:"Use code KJTDGKW2",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HCJDKLYZ",img:"img/B0HCJDKLYZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Daffodil",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G789M7M2",img:"img/B0G789M7M2.jpg"},
 {t:"Honeywell M4 Table Lamps (Black)",c:"Home",e:"🏠",n:"Use code M4SALES",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GCMVRJQC",img:"img/B0GCMVRJQC.jpg"},
 {t:"Grace Karin Bodycon Work Dresses",c:"Fashion",e:"👗",n:"50% off with code 48T2PE9Q",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GXVKPZWZ",img:"img/B0GXVKPZWZ.jpg"},
-{t:"Redreeer Cordless Snow Blowers",c:"Home",e:"🏠",n:"50% off with code GC7OOAWH",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HV34TZFX",img:"img/B0HV34TZFX.jpg"},
 ];
