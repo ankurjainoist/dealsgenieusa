@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Legging Organizer for Closet, 2 Pack Pants Hangers with CLIPs, Black",c:"Fashion",e:"👗",n:"30% off with code SLCVKY7R",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BM3WYSB7",img:"img/B0BM3WYSB7.jpg"},
 {t:"20PCS Number Building Blocks 1-10, Stacking Math Stackers for Kids",c:"Toys",e:"🧸",n:"40% off with code KK2K06R1",dt:"Dec 21",l:"https://www.amazon.com/dp/B0F1FV6J9T",img:"img/B0F1FV6J9T.jpg"},
 {t:"Pacific Coast King Size Comforters",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DQH1WTX5",img:"img/B0DQH1WTX5.jpg"},
 {t:"Christmas Decorations Gift Tree Coasters Set of 5 with Stand Wooden Trivets for Hot Dishes",c:"Home",e:"🎄",n:"50% off with code 8JF8S1M7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HHLGLMZF",img:"img/B0HHLGLMZF.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"DreamBone Twist Sticks Rawhide-Free Dog Treats With Real Protein, 50 Count",c:"Pets",e:"🐾",dt:"Dec 17",l:"https://www.amazon.com/dp/B0718YFR4K",img:"img/B0718YFR4K.jpg"},
 {t:"OLANLY 5x7 Christmas Area Rug, Non Slip Carpet for Bedroom Living Room",c:"Home",e:"🎄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HC752WXX",img:"img/B0HC752WXX.jpg"},
 {t:"Miisso Ultra Slim Power Banks",c:"Home",e:"🏠",n:"Use code QXQF3QKR",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3NMKR8D",img:"img/B0H3NMKR8D.jpg"},
-{t:"Hapbear Non-Slip Yoga Towels",c:"Home",e:"🏠",n:"40% off with code I9B5OCG2",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FV88W3X5",img:"img/B0FV88W3X5.jpg"},
 ];
