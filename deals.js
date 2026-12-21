@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pure Enrichment MistAire Humidifiers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B013IJPTFK",img:"img/B013IJPTFK.jpg"},
 {t:"Moozerka Lumbar Back Massagers",c:"Health",e:"💊",n:"40% off with code 2999SF0O",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GVFFLDYT",img:"img/B0GVFFLDYT.jpg"},
 {t:"MTO Ratchet Wrench Sets",c:"Tools",e:"🔧",n:"Use code OIWTW79S",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FWRL6B14",img:"img/B0FWRL6B14.jpg"},
 {t:"Aulock Golf Cart Christmas Decoration Kits",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FRXVJGVN",img:"img/B0FRXVJGVN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"SWEDISH FISH Mini Glow Ups Strawberry-Watermelon Soft & Chewy Candy, 12 ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DKYKGHVB",img:"img/B0DKYKGHVB.jpg"},
 {t:"Masters of the Universe Chronicles 2026 Movie Battle Cat Figure",c:"Pets",e:"🐾",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FK12X8KT",img:"img/B0FK12X8KT.jpg"},
 {t:"Lite-Brite - Colorpop Toy Story 5",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FPST7LPM",img:"img/B0FPST7LPM.jpg"},
-{t:"GobiDex 108PCS Magnetic Building Blocks with 8PCS Magnetic Action Figures",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FKBJNCPJ",img:"img/B0FKBJNCPJ.jpg"},
 ];
