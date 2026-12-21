@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KIND Protein MAX Bars, Raspberry Cocoa Crisp, High Protein Snacks, 24 ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FS7XNW9S",img:"img/B0FS7XNW9S.jpg"},
 {t:"2 PC Girls Bow Skirt Sets",c:"Home",e:"🏠",n:"50% off with code DMP7OLFA",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HCMTTDBZ",img:"img/B0HCMTTDBZ.jpg"},
 {t:"Apple Watch Ultra 3 [GPS + Cellular 49mm] Running & Multisport Smartwatch w/Rugged Titanium Case",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FQFMC57X",img:"img/B0FQFMC57X.jpg"},
 {t:"Weighted Neck Heating Pads",c:"Home",e:"🏠",n:"40% off with code YCLGF6E5",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H2WZZBT6",img:"img/B0H2WZZBT6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MAMA Sweatshirt",c:"Fashion",e:"👗",n:"50% off with code 75Z8ECOM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HB3Z89MD",img:"img/B0HB3Z89MD.jpg"},
 {t:"Lee Womens Ultra Lux Comfort Pants",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C6L87WJJ",img:"img/B0C6L87WJJ.jpg"},
 {t:"Titanium Nonstick Skillet Pan with Lid",c:"Kitchen",e:"🍳",n:"49% off with code GVVII6PZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HP52ZKK4",img:"img/B0HP52ZKK4.jpg"},
-{t:"Ceramic Ramen Bowl Set--2 Pack",c:"Home",e:"🏠",n:"50% off with code 266WZW5J (works on Brown and Khaki and Brown and Khaki))",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F941ZY5L",img:"img/B0F941ZY5L.jpg"},
 ];
