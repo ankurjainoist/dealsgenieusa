@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Weighted Neck Heating Pads",c:"Home",e:"🏠",n:"40% off with code YCLGF6E5",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H2WZZBT6",img:"img/B0H2WZZBT6.jpg"},
 {t:"Lenox 2026 Our 1st Christmas Mickey & Minnie MoUse Metal Ornament",c:"Home",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GHP3C96C",img:"img/B0GHP3C96C.jpg"},
 {t:"Rodvox Golf Cart Phone Mounts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H7LZMLNT",img:"img/B0H7LZMLNT.jpg"},
 {t:"Glow Recipe Glass Balm Lip",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HKY7NXQ2",img:"img/B0HKY7NXQ2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ceramic Ramen Bowl Set--2 Pack",c:"Home",e:"🏠",n:"50% off with code 266WZW5J (works on Brown and Khaki and Brown and Khaki))",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F941ZY5L",img:"img/B0F941ZY5L.jpg"},
 {t:"Reusable Drink Carrier with Handle",c:"Home",e:"🏠",n:"Use code FS76C284",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HCNSRC7W",img:"img/B0HCNSRC7W.jpg"},
 {t:"Titanium Cutting Board",c:"Home",e:"🏠",n:"50% off with code ZVJPGVM3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FHQCS4FJ",img:"img/B0FHQCS4FJ.jpg"},
-{t:"Cordless Tire Inflators (180 PSI)",c:"Auto",e:"🚗",n:"Use code 7GRTEX02",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HNNDJSQ2",img:"img/B0HNNDJSQ2.jpg"},
 ];
