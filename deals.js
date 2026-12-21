@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vibration Plate Exercise Machine",c:"Home",e:"🏠",n:"48% off with code AK7PXIO5",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H8DB9THX",img:"img/B0H8DB9THX.jpg"},
 {t:"Portable Karaoke Machine with 2 Rechargeable Wireless Mics for Party Fun",c:"Home",e:"🏠",n:"50% off with code AAANNN",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HKSP9PBZ",img:"img/B0HKSP9PBZ.jpg"},
 {t:"Mini Drone with HD FPV Camera, Beginner Friendly RC Quadcopter",c:"Electronics",e:"🔌",n:"40% off with code HQQDU542",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HSY81RD4",img:"img/B0HSY81RD4.jpg"},
 {t:"Bow and Arrow for Kids",c:"Kids",e:"🎨",n:"45% off with code 3VZLXUJP",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H3F4ZLGY",img:"img/B0H3F4ZLGY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"OBD2 Diagnostic Scanners",c:"Home",e:"🏠",n:"50% off with code BKEDHYZP",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FR8CX55D",img:"img/B0FR8CX55D.jpg"},
 {t:"Thymes Frasier Fir Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B01KIH4YRY",img:"img/B01KIH4YRY.jpg"},
 {t:"Stino iPhone Phone Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FVXY7BZ5",img:"img/B0FVXY7BZ5.jpg"},
-{t:"Air Dry Clay Kits for Kids",c:"Kids",e:"🎨",n:"45% off with code PRF9N9Y8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMP7K6X",img:"img/B0HHMP7K6X.jpg"},
 ];
