@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Weighted Heating Pads for Pain Relief",c:"Home",e:"🏠",n:"40% off with code GQAM8MWR",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FRRTYPGT",img:"img/B0FRRTYPGT.jpg"},
 {t:"Coop Home Goods Maternity Pillows",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BGT4XYHR",img:"img/B0BGT4XYHR.jpg"},
 {t:"Fisher-Price Wood Montessori Object Permanence Box Learning Activity",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DLHBJ6JW",img:"img/B0DLHBJ6JW.jpg"},
 {t:"Travel Steamer for Clothes",c:"Home",e:"🏠",n:"47% off with code I8Y3GE7P",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GKP29MLK",img:"img/B0GKP29MLK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Calvin Klein Womens Bubble Lamb Organization Satchel Handbag",c:"Fashion",e:"👗",dt:"Dec 17",l:"https://www.amazon.com/dp/B097NMKCXY",img:"img/B097NMKCXY.jpg"},
 {t:"Gatorade Thirst Quencher Sports Drink, Variety Pack, 20oz Bottles, 12 Pack, Electrolytes for Rehydration",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B00HC767P6",img:"img/B00HC767P6.jpg"},
 {t:"Stainless Steel Cutting Board Set of 3",c:"Home",e:"🏠",n:"Use code VULHRURP",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HBQ4ZNQ7",img:"img/B0HBQ4ZNQ7.jpg"},
-{t:"Khaki Velvet Christmas Bows",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H7S5MM84",img:"img/B0H7S5MM84.jpg"},
 ];
