@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)",c:"Games",e:"🎮",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FR6937TP",img:"img/B0FR6937TP.jpg"},
 {t:"Stitch Guns for Clothing",c:"Home",e:"🏠",n:"Use code OWVW7ZFG",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HFN9J21R",img:"img/B0HFN9J21R.jpg"},
 {t:"Today’s featured Amazon grocery deal!",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B000NOGKN4",img:"img/B000NOGKN4.jpg"},
 {t:"Heated Coffee Mugs with RGB Warmer",c:"Kitchen",e:"🍳",n:"Use code XLFY32E7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H8XM4Z1Z",img:"img/B0H8XM4Z1Z.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Sofoliana Infant Support Mats",c:"Baby",e:"👶",n:"50% off with code LJWBND3R",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GTMKY1P7",img:"img/B0GTMKY1P7.jpg"},
 {t:"Nissin Top Ramen Noodle Soup, Shrimp Flavor, 3 Ounce (Pack of 24)",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B079T6HZXK",img:"img/B079T6HZXK.jpg"},
 {t:"Cosminy Crochet Kits for Beginners",c:"Home",e:"🏠",n:"40% off with code FIYTKAPC",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GDRNJC26",img:"img/B0GDRNJC26.jpg"},
-{t:"Calvin Klein Eternity Eau de Toilette – Fougère Men’s Cologne – With Notes of Mandarin, Sage",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6F39HFR",img:"img/B0H6F39HFR.jpg"},
 ];
