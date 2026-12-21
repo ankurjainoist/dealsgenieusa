@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ADNIKIA Dog Winter Coats",c:"Pets",e:"🐾",n:"Clip the 40% coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FFGPKSGG",img:"img/B0FFGPKSGG.jpg"},
 {t:"LISEN MagSafe Car Phone Mounts",c:"Auto",e:"🚗",n:"Use code MN6FL9X0",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CDM1BSWW",img:"img/B0CDM1BSWW.jpg"},
 {t:"Glow Recipe Plump Kits",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DF9F45NF",img:"img/B0DF9F45NF.jpg"},
 {t:"Tribesigns 2x6 Kitchen Runner Rug, Non-Slip Printed Hallway Christmas Tree Rugs Washable, Low Pile Winter",c:"Kitchen",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HBKF5YKC",img:"img/B0HBKF5YKC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"200FT Permanent Outdoor Lights",c:"Home",e:"🏠",n:"Use code MWN0IIXE",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HS9WK9DB",img:"img/B0HS9WK9DB.jpg"},
 {t:"Electric Train Sets (Glow-in-the-Dark)",c:"Home",e:"🏠",n:"Use code EVXXS88X",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HRVMH2VX",img:"img/B0HRVMH2VX.jpg"},
 {t:"CINCOM Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code LARH65VS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CXY37L3M",img:"img/B0CXY37L3M.jpg"},
-{t:"Womens Cable Knit Sweater Sets",c:"Electronics",e:"🔌",n:"Use code YVLOM4A1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6XHJHL6",img:"img/B0H6XHJHL6.jpg"},
 ];
