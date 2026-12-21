@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CVLIFE Fixed Blade Camping Knives",c:"Tools",e:"🔧",n:"Use code H55WH5MF",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FVFG15C5",img:"img/B0FVFG15C5.jpg"},
 {t:"COOSHADE Pop Up Canopy Tents",c:"Home",e:"🏠",n:"Clip the 46% coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B08L7NJKH5",img:"img/B08L7NJKH5.jpg"},
 {t:"Ergonomic Office Chair Cushions with Back Support",c:"Home",e:"🏠",n:"Use code M71PPKXQ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HND286T2",img:"img/B0HND286T2.jpg"},
 {t:"Posh Peanut Baby Sleep Bags",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B09BRJSK1M",img:"img/B09BRJSK1M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"3 Pack Pee Pads & Puppy Blanket",c:"Pets",e:"🐾",n:"50% off with code TCU6WZW0",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HB4PS45V",img:"img/B0HB4PS45V.jpg"},
 {t:"Thymes Electric Oil DiffUser Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B08CVRZJQZ",img:"img/B08CVRZJQZ.jpg"},
 {t:"Hyaluronic Acid Collagen Powders",c:"Home",e:"🏠",n:"Use code WUF4DY09",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H2VZHPH1",img:"img/B0H2VZHPH1.jpg"},
-{t:"Freelander D2 Pocket Folding Knives",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HCH74V6F",img:"img/B0HCH74V6F.jpg"},
 ];
