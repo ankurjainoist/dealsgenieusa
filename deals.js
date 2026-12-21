@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Karaoke Machine SETS",c:"Home",e:"🏠",n:"41% off with code QEFKDK2I",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DQKYWVP9",img:"img/B0DQKYWVP9.jpg"},
 {t:"Lightweight Laptop Backpack 17Inch for Women & Men Professional Business Computer Bag with Back Cushioning",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GDFQ5GJ9",img:"img/B0GDFQ5GJ9.jpg"},
 {t:"Portable Baby Wipe Warmers",c:"Baby",e:"👶",n:"75% off with code 9JUS2WNZ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HTSZCPFP",img:"img/B0HTSZCPFP.jpg"},
 {t:"LED Drawing Board Set",c:"Home",e:"🏠",n:"50% off with code KHDHKRV7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H1FW2NGL",img:"img/B0H1FW2NGL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"GU Energy, Original Energy Gels, Chocolate Outrage - 24 Count",c:"Grocery",e:"🛒",dt:"Dec 17",l:"https://www.amazon.com/dp/B000CSCRHY",img:"img/B000CSCRHY.jpg"},
 {t:"WORKPRO 20-in-1 Electric Screwdrivers",c:"Tools",e:"🔧",n:"Use code 8SKBQ34D",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FRMCJKJ9",img:"img/B0FRMCJKJ9.jpg"},
 {t:"AMANEER RGB Outdoor LED Lights",c:"Home",e:"🏠",n:"50% off with code V0VCM8D5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HC7CM7Z3",img:"img/B0HC7CM7Z3.jpg"},
-{t:"Personalized Knit Christmas Stockings",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0B8YYCHRW",img:"img/B0B8YYCHRW.jpg"},
 ];
