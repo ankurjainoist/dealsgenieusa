@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Coastal Christmas Garage Door Cover Banner 7 x 16 FT, Xmas Tree Nautical Beach Shell Garage Door Curtains",c:"Home",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FDQ9WTN3",img:"img/B0FDQ9WTN3.jpg"},
 {t:"70inches Lemon Tablecloth Yellow Lemon Green Leaf Retro Letters Square Table Cloth Waterproof and Stain",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0F246XLDX",img:"img/B0F246XLDX.jpg"},
 {t:"Vintage Floral Christmas Area Rugs 6x9 Washable - Ultra Thin Xmas Retro Flowers Berries Holly Candy Cane",c:"Grocery",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FL2P2BCY",img:"img/B0FL2P2BCY.jpg"},
 {t:"Men Linen Suit 3 Piece Vintage Retro Wedding Suits Slim Fit Tuxedo",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B097SX5HQV",img:"img/B097SX5HQV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Columbia Powder Lite II Mid Jackets",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CLQYKPNJ",img:"img/B0CLQYKPNJ.jpg"},
 {t:"MFish 75W Travel Adapters",c:"Home",e:"🏠",n:"Use code 67TOG5HY",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G2LJ43V3",img:"img/B0G2LJ43V3.jpg"},
 {t:"Pokmon TCG Mega Forces Tins",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H4Y35H1J",img:"img/B0H4Y35H1J.jpg"},
-{t:"KAWAHOME Sherpa Fleece Throws",c:"Home",e:"🏠",n:"Clip the 60% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B078XR41ZN",img:"img/B078XR41ZN.jpg"},
 ];
