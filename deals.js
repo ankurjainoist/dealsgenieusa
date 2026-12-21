@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dreamon Walking Robot Puppies",c:"Home",e:"🏠",n:"Use code PYUGVNY1",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GQSW9J38",img:"img/B0GQSW9J38.jpg"},
 {t:"Veise Smart Door Locks",c:"Electronics",e:"🔌",n:"Use code TVG52ZDO",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FMS4R372",img:"img/B0FMS4R372.jpg"},
 {t:"XIXUBU Espresso Tampers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FQ5CPMV4",img:"img/B0FQ5CPMV4.jpg"},
 {t:"ZONIVC Red Light Therapy Neck Massagers",c:"Health",e:"💊",n:"Use code WNRWWKL6",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HMBY61TP",img:"img/B0HMBY61TP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Apple AirPods Pro 3",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FQFB8FMG",img:"img/B0FQFB8FMG.jpg"},
 {t:"SEYTUFU Montessori Busy Boards",c:"Home",e:"🏠",n:"Use code BIG50CODE",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G1C9JKR1",img:"img/B0G1C9JKR1.jpg"},
 {t:"Joyroom 125W USB-C Car Chargers",c:"Auto",e:"🚗",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H1H7Z41G",img:"img/B0H1H7Z41G.jpg"},
-{t:"Filtered Rain Shower Head with Handheld Combo High Pressure 12 Rainfall Shower Heads & Hidden Detachable Wand",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H9QRSWH3",img:"img/B0H9QRSWH3.jpg"},
 ];
