@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lenox 2026 Our 1st Christmas Mickey & Minnie MoUse Metal Ornament",c:"Home",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GHP3C96C",img:"img/B0GHP3C96C.jpg"},
 {t:"Rodvox Golf Cart Phone Mounts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H7LZMLNT",img:"img/B0H7LZMLNT.jpg"},
 {t:"Glow Recipe Glass Balm Lip",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HKY7NXQ2",img:"img/B0HKY7NXQ2.jpg"},
 {t:"Waterproof Emergency Candles",c:"Home",e:"🏠",n:"Use code YNPZRJLB",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HSYBZS1J",img:"img/B0HSYBZS1J.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Reusable Drink Carrier with Handle",c:"Home",e:"🏠",n:"Use code FS76C284",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HCNSRC7W",img:"img/B0HCNSRC7W.jpg"},
 {t:"Titanium Cutting Board",c:"Home",e:"🏠",n:"50% off with code ZVJPGVM3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FHQCS4FJ",img:"img/B0FHQCS4FJ.jpg"},
 {t:"Cordless Tire Inflators (180 PSI)",c:"Auto",e:"🚗",n:"Use code 7GRTEX02",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HNNDJSQ2",img:"img/B0HNNDJSQ2.jpg"},
-{t:"Nugget Ice Maker",c:"Home",e:"🏠",n:"72% off with code UGDJRX4I",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HSRGW9GH",img:"img/B0HSRGW9GH.jpg"},
 ];
