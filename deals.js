@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JBL Charge 6 Bluetooth Speakers",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DPKYBDDJ"},
 {t:"Pink Eye Massagers",c:"Health",e:"💊",n:"Use code 683EAAEG",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3276448",img:"img/B0H3276448.jpg"},
 {t:"Disney Girls Tank Top & Shorts Sets",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CPZM8FWK",img:"img/B0CPZM8FWK.jpg"},
 {t:"Oversized Sherpa Wearable Blanket Hoodies",c:"Fashion",e:"👗",n:"Use code ABAKRNT2",dt:"Dec 20",l:"https://www.amazon.com/dp/B0D3TZV9PY",img:"img/B0D3TZV9PY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Infantino Flip 4-in-1 Baby Carrier, Convertible, 8-32 lbs, Gray",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B00M0DWQYI",img:"img/B00M0DWQYI.jpg"},
 {t:"Ensure Max Protein Milk Chocolate Shake, 30g High Protein, 12 Pack",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0791Y2LMB",img:"img/B0791Y2LMB.jpg"},
 {t:"Wortade Interactive Cat Toys",c:"Pets",e:"🐾",n:"45% off with code KQKM9A2I",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMTRXTW",img:"img/B0HHMTRXTW.jpg"},
-{t:"HOME GROWN Bonsai Tree Starter Kit, Grow 4 Bonsai Trees, Gardening Gift",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B085P1J7LL",img:"img/B085P1J7LL.jpg"},
 ];
