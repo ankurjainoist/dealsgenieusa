@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"OPT7 Redline Tailgate Light Bars",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CHVNBQ1R",img:"img/B0CHVNBQ1R.jpg"},
 {t:"Solid Wood Floating Shelves",c:"Home",e:"🏠",n:"Use code NM7K7BQQ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HGLFDWT6",img:"img/B0HGLFDWT6.jpg"},
 {t:"MUK LUKS Womens Logger Niagara",c:"Fashion",e:"👗",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BDBGXVB2",img:"img/B0BDBGXVB2.jpg"},
 {t:"PINSPARK UV SPF Hoodies",c:"Fashion",e:"👗",n:"40% off with code 3JNG8KKY",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GC4QF8QC",img:"img/B0GC4QF8QC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Guard Shield Heavy Duty Tarps",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D72VJ3F3",img:"img/B0D72VJ3F3.jpg"},
 {t:"Beekeepers Naturals Superfood Honeys",c:"Home",e:"🏠",n:"Use code TLOLALIKES20",dt:"Dec 17",l:"https://www.amazon.com/dp/B01N14UZ0T",img:"img/B01N14UZ0T.jpg"},
 {t:"16 in 1 Air Quality Monitor",c:"Electronics",e:"🔌",n:"50% off with code 4C9XDODO",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3NVK92B",img:"img/B0H3NVK92B.jpg"},
-{t:"FEPPO Electric Warming Trays",c:"Home",e:"🏠",n:"Use code 40RMI4NV",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FHHS7LHQ",img:"img/B0FHHS7LHQ.jpg"},
 ];
