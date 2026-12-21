@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Barbie The Movie Ken Collectible Dolls, 4 Hours Later Campfire Scene from Movie, Wearing Beach Fashions",c:"Toys",e:"🧸",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GXWP63YJ",img:"img/B0GXWP63YJ.jpg"},
 {t:"LAURA GELLER Kajal Longwear Mascara – Black & Brown Duo – Lengthen & Define",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FMHTV83P",img:"img/B0FMHTV83P.jpg"},
 {t:"Wonderful Fluffy Queen Comforter Sets",c:"Home",e:"🏠",n:"40% off with code YFK36MG5",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FNZXHK1Z",img:"img/B0FNZXHK1Z.jpg"},
 {t:"LAURA GELLER NEW YORK Tuscan Sun Perfume - Full Size - 1.69 Fl. Oz",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H8DYYHV6",img:"img/B0H8DYYHV6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mud Pie Black Marble Dip Trays",c:"Home",e:"🏠",n:"Clip the 41% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CN853MK8",img:"img/B0CN853MK8.jpg"},
 {t:"Ninja Blast Portable Blenders",c:"Kitchen",e:"🍳",dt:"Dec 17",l:"https://www.amazon.com/dp/B0C2FRWBD6",img:"img/B0C2FRWBD6.jpg"},
 {t:"BLACK+DECKER Rice Cookers",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B016Y8JSK4",img:"img/B016Y8JSK4.jpg"},
-{t:"ADMD Sweet Romantic Perfumes",c:"Beauty",e:"💄",n:"Use code TKQR5521",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FZ1WZ96S",img:"img/B0FZ1WZ96S.jpg"},
 ];
