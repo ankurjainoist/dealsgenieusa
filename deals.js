@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"De’Longhi Dedica Maestro Plus Espresso Machine, Automatic Steam Wand, 3 Coffee Temp & Milk Foam Settings",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CT2PT244",img:"img/B0CT2PT244.jpg"},
 {t:"Christmas 3D Wooden Puzzle",c:"Toys",e:"🎄",n:"50% off with code HRP335RY",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HTPWHPXQ",img:"img/B0HTPWHPXQ.jpg"},
 {t:"National Tree Company 6.5ft Pre-Lit Downswept Douglas Fir Christmas Tree",c:"Home",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B074D6ZDTS",img:"img/B074D6ZDTS.jpg"},
 {t:"Lenovo IdeaPad Slim Laptops",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HRZG9VFH",img:"img/B0HRZG9VFH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"21.5 Inch Smart Calendar Displays",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJ54RCK2",img:"img/B0GJ54RCK2.jpg"},
 {t:"Thymes Frasier Fir Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B01KIH4W6W",img:"img/B01KIH4W6W.jpg"},
 {t:"Mens Zip Up Sweatshirt Casual Lightweight Jackets Full Zip Sweater",c:"Fashion",e:"👗",n:"Use code MAOXIQ86",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H1QYCTM2",img:"img/B0H1QYCTM2.jpg"},
-{t:"Wavytalk Red Light Therapy Mask for Face, ELLE Best Skin Care Tool 2026",c:"Tools",e:"🔧",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FSDMPGCW",img:"img/B0FSDMPGCW.jpg"},
 ];
