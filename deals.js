@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Steam Mop Cleaner 260°F Steam in 15s, 16.9oz Tank Hardwood and Tile",c:"Home",e:"🏠",n:"57% off with code DXVR7JUC",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H9WWHZB4",img:"img/B0H9WWHZB4.jpg"},
 {t:"2.8 CuFt Drop Safe for Business, Anti-Fishing Cash Depository Safe with Drop Slot",c:"Home",e:"🏠",n:"30% off with code 9A08BUT6",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CRGYG4C7",img:"img/B0CRGYG4C7.jpg"},
 {t:"AllerEase Platinum Adjustable Pillows",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G1ZB5L5R",img:"img/B0G1ZB5L5R.jpg"},
 {t:"12 Pcs Christmas DIY Pearl Diamond Painting Hanging Ornaments, 5D Gem Art Decor for Xmas Tree",c:"Kids",e:"🎄",n:"50% off with code H1Y2SSJC",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HNJNMQ2W",img:"img/B0HNJNMQ2W.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Sugar In The Raw, Turbinado Cane Sugar Cubes, 17.6 oz Box, 12 Pack",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B00YADT5AO",img:"img/B00YADT5AO.jpg"},
 {t:"Garbage Disposal Cleaner Tablets",c:"Home",e:"🏠",n:"Use code T8C96CHI",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HJ21KR37",img:"img/B0HJ21KR37.jpg"},
 {t:"HydroJug Ease2o Water Bottles (24oz)",c:"Kitchen",e:"🍳",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GN959YW5",img:"img/B0GN959YW5.jpg"},
-{t:"Nidkoud Hydrocolloid Wound Dressings",c:"Home",e:"🏠",n:"50% off with code 4HYXU0VX",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FZQXLS4V",img:"img/B0FZQXLS4V.jpg"},
 ];
