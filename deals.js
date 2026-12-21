@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Food Warming Tray",c:"Home",e:"🏠",n:"50% off with code 83SF5TUV",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GWQ29L1D",img:"img/B0GWQ29L1D.jpg"},
 {t:"VISSPL 4K Outdoor Projectors",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HRFFS9L6",img:"img/B0HRFFS9L6.jpg"},
 {t:"NEST New York Santa Barbara Strawberry Women’s Perfume Collection",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GZHYM47V",img:"img/B0GZHYM47V.jpg"},
 {t:"FIT KING Leg Compression Massagers",c:"Health",e:"💊",n:"Use code QV0VVEC7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CRBD1LP7",img:"img/B0CRBD1LP7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"VOLLYC Vacuum Seal Bags",c:"Home",e:"🏠",n:"50% off with code ANBR3NCA",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G8HN6Y1L",img:"img/B0G8HN6Y1L.jpg"},
 {t:"Arboleaf Smart Body Fat Scales",c:"Electronics",e:"🔌",n:"50% off with code 4PYG8GE3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H372SPKP",img:"img/B0H372SPKP.jpg"},
 {t:"98 OZ Small Dehumidifier for Home 1000 Sq Ft, Quiet Dehumidifier with Drain Hose, Auto Shut-Off, Sleep Mode",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HGYKP99B",img:"img/B0HGYKP99B.jpg"},
-{t:"Viyafit Waist Trimmer Belts",c:"Beauty",e:"💄",n:"Use code Q230PVUS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BYKJ76Y6",img:"img/B0BYKJ76Y6.jpg"},
 ];
