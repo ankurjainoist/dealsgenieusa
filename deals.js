@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"check all",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CX47CHZX",img:"img/B0CX47CHZX.jpg"},
 {t:"Vintage Bohemian Area Rugs (Beige & Blue)",c:"Home",e:"🏠",n:"50% off with code 9VUFIRVC",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FCR5KC19",img:"img/B0FCR5KC19.jpg"},
 {t:"TALIX Portable Chargers 100W",c:"Electronics",e:"🔌",n:"Use code I7P44BQY",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GC3S8SMG",img:"img/B0GC3S8SMG.jpg"},
 {t:"MANSCAPED Crop Exfoliators",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B096MZBL8G",img:"img/B096MZBL8G.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Curology Ethereal Glow Skincare Sets",c:"Beauty",e:"💄",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HN3GYT3V",img:"img/B0HN3GYT3V.jpg"},
 {t:"Duluvulu 4K Vlogging Cameras",c:"Electronics",e:"🔌",n:"Use code 7DBZKHY5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DHRQRLYW",img:"img/B0DHRQRLYW.jpg"},
 {t:"Magnetic Ratchet Screwdriver Sets",c:"Tools",e:"🔧",n:"Use code OE1DWNI1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GZMM4V7S",img:"img/B0GZMM4V7S.jpg"},
-{t:"Probiotics for Dogs and Cats",c:"Pets",e:"🐾",n:"Use code A8JWY67L",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR56VH6F",img:"img/B0GR56VH6F.jpg"},
 ];
