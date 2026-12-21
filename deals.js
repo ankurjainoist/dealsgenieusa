@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Heated Socks for Men & Women, 7000mAh Rechargeable APP Control",c:"Fashion",e:"👗",n:"50% off with code QZ8WNUXL",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HB32X6PS",img:"img/B0HB32X6PS.jpg"},
 {t:"Set of 2 Stainless Steel Conntainers with Lids 5 Pack,Large Stainless Steel Container(1.5qt) and Set of 4",c:"Home",e:"🏠",n:"45% off with code 3V1UFNHW",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FG7Q2VZF",img:"img/B0FG7Q2VZF.jpg"},
 {t:"5 Pack Fridge Fruit Storage Containers with Colander & Handle Lids",c:"Home",e:"🏠",n:"35% off with code W0J8EWZ3",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FFB3ZG18",img:"img/B0FFB3ZG18.jpg"},
 {t:"HYASIA Unicorn Terrarium Craft Kits",c:"Home",e:"🏠",n:"Use code AUGNOPPK",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FRRCL1ZX",img:"img/B0FRRCL1ZX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"G4Free Fleece Lined Joggers",c:"Home",e:"🏠",n:"Use code 2DL6ND51",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FH53CT4V",img:"img/B0FH53CT4V.jpg"},
 {t:"Peppa Pig Family HoUse Playsets",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B08WNDMK34",img:"img/B08WNDMK34.jpg"},
 {t:"Magnetic Blocks Travel Set",c:"Toys",e:"🧸",n:"50% off with code JHZG09S3",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HM38R1QQ",img:"img/B0HM38R1QQ.jpg"},
-{t:"Ussybaby Musical Turtles",c:"Home",e:"🏠",n:"53% off with code 60ZWQK9Y",dt:"Dec 17",l:"https://www.amazon.com/dp/B0C2H81QCY",img:"img/B0C2H81QCY.jpg"},
 ];
