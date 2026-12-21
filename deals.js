@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Elizabeth Arden Eight Hour Cream Skin Protectant, All Purpose Beauty Salve, Moisturizing Balm for Body",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B00375L8SI",img:"img/B00375L8SI.jpg"},
 {t:"Modern Glam Velvet Sleeper Sofa Bed with Luxurious Design, Elegant Centerpiece for Stylish Living Rooms and",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CD9CGCFS",img:"img/B0CD9CGCFS.jpg"},
 {t:"The Body Shop Body Butter Trio 3-Piece Travel Size Moisturizing Set",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GP1GPG6M",img:"img/B0GP1GPG6M.jpg"},
 {t:"Haruharu Wonder Glow Trial Kits",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FSCD86D3",img:"img/B0FSCD86D3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Thinkcar OBD2 Diagnostic Scanners",c:"Home",e:"🏠",n:"Use code REI8BZ4J",dt:"Dec 17",l:"https://www.amazon.com/dp/B0B5D6M3HN",img:"img/B0B5D6M3HN.jpg"},
 {t:"Silicone Sink Protector Mats",c:"Home",e:"🏠",n:"40% off with code IAKWKX18",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FBX5191S",img:"img/B0FBX5191S.jpg"},
 {t:"Tnight Motion Sensor Ceiling Lights",c:"Home",e:"🏠",n:"Use code ZBBJ89K9",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HD6KWZ6T",img:"img/B0HD6KWZ6T.jpg"},
-{t:"Maple Leaf String Lights Thanksgiving Decorations, Fall Garland Lights String with 35 LED Orange Yellow Green",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D56M66K1",img:"img/B0D56M66K1.jpg"},
 ];
