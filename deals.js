@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LISEN MagSafe Car Phone Mounts",c:"Auto",e:"🚗",n:"Use code MN6FL9X0",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CDM1BSWW",img:"img/B0CDM1BSWW.jpg"},
 {t:"Glow Recipe Plump Kits",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DF9F45NF",img:"img/B0DF9F45NF.jpg"},
 {t:"Tribesigns 2x6 Kitchen Runner Rug, Non-Slip Printed Hallway Christmas Tree Rugs Washable, Low Pile Winter",c:"Kitchen",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HBKF5YKC",img:"img/B0HBKF5YKC.jpg"},
 {t:"Monster Persona 5th ANC-Wireless Bluetooth Over-Ear Headphones with Microphone, 70H Playtime, Foldable",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FSKRH8ML",img:"img/B0FSKRH8ML.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Electric Train Sets (Glow-in-the-Dark)",c:"Home",e:"🏠",n:"Use code EVXXS88X",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HRVMH2VX",img:"img/B0HRVMH2VX.jpg"},
 {t:"CINCOM Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code LARH65VS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CXY37L3M",img:"img/B0CXY37L3M.jpg"},
 {t:"Womens Cable Knit Sweater Sets",c:"Electronics",e:"🔌",n:"Use code YVLOM4A1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6XHJHL6",img:"img/B0H6XHJHL6.jpg"},
-{t:"Radio Flyer Delivery Vans",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BSVGFS6B",img:"img/B0BSVGFS6B.jpg"},
 ];
