@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GORGLITTER Off-Shoulder Dresses",c:"Fashion",e:"👗",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GSQXZXZN",img:"img/B0GSQXZXZN.jpg"},
 {t:"Womens Quarter Zip Sherpa Pullovers",c:"Fashion",e:"👗",n:"Use code YSP9ZWBM",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HWF6QG1N",img:"img/B0HWF6QG1N.jpg"},
 {t:"UPGREY 50-Color Acrylic Paint Sets",c:"Home",e:"🏠",n:"50% off with code 0EUYY85R",dt:"Dec 20",l:"https://www.amazon.com/dp/B094Y26T4M",img:"img/B094Y26T4M.jpg"},
 {t:"Blue Marble Glow-in-the-Dark Bouncy Balls",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0D33WHMW9",img:"img/B0D33WHMW9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"WestinghoUse Roku TV Projectors",c:"Electronics",e:"🔌",n:"Use code WH3Q10IS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMGQ6ZV",img:"img/B0HHMGQ6ZV.jpg"},
 {t:"Stainless Steel Baby Bottles",c:"Baby",e:"👶",n:"40% off with code ING13B29",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HGLF268D",img:"img/B0HGLF268D.jpg"},
 {t:"BEDELITE Cream Boho Throw Blankets",c:"Beauty",e:"💄",n:"Use code DBGUY4JY",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H1CV4HS8",img:"img/B0H1CV4HS8.jpg"},
-{t:"XBOX Wireless Gaming Headset, Forza Horizon 6 Limited Edition",c:"Games",e:"🎮",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GS74P7VQ",img:"img/B0GS74P7VQ.jpg"},
 ];
