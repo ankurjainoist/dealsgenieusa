@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wallet for Men",c:"Home",e:"🏠",n:"50% off with code WNFFC0TW",dt:"Dec 21",l:"https://www.amazon.com/dp/B09M3Z63QP",img:"img/B09M3Z63QP.jpg"},
 {t:"Bowler Bag",c:"Home",e:"🏠",n:"50% off with code PH8YQ3U4",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HL94M2X3",img:"img/B0HL94M2X3.jpg"},
 {t:"Heated Electric Blanket",c:"Home",e:"🏠",n:"40% off with code DT70NMF6",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H6N42GNL",img:"img/B0H6N42GNL.jpg"},
 {t:"Hongtamoya Rolling File Carts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H6MH2GTG",img:"img/B0H6MH2GTG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Every Man Jack Antiperspirant Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HM2FQP62",img:"img/B0HM2FQP62.jpg"},
 {t:"Qicewinly Highlighter Markers (48-Pack)",c:"Kids",e:"🎨",n:"50% off with code 3QSC4Q38",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GXY7G3PJ",img:"img/B0GXY7G3PJ.jpg"},
 {t:"Vivienne Sab Cabaret Premiere Mascaras",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B01LYSCW6Z",img:"img/B01LYSCW6Z.jpg"},
-{t:"Grande Cosmetics GrandeLASH-MD Lash Enhancing Serum, Clinically Tested",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B00325D0WK",img:"img/B00325D0WK.jpg"},
 ];
