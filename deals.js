@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"OBSBOT Tiny 2 Lite 4K Webcam for PC, AI Tracking PTZ Streaming Camera",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CZ6XY78Y",img:"img/B0CZ6XY78Y.jpg"},
 {t:"Blubluman Car Power Inverters",c:"Auto",e:"🚗",n:"46% off with code B0D2A5FB",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H5C6KTNW",img:"img/B0H5C6KTNW.jpg"},
 {t:"TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift",c:"Electronics",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0C3ZTKRGX",img:"img/B0C3ZTKRGX.jpg"},
 {t:"GuruNanda Natural Top Blend Essential Oils Set, 6x10 mL Each",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B07CSFM3VH",img:"img/B07CSFM3VH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"34 in Extra Long Foldable Wagon with All-Terrain Wheels",c:"Home",e:"🏠",n:"Use code Q9G2BHT8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HFCB78D2",img:"img/B0HFCB78D2.jpg"},
 {t:"Magnetic Phone Holders for Tesla",c:"Home",e:"🏠",n:"50% off with code DC3L85R8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HQCW8S3Z",img:"img/B0HQCW8S3Z.jpg"},
 {t:"Fluffy Sherpa Full Size Comforter Sets, 3 Pieces Buffalo Plaid Bedding",c:"Home",e:"🏠",n:"Use code GENIOSPIN",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3JRMR6W",img:"img/B0H3JRMR6W.jpg"},
-{t:"Arboleaf Smart Scales with Tape Measure",c:"Electronics",e:"🔌",n:"50% off with code QMRBFS0F",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DZCM7NSJ",img:"img/B0DZCM7NSJ.jpg"},
 ];
