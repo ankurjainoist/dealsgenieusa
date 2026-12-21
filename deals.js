@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Lounge Sets",c:"Fashion",e:"👗",n:"67% off with code 23RUDZ86",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HNWKY112",img:"img/B0HNWKY112.jpg"},
 {t:"Womens Halter Neck Dresses",c:"Fashion",e:"👗",n:"65% off with code IGKE0SRM",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HQN4QYVS",img:"img/B0HQN4QYVS.jpg"},
 {t:"Ruffle Cap Sleeve Empire Waist",c:"Home",e:"🏠",n:"73% off with code ZUUI7VBC",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HNWNY7NR",img:"img/B0HNWNY7NR.jpg"},
 {t:"Women Criss Cross Waist Maxi Dress Casual Elegant",c:"Fashion",e:"👗",n:"65% off with code IGGA6SX1",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HN45M8QJ",img:"img/B0HN45M8QJ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AOCHUAN Smart XE Phone Gimbals",c:"Electronics",e:"🔌",n:"Use code VRWL8GNS",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CKBPV5JD",img:"img/B0CKBPV5JD.jpg"},
 {t:"5% Minoxidil Hair Regrowth Kits",c:"Beauty",e:"💄",n:"Use code MINOX50OFF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GSKJ84CY",img:"img/B0GSKJ84CY.jpg"},
 {t:"MATT & HANN Inflatable Camping Tents",c:"Home",e:"🏠",n:"50% off with code 4RFV39TU",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJFQVMMT",img:"img/B0GJFQVMMT.jpg"},
-{t:"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Daffodil",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G789M7M2",img:"img/B0G789M7M2.jpg"},
 ];
