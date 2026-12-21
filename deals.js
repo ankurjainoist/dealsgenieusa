@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cheetos 2 Ounce (Pack of 64)",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B000R7TE9Y",img:"img/B000R7TE9Y.jpg"},
 {t:"CUSHIONAIRE Hana Cork Footbed Clogs for Women, Adjustable Buckle Clog Mules",c:"Fashion",e:"👗",dt:"Dec 21",l:"https://www.amazon.com/dp/B08Z7GGFBX",img:"img/B08Z7GGFBX.jpg"},
 {t:"Pringles Sour Cream and Onion, 1.88 Pounds (12 Cans)",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B000Y2WPKC",img:"img/B000Y2WPKC.jpg"},
 {t:"Rainbow Unicorn Bow and Arrow Sets",c:"Home",e:"🏠",n:"Use code B2BUZ2EU",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H9RTLHRN",img:"img/B0H9RTLHRN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Stranger Things Varsity Zip Up Bomber Jacket Big Kid to Adult Sizes (10-12 - X-Large)",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G4N8W1KR",img:"img/B0G4N8W1KR.jpg"},
 {t:"Bimiti Soundproof Acoustic Blankets",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR4SFCM7",img:"img/B0GR4SFCM7.jpg"},
 {t:"Kloium iPad Cases (11-inch)",c:"Home",e:"🏠",n:"40% off with code VR2OWVRZ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HFR3V59W",img:"img/B0HFR3V59W.jpg"},
-{t:"Orgain Organic Vegan 10g Protein Hot Cocoa Mix, Chocolate 0.78 oz (10 Pack)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HD966PNM",img:"img/B0HD966PNM.jpg"},
 ];
