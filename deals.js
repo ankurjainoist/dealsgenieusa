@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pre-order",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HGX7CQP4",img:"img/B0HGX7CQP4.jpg"},
 {t:"OBSBOT Tiny 2 Lite 4K Webcam for PC, AI Tracking PTZ Streaming Camera",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CZ6XY78Y",img:"img/B0CZ6XY78Y.jpg"},
 {t:"Blubluman Car Power Inverters",c:"Auto",e:"🚗",n:"46% off with code B0D2A5FB",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H5C6KTNW",img:"img/B0H5C6KTNW.jpg"},
 {t:"TOSY Flying Disc - 16 Million Colors RGB or 36 LEDs, Extremely Bright, Smart Modes, Christmas & Birthday Gift",c:"Electronics",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0C3ZTKRGX",img:"img/B0C3ZTKRGX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"16oz/470ml Glass Olive Oil Sprayer for Cooking",c:"Home",e:"🏠",n:"Use code KPRVP2L5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HH3VCVT5",img:"img/B0HH3VCVT5.jpg"},
 {t:"34 in Extra Long Foldable Wagon with All-Terrain Wheels",c:"Home",e:"🏠",n:"Use code Q9G2BHT8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HFCB78D2",img:"img/B0HFCB78D2.jpg"},
 {t:"Magnetic Phone Holders for Tesla",c:"Home",e:"🏠",n:"50% off with code DC3L85R8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HQCW8S3Z",img:"img/B0HQCW8S3Z.jpg"},
-{t:"Fluffy Sherpa Full Size Comforter Sets, 3 Pieces Buffalo Plaid Bedding",c:"Home",e:"🏠",n:"Use code GENIOSPIN",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3JRMR6W",img:"img/B0H3JRMR6W.jpg"},
 ];
