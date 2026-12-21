@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Fisher-Price Wood Montessori Object Permanence Box Learning Activity",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DLHBJ6JW",img:"img/B0DLHBJ6JW.jpg"},
 {t:"Travel Steamer for Clothes",c:"Home",e:"🏠",n:"47% off with code I8Y3GE7P",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GKP29MLK",img:"img/B0GKP29MLK.jpg"},
 {t:"Vibration Plate Exercise Machine",c:"Home",e:"🏠",n:"48% off with code AK7PXIO5",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H8DB9THX",img:"img/B0H8DB9THX.jpg"},
 {t:"Portable Karaoke Machine with 2 Rechargeable Wireless Mics for Party Fun",c:"Home",e:"🏠",n:"50% off with code AAANNN",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HKSP9PBZ",img:"img/B0HKSP9PBZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Stainless Steel Cutting Board Set of 3",c:"Home",e:"🏠",n:"Use code VULHRURP",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HBQ4ZNQ7",img:"img/B0HBQ4ZNQ7.jpg"},
 {t:"Khaki Velvet Christmas Bows",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H7S5MM84",img:"img/B0H7S5MM84.jpg"},
 {t:"OBD2 Diagnostic Scanners",c:"Home",e:"🏠",n:"50% off with code BKEDHYZP",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FR8CX55D",img:"img/B0FR8CX55D.jpg"},
-{t:"Thymes Frasier Fir Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B01KIH4YRY",img:"img/B01KIH4YRY.jpg"},
 ];
