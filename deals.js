@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Colorful Calming Corner Posters",c:"Home",e:"🏠",n:"Use code S18DPQJ3",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CXZ2VS1D",img:"img/B0CXZ2VS1D.jpg"},
 {t:"LED Rechargeable Pocket Flashlights",c:"Home",e:"🏠",n:"50% off with code L7VFE1PL",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G4185P8J",img:"img/B0G4185P8J.jpg"},
 {t:"HAPBEAR Large Cork Yoga Mats",c:"Home",e:"🏠",n:"Use code 5BN8YHNZ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F1CSH4BD",img:"img/B0F1CSH4BD.jpg"},
 {t:"AI Real Time Translation Earbuds",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HNNWMQYX",img:"img/B0HNNWMQYX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Drunk Elephant Lippe Balm - 3.7 g/.13 oz - Nourishing Lip Balm - Clean Clinical Skincare - Cruelty-Free -",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CN3QNN3T",img:"img/B0CN3QNN3T.jpg"},
 {t:"Super Mario Galaxy Movie Minus World Diorama Playset, Wart and Penguin Toad",c:"Toys",e:"🧸",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FR9FJBY5",img:"img/B0FR9FJBY5.jpg"},
 {t:"STA-BIL Storage Fuel Stabilizer, 16 oz",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B000JJHNAW",img:"img/B000JJHNAW.jpg"},
-{t:"Evenflo Shyft DualRide Preemie and Infant Car Seat Stroller Combo",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DTXYFBS8",img:"img/B0DTXYFBS8.jpg"},
 ];
