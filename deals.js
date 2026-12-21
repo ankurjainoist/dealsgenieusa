@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TALIX Portable Chargers 100W",c:"Electronics",e:"🔌",n:"Use code I7P44BQY",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GC3S8SMG",img:"img/B0GC3S8SMG.jpg"},
 {t:"MANSCAPED Crop Exfoliators",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B096MZBL8G",img:"img/B096MZBL8G.jpg"},
 {t:"Gyroor All-Terrain Hoverboards",c:"Home",e:"🏠",n:"50% off with code YCXRZBK7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0F9S8YJV8",img:"img/B0F9S8YJV8.jpg"},
 {t:"FULL BE DARE Heavy Duty Arch Support Insoles",c:"Home",e:"🏠",n:"50% off with code 5GZNF5K2",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H39NS46N",img:"img/B0H39NS46N.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Magnetic Ratchet Screwdriver Sets",c:"Tools",e:"🔧",n:"Use code OE1DWNI1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GZMM4V7S",img:"img/B0GZMM4V7S.jpg"},
 {t:"Probiotics for Dogs and Cats",c:"Pets",e:"🐾",n:"Use code A8JWY67L",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GR56VH6F",img:"img/B0GR56VH6F.jpg"},
 {t:"BirdSuite Window Vacuum Squeegees",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H7KW5R8Q",img:"img/B0H7KW5R8Q.jpg"},
-{t:"ORICO Power Strips with USB",c:"Electronics",e:"🔌",n:"Use code 7O3PSCQ4",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GWQD57TF",img:"img/B0GWQD57TF.jpg"},
 ];
