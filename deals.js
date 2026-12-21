@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"FIT KING Leg Compression Massagers",c:"Health",e:"💊",n:"Use code QV0VVEC7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CRBD1LP7",img:"img/B0CRBD1LP7.jpg"},
 {t:"CINCOM Cordless Air Compression Massagers",c:"Health",e:"💊",n:"46% off with code M1QB8HMD",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FL22ZBBG",img:"img/B0FL22ZBBG.jpg"},
 {t:"FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)",c:"Games",e:"🎮",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FR6937TP",img:"img/B0FR6937TP.jpg"},
 {t:"Stitch Guns for Clothing",c:"Home",e:"🏠",n:"Use code OWVW7ZFG",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HFN9J21R",img:"img/B0HFN9J21R.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Viyafit Waist Trimmer Belts",c:"Beauty",e:"💄",n:"Use code Q230PVUS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BYKJ76Y6",img:"img/B0BYKJ76Y6.jpg"},
 {t:"PhoSwift Inkless Thermal Printers",c:"Home",e:"🏠",n:"Use code 6AX30LCH",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HV24M8TD",img:"img/B0HV24M8TD.jpg"},
 {t:"Sofoliana Infant Support Mats",c:"Baby",e:"👶",n:"50% off with code LJWBND3R",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GTMKY1P7",img:"img/B0GTMKY1P7.jpg"},
-{t:"Nissin Top Ramen Noodle Soup, Shrimp Flavor, 3 Ounce (Pack of 24)",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B079T6HZXK",img:"img/B079T6HZXK.jpg"},
 ];
