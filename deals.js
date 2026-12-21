@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Smart Watches for Women",c:"Electronics",e:"🔌",n:"Use code SK8RDDRC",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HP1NQ99M",img:"img/B0HP1NQ99M.jpg"},
 {t:"Weighted Heating Pads for Pain Relief",c:"Home",e:"🏠",n:"40% off with code GQAM8MWR",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FRRTYPGT",img:"img/B0FRRTYPGT.jpg"},
 {t:"Coop Home Goods Maternity Pillows",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BGT4XYHR",img:"img/B0BGT4XYHR.jpg"},
 {t:"Fisher-Price Wood Montessori Object Permanence Box Learning Activity",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DLHBJ6JW",img:"img/B0DLHBJ6JW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Energizer AAA Alkaline Batteries",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B09RTVN5GN",img:"img/B09RTVN5GN.jpg"},
 {t:"Calvin Klein Womens Bubble Lamb Organization Satchel Handbag",c:"Fashion",e:"👗",dt:"Dec 17",l:"https://www.amazon.com/dp/B097NMKCXY",img:"img/B097NMKCXY.jpg"},
 {t:"Gatorade Thirst Quencher Sports Drink, Variety Pack, 20oz Bottles, 12 Pack, Electrolytes for Rehydration",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B00HC767P6",img:"img/B00HC767P6.jpg"},
-{t:"Stainless Steel Cutting Board Set of 3",c:"Home",e:"🏠",n:"Use code VULHRURP",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HBQ4ZNQ7",img:"img/B0HBQ4ZNQ7.jpg"},
 ];
