@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Honest Baby Waffle Henley Shirts",c:"Baby",e:"👶",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CFG4RBPC",img:"img/B0CFG4RBPC.jpg"},
 {t:"The North Face Mens Thermoball Insulated Jacket (Standard & Big Size) High Loft Insulation, Wind & Water",c:"Fashion",e:"👗",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DP9LW3XM",img:"img/B0DP9LW3XM.jpg"},
 {t:"Simple Modern Disney Princess Kids Water Bottle & Toddler Cup 14oz",c:"Baby",e:"👶",dt:"Dec 20",l:"https://www.amazon.com/dp/B094W9TGQG",img:"img/B094W9TGQG.jpg"},
 {t:"Trendy Striped Sweaters Lightweight Waffle Knit Tops for Women",c:"Fashion",e:"👗",n:"Use code TXR05OS0",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GZVYN1YN",img:"img/B0GZVYN1YN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Liquid Death Soda Alternative - Rootbeer Wrath, 10 Calories, 2g Sugar, No Caffeine, No Artificial Colors or",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DPXTMSHN",img:"img/B0DPXTMSHN.jpg"},
 {t:"Whirlpool Refrigerator Air Filters (6-Pack)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G1XH9BPQ",img:"img/B0G1XH9BPQ.jpg"},
 {t:"Comfy Cubs Silicone Baby Spoons Set 6-Pack Blush - Flexible Baby Spoons",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GGDKB9R6",img:"img/B0GGDKB9R6.jpg"},
-{t:"Anysun Smart Robot Dogs",c:"Pets",e:"🐾",n:"Use code F13P4M7D",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HDT1NJNW",img:"img/B0HDT1NJNW.jpg"},
 ];
