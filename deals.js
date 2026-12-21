@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Gyroor All-Terrain Hoverboards",c:"Home",e:"🏠",n:"50% off with code YCXRZBK7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0F9S8YJV8",img:"img/B0F9S8YJV8.jpg"},
 {t:"FULL BE DARE Heavy Duty Arch Support Insoles",c:"Home",e:"🏠",n:"50% off with code 5GZNF5K2",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H39NS46N",img:"img/B0H39NS46N.jpg"},
 {t:"Thrustmaster T128 P Force Feedback Racing Wheel & Pedal Set - PS5 & PC",c:"Games",e:"🎮",dt:"Dec 21",l:"https://www.amazon.com/dp/B0B2BXYG9K",img:"img/B0B2BXYG9K.jpg"},
 {t:"WELDUN Non-Slip Stair Treads",c:"Home",e:"🏠",n:"40% off with code 323R9I3Q",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GY83LF28",img:"img/B0GY83LF28.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BirdSuite Window Vacuum Squeegees",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H7KW5R8Q",img:"img/B0H7KW5R8Q.jpg"},
 {t:"ORICO Power Strips with USB",c:"Electronics",e:"🔌",n:"Use code 7O3PSCQ4",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GWQD57TF",img:"img/B0GWQD57TF.jpg"},
 {t:"AZDOME WiFi Dash Cams",c:"Electronics",e:"🔌",n:"50% off with code E6K8XFGM",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FKH94VVZ",img:"img/B0FKH94VVZ.jpg"},
-{t:"Liteland Electric Nail Drills",c:"Tools",e:"🔧",n:"Use code LGYIYJTO",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HJH99FLH",img:"img/B0HJH99FLH.jpg"},
 ];
