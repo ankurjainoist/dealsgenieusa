@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pudolla Stretch Golf Pants",c:"Fashion",e:"👗",n:"41% off with code MSCVGDS0",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DKXH45C2",img:"img/B0DKXH45C2.jpg"},
 {t:"Kids Preferred Peanuts Snoopy Motion Musical Plush, Plays Jingle Bells, Embroidered Details, Soft Stuffed",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F3B7NRVG",img:"img/B0F3B7NRVG.jpg"},
 {t:"Spigen Rugged Armor Pro Cases",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FM1Z75C8",img:"img/B0FM1Z75C8.jpg"},
 {t:"HVAC Blower Motors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GQ2Z9NKS",img:"img/B0GQ2Z9NKS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MWE 43 Inch 4K Digital Signage Displays",c:"Home",e:"🏠",n:"50% off with code NAVYX82V",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CRKZQV66",img:"img/B0CRKZQV66.jpg"},
 {t:"Graza Frizzle High Heat Cooking Oil, Frying Oil, 67.6 Fl Oz (2L)",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DW1XBSGP",img:"img/B0DW1XBSGP.jpg"},
 {t:"Eufy C28 Vacuum Replacement Parts",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H97Z29RK",img:"img/B0H97Z29RK.jpg"},
-{t:"Truly Beauty Brightening Body Serum, Dark Spot Corrector for Body & Thighs",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GDP1QQYM",img:"img/B0GDP1QQYM.jpg"},
 ];
