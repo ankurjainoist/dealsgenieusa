@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Glikid Arctic Explorer Ship Building Sets",c:"Home",e:"🏠",n:"Use code 3TN9NEQ9",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FGHPNKMN",img:"img/B0FGHPNKMN.jpg"},
 {t:"JBL PartyBox 330 - Portable Party Speaker - Black",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GHY4P5BB",img:"img/B0GHY4P5BB.jpg"},
 {t:"CCT Rechargeable Wall Sconces",c:"Home",e:"🏠",n:"Use code 50LAT8SO",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GWPTLM9J",img:"img/B0GWPTLM9J.jpg"},
 {t:"Educational Insights GeoSafari My First Science Kit for Kids Ages 6+",c:"Kids",e:"🎨",dt:"Dec 21",l:"https://www.amazon.com/dp/B09S6VB84Q",img:"img/B09S6VB84Q.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Matte Black Kitchen Faucets",c:"Kitchen",e:"🍳",n:"Use code T5BA4Z4T",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D1WPS83C",img:"img/B0D1WPS83C.jpg"},
 {t:"Hongteya Christmas Plaid Pants",c:"Fashion",e:"🎄",n:"Use code MWNWNPW5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0F91YJMND",img:"img/B0F91YJMND.jpg"},
 {t:"Keep checking stock:",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H8QL1637",img:"img/B0H8QL1637.jpg"},
-{t:"Trendy Short Sleeve Ribbed Knit Sweaters",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HGXYD872",img:"img/B0HGXYD872.jpg"},
 ];
