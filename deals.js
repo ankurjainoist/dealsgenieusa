@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Graco Modes Adventure Stroller Wagons",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B09NPLZ1SJ",img:"img/B09NPLZ1SJ.jpg"},
 {t:"Royal Gourmet 6-Burner Gas Griddles",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0D9L6WC4J",img:"img/B0D9L6WC4J.jpg"},
 {t:"Washable Rugs Mats",c:"Home",e:"🏠",n:"50% off with code O4CRDVQL",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H9KDBX66",img:"img/B0H9KDBX66.jpg"},
 {t:"Collapsible Baby Bathtub, Thermometer, Removable Tray SET",c:"Baby",e:"👶",n:"40% off with code M768W22O",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G58C94BK",img:"img/B0G58C94BK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Magnetic Drawing Board, Toddler Girl Toys for 1-3 Year Old",c:"Baby",e:"👶",n:"Use code DEALNEWSI51",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BZ4H7T9N",img:"img/B0BZ4H7T9N.jpg"},
 {t:"Curology Skincare Sets",c:"Beauty",e:"💄",n:"Coupon: 50% off",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D5PM6PR8",img:"img/B0D5PM6PR8.jpg"},
 {t:"Lymphatic Drainage Massagers",c:"Health",e:"💊",n:"50% off with code RYRZUBZZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GHYK6L6Y",img:"img/B0GHYK6L6Y.jpg"},
-{t:"Purina Pro Plan Wet Puppy Food Pate, Chicken & Rice Entree, (12) 13 oz Cans",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B000HBAJ4O",img:"img/B000HBAJ4O.jpg"},
 ];
