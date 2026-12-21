@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pacific Coast King Size Comforters",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DQH1WTX5",img:"img/B0DQH1WTX5.jpg"},
 {t:"Christmas Decorations Gift Tree Coasters Set of 5 with Stand Wooden Trivets for Hot Dishes",c:"Home",e:"🎄",n:"50% off with code 8JF8S1M7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HHLGLMZF",img:"img/B0HHLGLMZF.jpg"},
 {t:"Faux Fur Throw Blanket",c:"Home",e:"🏠",n:"45% off with code LPGOF7X3",dt:"Dec 21",l:"https://www.amazon.com/dp/B0C9L6DDPH",img:"img/B0C9L6DDPH.jpg"},
 {t:"Self-Heated Stirring Coffee Mugs",c:"Kitchen",e:"🍳",n:"45% off with code DTGBGS3C",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H2D7GWBK",img:"img/B0H2D7GWBK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Miisso Ultra Slim Power Banks",c:"Home",e:"🏠",n:"Use code QXQF3QKR",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3NMKR8D",img:"img/B0H3NMKR8D.jpg"},
 {t:"Hapbear Non-Slip Yoga Towels",c:"Home",e:"🏠",n:"40% off with code I9B5OCG2",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FV88W3X5",img:"img/B0FV88W3X5.jpg"},
 {t:"Curology Gentle Facial Cleansers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H9K6QGV1",img:"img/B0H9K6QGV1.jpg"},
-{t:"Snowman Linen Oven Skirts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHWGHBPS",img:"img/B0HHWGHBPS.jpg"},
 ];
