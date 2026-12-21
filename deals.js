@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Waterproof Shower Wave Projector Lamps",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H82K5NVN",img:"img/B0H82K5NVN.jpg"},
 {t:"Bella 5.3Qt Stand Mixers",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G4T2Z157",img:"img/B0G4T2Z157.jpg"},
 {t:"Legging Organizer for Closet, 2 Pack Pants Hangers with CLIPs, Black",c:"Fashion",e:"👗",n:"30% off with code SLCVKY7R",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BM3WYSB7",img:"img/B0BM3WYSB7.jpg"},
 {t:"20PCS Number Building Blocks 1-10, Stacking Math Stackers for Kids",c:"Toys",e:"🧸",n:"40% off with code KK2K06R1",dt:"Dec 21",l:"https://www.amazon.com/dp/B0F1FV6J9T",img:"img/B0F1FV6J9T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"FunWater Inflatable Gymnastics Mats",c:"Home",e:"🏠",n:"Use code CRVPEYVB",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H96TPDDF",img:"img/B0H96TPDDF.jpg"},
 {t:"Calvin Klein CK One Eau de Toilette – Citrus Unisex Fragrance – With Notes of Green Tea",c:"Grocery",e:"🛒",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6DMRMYP",img:"img/B0H6DMRMYP.jpg"},
 {t:"DreamBone Twist Sticks Rawhide-Free Dog Treats With Real Protein, 50 Count",c:"Pets",e:"🐾",dt:"Dec 17",l:"https://www.amazon.com/dp/B0718YFR4K",img:"img/B0718YFR4K.jpg"},
-{t:"OLANLY 5x7 Christmas Area Rug, Non Slip Carpet for Bedroom Living Room",c:"Home",e:"🎄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HC752WXX",img:"img/B0HC752WXX.jpg"},
 ];
