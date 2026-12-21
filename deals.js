@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Faux Fur Throw Blanket",c:"Home",e:"🏠",n:"45% off with code LPGOF7X3",dt:"Dec 21",l:"https://www.amazon.com/dp/B0C9L6DDPH",img:"img/B0C9L6DDPH.jpg"},
 {t:"Self-Heated Stirring Coffee Mugs",c:"Kitchen",e:"🍳",n:"45% off with code DTGBGS3C",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H2D7GWBK",img:"img/B0H2D7GWBK.jpg"},
 {t:"Thymes Home Fragrance Mists",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FX3CTVR4",img:"img/B0FX3CTVR4.jpg"},
 {t:"Steam Mop Cleaner 260°F Steam in 15s, 16.9oz Tank Hardwood and Tile",c:"Home",e:"🏠",n:"57% off with code DXVR7JUC",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H9WWHZB4",img:"img/B0H9WWHZB4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Curology Gentle Facial Cleansers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H9K6QGV1",img:"img/B0H9K6QGV1.jpg"},
 {t:"Snowman Linen Oven Skirts",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHWGHBPS",img:"img/B0HHWGHBPS.jpg"},
 {t:"Electric Warming Trays (Black)",c:"Home",e:"🏠",n:"Use code IGY2HLZ5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HJ4KNBVM",img:"img/B0HJ4KNBVM.jpg"},
-{t:"Sugar In The Raw, Turbinado Cane Sugar Cubes, 17.6 oz Box, 12 Pack",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B00YADT5AO",img:"img/B00YADT5AO.jpg"},
 ];
