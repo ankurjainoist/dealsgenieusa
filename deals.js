@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stanley Quencher H2.0 Tumblers",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DQY7C2K4",img:"img/B0DQY7C2K4.jpg"},
 {t:"Glass Milk Bottles with Lids",c:"Kitchen",e:"🍳",n:"Use code AEEO02CE",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H6PJ59N1",img:"img/B0H6PJ59N1.jpg"},
 {t:"TOLOCO Massage Guns (Grey)",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B089KJTW4V",img:"img/B089KJTW4V.jpg"},
 {t:"Apple AirPods Max 2 (Midnight)",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GSS4SGZR",img:"img/B0GSS4SGZR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Open Ear Bone Conduction Earbuds",c:"Electronics",e:"🔌",n:"Use code KCDCFSZL",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HS7M4S6P",img:"img/B0HS7M4S6P.jpg"},
 {t:"25 in Black Wind Chimes",c:"Home",e:"🏠",n:"53% off with code AKL35LU0",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FSZ6KVNT",img:"img/B0FSZ6KVNT.jpg"},
 {t:"Thymes Petite Oil Reed DiffUsers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B074KLPGCP",img:"img/B074KLPGCP.jpg"},
-{t:"Red Light Therapy Neck Massagers",c:"Health",e:"💊",n:"50% off with code ZHHILLXJ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H38T1WYM",img:"img/B0H38T1WYM.jpg"},
 ];
