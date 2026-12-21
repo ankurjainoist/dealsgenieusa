@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Light Therapy Lamps",c:"Health",e:"💊",n:"Use code ZW8CEV01",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FR8SXCGR",img:"img/B0FR8SXCGR.jpg"},
 {t:"ADNIKIA Dog Winter Coats",c:"Pets",e:"🐾",n:"Clip the 40% coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FFGPKSGG",img:"img/B0FFGPKSGG.jpg"},
 {t:"LISEN MagSafe Car Phone Mounts",c:"Auto",e:"🚗",n:"Use code MN6FL9X0",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CDM1BSWW",img:"img/B0CDM1BSWW.jpg"},
 {t:"Glow Recipe Plump Kits",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DF9F45NF",img:"img/B0DF9F45NF.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Under Sink Organizers",c:"Home",e:"🏠",n:"Use code 0PFPG2TK",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BNQ56MH5",img:"img/B0BNQ56MH5.jpg"},
 {t:"200FT Permanent Outdoor Lights",c:"Home",e:"🏠",n:"Use code MWN0IIXE",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HS9WK9DB",img:"img/B0HS9WK9DB.jpg"},
 {t:"Electric Train Sets (Glow-in-the-Dark)",c:"Home",e:"🏠",n:"Use code EVXXS88X",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HRVMH2VX",img:"img/B0HRVMH2VX.jpg"},
-{t:"CINCOM Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code LARH65VS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CXY37L3M",img:"img/B0CXY37L3M.jpg"},
 ];
