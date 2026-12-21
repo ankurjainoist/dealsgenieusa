@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pink Eye Massagers",c:"Health",e:"💊",n:"Use code 683EAAEG",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3276448",img:"img/B0H3276448.jpg"},
 {t:"Disney Girls Tank Top & Shorts Sets",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CPZM8FWK",img:"img/B0CPZM8FWK.jpg"},
 {t:"Oversized Sherpa Wearable Blanket Hoodies",c:"Fashion",e:"👗",n:"Use code ABAKRNT2",dt:"Dec 20",l:"https://www.amazon.com/dp/B0D3TZV9PY",img:"img/B0D3TZV9PY.jpg"},
 {t:"Iron Multivitamin Softgels",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3ZKZXJ7",img:"img/B0H3ZKZXJ7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ensure Max Protein Milk Chocolate Shake, 30g High Protein, 12 Pack",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0791Y2LMB",img:"img/B0791Y2LMB.jpg"},
 {t:"Wortade Interactive Cat Toys",c:"Pets",e:"🐾",n:"45% off with code KQKM9A2I",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMTRXTW",img:"img/B0HHMTRXTW.jpg"},
 {t:"HOME GROWN Bonsai Tree Starter Kit, Grow 4 Bonsai Trees, Gardening Gift",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B085P1J7LL",img:"img/B085P1J7LL.jpg"},
-{t:"Stock Your Home 9-Inch Christmas Paper Plates Uncoated, Everyday Disposable Plates, Bulk, White, 500 Count",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07YNT6GLD",img:"img/B07YNT6GLD.jpg"},
 ];
