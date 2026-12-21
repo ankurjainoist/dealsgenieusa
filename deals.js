@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LAURA GELLER NEW YORK Tuscan Sun Perfume - Full Size - 1.69 Fl. Oz",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H8DYYHV6",img:"img/B0H8DYYHV6.jpg"},
 {t:"LAURA GELLER Ideal Fix Eye Concealer for Mature Skin - Fair",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B09TMBX1V3",img:"img/B09TMBX1V3.jpg"},
 {t:"Billie Eilish Eau de Parfum Perfume for Women",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BTQSVR7B",img:"img/B0BTQSVR7B.jpg"},
 {t:"Wellness Complete Health Puppy Dry Dog Food, Wholesome Grain Kibble, Natural, Chicken, Oatmeal, and Salmon",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B01ADDG5N4",img:"img/B01ADDG5N4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"ADMD Sweet Romantic Perfumes",c:"Beauty",e:"💄",n:"Use code TKQR5521",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FZ1WZ96S",img:"img/B0FZ1WZ96S.jpg"},
 {t:"Taco Cat Holiday Card Games",c:"Pets",e:"🐾",dt:"Dec 17",l:"https://www.amazon.com/dp/B07TWBS42T",img:"img/B07TWBS42T.jpg"},
 {t:"Vacuum Storage Bags with Pump",c:"Home",e:"🏠",n:"50% off with code HTTX7FDV",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FQNJ7Q7R",img:"img/B0FQNJ7Q7R.jpg"},
-{t:"PowerStep Pinnacle Plus Orthotic Insoles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B00WIY97F0",img:"img/B00WIY97F0.jpg"},
 ];
