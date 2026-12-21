@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Heated Coffee Mugs with RGB Warmer",c:"Kitchen",e:"🍳",n:"Use code XLFY32E7",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H8XM4Z1Z",img:"img/B0H8XM4Z1Z.jpg"},
 {t:"Waterproof Shower Wave Projector Lamps",c:"Electronics",e:"🔌",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H82K5NVN",img:"img/B0H82K5NVN.jpg"},
 {t:"Bella 5.3Qt Stand Mixers",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G4T2Z157",img:"img/B0G4T2Z157.jpg"},
 {t:"Legging Organizer for Closet, 2 Pack Pants Hangers with CLIPs, Black",c:"Fashion",e:"👗",n:"30% off with code SLCVKY7R",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BM3WYSB7",img:"img/B0BM3WYSB7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Calvin Klein Eternity Eau de Toilette – Fougère Men’s Cologne – With Notes of Mandarin, Sage",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6F39HFR",img:"img/B0H6F39HFR.jpg"},
 {t:"FunWater Inflatable Gymnastics Mats",c:"Home",e:"🏠",n:"Use code CRVPEYVB",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H96TPDDF",img:"img/B0H96TPDDF.jpg"},
 {t:"Calvin Klein CK One Eau de Toilette – Citrus Unisex Fragrance – With Notes of Green Tea",c:"Grocery",e:"🛒",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H6DMRMYP",img:"img/B0H6DMRMYP.jpg"},
-{t:"DreamBone Twist Sticks Rawhide-Free Dog Treats With Real Protein, 50 Count",c:"Pets",e:"🐾",dt:"Dec 17",l:"https://www.amazon.com/dp/B0718YFR4K",img:"img/B0718YFR4K.jpg"},
 ];
