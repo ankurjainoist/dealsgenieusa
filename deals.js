@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Blue Marble Glow-in-the-Dark Bouncy Balls",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0D33WHMW9",img:"img/B0D33WHMW9.jpg"},
 {t:"Rattan Boho Pendant Lights",c:"Home",e:"🏠",n:"Use code EUY6A1NX",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H4DZCTFR",img:"img/B0H4DZCTFR.jpg"},
 {t:"CamelBak Chase Bike Vests",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B08R6SGXS7",img:"img/B08R6SGXS7.jpg"},
 {t:"KitchenAid Artisan Stand Mixers",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B00007G309",img:"img/B00007G309.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"XBOX Wireless Gaming Headset, Forza Horizon 6 Limited Edition",c:"Games",e:"🎮",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GS74P7VQ",img:"img/B0GS74P7VQ.jpg"},
 {t:"Fuel Sync Gas Saver Devices",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H9LC2YLC",img:"img/B0H9LC2YLC.jpg"},
 {t:"SIZE MED",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0163O0JOS",img:"img/B0163O0JOS.jpg"},
-{t:"Uspring Christmas 24 Days Countdown Advent Calendar 2026, Musical Wooden Christmas Tree with Classic Music",c:"Home",e:"🎄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DFW2LWG1",img:"img/B0DFW2LWG1.jpg"},
 ];
