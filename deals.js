@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Rainbow Unicorn Bow and Arrow Sets",c:"Home",e:"🏠",n:"Use code B2BUZ2EU",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H9RTLHRN",img:"img/B0H9RTLHRN.jpg"},
 {t:"Mens Button Down Long Sleeve Cotton Flannel Shirts",c:"Fashion",e:"👗",n:"Use code AI6GPR3W",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H6SD9H4C",img:"img/B0H6SD9H4C.jpg"},
 {t:"6Pcs Overnight Oats Containers with Lids and Spoons (6 Colors)",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GWPXZRYY",img:"img/B0GWPXZRYY.jpg"},
 {t:"Barbie DreamhoUses",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FXYDLXXG",img:"img/B0FXYDLXXG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Orgain Organic Vegan 10g Protein Hot Cocoa Mix, Chocolate 0.78 oz (10 Pack)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HD966PNM",img:"img/B0HD966PNM.jpg"},
 {t:"Orgain Organic Vegan 21g Protein + Superfoods Powder, Chocolate, 2.02lb",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07PVKBGV3",img:"img/B07PVKBGV3.jpg"},
 {t:"Thymes Frasier Fir Hand Washes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FK9QGXSL",img:"img/B0FK9QGXSL.jpg"},
-{t:"86-Piece Acrylic Painting Kit",c:"Home",e:"🏠",n:"50% off with code 8NAIW229",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FCFJJSVX",img:"img/B0FCFJJSVX.jpg"},
 ];
