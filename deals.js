@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Warming Mat for Food 37 inx15 in",c:"Home",e:"🏠",n:"50% off with code QQNE9BRT",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GYRXX1KD",img:"img/B0GYRXX1KD.jpg"},
 {t:"Warming Mat for Food 45 inx15 in",c:"Home",e:"🏠",n:"50% off with code 9I4E1ZEZ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GY36K4KH",img:"img/B0GY36K4KH.jpg"},
 {t:"Christmas Nativity Scene Set with LED Lights, 13 Piece Little People Nativity Scene Figurines with Baby Jesus",c:"Baby",e:"🎄",n:"50% off with code NWDB1IOX",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H6ZQDGMD",img:"img/B0H6ZQDGMD.jpg"},
 {t:"Electric Food Warming Tray",c:"Home",e:"🏠",n:"50% off with code 83SF5TUV",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GWQ29L1D",img:"img/B0GWQ29L1D.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Portable Travel Clothes Dryers",c:"Home",e:"🏠",n:"40% off with code HWAISEA",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H4QWJXKK",img:"img/B0H4QWJXKK.jpg"},
 {t:"Deye 75 Pint Dehumidifiers",c:"Home",e:"🏠",n:"Use code P71UBL6K",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GX4XZXDW",img:"img/B0GX4XZXDW.jpg"},
 {t:"PowerA Enhanced Wireless Controller for Nintendo Switch/Switch 2 / Switch Lite/OLED Model - Pokémon Blossom -",c:"Games",e:"🎮",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D79G8K7K",img:"img/B0D79G8K7K.jpg"},
-{t:"VOLLYC Vacuum Seal Bags",c:"Home",e:"🏠",n:"50% off with code ANBR3NCA",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G8HN6Y1L",img:"img/B0G8HN6Y1L.jpg"},
 ];
