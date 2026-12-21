@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HAPBEAR Large Cork Yoga Mats",c:"Home",e:"🏠",n:"Use code 5BN8YHNZ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F1CSH4BD",img:"img/B0F1CSH4BD.jpg"},
 {t:"AI Real Time Translation Earbuds",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HNNWMQYX",img:"img/B0HNNWMQYX.jpg"},
 {t:"Calenzana Fireproof Document Boxes",c:"Home",e:"🏠",n:"50% off with code S4S5WE14",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FMX8Z25S",img:"img/B0FMX8Z25S.jpg"},
 {t:"Pure Enrichment MistAire Humidifiers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B013IJPTFK",img:"img/B013IJPTFK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STA-BIL Storage Fuel Stabilizer, 16 oz",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B000JJHNAW",img:"img/B000JJHNAW.jpg"},
 {t:"Evenflo Shyft DualRide Preemie and Infant Car Seat Stroller Combo",c:"Baby",e:"👶",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DTXYFBS8",img:"img/B0DTXYFBS8.jpg"},
 {t:"KNKCS Paint Thickness Gauges",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0F8W6N6WG",img:"img/B0F8W6N6WG.jpg"},
-{t:"SWEDISH FISH Mini Glow Ups Strawberry-Watermelon Soft & Chewy Candy, 12 ct",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DKYKGHVB",img:"img/B0DKYKGHVB.jpg"},
 ];
