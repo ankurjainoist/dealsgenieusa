@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Silicone Sink Protector Mats",c:"Home",e:"🏠",n:"Use code IAKWKX18",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FBX5191S",img:"img/B0FBX5191S.jpg"},
 {t:"Christmas Tree Building Set",c:"Home",e:"🎄",n:"Use code KJTDGKW2",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HCJDKLYZ",img:"img/B0HCJDKLYZ.jpg"},
 {t:"De’Longhi Dedica Maestro Plus Espresso Machine, Automatic Steam Wand, 3 Coffee Temp & Milk Foam Settings",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CT2PT244",img:"img/B0CT2PT244.jpg"},
 {t:"Christmas 3D Wooden Puzzle",c:"Toys",e:"🎄",n:"50% off with code HRP335RY",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HTPWHPXQ",img:"img/B0HTPWHPXQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Grace Karin Bodycon Work Dresses",c:"Fashion",e:"👗",n:"50% off with code 48T2PE9Q",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GXVKPZWZ",img:"img/B0GXVKPZWZ.jpg"},
 {t:"Redreeer Cordless Snow Blowers",c:"Home",e:"🏠",n:"50% off with code GC7OOAWH",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HV34TZFX",img:"img/B0HV34TZFX.jpg"},
 {t:"21.5 Inch Smart Calendar Displays",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJ54RCK2",img:"img/B0GJ54RCK2.jpg"},
-{t:"Thymes Frasier Fir Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B01KIH4W6W",img:"img/B01KIH4W6W.jpg"},
 ];
