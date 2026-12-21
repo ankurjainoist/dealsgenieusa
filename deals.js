@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Billie Eilish Eau de Parfum Perfume for Women",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BTQSVR7B",img:"img/B0BTQSVR7B.jpg"},
 {t:"Wellness Complete Health Puppy Dry Dog Food, Wholesome Grain Kibble, Natural, Chicken, Oatmeal, and Salmon",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B01ADDG5N4",img:"img/B01ADDG5N4.jpg"},
 {t:"UGG Womens Elea Slip-on",c:"Fashion",e:"👗",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G3KVXFGG",img:"img/B0G3KVXFGG.jpg"},
 {t:"Solawave 4-in-1 Red Light Therapy Wand for Face & Neck (Charcoal)",c:"Health",e:"💊",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CZSFWM74",img:"img/B0CZSFWM74.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Vacuum Storage Bags with Pump",c:"Home",e:"🏠",n:"50% off with code HTTX7FDV",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FQNJ7Q7R",img:"img/B0FQNJ7Q7R.jpg"},
 {t:"PowerStep Pinnacle Plus Orthotic Insoles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B00WIY97F0",img:"img/B00WIY97F0.jpg"},
 {t:"STANLEY Flowstate Spring Bottle, 20 oz, Shadow Green Night Sky",c:"Kitchen",e:"🍳",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HJ9YNK68",img:"img/B0HJ9YNK68.jpg"},
-{t:"Smart Watches for Women (Purple)",c:"Electronics",e:"🔌",n:"Use code O25MDKAN",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FGQDQ8SZ",img:"img/B0FGQDQ8SZ.jpg"},
 ];
