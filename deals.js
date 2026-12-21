@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Vacuum Seal Travel Bags",c:"Home",e:"🏠",n:"40% off with code DHRYQMOL",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GJS1GZB9",img:"img/B0GJS1GZB9.jpg"},
 {t:"Banral Rechargeable Tactical Flashlights",c:"Home",e:"🏠",n:"Use code LRSNXVOO",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FVXVQBKD",img:"img/B0FVXVQBKD.jpg"},
 {t:"Enameled Cast Iron Dutch Ovens",c:"Kitchen",e:"🍳",n:"Use code B5HWIJP6",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FQTWCZDH",img:"img/B0FQTWCZDH.jpg"},
 {t:"Thymes Frasier Fir Candles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B09N2LD2KW",img:"img/B09N2LD2KW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"RoyalBaby Girls Bike Belle EZ Kids Bike",c:"Kids",e:"🎨",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GCDVZXFB",img:"img/B0GCDVZXFB.jpg"},
 {t:"Magic Style iPad Air Keyboard Cases",c:"Home",e:"🏠",n:"50% off with code AICRNO93",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DY1JFBH6",img:"img/B0DY1JFBH6.jpg"},
 {t:"Persil Free & Sensitive Liquid Laundry Detergent, 110 Loads, 82.5 Fl Oz",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BZB51C1R",img:"img/B0BZB51C1R.jpg"},
-{t:"iPhone 17 Pro Max Kickstand Cases",c:"Home",e:"🏠",n:"Use code JLFW5MZQ",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H99MQ4L7",img:"img/B0H99MQ4L7.jpg"},
 ];
