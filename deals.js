@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Compression Socks",c:"Health",e:"💊",n:"60% off with code 7GOX3WAW",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GTT3MYS2",img:"img/B0GTT3MYS2.jpg"},
 {t:"Travel Jewelry Organizer Case",c:"Fashion",e:"👗",n:"50% off with code 4SHXSFOU",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FBWKJH78",img:"img/B0FBWKJH78.jpg"},
 {t:"Wallet for Men",c:"Home",e:"🏠",n:"50% off with code WNFFC0TW",dt:"Dec 21",l:"https://www.amazon.com/dp/B09M3Z63QP",img:"img/B09M3Z63QP.jpg"},
 {t:"Bowler Bag",c:"Home",e:"🏠",n:"50% off with code PH8YQ3U4",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HL94M2X3",img:"img/B0HL94M2X3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AMAZINGthing iPhone Cases (Clear)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FNDV7CFK",img:"img/B0FNDV7CFK.jpg"},
 {t:"Russell Athletic Men’s Pullover Hoodie, Moisture Wicking Dri-Power Fleece",c:"Fashion",e:"👗",dt:"Dec 17",l:"https://www.amazon.com/dp/B004IZYF90",img:"img/B004IZYF90.jpg"},
 {t:"Every Man Jack Antiperspirant Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HM2FQP62",img:"img/B0HM2FQP62.jpg"},
-{t:"Qicewinly Highlighter Markers (48-Pack)",c:"Kids",e:"🎨",n:"50% off with code 3QSC4Q38",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GXY7G3PJ",img:"img/B0GXY7G3PJ.jpg"},
 ];
