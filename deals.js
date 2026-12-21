@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Drone with HD FPV Camera, Beginner Friendly RC Quadcopter",c:"Electronics",e:"🔌",n:"40% off with code HQQDU542",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HSY81RD4",img:"img/B0HSY81RD4.jpg"},
 {t:"Bow and Arrow for Kids",c:"Kids",e:"🎨",n:"45% off with code 3VZLXUJP",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H3F4ZLGY",img:"img/B0H3F4ZLGY.jpg"},
 {t:"Spider Remote Control Robot Toy",c:"Toys",e:"🧸",n:"50% off with code LEA8CS2X",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GF8BL3X6",img:"img/B0GF8BL3X6.jpg"},
 {t:"Mini Karaoke Machine SETS",c:"Home",e:"🏠",n:"41% off with code QEFKDK2I",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DQKYWVP9",img:"img/B0DQKYWVP9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Stino iPhone Phone Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FVXY7BZ5",img:"img/B0FVXY7BZ5.jpg"},
 {t:"Air Dry Clay Kits for Kids",c:"Kids",e:"🎨",n:"45% off with code PRF9N9Y8",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHMP7K6X",img:"img/B0HHMP7K6X.jpg"},
 {t:"Camo Walkie Talkie Watches",c:"Electronics",e:"🔌",n:"Use code 32SJEL0S",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FNLDGQWR",img:"img/B0FNLDGQWR.jpg"},
-{t:"GU Energy, Original Energy Gels, Chocolate Outrage - 24 Count",c:"Grocery",e:"🛒",dt:"Dec 17",l:"https://www.amazon.com/dp/B000CSCRHY",img:"img/B000CSCRHY.jpg"},
 ];
