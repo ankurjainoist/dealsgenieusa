@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"e.l.f. SKIN Holy Hydration! Hydrated Ever After Mini Kit",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B08T7DSZYD",img:"img/B08T7DSZYD.jpg"},
 {t:"National Geographic Crystal Tree Growing Science Craft Kit for Ages 8-12",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BHTVH1LC",img:"img/B0BHTVH1LC.jpg"},
 {t:"Bluetooth Beanie Hat with Light",c:"Electronics",e:"🔌",n:"50% off with code 4F33ZLR8",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FBWHFW8F",img:"img/B0FBWHFW8F.jpg"},
 {t:"Nauquohz Beard Trimmers",c:"Beauty",e:"💄",n:"50% off with code 32EO3OPQ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HC2TYH52",img:"img/B0HC2TYH52.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Waterproof Motion Sensor Shower Lights",c:"Home",e:"🏠",n:"Use code QKKBH9OX",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HTP1GV6H",img:"img/B0HTP1GV6H.jpg"},
 {t:"Nose Wax Kits",c:"Home",e:"🏠",n:"Use code EXDLV3E6",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HHJ8JH2C",img:"img/B0HHJ8JH2C.jpg"},
 {t:"Kingstone Toddler Utensil Sets",c:"Baby",e:"👶",n:"47% off with code 799BABYSPOON",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H2HMHW46",img:"img/B0H2HMHW46.jpg"},
-{t:"OLANLY Area Rugs for Living Room and Bedroom, Machine Washable, 4x5.9 ft",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D9GFYJBV",img:"img/B0D9GFYJBV.jpg"},
 ];
