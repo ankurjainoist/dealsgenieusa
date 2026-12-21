@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Waterproof Emergency Candles",c:"Home",e:"🏠",n:"Use code YNPZRJLB",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HSYBZS1J",img:"img/B0HSYBZS1J.jpg"},
 {t:"Helmet Breath Deflectors Anti Fog",c:"Home",e:"🏠",n:"50% off with code 003QQJTL",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HWCN6CV9",img:"img/B0HWCN6CV9.jpg"},
 {t:"Nurse Badge Reels (Heart)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H1R73NHM",img:"img/B0H1R73NHM.jpg"},
 {t:"National Tree Company 7.5ft Pre-Lit Downswept Douglas Fir Christmas Tree",c:"Home",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B01IRR9SYQ",img:"img/B01IRR9SYQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Nugget Ice Maker",c:"Home",e:"🏠",n:"72% off with code UGDJRX4I",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HSRGW9GH",img:"img/B0HSRGW9GH.jpg"},
 {t:"Air Wick Plug In Refills, Hawaii Papaya & Hibiscus, 10ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07QMQ8H5Q",img:"img/B07QMQ8H5Q.jpg"},
 {t:"Electric Foot Warmer Mat Heating Pads with Fast Dual-Side Heated Technology",c:"Home",e:"🏠",n:"40% off with code V0SH5XAE",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FNQBGBW6",img:"img/B0FNQBGBW6.jpg"},
-{t:"Ozone Generator 70,000mg/h, Portable Ozone Air Purifier & Odor Eliminator, Commercial Ozone Machine for Home",c:"Home",e:"🏠",n:"50% off with code ISRN1X8H",dt:"Dec 17",l:"https://www.amazon.com/dp/B0H3ZGDBQS",img:"img/B0H3ZGDBQS.jpg"},
 ];
