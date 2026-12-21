@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Royal Gourmet 6-Burner Gas Griddles",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0D9L6WC4J",img:"img/B0D9L6WC4J.jpg"},
 {t:"Washable Rugs Mats",c:"Home",e:"🏠",n:"50% off with code O4CRDVQL",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H9KDBX66",img:"img/B0H9KDBX66.jpg"},
 {t:"Collapsible Baby Bathtub, Thermometer, Removable Tray SET",c:"Baby",e:"👶",n:"40% off with code M768W22O",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G58C94BK",img:"img/B0G58C94BK.jpg"},
 {t:"Knee Massager with Heat and Red Light Therapy (Large)",c:"Health",e:"💊",n:"Use code F4P34LMP",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H35ZZG5Q",img:"img/B0H35ZZG5Q.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Curology Skincare Sets",c:"Beauty",e:"💄",n:"Coupon: 50% off",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D5PM6PR8",img:"img/B0D5PM6PR8.jpg"},
 {t:"Lymphatic Drainage Massagers",c:"Health",e:"💊",n:"50% off with code RYRZUBZZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GHYK6L6Y",img:"img/B0GHYK6L6Y.jpg"},
 {t:"Purina Pro Plan Wet Puppy Food Pate, Chicken & Rice Entree, (12) 13 oz Cans",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B000HBAJ4O",img:"img/B000HBAJ4O.jpg"},
-{t:"CEUTNIZ Checkered Car Organizers",c:"Auto",e:"🚗",n:"Use code J5DMNZA7",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKVTDYB3",img:"img/B0HKVTDYB3.jpg"},
 ];
