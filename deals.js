@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Iron Multivitamin Softgels",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3ZKZXJ7",img:"img/B0H3ZKZXJ7.jpg"},
 {t:"Mini Karaoke Machines for Kids",c:"Kids",e:"🎨",n:"40% off with code 7OETD4Z9",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3ZYM6SZ",img:"img/B0H3ZYM6SZ.jpg"},
 {t:"SNOWER Ski/Snowboard Goggles",c:"Home",e:"🏠",n:"Use code 58M7QOQ6",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H87PZFK9",img:"img/B0H87PZFK9.jpg"},
 {t:"Karsyon Bible Bag Covers",c:"Home",e:"🏠",n:"50% off with code PCGK07V5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FSKJ4NKF",img:"img/B0FSKJ4NKF.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Stock Your Home 9-Inch Christmas Paper Plates Uncoated, Everyday Disposable Plates, Bulk, White, 500 Count",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07YNT6GLD",img:"img/B07YNT6GLD.jpg"},
 {t:"tarte maracuja juicy lip & cheek shift – pH-Powered Lip Gloss Balm with Vitamin E & Hyaluronic Acid for",c:"Health",e:"💊",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DPDP7LQ2",img:"img/B0DPDP7LQ2.jpg"},
 {t:"Cedar Christmas Tree Stakes",c:"Home",e:"🎄",n:"50% off with code 0YS3P0A5",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HR9B1JQK",img:"img/B0HR9B1JQK.jpg"},
-{t:"Kenneth Cole Black All Over Body Spray for Men, 6.0 Fl. Oz",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B00RZUO1W6",img:"img/B00RZUO1W6.jpg"},
 ];
