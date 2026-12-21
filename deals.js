@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HVAC Blower Motors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GQ2Z9NKS",img:"img/B0GQ2Z9NKS.jpg"},
 {t:"Clinique All About Eyes Serum De-Puffing Eye Roller Massage For Dark Circles With Caffeine, Hydrating",c:"Beauty",e:"💄",dt:"Dec 20",l:"https://www.amazon.com/dp/B003JFQSIG",img:"img/B003JFQSIG.jpg"},
 {t:"Football Target Toss Games",c:"Home",e:"🏠",n:"Use code TPLG7VP9",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GYCGR7ZY",img:"img/B0GYCGR7ZY.jpg"},
 {t:"Vacuum Seal Travel Bags",c:"Home",e:"🏠",n:"40% off with code DHRYQMOL",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GJS1GZB9",img:"img/B0GJS1GZB9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Truly Beauty Brightening Body Serum, Dark Spot Corrector for Body & Thighs",c:"Beauty",e:"💄",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GDP1QQYM",img:"img/B0GDP1QQYM.jpg"},
 {t:"iSpring CKC1C Chlorine Removal Countertop Water Filter System, 10000 Gal",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B00A2WTLAQ",img:"img/B00A2WTLAQ.jpg"},
 {t:"Persil Intense Fresh Liquid Laundry Detergent, 110 Loads, 82.5 Fl Oz",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B07L5YKGCC",img:"img/B07L5YKGCC.jpg"},
-{t:"RoyalBaby Girls Bike Belle EZ Kids Bike",c:"Kids",e:"🎨",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GCDVZXFB",img:"img/B0GCDVZXFB.jpg"},
 ];
