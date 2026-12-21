@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NutriChef 3‑Piece Nonstick Cookie Sheets – Carbon Steel Baking Sheet Set with Non Stick Coating & Red",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B089N57JGS",img:"img/B089N57JGS.jpg"},
 {t:"KVNTOOLS Inflatable Camping Pillows",c:"Home",e:"🏠",n:"50% off with code D0HRP0NJ",dt:"Dec 21",l:"https://www.amazon.com/dp/B0F3J4ZGDZ",img:"img/B0F3J4ZGDZ.jpg"},
 {t:"Wiwoo 32GB Kids MP3 Players",c:"Kids",e:"🎨",n:"Use code EGRM798I",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BF571DDJ",img:"img/B0BF571DDJ.jpg"},
 {t:"BLACK+DECKER 1300W Steam Mop for Hardwood, Tile & Laminate Floors, Multi-Surface Floor Steamer with Carpet",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H2G47S1V",img:"img/B0H2G47S1V.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Car Lap Desks with Phone Holders",c:"Auto",e:"🚗",n:"43% off with code D3FXRGZS",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FNWG13H3",img:"img/B0FNWG13H3.jpg"},
 {t:"GE Smart Body Scales",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HMHDGYJD",img:"img/B0HMHDGYJD.jpg"},
 {t:"Quilted Northern Ultra Plush Toilet Paper, 32 Mega Rolls =128 Regular Rolls",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0BTDQLMGV",img:"img/B0BTDQLMGV.jpg"},
-{t:"GLLQUEN Baby Muslin Swaddle Blankets",c:"Baby",e:"👶",n:"Use code 7BPIXMK2",dt:"Dec 17",l:"https://www.amazon.com/dp/B0DD3FV899",img:"img/B0DD3FV899.jpg"},
 ];
