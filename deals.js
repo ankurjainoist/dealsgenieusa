@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"XpiriLab Sealed Bearing Bike Pedals",c:"Home",e:"🏠",n:"40% off with code KNR0Z7XA",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FKNF83MJ",img:"img/B0FKNF83MJ.jpg"},
 {t:"Cute Christmas 4x6 Area Rugs Washable Non Slip, Ultra Thin Vintage FarmhoUse Gingerbread HoUse Candy Cane",c:"Grocery",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FMWZNPRL",img:"img/B0FMWZNPRL.jpg"},
 {t:"Gingerbread HoUse Christmas 6x9 Bedroom Rugs Washable, Ultra Thin Vintage FarmhoUse Cute Patchwork Funky",c:"Home",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FMWTX9JY",img:"img/B0FMWTX9JY.jpg"},
 {t:"Nxwjoy Cat Scratchers",c:"Pets",e:"🐾",n:"40% off with code QRR43U7D",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H1CCM8S4",img:"img/B0H1CCM8S4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"NUKALO Reusable K Cups (4 Pack)",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GJS4N5XY",img:"img/B0GJS4N5XY.jpg"},
 {t:"5000A Jump Starters with OBD2 Scanner",c:"Home",e:"🏠",n:"Use code PLBOZ5SI",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GHSX9QM5",img:"img/B0GHSX9QM5.jpg"},
 {t:"Owala FreeSip Twist Water Bottles",c:"Kitchen",e:"🍳",dt:"Dec 17",l:"https://www.amazon.com/dp/B0CZ7KJQR9",img:"img/B0CZ7KJQR9.jpg"},
-{t:"Fingerprint Smart Lock with Keypad, App Control, Auto Lock",c:"Electronics",e:"🔌",n:"Use code W5SSFWQT",dt:"Dec 17",l:"https://www.amazon.com/dp/B0D9JX1Y9Z",img:"img/B0D9JX1Y9Z.jpg"},
 ];
