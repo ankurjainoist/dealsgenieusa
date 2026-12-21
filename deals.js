@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Blueys Happy Snaps: Deluxe Edition, AMAZON EXCLUSIVE - PlayStation 5",c:"Games",e:"🎮",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GW9NW9KF",img:"img/B0GW9NW9KF.jpg"},
 {t:"Electric Nasal Aspirators",c:"Home",e:"🏠",n:"50% off with code 0OV2P0NV",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HJFD6PPS",img:"img/B0HJFD6PPS.jpg"},
 {t:"3D Dynamic Christmas Projector Lights",c:"Electronics",e:"🎄",n:"Use code XFSKHJ8M",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DK8VB2BN",img:"img/B0DK8VB2BN.jpg"},
 {t:"NeilMed Eustachi Eustachian Tube Exerciser for Ear Pressure",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BT8GCZGD",img:"img/B0BT8GCZGD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"ENOMIR Smart Watches",c:"Electronics",e:"🔌",n:"61% off with code S6SBFHGA",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GHQ36GQM",img:"img/B0GHQ36GQM.jpg"},
 {t:"Vickerman 50 Pink Italian LED on White Wire - 25 Christmas Single Mold Light Strand - Festive and Unique Pink",c:"Home",e:"🎄",dt:"Dec 17",l:"https://www.amazon.com/dp/B00EB1SYW0",img:"img/B00EB1SYW0.jpg"},
 {t:"MSXTTLY Tesla Phone Mounts",c:"Home",e:"🏠",n:"45% off with code MS1215",dt:"Dec 17",l:"https://www.amazon.com/dp/B0HKWHGPTZ",img:"img/B0HKWHGPTZ.jpg"},
-{t:"YEQOO Kids Smart Phones (Blue)",c:"Electronics",e:"🔌",n:"Use code 9X22YXX1",dt:"Dec 17",l:"https://www.amazon.com/dp/B0G3W3HGDN",img:"img/B0G3W3HGDN.jpg"},
 ];
