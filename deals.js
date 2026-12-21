@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AllerEase Platinum Adjustable Pillows",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G1ZB5L5R",img:"img/B0G1ZB5L5R.jpg"},
 {t:"12 Pcs Christmas DIY Pearl Diamond Painting Hanging Ornaments, 5D Gem Art Decor for Xmas Tree",c:"Kids",e:"🎄",n:"50% off with code H1Y2SSJC",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HNJNMQ2W",img:"img/B0HNJNMQ2W.jpg"},
 {t:"360°Foldable Electric Foot Callus Remover, 13 in 1 Foot Care Kit",c:"Home",e:"🏠",n:"50% off with code ZDYMCOOY",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H5HG8FRQ",img:"img/B0H5HG8FRQ.jpg"},
 {t:"Kitchen Knife Set, Chef Knife Set 3pcs, Damascus Kitchen Knives",c:"Kitchen",e:"🍳",n:"65% off with code VUNY98MI",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HKV9RFVB",img:"img/B0HKV9RFVB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"HydroJug Ease2o Water Bottles (24oz)",c:"Kitchen",e:"🍳",dt:"Dec 17",l:"https://www.amazon.com/dp/B0GN959YW5",img:"img/B0GN959YW5.jpg"},
 {t:"Nidkoud Hydrocolloid Wound Dressings",c:"Home",e:"🏠",n:"50% off with code 4HYXU0VX",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FZQXLS4V",img:"img/B0FZQXLS4V.jpg"},
 {t:"VQU Car Radios (Chevy Silverado/Tahoe)",c:"Auto",e:"🚗",n:"Use code T8PN990U",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FV8BVWDP",img:"img/B0FV8BVWDP.jpg"},
-{t:"Zak Designs Bluey 30oz Spill-Proof Insulated Stainless Steel Travel Tumbler",c:"Home",e:"🏠",dt:"Dec 17",l:"https://www.amazon.com/dp/B0FT78XVH6",img:"img/B0FT78XVH6.jpg"},
 ];
