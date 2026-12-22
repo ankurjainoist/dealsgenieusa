@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ATV Storage Bags with Cooler",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GVDRHNG2",img:"img/B0GVDRHNG2.jpg"},
 {t:"Keymatic WK98 Mechanical Keyboards",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GTKHTZM7",img:"img/B0GTKHTZM7.jpg"},
 {t:"Dinosaur Transport Truck Playsets",c:"Auto",e:"🚗",n:"Use code 7PB4720V",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4FF1CB5",img:"img/B0H4FF1CB5.jpg"},
 {t:"Real Touch Cedar Branches - Realistic Artificial Faux Greenery Pine Branches for Vases Fillers and Holiday",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H798WSH9",img:"img/B0H798WSH9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Letter Tracing Toy",c:"Toys",e:"🧸",n:"50% off with code ULA24IYQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HPTNQGPD",img:"img/B0HPTNQGPD.jpg"},
 {t:"Watermelon Slicers",c:"Home",e:"🏠",n:"Use code NAVYSNK7",dt:"Dec 18",l:"https://www.amazon.com/dp/B07NWP27W1",img:"img/B07NWP27W1.jpg"},
 {t:"6 Pack Butter Squishy",c:"Kitchen",e:"🍳",n:"50% off with code QWFK1ACC",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HPTSJNWQ",img:"img/B0HPTSJNWQ.jpg"},
-{t:"Beetles Chrome Nail Powder Set 8 Colors Mirror Effect Metallic",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B07RQ8HY5X",img:"img/B07RQ8HY5X.jpg"},
 ];
