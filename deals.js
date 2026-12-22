@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lash Clusters Fairy Eyelash Extension D Curl 192Pcs Eyelash",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H24VVWDJ",img:"img/B0H24VVWDJ.jpg"},
 {t:"Christmas Mugs Set of 4, Festive Design Coffee Mugs with Santa Snowman Reindeer",c:"Kitchen",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CF2KNH96",img:"img/B0CF2KNH96.jpg"},
 {t:"CHAOREN Mens Leather Ratchet Belt - Customizable Fit (35mm)",c:"Fashion",e:"👗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H2DQN628",img:"img/B0H2DQN628.jpg"},
 {t:"Ensure Clear Mixed Fruit Drinks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B00BY661T8",img:"img/B00BY661T8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Silver Buffalo Harry Potter Crest, Stainless Steel Water Bottle, 27oz",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B099MFGZ38",img:"img/B099MFGZ38.jpg"},
 {t:"FIT KING Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code 5E2LQM4G",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C7CL7TGQ",img:"img/B0C7CL7TGQ.jpg"},
 {t:"bella 5 Piece Tool Set with Magnetic Rack, Non-toxic, Food-grade, Slate",c:"Tools",e:"🔧",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G4SF5JVH",img:"img/B0G4SF5JVH.jpg"},
-{t:"STANLEY Quencher H20 FlowState Tumbler, 40oz, Wintergreen Peppermint Stripe",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HM9GHXVS",img:"img/B0HM9GHXVS.jpg"},
 ];
