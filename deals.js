@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"First Aid Kit--300 Pcs",c:"Home",e:"🏠",n:"50% off with code 4DZGXK2U (works on Red))",dt:"Dec 22",l:"https://www.amazon.com/dp/B0C5J8MVDD",img:"img/B0C5J8MVDD.jpg"},
 {t:"Baby Diaper Caddy",c:"Baby",e:"👶",n:"50% off with code FSCXM8A5",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HDM7GY4H",img:"img/B0HDM7GY4H.jpg"},
 {t:"GleamJoy Magnetic Tiles (58pc)",c:"Home",e:"🏠",n:"Use code GR3V777K",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FJ26QV2K",img:"img/B0FJ26QV2K.jpg"},
 {t:"Lyeasw Solar Butterfly Lanterns",c:"Home",e:"🏠",n:"50% off with code P4WIMNZ8",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FHWK1H54",img:"img/B0FHWK1H54.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"sishunhang 38PCS Christmas Gift Bags, Assorted Sizes Bulk S/M/L, Waterproof Holiday Gift Wrap with",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FKGXZ79N",img:"img/B0FKGXZ79N.jpg"},
 {t:"Waterproof Tattoo Cover Up Makeup",c:"Beauty",e:"💄",n:"Use code JQ237WKQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H4K2Z6KZ",img:"img/B0H4K2Z6KZ.jpg"},
 {t:"Misskid Wearable Breast Pumps",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HG1KFN2X",img:"img/B0HG1KFN2X.jpg"},
-{t:"WOLFBOX Level 2 EV Chargers",c:"Electronics",e:"🔌",n:"Use code WOLFBOX42",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FFSP56YR",img:"img/B0FFSP56YR.jpg"},
 ];
