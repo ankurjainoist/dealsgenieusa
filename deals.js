@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Britney Spears Fantasy Perfumes",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B000I6BMQ2",img:"img/B000I6BMQ2.jpg"},
 {t:"Ba Suns Rechargeable Book Lamps (Blue)",c:"Home",e:"🏠",n:"50% off with code D05RGGU6",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GZNSSHQB",img:"img/B0GZNSSHQB.jpg"},
 {t:"Heavy Duty Storage Shelves",c:"Home",e:"🏠",n:"Use code YA6XW658",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HW6V7DSS",img:"img/B0HW6V7DSS.jpg"},
 {t:"HydroJug Traveler Insulated Water Bottles",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DPXYCHRQ",img:"img/B0DPXYCHRQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Pets Couch Covers (Brown)",c:"Pets",e:"🐾",n:"Use code RBAPCL41",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FC6KGB8L",img:"img/B0FC6KGB8L.jpg"},
 {t:"Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"Use code 4W3A3EFG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FJXT8JLF",img:"img/B0FJXT8JLF.jpg"},
 {t:"4 PK Christmas Hat",c:"Home",e:"🎄",n:"40% off with code HOC2IO8H",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HV2BSF38",img:"img/B0HV2BSF38.jpg"},
-{t:"Waterless Cold Air Scent DiffUser Kit",c:"Home",e:"🏠",n:"45% off with code GN2VU1NA",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GHTRF1MK",img:"img/B0GHTRF1MK.jpg"},
 ];
