@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Red Light Therapy Panels",c:"Health",e:"💊",n:"Use code GW20YBXA",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H8RJ287T",img:"img/B0H8RJ287T.jpg"},
 {t:"20X Magnifying Travel Makeup Mirrors",c:"Beauty",e:"💄",n:"Use code L7QI9VBG",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HDBFYZ7X",img:"img/B0HDBFYZ7X.jpg"},
 {t:"Nescaf Instant Coffee Sticks",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B00ME8PH4U",img:"img/B00ME8PH4U.jpg"},
 {t:"Lovevook Work Laptop Tote Bags",c:"Electronics",e:"🔌",n:"Use code MR7CRPPW",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GXS17HCC",img:"img/B0GXS17HCC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Levtex Home - Pine & Plaid Comforter Set - King Comforter (106x94in.) + Two Shams (20x36in.) - Holiday",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FKPG9N2B",img:"img/B0FKPG9N2B.jpg"},
 {t:"QOOMO Pink Bow Comforter Set Full Size,Bowknot Bedding Set for Kids",c:"Kids",e:"🎨",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F66L8CNJ",img:"img/B0F66L8CNJ.jpg"},
 {t:"USKEYVISION Vlogging Kits",c:"Home",e:"🏠",n:"Use code 5DV2B4ZM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G4GCYBKF",img:"img/B0G4GCYBKF.jpg"},
-{t:"Russell Athletic Pullover Hoodies",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B007JPMMM8",img:"img/B007JPMMM8.jpg"},
 ];
