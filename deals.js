@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Weed Pullers with Batteries",c:"Home",e:"🏠",n:"40% off with code TDTQ70VC",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GJBR5XH9",img:"img/B0GJBR5XH9.jpg"},
 {t:"Tughlax UV Black Light Flashlights",c:"Home",e:"🏠",n:"Use code QNYO9B13",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H6FN1VBJ",img:"img/B0H6FN1VBJ.jpg"},
 {t:"MAM Welcome Home Baby Gift Set, Easy Start Anti-Colic+ Bottles & Pacifiers",c:"Baby",e:"👶",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BQ5JMTJD",img:"img/B0BQ5JMTJD.jpg"},
 {t:"Trakiom Memory Foam Travel Pillows",c:"Home",e:"🏠",n:"Use code TI5GRNHA",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GWMN1GZD",img:"img/B0GWMN1GZD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"medicube Deep Moisture Body Lotion, Creamy Vanilla, Kojic Acid, 16.9 fl.oz",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFX5GSHC",img:"img/B0HFX5GSHC.jpg"},
 {t:"JAKI Lucky Cat Building Sets",c:"Pets",e:"🐾",n:"Use code 9I3030GS",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H6JS16XD",img:"img/B0H6JS16XD.jpg"},
 {t:"Hori Piranha Plant Camera for Nintendo Switch 2- Officially Licensed by Nintendo",c:"Games",e:"🎮",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F63XTRT8",img:"img/B0F63XTRT8.jpg"},
-{t:"Christmas Decorations - Indoor Christmas Village Set of 3 Lighted Ceramic HoUses with Trees",c:"Home",e:"🎄",n:"Use code EPTGNFS1",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FG78W1QQ",img:"img/B0FG78W1QQ.jpg"},
 ];
