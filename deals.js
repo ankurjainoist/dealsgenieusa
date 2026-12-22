@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"OIAHOMY Extra Large Storage Baskets",c:"Home",e:"🏠",n:"40% off with code EX00PW1Y",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FB3SLWJC",img:"img/B0FB3SLWJC.jpg"},
 {t:"Smart Fingerprint Door Locks",c:"Electronics",e:"🔌",n:"Use code IW3E6XNN",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G414NJHG",img:"img/B0G414NJHG.jpg"},
 {t:"Chefman 4 QT Air Fryers",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CNY1F31S",img:"img/B0CNY1F31S.jpg"},
 {t:"ANC Sleep Earbuds for Side Sleepers",c:"Electronics",e:"🔌",n:"Use code RDAKWXFR",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HJ7RHJ1J",img:"img/B0HJ7RHJ1J.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MOSIECH Ceramic Cookware Sets",c:"Kitchen",e:"🍳",n:"Use code MPDS711I",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GKP89893",img:"img/B0GKP89893.jpg"},
 {t:"Weighted Shoulder Heating Pads",c:"Home",e:"🏠",n:"Use code GXUX9MTO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GTYC44C4",img:"img/B0GTYC44C4.jpg"},
 {t:"Kids Instant Print Cameras (Pink)",c:"Electronics",e:"🔌",n:"Use code OX4J0H0O",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FK9P4RGY",img:"img/B0FK9P4RGY.jpg"},
-{t:"AURIANI Magnetic Selfie Ring Lights",c:"Electronics",e:"🔌",n:"Use code 5SANWE8F",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DGL7WDMD",img:"img/B0DGL7WDMD.jpg"},
 ];
