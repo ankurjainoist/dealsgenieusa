@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Love Wellness Hair Probiotics",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B09RTRR7SL",img:"img/B09RTRR7SL.jpg"},
 {t:"Citrus Bergamot Cholesterol Supplements",c:"Health",e:"💊",n:"Use code GY08L1AK",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D25BQXTH",img:"img/B0D25BQXTH.jpg"},
 {t:"ALOHA Organic Plant Based Protein Bars - 6 Flavor Variety Pack - 12 Count, 1.9oz Bars - Vegan Snacks, Low",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B08FC3RZKZ",img:"img/B08FC3RZKZ.jpg"},
 {t:"Rechargeable LED Drawing Boards",c:"Home",e:"🏠",n:"Use code OWU4QHKH",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4T2ZC3Q",img:"img/B0H4T2ZC3Q.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Memorial Wind Chimes (Black)",c:"Home",e:"🏠",n:"44% off with code 3XGHLT4Q",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GX5D1Z98",img:"img/B0GX5D1Z98.jpg"},
 {t:"Stokke Clikk High Chairs (Cloud Grey)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C2WPY3D9",img:"img/B0C2WPY3D9.jpg"},
 {t:"Warming Mats for Food (Extra Large)",c:"Home",e:"🏠",n:"Use code WDTNX7YR",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HB52TK3S",img:"img/B0HB52TK3S.jpg"},
-{t:"Wegear 30W GaN USB-C Chargers",c:"Electronics",e:"🔌",n:"Use code K8DZ2AI2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH4S2VK6",img:"img/B0FH4S2VK6.jpg"},
 ];
