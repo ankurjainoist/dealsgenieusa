@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ba Suns Rechargeable Book Lamps (Blue)",c:"Home",e:"🏠",n:"50% off with code D05RGGU6",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GZNSSHQB",img:"img/B0GZNSSHQB.jpg"},
 {t:"Heavy Duty Storage Shelves",c:"Home",e:"🏠",n:"Use code YA6XW658",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HW6V7DSS",img:"img/B0HW6V7DSS.jpg"},
 {t:"HydroJug Traveler Insulated Water Bottles",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DPXYCHRQ",img:"img/B0DPXYCHRQ.jpg"},
 {t:"LAPTOP",c:"Electronics",e:"🔌",n:"48% off with code IIDP00P6",dt:"Dec 22",l:"https://www.amazon.com/dp/B0F6SZ1P95",img:"img/B0F6SZ1P95.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"Use code 4W3A3EFG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FJXT8JLF",img:"img/B0FJXT8JLF.jpg"},
 {t:"4 PK Christmas Hat",c:"Home",e:"🎄",n:"40% off with code HOC2IO8H",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HV2BSF38",img:"img/B0HV2BSF38.jpg"},
 {t:"Waterless Cold Air Scent DiffUser Kit",c:"Home",e:"🏠",n:"45% off with code GN2VU1NA",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GHTRF1MK",img:"img/B0GHTRF1MK.jpg"},
-{t:"6FT Pop Up Valentines Day Tree",c:"Home",e:"🏠",n:"50% off with code 46J0GZD8",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HQTLVPBT",img:"img/B0HQTLVPBT.jpg"},
 ];
