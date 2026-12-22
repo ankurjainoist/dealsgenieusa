@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"MOKiN 120W USB-C Chargers",c:"Electronics",e:"🔌",n:"Use code P98ORTQV",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HMCJY122",img:"img/B0HMCJY122.jpg"},
 {t:"Pressman Lets Go Fishin Games",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B00004YO0Y",img:"img/B00004YO0Y.jpg"},
 {t:"Amazon business",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B095FQPF8C",img:"img/B095FQPF8C.jpg"},
 {t:"Dragon Throw Blankets",c:"Home",e:"🏠",n:"40% off with code 1ASVE25V",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DWFMMKT1",img:"img/B0DWFMMKT1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Clear Plastic Cups--300 Pcs",c:"Home",e:"🏠",n:"50% off with code GG8LRSNL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDCPN3DK",img:"img/B0HDCPN3DK.jpg"},
 {t:"Bluetooth Speaker, Magnetic CLIP-On #ad",c:"Electronics",e:"🔌",n:"75% off with code GWAJR9J8",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H9KQ6SSX",img:"img/B0H9KQ6SSX.jpg"},
 {t:"Travel Neck Pillow with Massage & Heat",c:"Home",e:"🏠",n:"51% off with code K8DPB933",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDT39FVV",img:"img/B0HDT39FVV.jpg"},
-{t:"Metal-Cylinder #ad",c:"Home",e:"🏠",n:"70% off with code LUU0IRJO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH6QD8M6",img:"img/B0FH6QD8M6.jpg"},
 ];
