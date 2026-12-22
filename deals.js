@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ALORAIR Magnetic Dryer Vent Connectors",c:"Home",e:"🏠",n:"Use code 1XZN0U1N",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FLQ5B46F",img:"img/B0FLQ5B46F.jpg"},
 {t:"Dresses for Wome V Neck Ruffle Sleeve Midi Dress",c:"Fashion",e:"👗",n:"Use code FZT1ZBYR",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HK7LDFTR",img:"img/B0HK7LDFTR.jpg"},
 {t:"Stanley Quencher H2.0 Tumblers",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G77SVPCZ",img:"img/B0G77SVPCZ.jpg"},
 {t:"Spin Master Tetris Board Games",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DZ8JRMTV",img:"img/B0DZ8JRMTV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CLIF BUILDERS Protein Bars, OREO-Flavored, 20g Protein, 12ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DZXJ7LJG",img:"img/B0DZXJ7LJG.jpg"},
 {t:"CEEOUTSY Starlink Magnetic Car Mounts",c:"Auto",e:"🚗",n:"Clip the 50% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDNYK4DK",img:"img/B0HDNYK4DK.jpg"},
 {t:"Hawaiian Shaved Ice Syrup Assortment, 6 Flavors, 16oz",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B078H38V8F",img:"img/B078H38V8F.jpg"},
-{t:"Elsjoy 30 Pack Christmas Cookie Boxes with Window, Christmas Treat Boxes Paper Candy Box with Tags & Ribbons",c:"Grocery",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CFQJSR4R",img:"img/B0CFQJSR4R.jpg"},
 ];
