@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"\\Women Short Sleeve Ruched Waist Lounge Sets",c:"Fashion",e:"👗",n:"Use code IELW5TKQ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HP9SFG1S",img:"img/B0HP9SFG1S.jpg"},
 {t:"Fidget Toy Set--35 Pcs",c:"Toys",e:"🧸",n:"50% off with code 8U9YB6PE",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HB9VS6HZ",img:"img/B0HB9VS6HZ.jpg"},
 {t:"Window Vacuum Squeegee",c:"Home",e:"🏠",n:"58% off with code ET6JYZEN",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H7KW5R8Q",img:"img/B0H7KW5R8Q.jpg"},
 {t:"Electric Nail CLIPper",c:"Beauty",e:"💄",n:"62% off with code P9AG4MMG",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HD7NYC6T",img:"img/B0HD7NYC6T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BARUBT Color-Changing Foundations",c:"Home",e:"🏠",n:"Use code 8V8ZQMXB",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HP9TX81Q",img:"img/B0HP9TX81Q.jpg"},
 {t:"Shark StainForce Cordless Stain, Odor & Urine Remover",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GWJYH29G",img:"img/B0GWJYH29G.jpg"},
 {t:"Ralph Lauren Polo Blue Eau de Toilette - Fresh Citrusy Cologne for Men",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H72CL5N6",img:"img/B0H72CL5N6.jpg"},
-{t:"BlueWood Toddler Travel Beds (Pink)",c:"Baby",e:"👶",n:"Use code JTELXE2F",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HGXW5Q3W",img:"img/B0HGXW5Q3W.jpg"},
 ];
