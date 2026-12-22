@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"TheFitLife Flexible Garden Hoses",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BQMMJFF5",img:"img/B0BQMMJFF5.jpg"},
 {t:"Women Bodycon Ruched Floral Cocktail Party Wedding Guest Maxi Dress",c:"Fashion",e:"👗",n:"50% off with code 50SZLSGD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HDB2GCJF",img:"img/B0HDB2GCJF.jpg"},
 {t:"Every Man Jack Caribbean Coconut Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HM1Z8RGM",img:"img/B0HM1Z8RGM.jpg"},
 {t:"Womens Short Sets",c:"Fashion",e:"👗",n:"50% off with code O7NQZVBD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HNPWWPSK",img:"img/B0HNPWWPSK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"VTech Touch and Swipe Baby Phone, Blue",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B00OC76MGS",img:"img/B00OC76MGS.jpg"},
 {t:"Mrs. Meyers Clean Day, Hand Soap Refill, Lavender Scent, 33 Fl Oz",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B00262227E",img:"img/B00262227E.jpg"},
 {t:"Long Cord Power Strip",c:"Electronics",e:"🔌",n:"50% off with code ZQNLI4XY",dt:"Dec 18",l:"https://www.amazon.com/dp/B08CK4DTZH",img:"img/B08CK4DTZH.jpg"},
-{t:"Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"50% off with code VAKHYQR1",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FN4127SV",img:"img/B0FN4127SV.jpg"},
 ];
