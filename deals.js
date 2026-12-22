@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Colavita Premium Selection Extra Virgin Olive Oil, 101.4 oz Tin",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B00GGBLPVU",img:"img/B00GGBLPVU.jpg"},
 {t:"Gskyer Telescope, 70mm Aperture 400mm AZ Mount Astronomical Refracting Telescope for Kids Beginners - Travel",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B081RJ8DW1",img:"img/B081RJ8DW1.jpg"},
 {t:"CRAFTSMAN V20 Handheld Car Vacuum with Battery and Charger (CMCVH003D1)",c:"Auto",e:"🚗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HHFPTW49",img:"img/B0HHFPTW49.jpg"},
 {t:"Cascade Platinum Plus Dishwasher Detergent Pods Dish Soap Lemon 57 Count",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DPLMTPFN",img:"img/B0DPLMTPFN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Amazon Basics Mini Space Heaters",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B074MX8VN5",img:"img/B074MX8VN5.jpg"},
 {t:"Bedsure XL Self Warming Dog Beds",c:"Pets",e:"🐾",n:"Use code L159WBQB",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GYLTNRRC",img:"img/B0GYLTNRRC.jpg"},
 {t:"22 Port Charging Stations",c:"Home",e:"🏠",n:"Use code UCKO8C9G",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HNJHYPC8",img:"img/B0HNJHYPC8.jpg"},
-{t:"Cordless Vacuum Cleaners",c:"Home",e:"🏠",n:"Use code NAN29FUO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H41JWSNZ",img:"img/B0H41JWSNZ.jpg"},
 ];
