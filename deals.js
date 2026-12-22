@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bosunre 10.4 Inch Industrial Displays",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GSR42CG6",img:"img/B0GSR42CG6.jpg"},
 {t:"Beautyrest Reversible Heated Throw - Plush/Sherpa Heating Blanket, Red",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B00G51GANE",img:"img/B00G51GANE.jpg"},
 {t:"Kodak iPhone 18 Pro Max Screen Protectors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HQGQ43ZJ",img:"img/B0HQGQ43ZJ.jpg"},
 {t:"Molle Phone Holder, Tactical Phone Pouch Mount for Tactical Plate Carrier Molle Vest Attachments, Compatible",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DHRJ2HL8",img:"img/B0DHRJ2HL8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Projector Screen With Stand Set",c:"Electronics",e:"🔌",n:"50% off with code KDWY62JW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G44NHJ5M",img:"img/B0G44NHJ5M.jpg"},
 {t:"BEZGAR 3 Pack Monster Truck Toys",c:"Auto",e:"🚗",n:"Use code 88N1MEJ9",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVJ895C4",img:"img/B0GVJ895C4.jpg"},
 {t:"Sol de Janeiro Cheirosa Hair & Body Perfume Mist",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DPTKS8SD",img:"img/B0DPTKS8SD.jpg"},
-{t:"Ponek Label Maker Machines",c:"Home",e:"🏠",n:"42% off with code OO6F3WYL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DHP8LQH7",img:"img/B0DHP8LQH7.jpg"},
 ];
