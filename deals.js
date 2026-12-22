@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3-Tier Cupcake Stands",c:"Home",e:"🏠",n:"Use code HTF5S2XT",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D6YW956F",img:"img/B0D6YW956F.jpg"},
 {t:"16.xx24 inChristmas Wreath with Lights, Artificial Christmas Wreath for Front Door",c:"Home",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4QCTHSK",img:"img/B0H4QCTHSK.jpg"},
 {t:"ONE REESE’S Peanut Butter Chocolate Flavored 18g Protein Bars, 12 Count",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GXLHV15Q",img:"img/B0GXLHV15Q.jpg"},
 {t:"Bearhug Heated Blanket Full Size 77 in x 84 in Electric Blanket, Reversible Brown Plaid Sherpa Heating",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CRHLXY9S",img:"img/B0CRHLXY9S.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Remote Control Foam Airplanes",c:"Home",e:"🏠",n:"Use code TUGLH5CL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HHF6FSLF",img:"img/B0HHF6FSLF.jpg"},
 {t:"Invisalign Cleaning Crystals",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B07HCQ8LKV",img:"img/B07HCQ8LKV.jpg"},
 {t:"Degree Men UltraClear Antiperspirant Deodorant, 4 Count, 2.7 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B072J2ZBPY",img:"img/B072J2ZBPY.jpg"},
-{t:"FULFIL Chocolate Salted Caramel, 20g Protein (12ct)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DNTZKVQ3",img:"img/B0DNTZKVQ3.jpg"},
 ];
