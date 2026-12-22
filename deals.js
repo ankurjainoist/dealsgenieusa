@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GreenPan Frost Ice Cream Maker & Slushie Machine, Soft Serve, Sorbet, Margaritas, Milkshakes, Frozen Yogurt",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FFHLT7KV",img:"img/B0FFHLT7KV.jpg"},
 {t:"Magnetic Tiles Road Sets",c:"Home",e:"🏠",n:"50% off with code JAP985W6",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D4Y3KR8K",img:"img/B0D4Y3KR8K.jpg"},
 {t:"Melissa & Doug 4-in-1 Wooden Vehicle Jigsaw Puzzle 48-Piece Set",c:"Toys",e:"🧸",dt:"Dec 22",l:"https://www.amazon.com/dp/B000REP3E2",img:"img/B000REP3E2.jpg"},
 {t:"SOS Electrolyte Powder Drinks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CRVWMKLF",img:"img/B0CRVWMKLF.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"2-in-1 Kids Lego Table with Storage Under Flip Top Lid for Playroom",c:"Toys",e:"🧸",n:"50% off with code FGCJ50",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFRKSLXP",img:"img/B0HFRKSLXP.jpg"},
 {t:"Physicians CHOICE Colostrum Gold Powder, Gut & Immune Support, 30 Servings",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GZ5984NC",img:"img/B0GZ5984NC.jpg"},
 {t:"6 Pack Clear Stackable Storage Bins with Lids and Handles",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKWFDS39",img:"img/B0HKWFDS39.jpg"},
-{t:"10Pack 2.36 x 3.54Colorful Acrylic Magnetic Fram",c:"Home",e:"🏠",n:"40% off with code EO88TAA4",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FS5QDX2B",img:"img/B0FS5QDX2B.jpg"},
 ];
