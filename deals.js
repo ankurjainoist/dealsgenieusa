@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cofun Stainless Steel Mixer Paddles",c:"Kitchen",e:"🍳",n:"Use code QWINXHJX",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BY4PX9DD",img:"img/B0BY4PX9DD.jpg"},
 {t:"charMED Stethoscope Charms",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B07FYS3TKH",img:"img/B07FYS3TKH.jpg"},
 {t:"Add 3, CLIP coupon & s&s",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0050JM626",img:"img/B0050JM626.jpg"},
 {t:"SMALLRT Power Strip Towers",c:"Electronics",e:"🔌",n:"Use code 1CR353M7",dt:"Dec 21",l:"https://www.amazon.com/dp/B092HS4QFH",img:"img/B092HS4QFH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Serenity Kids Organic Baby Food Pouches",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BHF28R6B",img:"img/B0BHF28R6B.jpg"},
 {t:"CIARRA 30 Inch Range Hoods",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FV8HR2WP",img:"img/B0FV8HR2WP.jpg"},
 {t:"Premium Navigation SD Cards",c:"Home",e:"🏠",n:"50% off with code DS5OEC3H",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FCRS458D",img:"img/B0FCRS458D.jpg"},
-{t:"PUREVIA Shower Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY3YCL72",img:"img/B0GY3YCL72.jpg"},
 ];
