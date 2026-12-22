@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SMART RING",c:"Electronics",e:"🔌",n:"Use code IC8V0MZN",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HFQWS8LK",img:"img/B0HFQWS8LK.jpg"},
 {t:"SCREEN EXTENDER",c:"Home",e:"🏠",n:"Use code FU8P8MWS",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H419K5WL",img:"img/B0H419K5WL.jpg"},
 {t:"12.7 INCH TABLET",c:"Home",e:"🏠",n:"Use code 6UZMJ10U",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HGL816CL",img:"img/B0HGL816CL.jpg"},
 {t:"Country Kitchen Cookware Set with Removable Handle, Oven & RV Safe Pots and Pans Set, Black, Original",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BVNVB6FZ",img:"img/B0BVNVB6FZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Whirlpool Refrigerator Door Shelves",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HC62R97F",img:"img/B0HC62R97F.jpg"},
 {t:"Sony WH-CH520 Wireless On-Ear Bluetooth Headphones with Microphone, Black",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BS1PRC4L",img:"img/B0BS1PRC4L.jpg"},
 {t:"XSSNVV Red Light Therapy Eye Masks",c:"Beauty",e:"💄",n:"67% off with code 2SDNVQUW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY7YXWLK",img:"img/B0GY7YXWLK.jpg"},
-{t:"NETGEAR Nighthawk 5-Stream AX5 WiFi 6 Router (RAX43) AX4200 Wireless Speed (Up to 4.2 Gbps), 2,000 sq. ft.",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B08T1Z4PD1",img:"img/B08T1Z4PD1.jpg"},
 ];
