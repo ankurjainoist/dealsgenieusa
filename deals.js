@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Workout Tops",c:"Fashion",e:"👗",n:"40% off with code 5G9Y9KZI",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HQNHB3GN",img:"img/B0HQNHB3GN.jpg"},
 {t:"Tank Top",c:"Home",e:"🏠",n:"40% off with code 4EKK3KME",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HLDGH3GN",img:"img/B0HLDGH3GN.jpg"},
 {t:"Sleeveless Tank Tops",c:"Home",e:"🏠",n:"40% off with code HIH1ZR6H",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HNK5YDBC",img:"img/B0HNK5YDBC.jpg"},
 {t:"Spindrift Sparkling Water, Cherry Flavored, Made with Real Squeezed Fruit, 12 Fl Oz Cans, Pack of 24 (Only 21",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G6G1RFSG",img:"img/B0G6G1RFSG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Built-in GPS Military Smart Watch",c:"Electronics",e:"🔌",n:"50% off with code 2SMZFBON",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HMGLPRRN",img:"img/B0HMGLPRRN.jpg"},
 {t:"Solar Dog Statues with Lantern",c:"Pets",e:"🐾",n:"Use code SD8A1L4Z",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FMDGRBC1",img:"img/B0FMDGRBC1.jpg"},
 {t:"Topfeel Kitchen Knife Sets",c:"Kitchen",e:"🍳",n:"50% off with code BUA7BVHE",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GDXK8YT2",img:"img/B0GDXK8YT2.jpg"},
-{t:"Spray n Wash Stain Remover Spray, Laundry Pre-Treat, 22oz (6-Count)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B06Y3BKFFZ",img:"img/B06Y3BKFFZ.jpg"},
 ];
