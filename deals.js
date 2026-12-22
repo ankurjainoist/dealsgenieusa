@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bearhug Heated Blanket Full Size 77 in x 84 in Electric Blanket, Reversible Brown Plaid Sherpa Heating",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CRHLXY9S",img:"img/B0CRHLXY9S.jpg"},
 {t:"Acer USB-C Hubs (5-in-1)",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DCJFGW9R",img:"img/B0DCJFGW9R.jpg"},
 {t:"Tommy Hilfiger Ashere Wide Calf",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H9B1HJJV",img:"img/B0H9B1HJJV.jpg"},
 {t:"Red Light Therapy Panels",c:"Health",e:"💊",n:"Use code GW20YBXA",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H8RJ287T",img:"img/B0H8RJ287T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"FULFIL Chocolate Salted Caramel, 20g Protein (12ct)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DNTZKVQ3",img:"img/B0DNTZKVQ3.jpg"},
 {t:"Brown Dragonfly Stained Glass Sun Catchers",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVSFM4VJ",img:"img/B0GVSFM4VJ.jpg"},
 {t:"Portable Waist CLIP Fans",c:"Home",e:"🏠",n:"Use code L8888MWL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F9Y89VCL",img:"img/B0F9Y89VCL.jpg"},
-{t:"Levtex Home - Pine & Plaid Comforter Set - King Comforter (106x94in.) + Two Shams (20x36in.) - Holiday",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FKPG9N2B",img:"img/B0FKPG9N2B.jpg"},
 ];
