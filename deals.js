@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"4K Digital Camera",c:"Electronics",e:"🔌",n:"30% off with code 9T7EZNVX",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GWJ12NTC",img:"img/B0GWJ12NTC.jpg"},
 {t:"Bluetooth Sound bar for Smart TV",c:"Electronics",e:"🔌",n:"50% off with code HCINI25A",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GK53FXSR",img:"img/B0GK53FXSR.jpg"},
 {t:"or get 3 for price of 2",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DDL1FC2J",img:"img/B0DDL1FC2J.jpg"},
 {t:"HP OmniBook X Flip Laptops",c:"Electronics",e:"🔌",n:"Clip the 46% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HV757HP1",img:"img/B0HV757HP1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Waterspecialist LG Refrigerator Water Filters",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B07GYLKR46",img:"img/B07GYLKR46.jpg"},
 {t:"Skillmatics Snip Snip Christmas Craft Kits",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FCSLSH5G",img:"img/B0FCSLSH5G.jpg"},
 {t:"Ninja Nutri Power Blender, 24oz, 110PW, Auto iQ, Blue, BQ401BL",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFTH226D",img:"img/B0HFTH226D.jpg"},
-{t:"aMagisn Magnetic Camera Mounts",c:"Electronics",e:"🔌",n:"Use code 66IJ9V0D",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FNC6YJST",img:"img/B0FNC6YJST.jpg"},
 ];
