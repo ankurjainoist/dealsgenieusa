@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ALLEYOOP 11th Hour Black Matte Eyeshadow Stick & Waterproof Eyeliner",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DX3WQRZ1",img:"img/B0DX3WQRZ1.jpg"},
 {t:"Skillmatics Felt Fun Animal Mosaics",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GTV1XL15",img:"img/B0GTV1XL15.jpg"},
 {t:"Blubyees Bread Proofing Boxes",c:"Home",e:"🏠",n:"Use code SF2DYUPQ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FPLP44VC",img:"img/B0FPLP44VC.jpg"},
 {t:"3 Pack Youth Boys’ Compression Pants Tight Leggings",c:"Health",e:"💊",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H6F7ZRN7",img:"img/B0H6F7ZRN7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"KISS Retinol Under Eye Patches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GZ4W7TFK",img:"img/B0GZ4W7TFK.jpg"},
 {t:"Automatic Nail Trimmer #ad",c:"Beauty",e:"💄",n:"50% off with code S0JPPFYB",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HBWKD3XY",img:"img/B0HBWKD3XY.jpg"},
 {t:"Lemme Fiber & Probiotic Gummies for Adults, 30-Day Supply",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DY2RJS2Q",img:"img/B0DY2RJS2Q.jpg"},
-{t:"Tinytrek Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code ND887L1F",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FHK2KS2R",img:"img/B0FHK2KS2R.jpg"},
 ];
