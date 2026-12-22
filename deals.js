@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Plush Jack Tree Toppers",c:"Home",e:"🏠",n:"62% off with code VZJREH45",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D87BKVSH",img:"img/B0D87BKVSH.jpg"},
 {t:"LISEN MagSafe Power Banks",c:"Home",e:"🏠",n:"Use code NQGNDEFA",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G241ZP3B",img:"img/B0G241ZP3B.jpg"},
 {t:"Orly Harry Potter Nail Polish Toppers",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HFNW1ZPH",img:"img/B0HFNW1ZPH.jpg"},
 {t:"KHISCHMO Counter Height Barstools",c:"Home",e:"🏠",n:"Use code YK166KCD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DSFP3TX9",img:"img/B0DSFP3TX9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ruby Kisses Matte Liquid Lipsticks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B08F951RH4",img:"img/B08F951RH4.jpg"},
 {t:"Exptmsn Apple Watch Bands (Gold)",c:"Electronics",e:"🔌",n:"Use code XNQ15YDF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FR2C329G",img:"img/B0FR2C329G.jpg"},
 {t:"Inner Wish Luxury Flannel Plush Women Robe",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HD6VT9J8",img:"img/B0HD6VT9J8.jpg"},
-{t:"Mutant Angler Fish Building Set with Light-Up Lure",c:"Home",e:"🏠",n:"Use code 0GLNQ3GE",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3TYHYN8",img:"img/B0H3TYHYN8.jpg"},
 ];
