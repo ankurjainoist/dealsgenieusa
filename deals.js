@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sol de Janeiro Travel Shower Kits",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BZWWB6FB",img:"img/B0BZWWB6FB.jpg"},
 {t:"56 in Convertible Futon Sofas",c:"Home",e:"🏠",n:"Use code DYN96UOK",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HCYVB6T5",img:"img/B0HCYVB6T5.jpg"},
 {t:"Scalloped Kitchen Rugs (Blue)",c:"Kitchen",e:"🍳",n:"Use code KGB3HDF3",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GHTZQMS7",img:"img/B0GHTZQMS7.jpg"},
 {t:"Mini Portable WiFi Projectors",c:"Electronics",e:"🔌",n:"Use code 87LV7A2I",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HPG3X4J5",img:"img/B0HPG3X4J5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Electric Food Warming Mats",c:"Home",e:"🏠",n:"40% off with code LEMK6888",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FD7FWN7V",img:"img/B0FD7FWN7V.jpg"},
 {t:"Melissa & Doug PAW Patrol Dino Adventure Water WOW! Role Play Set Toy",c:"Toys",e:"🧸",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G4XMLWW1",img:"img/B0G4XMLWW1.jpg"},
 {t:"Lexibook, Unicorn Karaoke Bag, K102UNI",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C3GP2ZGP",img:"img/B0C3GP2ZGP.jpg"},
-{t:"NEROSUN Wooden Nativity Scene Sets",c:"Home",e:"🏠",n:"50% off with code D2IQFHB6",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F8HJH5KN",img:"img/B0F8HJH5KN.jpg"},
 ];
