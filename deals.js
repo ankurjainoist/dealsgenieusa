@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Women’s Slipper Memory Foam Cross Band Fuzzy Slippers Open Toe Cozy HoUse Slippers Cozy Plush Bedroom Indoor",c:"Fashion",e:"👗",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GPVXNFKZ",img:"img/B0GPVXNFKZ.jpg"},
 {t:"Bell Sleeve BloUses",c:"Home",e:"🏠",n:"Use code Q2BN409N",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H5WPNZC4",img:"img/B0H5WPNZC4.jpg"},
 {t:"KlickRail Electric Train Track Sets",c:"Home",e:"🏠",n:"Use code X9292E6S",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GXMRK3DR",img:"img/B0GXMRK3DR.jpg"},
 {t:"Lash Extension Kit Cluster Lashes Kit+Bottom Lashes+Spikes Lash Clusters",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FQTR5384",img:"img/B0FQTR5384.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Cordless Heating Pads for Back Pain",c:"Home",e:"🏠",n:"40% off with code UHFK3MMP",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H82L4FLS",img:"img/B0H82L4FLS.jpg"},
 {t:"Ready America 70280 Emergency 2-Person 3-Day Survival Backpack",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B000FJQQVI",img:"img/B000FJQQVI.jpg"},
 {t:"Add 3",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CKFPF41F",img:"img/B0CKFPF41F.jpg"},
-{t:"BACKBONE Pro Gaming Controller",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DQM23MLZ",img:"img/B0DQM23MLZ.jpg"},
 ];
