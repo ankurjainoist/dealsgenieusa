@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"all free clear Original Liquid Laundry Detergent, 118oz, 94 Loads",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FZX226SL",img:"img/B0FZX226SL.jpg"},
 {t:"3-Tier Cupcake Stands",c:"Home",e:"🏠",n:"Use code HTF5S2XT",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D6YW956F",img:"img/B0D6YW956F.jpg"},
 {t:"16.xx24 inChristmas Wreath with Lights, Artificial Christmas Wreath for Front Door",c:"Home",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4QCTHSK",img:"img/B0H4QCTHSK.jpg"},
 {t:"ONE REESE’S Peanut Butter Chocolate Flavored 18g Protein Bars, 12 Count",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GXLHV15Q",img:"img/B0GXLHV15Q.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Funny Cutting Board, Funny Charcuterie Board, Funny HoUsewarming Gifts, Funny Kitchen Decor, Funny Kitchen",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DDL5LWKQ",img:"img/B0DDL5LWKQ.jpg"},
 {t:"Remote Control Foam Airplanes",c:"Home",e:"🏠",n:"Use code TUGLH5CL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HHF6FSLF",img:"img/B0HHF6FSLF.jpg"},
 {t:"Invisalign Cleaning Crystals",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B07HCQ8LKV",img:"img/B07HCQ8LKV.jpg"},
-{t:"Degree Men UltraClear Antiperspirant Deodorant, 4 Count, 2.7 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B072J2ZBPY",img:"img/B072J2ZBPY.jpg"},
 ];
