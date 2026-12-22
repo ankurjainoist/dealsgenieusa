@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NuBest Grow Power Calcium Supplements",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0B5GC5TK9",img:"img/B0B5GC5TK9.jpg"},
 {t:"PRES Protein Cold Brew Coffees",c:"Kitchen",e:"🍳",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HJHPTKH3",img:"img/B0HJHPTKH3.jpg"},
 {t:"Touched by Nature Girls’ Organic Cotton Leggings",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B082C2SYSQ",img:"img/B082C2SYSQ.jpg"},
 {t:"Sleep Headphones for Side Sleepers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HS4GFKBR",img:"img/B0HS4GFKBR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Plantar Fasciitis Relief Arch Support Insert",c:"Home",e:"🏠",n:"40% off with code GD6FSP51",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DZ6FR7SN",img:"img/B0DZ6FR7SN.jpg"},
 {t:"Chelsea Boots",c:"Home",e:"🏠",n:"50% off with code 6L5PC2WF",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H36QZRDH",img:"img/B0H36QZRDH.jpg"},
 {t:"Cottonelle Ultra Soft Toilet Paper, 32 Family Mega Rolls=144 Regular Rolls",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CM4NY91V",img:"img/B0CM4NY91V.jpg"},
-{t:"Winter Snow Duck Boots",c:"Home",e:"🏠",n:"Use code C5YNT9DD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC3RHSQV",img:"img/B0HC3RHSQV.jpg"},
 ];
