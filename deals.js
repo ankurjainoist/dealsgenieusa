@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Add 3, CLIP coupon & s&s",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B0050JM626",img:"img/B0050JM626.jpg"},
 {t:"SMALLRT Power Strip Towers",c:"Electronics",e:"🔌",n:"Use code 1CR353M7",dt:"Dec 21",l:"https://www.amazon.com/dp/B092HS4QFH",img:"img/B092HS4QFH.jpg"},
 {t:"Add 2, CLIP coupon & s&s",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B09P1V89KL",img:"img/B09P1V89KL.jpg"},
 {t:"Snapple Kiwi Strawberry Juice Drink, 16 Oz Bottles, 12 Count",c:"Grocery",e:"🛒",dt:"Dec 21",l:"https://www.amazon.com/dp/B079H3B1K7",img:"img/B079H3B1K7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Premium Navigation SD Cards",c:"Home",e:"🏠",n:"50% off with code DS5OEC3H",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FCRS458D",img:"img/B0FCRS458D.jpg"},
 {t:"PUREVIA Shower Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY3YCL72",img:"img/B0GY3YCL72.jpg"},
 {t:"Campbells Chunky Soup, Creamy Chicken Noodle Soup, 18.8 Oz Can (Case of 12)",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 18",l:"https://www.amazon.com/dp/B01FNVHAX0",img:"img/B01FNVHAX0.jpg"},
-{t:"GarveeHome Christmas Area Rug 3x5 Rug Washable Soft Bedroom Rugs, Stain Resistant Beige Christmas Rug",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH2JXZVC",img:"img/B0FH2JXZVC.jpg"},
 ];
