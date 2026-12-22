@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Women Bodycon Ruched Floral Cocktail Party Wedding Guest Maxi Dress",c:"Fashion",e:"👗",n:"50% off with code 50SZLSGD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HDB2GCJF",img:"img/B0HDB2GCJF.jpg"},
 {t:"Every Man Jack Caribbean Coconut Sets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HM1Z8RGM",img:"img/B0HM1Z8RGM.jpg"},
 {t:"Womens Short Sets",c:"Fashion",e:"👗",n:"50% off with code O7NQZVBD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HNPWWPSK",img:"img/B0HNPWWPSK.jpg"},
 {t:"Womens Short Sleeve Tops Lace Hem Striped Shirts Loose Tee",c:"Fashion",e:"👗",n:"34% off with code 6KBOQRYR",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HMZG9RDM",img:"img/B0HMZG9RDM.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mrs. Meyers Clean Day, Hand Soap Refill, Lavender Scent, 33 Fl Oz",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B00262227E",img:"img/B00262227E.jpg"},
 {t:"Long Cord Power Strip",c:"Electronics",e:"🔌",n:"50% off with code ZQNLI4XY",dt:"Dec 18",l:"https://www.amazon.com/dp/B08CK4DTZH",img:"img/B08CK4DTZH.jpg"},
 {t:"Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"50% off with code VAKHYQR1",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FN4127SV",img:"img/B0FN4127SV.jpg"},
-{t:"Smart Watches for Women with 7 Interchangeable Bands,Gift Set",c:"Electronics",e:"🔌",n:"70% off with code TYDD3VBA",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HR52HK95",img:"img/B0HR52HK95.jpg"},
 ];
