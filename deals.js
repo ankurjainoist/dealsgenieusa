@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Chefman 4 QT Air Fryers",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CNY1F31S",img:"img/B0CNY1F31S.jpg"},
 {t:"ANC Sleep Earbuds for Side Sleepers",c:"Electronics",e:"🔌",n:"Use code RDAKWXFR",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HJ7RHJ1J",img:"img/B0HJ7RHJ1J.jpg"},
 {t:"LED Light-Up Knitted Beanies",c:"Home",e:"🏠",n:"Use code LM065FK1",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HF4MX59Y",img:"img/B0HF4MX59Y.jpg"},
 {t:"Remote Control Inflatable Dinosaurs",c:"Home",e:"🏠",n:"Use code 0RUWBO7P",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GXYXQ6KC",img:"img/B0GXYXQ6KC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Kids Instant Print Cameras (Pink)",c:"Electronics",e:"🔌",n:"Use code OX4J0H0O",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FK9P4RGY",img:"img/B0FK9P4RGY.jpg"},
 {t:"AURIANI Magnetic Selfie Ring Lights",c:"Electronics",e:"🔌",n:"Use code 5SANWE8F",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DGL7WDMD",img:"img/B0DGL7WDMD.jpg"},
 {t:"Girls Trench Coat Double Breasted Outerwear Raincoat",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CKGQLD2W",img:"img/B0CKGQLD2W.jpg"},
-{t:"Michigan Wolverines Desk Pads",c:"Home",e:"🏠",n:"Clip the 45% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C6V36Y21",img:"img/B0C6V36Y21.jpg"},
 ];
