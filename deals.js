@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Smart Health Tracker Rings",c:"Electronics",e:"🔌",n:"42% off with code WJ6ZU8E2",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HCZKCFV2",img:"img/B0HCZKCFV2.jpg"},
 {t:"Instant Print Cameras for Kids",c:"Electronics",e:"🔌",n:"Use code WVYSFN2X",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HB51KYY3",img:"img/B0HB51KYY3.jpg"},
 {t:"Retractable Wall Chargers (4-in-1)",c:"Electronics",e:"🔌",n:"Use code LEGELPV8",dt:"Dec 22",l:"https://www.amazon.com/dp/B0F489RJZS",img:"img/B0F489RJZS.jpg"},
 {t:"Electric Weed Pullers with Batteries",c:"Home",e:"🏠",n:"40% off with code TDTQ70VC",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GJBR5XH9",img:"img/B0GJBR5XH9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mahjong Mat",c:"Home",e:"🏠",n:"50% off with code Q30MBQPB",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H69TGP7T",img:"img/B0H69TGP7T.jpg"},
 {t:"Melissa & Doug Wooden Cleaning Toys",c:"Toys",e:"🧸",dt:"Dec 18",l:"https://www.amazon.com/dp/B07PBXRJ7G",img:"img/B07PBXRJ7G.jpg"},
 {t:"Construction Truck Excavator Blanket for Boys, Kids, Soft Cozy Fleece Throw for Bed, Sofa, Bedroom, Christmas",c:"Auto",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D5V525VC",img:"img/B0D5V525VC.jpg"},
-{t:"medicube Deep Moisture Body Lotion, Creamy Vanilla, Kojic Acid, 16.9 fl.oz",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFX5GSHC",img:"img/B0HFX5GSHC.jpg"},
 ];
