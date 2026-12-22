@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nike Womens Studio Fleece Quarter Zip Pullover Sweatshirt",c:"Fashion",e:"👗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GPVV6WJD",img:"img/B0GPVV6WJD.jpg"},
 {t:"64oz Glass Pitcher with Handle and Flip Lid, Leak-Proof Seal, 2 Pack",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GL81LKZL",img:"img/B0GL81LKZL.jpg"},
 {t:"Lash Clusters Fairy Eyelash Extension D Curl 192Pcs Eyelash",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H24VVWDJ",img:"img/B0H24VVWDJ.jpg"},
 {t:"Christmas Mugs Set of 4, Festive Design Coffee Mugs with Santa Snowman Reindeer",c:"Kitchen",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CF2KNH96",img:"img/B0CF2KNH96.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Wooden Tea Party Sets",c:"Grocery",e:"🛒",n:"Use code 3HH45K5U",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GSZQNNKK",img:"img/B0GSZQNNKK.jpg"},
 {t:"EKU Dinosaur Toy Trucks",c:"Auto",e:"🚗",n:"40% off with code ZWEKUF104A",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H2Z9DRMP",img:"img/B0H2Z9DRMP.jpg"},
 {t:"Silver Buffalo Harry Potter Crest, Stainless Steel Water Bottle, 27oz",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B099MFGZ38",img:"img/B099MFGZ38.jpg"},
-{t:"FIT KING Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code 5E2LQM4G",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C7CL7TGQ",img:"img/B0C7CL7TGQ.jpg"},
 ];
