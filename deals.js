@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Beautyrest Reversible Heated Throw - Plush/Sherpa Heating Blanket, Red",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B00G51GANE",img:"img/B00G51GANE.jpg"},
 {t:"Kodak iPhone 18 Pro Max Screen Protectors",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HQGQ43ZJ",img:"img/B0HQGQ43ZJ.jpg"},
 {t:"Molle Phone Holder, Tactical Phone Pouch Mount for Tactical Plate Carrier Molle Vest Attachments, Compatible",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DHRJ2HL8",img:"img/B0DHRJ2HL8.jpg"},
 {t:"INTEX Cozy Kidz Air Mattress, Color May Vary, Pump Sold Separately",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B07F3DP3NX",img:"img/B07F3DP3NX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BEZGAR 3 Pack Monster Truck Toys",c:"Auto",e:"🚗",n:"Use code 88N1MEJ9",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVJ895C4",img:"img/B0GVJ895C4.jpg"},
 {t:"Sol de Janeiro Cheirosa Hair & Body Perfume Mist",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DPTKS8SD",img:"img/B0DPTKS8SD.jpg"},
 {t:"Ponek Label Maker Machines",c:"Home",e:"🏠",n:"42% off with code OO6F3WYL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DHP8LQH7",img:"img/B0DHP8LQH7.jpg"},
-{t:"Bath & Body Works eGift Card",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FQN642DD",img:"img/B0FQN642DD.jpg"},
 ];
