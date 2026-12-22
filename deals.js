@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SCREEN EXTENDER",c:"Home",e:"🏠",n:"Use code FU8P8MWS",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H419K5WL",img:"img/B0H419K5WL.jpg"},
 {t:"12.7 INCH TABLET",c:"Home",e:"🏠",n:"Use code 6UZMJ10U",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HGL816CL",img:"img/B0HGL816CL.jpg"},
 {t:"Country Kitchen Cookware Set with Removable Handle, Oven & RV Safe Pots and Pans Set, Black, Original",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BVNVB6FZ",img:"img/B0BVNVB6FZ.jpg"},
 {t:"Urban Skin Rx Collagen Lip Balms",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G7LVY9G9",img:"img/B0G7LVY9G9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Sony WH-CH520 Wireless On-Ear Bluetooth Headphones with Microphone, Black",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BS1PRC4L",img:"img/B0BS1PRC4L.jpg"},
 {t:"XSSNVV Red Light Therapy Eye Masks",c:"Beauty",e:"💄",n:"67% off with code 2SDNVQUW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY7YXWLK",img:"img/B0GY7YXWLK.jpg"},
 {t:"NETGEAR Nighthawk 5-Stream AX5 WiFi 6 Router (RAX43) AX4200 Wireless Speed (Up to 4.2 Gbps), 2,000 sq. ft.",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B08T1Z4PD1",img:"img/B08T1Z4PD1.jpg"},
-{t:"PAIHOME Battery Wall Sconces",c:"Electronics",e:"🔌",n:"Use code YTBLACK888",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F89YC1V1",img:"img/B0F89YC1V1.jpg"},
 ];
