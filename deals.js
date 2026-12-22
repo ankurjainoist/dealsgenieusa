@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dinosaur Transport Truck Playsets",c:"Auto",e:"🚗",n:"Use code 7PB4720V",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4FF1CB5",img:"img/B0H4FF1CB5.jpg"},
 {t:"Real Touch Cedar Branches - Realistic Artificial Faux Greenery Pine Branches for Vases Fillers and Holiday",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H798WSH9",img:"img/B0H798WSH9.jpg"},
 {t:"FoyVox Knee Massagers with Heat",c:"Health",e:"💊",n:"Use code FLBA60V7",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H94BQGSZ",img:"img/B0H94BQGSZ.jpg"},
 {t:"Smart Health Tracker Rings",c:"Electronics",e:"🔌",n:"42% off with code WJ6ZU8E2",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HCZKCFV2",img:"img/B0HCZKCFV2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"6 Pack Butter Squishy",c:"Kitchen",e:"🍳",n:"50% off with code QWFK1ACC",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HPTSJNWQ",img:"img/B0HPTSJNWQ.jpg"},
 {t:"Beetles Chrome Nail Powder Set 8 Colors Mirror Effect Metallic",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B07RQ8HY5X",img:"img/B07RQ8HY5X.jpg"},
 {t:"Lighted Christmas Villages",c:"Home",e:"🎄",n:"Use code LH4IZGYW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FBWC4YGL",img:"img/B0FBWC4YGL.jpg"},
-{t:"Mahjong Mat",c:"Home",e:"🏠",n:"50% off with code Q30MBQPB",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H69TGP7T",img:"img/B0H69TGP7T.jpg"},
 ];
