@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lenox Spice Village Christmas Embroidered Centerpiece, Multicolor - 14 in W x 36 in L",c:"Home",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HHFD426S",img:"img/B0HHFD426S.jpg"},
 {t:"Lenox Butterfly Meadow Porcelain 4-Piece Soup Bowl Set for 4, 32oz",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DVY6MCJ3",img:"img/B0DVY6MCJ3.jpg"},
 {t:"ALLEYOOP 11th Hour Black Matte Eyeshadow Stick & Waterproof Eyeliner",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DX3WQRZ1",img:"img/B0DX3WQRZ1.jpg"},
 {t:"Skillmatics Felt Fun Animal Mosaics",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GTV1XL15",img:"img/B0GTV1XL15.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Rubbermaid EasyStore Food Storage Containers, Stacking",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FD6Y1LVP",img:"img/B0FD6Y1LVP.jpg"},
 {t:"8-Pack Large Hexagon Felt Bulletin Board Tiles #ad",c:"Home",e:"🏠",n:"50% off with code WI0KNDWA",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9X6ZWCK",img:"img/B0H9X6ZWCK.jpg"},
 {t:"KISS Retinol Under Eye Patches",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GZ4W7TFK",img:"img/B0GZ4W7TFK.jpg"},
-{t:"Automatic Nail Trimmer #ad",c:"Beauty",e:"💄",n:"50% off with code S0JPPFYB",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HBWKD3XY",img:"img/B0HBWKD3XY.jpg"},
 ];
