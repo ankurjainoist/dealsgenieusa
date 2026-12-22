@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ninja Foodi DualZone Air Fryers",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B089TQWJKK",img:"img/B089TQWJKK.jpg"},
 {t:"Samyang Buldak Spicy Ramen, Hot Chicken Ramen, Korean Stir-Fried Instant Noodle, Carbonara, 1 Bag with 5 Pack",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0C85RZWP3",img:"img/B0C85RZWP3.jpg"},
 {t:"Handy Laundry Christmas Tree Storage Bags",c:"Home",e:"🎄",dt:"Dec 21",l:"https://www.amazon.com/dp/B00Q98YPBM",img:"img/B00Q98YPBM.jpg"},
 {t:"POP Funko Comics: TMNT - Brothers 4 Pack - Amazon Exclusive",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DBPJCCG5",img:"img/B0DBPJCCG5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Likuofiw iPhone 17 Cases (Pink)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GTL8ZKSG",img:"img/B0GTL8ZKSG.jpg"},
 {t:"Christmas Snowflakes Red Stair Treads for Wooden Steps Indoor Runner Rug Carpet, Winter Xmas Balls Pine",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D9N48YC7",img:"img/B0D9N48YC7.jpg"},
 {t:"Cup Holder Expander for Car, 2 in 1 Cup Holder Phone Mount with Adjustable Base, Car Cupholder Insert for",c:"Auto",e:"🚗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DSKWJF29",img:"img/B0DSKWJF29.jpg"},
-{t:"Bath Tub Pillows with Suction Cups",c:"Home",e:"🏠",n:"Use code IO2ZAE8B",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FWWBX4MD",img:"img/B0FWWBX4MD.jpg"},
 ];
