@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HP OmniBook X Flip Laptops",c:"Electronics",e:"🔌",n:"Clip the 46% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HV757HP1",img:"img/B0HV757HP1.jpg"},
 {t:"In stock ty Misty",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GFGSS22C",img:"img/B0GFGSS22C.jpg"},
 {t:"Ultrasonic Retainer Cleaners",c:"Home",e:"🏠",n:"50% off with code 4UUPUAUT",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FSL25ZL4",img:"img/B0FSL25ZL4.jpg"},
 {t:"Colavita Premium Selection Extra Virgin Olive Oil, 101.4 oz Tin",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B00GGBLPVU",img:"img/B00GGBLPVU.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"aMagisn Magnetic Camera Mounts",c:"Electronics",e:"🔌",n:"Use code 66IJ9V0D",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FNC6YJST",img:"img/B0FNC6YJST.jpg"},
 {t:"Heated Electric Blankets",c:"Home",e:"🏠",n:"Use code DD8ZJ3GJ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H6K28473",img:"img/B0H6K28473.jpg"},
 {t:"Amazon Basics Wooden Toy Storage Chests",c:"Toys",e:"🧸",dt:"Dec 18",l:"https://www.amazon.com/dp/B08NY3G5LD",img:"img/B08NY3G5LD.jpg"},
-{t:"Amazon Basics Mini Space Heaters",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B074MX8VN5",img:"img/B074MX8VN5.jpg"},
 ];
