@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Melissa & Doug 4-in-1 Wooden Vehicle Jigsaw Puzzle 48-Piece Set",c:"Toys",e:"🧸",dt:"Dec 22",l:"https://www.amazon.com/dp/B000REP3E2",img:"img/B000REP3E2.jpg"},
 {t:"SOS Electrolyte Powder Drinks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CRVWMKLF",img:"img/B0CRVWMKLF.jpg"},
 {t:"Vacuum Storage Bags with Pump",c:"Home",e:"🏠",n:"Use code ANBR3NCA",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G8HN6Y1L",img:"img/B0G8HN6Y1L.jpg"},
 {t:"Bedsure Christmas Reindeer Throw Blankets",c:"Home",e:"🎄",n:"Use code E872IWTC",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D4YQPB3L",img:"img/B0D4YQPB3L.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"6 Pack Clear Stackable Storage Bins with Lids and Handles",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKWFDS39",img:"img/B0HKWFDS39.jpg"},
 {t:"10Pack 2.36 x 3.54Colorful Acrylic Magnetic Fram",c:"Home",e:"🏠",n:"40% off with code EO88TAA4",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FS5QDX2B",img:"img/B0FS5QDX2B.jpg"},
 {t:"125W USB-C Car Chargers",c:"Auto",e:"🚗",n:"Use code YIJ5B0C2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C53MKFMY",img:"img/B0C53MKFMY.jpg"},
-{t:"check all",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJRFRW9Z",img:"img/B0GJRFRW9Z.jpg"},
 ];
