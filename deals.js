@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"REORIA Halter Tops for Women Summer Sleeveless Going Out Outfits Y2K Trendy Cute Crop Tank Top Clothes",c:"Fashion",e:"👗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DXKGTFPF",img:"img/B0DXKGTFPF.jpg"},
 {t:"5K Digital Camera WiFi Autofocus 48MP 16X Zoom Vlogging Camera",c:"Electronics",e:"🔌",n:"Use code YPF04V46",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HF7SZY6S",img:"img/B0HF7SZY6S.jpg"},
 {t:"4K Digital Camera",c:"Electronics",e:"🔌",n:"30% off with code 9T7EZNVX",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GWJ12NTC",img:"img/B0GWJ12NTC.jpg"},
 {t:"Bluetooth Sound bar for Smart TV",c:"Electronics",e:"🔌",n:"50% off with code HCINI25A",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GK53FXSR",img:"img/B0GK53FXSR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Apple MacBook Air 15-inch Laptops",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GR1DVSQP",img:"img/B0GR1DVSQP.jpg"},
 {t:"Car Backseat Organizers (Black)",c:"Auto",e:"🚗",n:"Use code FASTAGEI12",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FHWSRB2Z",img:"img/B0FHWSRB2Z.jpg"},
 {t:"Waterspecialist LG Refrigerator Water Filters",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B07GYLKR46",img:"img/B07GYLKR46.jpg"},
-{t:"Skillmatics Snip Snip Christmas Craft Kits",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FCSLSH5G",img:"img/B0FCSLSH5G.jpg"},
 ];
