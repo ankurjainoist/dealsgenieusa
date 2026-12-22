@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Spindrift Sparkling Water, Cherry Flavored, Made with Real Squeezed Fruit, 12 Fl Oz Cans, Pack of 24 (Only 21",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G6G1RFSG",img:"img/B0G6G1RFSG.jpg"},
 {t:"Baking Sheet Set of 3",c:"Home",e:"🏠",n:"46% off with code X1XQ1I98",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H1V8X464",img:"img/B0H1V8X464.jpg"},
 {t:"Electric Scooter Lock",c:"Home",e:"🏠",n:"40% off with code UTWIBMZZ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CBVGW4G1",img:"img/B0CBVGW4G1.jpg"},
 {t:"Handheld Vacuum Sealers (Rechargeable)",c:"Home",e:"🏠",n:"50% off with code SA56VEN5",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H2TPJ4BR",img:"img/B0H2TPJ4BR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Spray n Wash Stain Remover Spray, Laundry Pre-Treat, 22oz (6-Count)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B06Y3BKFFZ",img:"img/B06Y3BKFFZ.jpg"},
 {t:"6 pack in stock",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HP457NWV",img:"img/B0HP457NWV.jpg"},
 {t:"Elowen Rolling Laptop Desks",c:"Electronics",e:"🔌",n:"40% off with code QT9SO58V",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY8P878Q",img:"img/B0GY8P878Q.jpg"},
-{t:"MFish 140W USB-C Chargers",c:"Electronics",e:"🔌",n:"40% off with code LPU2BGN2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F2MM5XFB",img:"img/B0F2MM5XFB.jpg"},
 ];
