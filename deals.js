@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ALOHA Organic Plant Based Protein Bars - 6 Flavor Variety Pack - 12 Count, 1.9oz Bars - Vegan Snacks, Low",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B08FC3RZKZ",img:"img/B08FC3RZKZ.jpg"},
 {t:"Rechargeable LED Drawing Boards",c:"Home",e:"🏠",n:"Use code OWU4QHKH",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4T2ZC3Q",img:"img/B0H4T2ZC3Q.jpg"},
 {t:"Dior Eau de Toilettes for Men",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B014MTG78S",img:"img/B014MTG78S.jpg"},
 {t:"Extendable Snow Brooms & Ice Scrapers",c:"Home",e:"🏠",n:"Use code H2IX5JHS",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HGQLG2D4",img:"img/B0HGQLG2D4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Warming Mats for Food (Extra Large)",c:"Home",e:"🏠",n:"Use code WDTNX7YR",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HB52TK3S",img:"img/B0HB52TK3S.jpg"},
 {t:"Wegear 30W GaN USB-C Chargers",c:"Electronics",e:"🔌",n:"Use code K8DZ2AI2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH4S2VK6",img:"img/B0FH4S2VK6.jpg"},
 {t:"MakarttPro Soft Gel Nail Tips",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D958Y327",img:"img/B0D958Y327.jpg"},
-{t:"Guohaoi Cooling Throw Blankets",c:"Home",e:"🏠",n:"50% off with code A32PSQCP",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GS959JCT",img:"img/B0GS959JCT.jpg"},
 ];
