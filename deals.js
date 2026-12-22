@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"YOTTOY Anti-Burst Exercise Balls",c:"Home",e:"🏠",n:"Use code 5EC033MT",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BYYPFB86",img:"img/B0BYYPFB86.jpg"},
 {t:"PajamaGram Fuzzy Fleece Pajamas",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0C7HZXZ2Q",img:"img/B0C7HZXZ2Q.jpg"},
 {t:"Kitchen Icon Dinnerware Sets",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0D1W528M7",img:"img/B0D1W528M7.jpg"},
 {t:"Sol de Janeiro Travel Shower Kits",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BZWWB6FB",img:"img/B0BZWWB6FB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"3 Pcs Hanukkah Platters Wood Decorative Trays, Food Plate Cookie Tray",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DD3M9GHM",img:"img/B0DD3M9GHM.jpg"},
 {t:"Singing Machine Karaoke Systems",c:"Home",e:"🏠",n:"50% off with code FF50MAX",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HSF42JPW",img:"img/B0HSF42JPW.jpg"},
 {t:"The Honest Company Flushable Wipes, Hypoallergenic, Tropical Leaves, 336ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C9H2F7PV",img:"img/B0C9H2F7PV.jpg"},
-{t:"Electric Food Warming Mats",c:"Home",e:"🏠",n:"40% off with code LEMK6888",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FD7FWN7V",img:"img/B0FD7FWN7V.jpg"},
 ];
