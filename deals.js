@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dragon Throw Blankets",c:"Home",e:"🏠",n:"40% off with code 1ASVE25V",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DWFMMKT1",img:"img/B0DWFMMKT1.jpg"},
 {t:"Satechi 13-in-1 USB-C Docking Stations",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0C6CF3JB1",img:"img/B0C6CF3JB1.jpg"},
 {t:"Digital Meat Thermometers",c:"Home",e:"🏠",n:"Use code R2PNM6ME",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4KNW1ZT",img:"img/B0H4KNW1ZT.jpg"},
 {t:"Sourdough Starter Warmers",c:"Home",e:"🏠",n:"Use code OVT2W9CD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HQ476VT3",img:"img/B0HQ476VT3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Metal-Cylinder #ad",c:"Home",e:"🏠",n:"70% off with code LUU0IRJO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH6QD8M6",img:"img/B0FH6QD8M6.jpg"},
 {t:"Take Apart Light up Monster Truck Toys--3 Pack",c:"Auto",e:"🚗",n:"50% off with code UICV2NLQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFM827Y3",img:"img/B0HFM827Y3.jpg"},
 {t:"The Body Shop Mango Holiday Essentials, 3-Piece Bodycare Giftset",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HG9PTWT7",img:"img/B0HG9PTWT7.jpg"},
-{t:"24-Day Christmas Advent Calendar with 24 Unique Accessories, Jewelry, Hair Accessories, Stickers, Keychains",c:"Beauty",e:"🎄",n:"Use code GM2QJIS7",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HJ22RFNN",img:"img/B0HJ22RFNN.jpg"},
 ];
