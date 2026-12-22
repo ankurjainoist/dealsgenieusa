@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PRES Protein Cold Brew Coffees",c:"Kitchen",e:"🍳",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HJHPTKH3",img:"img/B0HJHPTKH3.jpg"},
 {t:"Touched by Nature Girls’ Organic Cotton Leggings",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B082C2SYSQ",img:"img/B082C2SYSQ.jpg"},
 {t:"Sleep Headphones for Side Sleepers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HS4GFKBR",img:"img/B0HS4GFKBR.jpg"},
 {t:"BQXX Camera Recording Glasses",c:"Electronics",e:"🔌",n:"40% off with code 8Y39WYVG",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GHWPH1YN",img:"img/B0GHWPH1YN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Chelsea Boots",c:"Home",e:"🏠",n:"50% off with code 6L5PC2WF",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H36QZRDH",img:"img/B0H36QZRDH.jpg"},
 {t:"Cottonelle Ultra Soft Toilet Paper, 32 Family Mega Rolls=144 Regular Rolls",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CM4NY91V",img:"img/B0CM4NY91V.jpg"},
 {t:"Winter Snow Duck Boots",c:"Home",e:"🏠",n:"Use code C5YNT9DD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC3RHSQV",img:"img/B0HC3RHSQV.jpg"},
-{t:"Moissanite Wedding Bands",c:"Home",e:"🏠",n:"Use code I82LKFJV",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BJNVGTVW",img:"img/B0BJNVGTVW.jpg"},
 ];
