@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"iRobot Roomba 105 Combo Robot Vacuum & Mop with AutoEmpty Dock",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DWFZ8Q7M",img:"img/B0DWFZ8Q7M.jpg"},
 {t:"DRGSKL Pet Grooming Scissors Sets",c:"Pets",e:"🐾",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0C9ZFH4ZP",img:"img/B0C9ZFH4ZP.jpg"},
 {t:"Mariah Carey Official \"All I Want For Christmas Is You\" Musical Snow Globe",c:"Home",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FV113R82",img:"img/B0FV113R82.jpg"},
 {t:"Bobs Red Mill Gluten Free All Purpose Baking Flour, 44oz (4 Pack)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B08VKJKF5G",img:"img/B08VKJKF5G.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"JOYOFXMAS Christmas Village HoUse Sets",c:"Home",e:"🎄",n:"50% off with code 6AX110VW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DZXHG33V",img:"img/B0DZXHG33V.jpg"},
 {t:"BECOJADDE Wrist Weights (Pink)",c:"Home",e:"🏠",n:"Use code GKJ0UDR2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FX9CFF55",img:"img/B0FX9CFF55.jpg"},
 {t:"Melissa & Doug Wooden Work & Play Desktop Activity Board Infant and Toddler Sensory Toy - FSC-Certified",c:"Baby",e:"👶",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BGQR2XDJ",img:"img/B0BGQR2XDJ.jpg"},
-{t:"AECHY Dual Color Highlighter Pens",c:"Home",e:"🏠",n:"Use code J87QTLSF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H5K9R53Z",img:"img/B0H5K9R53Z.jpg"},
 ];
