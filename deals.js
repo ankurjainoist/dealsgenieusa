@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Referee Shirts with Whistle & Flag",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D91JTLJK",img:"img/B0D91JTLJK.jpg"},
 {t:"WORLD-BIO Adhesive Body Warmers (12-Pack)",c:"Home",e:"🏠",n:"Use code 0MHPTQ5Q",dt:"Dec 22",l:"https://www.amazon.com/dp/B01N8QBSTX",img:"img/B01N8QBSTX.jpg"},
 {t:"Energizer Alkaline Power AAA Batteries (32 Pack), Long-Lasting",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B09RTVN5GN",img:"img/B09RTVN5GN.jpg"},
 {t:"Dr.Melaxin Calcium Collagen Multi Balm Stick for Eye, Neck & Face, 0.31oz",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CNCL35CH",img:"img/B0CNCL35CH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Military Helicopter Building Kit--1486 Pcs",c:"Home",e:"🏠",n:"50% off with code BZH8UNLN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GCZTL6KW",img:"img/B0GCZTL6KW.jpg"},
 {t:"Sticker Bracelet Making Kit--100 or 1000 Pcs",c:"Fashion",e:"👗",n:"50% off with code YABJ0E8M",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GQZLNZSB",img:"img/B0GQZLNZSB.jpg"},
 {t:"OxyEnergy Gut Probiotic Powders",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY4XXL9R",img:"img/B0GY4XXL9R.jpg"},
-{t:"check all",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HCZZ1S3X",img:"img/B0HCZZ1S3X.jpg"},
 ];
