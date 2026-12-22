@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dior Eau de Toilettes for Men",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B014MTG78S",img:"img/B014MTG78S.jpg"},
 {t:"Extendable Snow Brooms & Ice Scrapers",c:"Home",e:"🏠",n:"Use code H2IX5JHS",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HGQLG2D4",img:"img/B0HGQLG2D4.jpg"},
 {t:"Cofun Stainless Steel Mixer Paddles",c:"Kitchen",e:"🍳",n:"Use code QWINXHJX",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BY4PX9DD",img:"img/B0BY4PX9DD.jpg"},
 {t:"charMED Stethoscope Charms",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B07FYS3TKH",img:"img/B07FYS3TKH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MakarttPro Soft Gel Nail Tips",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0D958Y327",img:"img/B0D958Y327.jpg"},
 {t:"Guohaoi Cooling Throw Blankets",c:"Home",e:"🏠",n:"50% off with code A32PSQCP",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GS959JCT",img:"img/B0GS959JCT.jpg"},
 {t:"Serenity Kids Organic Baby Food Pouches",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BHF28R6B",img:"img/B0BHF28R6B.jpg"},
-{t:"CIARRA 30 Inch Range Hoods",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FV8HR2WP",img:"img/B0FV8HR2WP.jpg"},
 ];
