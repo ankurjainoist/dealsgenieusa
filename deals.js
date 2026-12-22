@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Blubyees Bread Proofing Boxes",c:"Home",e:"🏠",n:"Use code SF2DYUPQ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FPLP44VC",img:"img/B0FPLP44VC.jpg"},
 {t:"3 Pack Youth Boys’ Compression Pants Tight Leggings",c:"Health",e:"💊",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H6F7ZRN7",img:"img/B0H6F7ZRN7.jpg"},
 {t:"NuBest Grow Power Calcium Supplements",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0B5GC5TK9",img:"img/B0B5GC5TK9.jpg"},
 {t:"PRES Protein Cold Brew Coffees",c:"Kitchen",e:"🍳",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HJHPTKH3",img:"img/B0HJHPTKH3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lemme Fiber & Probiotic Gummies for Adults, 30-Day Supply",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DY2RJS2Q",img:"img/B0DY2RJS2Q.jpg"},
 {t:"Tinytrek Magnetic Building Blocks",c:"Toys",e:"🧸",n:"Use code ND887L1F",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FHK2KS2R",img:"img/B0FHK2KS2R.jpg"},
 {t:"Plantar Fasciitis Relief Arch Support Insert",c:"Home",e:"🏠",n:"40% off with code GD6FSP51",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DZ6FR7SN",img:"img/B0DZ6FR7SN.jpg"},
-{t:"Chelsea Boots",c:"Home",e:"🏠",n:"50% off with code 6L5PC2WF",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H36QZRDH",img:"img/B0H36QZRDH.jpg"},
 ];
