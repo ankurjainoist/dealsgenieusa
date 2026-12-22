@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"95W 3-Port Fast Car Chargers",c:"Auto",e:"🚗",n:"Use code GECC3UWH",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GZP5FDXC",img:"img/B0GZP5FDXC.jpg"},
 {t:"Vintage Padded Motorcycle Goggles",c:"Home",e:"🏠",n:"50% off with code L7I9R1L7",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HVNYJ59Y",img:"img/B0HVNYJ59Y.jpg"},
 {t:"Swig Life 40oz Insulated Mugs",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GJ5PPCB7",img:"img/B0GJ5PPCB7.jpg"},
 {t:"Teeth Whitening Strips (Peroxide-Free)",c:"Home",e:"🏠",n:"Use code GV7PKINC",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HB2XQJL9",img:"img/B0HB2XQJL9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mens Snow Boots",c:"Fashion",e:"👗",n:"58% off with code 6122M6IT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HM7Z2SK6",img:"img/B0HM7Z2SK6.jpg"},
 {t:"Mens Button Down Shirt",c:"Fashion",e:"👗",n:"50% off with code MX2U7O7P",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FNMQK569",img:"img/B0FNMQK569.jpg"},
 {t:"Heated Electric Socks",c:"Home",e:"🏠",n:"Use code Z8VPJMY1",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GFNNXHFY",img:"img/B0GFNNXHFY.jpg"},
-{t:"Business & Pleasure Co. Rio Umbrella Scalloped Brim For Beach, Patio or Picnic - 6 Boho Beach Umbrella, 7",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DFKD111P",img:"img/B0DFKD111P.jpg"},
 ];
