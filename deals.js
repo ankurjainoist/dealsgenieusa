@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Remote Control Inflatable Dinosaurs",c:"Home",e:"🏠",n:"Use code 0RUWBO7P",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GXYXQ6KC",img:"img/B0GXYXQ6KC.jpg"},
 {t:"YOTTOY Anti-Burst Exercise Balls",c:"Home",e:"🏠",n:"Use code 5EC033MT",dt:"Dec 21",l:"https://www.amazon.com/dp/B0BYYPFB86",img:"img/B0BYYPFB86.jpg"},
 {t:"PajamaGram Fuzzy Fleece Pajamas",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0C7HZXZ2Q",img:"img/B0C7HZXZ2Q.jpg"},
 {t:"Kitchen Icon Dinnerware Sets",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B0D1W528M7",img:"img/B0D1W528M7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Michigan Wolverines Desk Pads",c:"Home",e:"🏠",n:"Clip the 45% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C6V36Y21",img:"img/B0C6V36Y21.jpg"},
 {t:"3 Pcs Hanukkah Platters Wood Decorative Trays, Food Plate Cookie Tray",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DD3M9GHM",img:"img/B0DD3M9GHM.jpg"},
 {t:"Singing Machine Karaoke Systems",c:"Home",e:"🏠",n:"50% off with code FF50MAX",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HSF42JPW",img:"img/B0HSF42JPW.jpg"},
-{t:"The Honest Company Flushable Wipes, Hypoallergenic, Tropical Leaves, 336ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C9H2F7PV",img:"img/B0C9H2F7PV.jpg"},
 ];
