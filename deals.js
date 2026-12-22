@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bobs Red Mill Gluten Free All Purpose Baking Flour, 44oz (4 Pack)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B08VKJKF5G",img:"img/B08VKJKF5G.jpg"},
 {t:"Love Wellness, pH Balanced Feminine Wash, Fragrance-Free, 5 Fl Oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B09HW69MY3",img:"img/B09HW69MY3.jpg"},
 {t:"Assassins Creed Black Flag Resynced - PlayStation 5",c:"Games",e:"🎮",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GY5YZC4P",img:"img/B0GY5YZC4P.jpg"},
 {t:"Nike Mens Air Max Excee Shoes",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FQN383F6",img:"img/B0FQN383F6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AECHY Dual Color Highlighter Pens",c:"Home",e:"🏠",n:"Use code J87QTLSF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H5K9R53Z",img:"img/B0H5K9R53Z.jpg"},
 {t:"Auccutro 35 in Snow Brushes & Ice Scrapers",c:"Home",e:"🏠",n:"Use code 7LWXK5DN",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FGHZJG18",img:"img/B0FGHZJG18.jpg"},
 {t:"School Memory Scrapbook Albums",c:"Home",e:"🏠",n:"50% off with code JGVQE3PR",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVL2H249",img:"img/B0GVL2H249.jpg"},
-{t:"Water Bressvi GE Compatible Water Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HQC67TN2",img:"img/B0HQC67TN2.jpg"},
 ];
