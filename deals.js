@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Creativity for Kids Rock Painting Kit - Glow in the Dark Rock Kit: Crafts for Kids, Painting Rocks Arts and",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B07SXLYQ6S",img:"img/B07SXLYQ6S.jpg"},
 {t:"Melissa & Doug Mine to Love Bassinet Play Set Portable Carrier for Dolls with Crinkle Toy, Nursery Rhyme Book",c:"Baby",e:"👶",dt:"Dec 22",l:"https://www.amazon.com/dp/B07VQJMFSK",img:"img/B07VQJMFSK.jpg"},
 {t:"Amazon Biz",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B00B7NCGYM",img:"img/B00B7NCGYM.jpg"},
 {t:"National Geographic 10-Piece Balance Stepping Stones Set for Kids",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B0C95JJC33",img:"img/B0C95JJC33.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Collapsible Shopping Carts with Wheels",c:"Home",e:"🏠",n:"Use code DMZICNMQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H69HS5R5",img:"img/B0H69HS5R5.jpg"},
 {t:"4 Inch Memory Foam Mattress Toppers (Queen)",c:"Home",e:"🏠",n:"Use code ZSPBL47V",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3NXF38M",img:"img/B0H3NXF38M.jpg"},
 {t:"Coccyx Support Car Seat Cushions",c:"Auto",e:"🚗",n:"Use code WV3YHED3",dt:"Dec 18",l:"https://www.amazon.com/dp/B09MTFTQ5L",img:"img/B09MTFTQ5L.jpg"},
-{t:"Stainless Steel Bathroom Accessory Sets",c:"Home",e:"🏠",n:"Use code RM0GRSXG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F4HSYS75",img:"img/B0F4HSYS75.jpg"},
 ];
