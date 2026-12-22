@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ryl Iced Tea, Variety Front Porch (Sweet Tea/Half & Half)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0F79CWL9Y",img:"img/B0F79CWL9Y.jpg"},
 {t:"JDZ Kids Borescopes with Light",c:"Kids",e:"🎨",n:"Use code H4V5Q1VE",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FLDBG8F7",img:"img/B0FLDBG8F7.jpg"},
 {t:"Referee Shirts with Whistle & Flag",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D91JTLJK",img:"img/B0D91JTLJK.jpg"},
 {t:"WORLD-BIO Adhesive Body Warmers (12-Pack)",c:"Home",e:"🏠",n:"Use code 0MHPTQ5Q",dt:"Dec 22",l:"https://www.amazon.com/dp/B01N8QBSTX",img:"img/B01N8QBSTX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"2 IN 1 Kids Scooter",c:"Kids",e:"🎨",n:"50% off with code X50GLAMUP (works on 1003-1A-Purple and 1007-Purple2))",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHSN9H9V",img:"img/B0HHSN9H9V.jpg"},
 {t:"NTONPOWER Surge Protector Power Strips",c:"Electronics",e:"🔌",n:"Use code DHF58PGN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G2BRX3JZ",img:"img/B0G2BRX3JZ.jpg"},
 {t:"Military Helicopter Building Kit--1486 Pcs",c:"Home",e:"🏠",n:"50% off with code BZH8UNLN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GCZTL6KW",img:"img/B0GCZTL6KW.jpg"},
-{t:"Sticker Bracelet Making Kit--100 or 1000 Pcs",c:"Fashion",e:"👗",n:"50% off with code YABJ0E8M",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GQZLNZSB",img:"img/B0GQZLNZSB.jpg"},
 ];
