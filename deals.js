@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Nail CLIPper",c:"Beauty",e:"💄",n:"62% off with code P9AG4MMG",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HD7NYC6T",img:"img/B0HD7NYC6T.jpg"},
 {t:"First Aid Kit--300 Pcs",c:"Home",e:"🏠",n:"50% off with code 4DZGXK2U (works on Red))",dt:"Dec 22",l:"https://www.amazon.com/dp/B0C5J8MVDD",img:"img/B0C5J8MVDD.jpg"},
 {t:"Baby Diaper Caddy",c:"Baby",e:"👶",n:"50% off with code FSCXM8A5",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HDM7GY4H",img:"img/B0HDM7GY4H.jpg"},
 {t:"GleamJoy Magnetic Tiles (58pc)",c:"Home",e:"🏠",n:"Use code GR3V777K",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FJ26QV2K",img:"img/B0FJ26QV2K.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BlueWood Toddler Travel Beds (Pink)",c:"Baby",e:"👶",n:"Use code JTELXE2F",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HGXW5Q3W",img:"img/B0HGXW5Q3W.jpg"},
 {t:"sishunhang 38PCS Christmas Gift Bags, Assorted Sizes Bulk S/M/L, Waterproof Holiday Gift Wrap with",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FKGXZ79N",img:"img/B0FKGXZ79N.jpg"},
 {t:"Waterproof Tattoo Cover Up Makeup",c:"Beauty",e:"💄",n:"Use code JQ237WKQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H4K2Z6KZ",img:"img/B0H4K2Z6KZ.jpg"},
-{t:"Misskid Wearable Breast Pumps",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HG1KFN2X",img:"img/B0HG1KFN2X.jpg"},
 ];
