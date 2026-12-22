@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KlickRail Electric Train Track Sets",c:"Home",e:"🏠",n:"Use code X9292E6S",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GXMRK3DR",img:"img/B0GXMRK3DR.jpg"},
 {t:"Lash Extension Kit Cluster Lashes Kit+Bottom Lashes+Spikes Lash Clusters",c:"Beauty",e:"💄",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FQTR5384",img:"img/B0FQTR5384.jpg"},
 {t:"3-in-1 Disc Retriever, Extends up to 16ft; Includes Carrying Bag, Stainless Steel Design",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B09Q6FX9P7",img:"img/B09Q6FX9P7.jpg"},
 {t:"medicube Mini Booster Pro Plus Cleansing Device Set - Portable, Beige",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GQXJHNQZ",img:"img/B0GQXJHNQZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Add 3",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CKFPF41F",img:"img/B0CKFPF41F.jpg"},
 {t:"BACKBONE Pro Gaming Controller",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DQM23MLZ",img:"img/B0DQM23MLZ.jpg"},
 {t:"COVERGIRL Lash Blast Volume Mascara - 800 Very Black",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B00EMAM9BC",img:"img/B00EMAM9BC.jpg"},
-{t:"Urban Skin Rx Lip Balms",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G7KZWP83",img:"img/B0G7KZWP83.jpg"},
 ];
