@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mini Portable WiFi Projectors",c:"Electronics",e:"🔌",n:"Use code 87LV7A2I",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HPG3X4J5",img:"img/B0HPG3X4J5.jpg"},
 {t:"Keenray Luxury Towel Warmers",c:"Home",e:"🏠",n:"Use code TQ2TY34N",dt:"Dec 21",l:"https://www.amazon.com/dp/B08ZMXQRPZ",img:"img/B08ZMXQRPZ.jpg"},
 {t:"Wireless CarPlay Adapters",c:"Home",e:"🏠",n:"50% off with code VC32D1R8",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HGSJJ7PX",img:"img/B0HGSJJ7PX.jpg"},
 {t:"Women’s Slipper Memory Foam Cross Band Fuzzy Slippers Open Toe Cozy HoUse Slippers Cozy Plush Bedroom Indoor",c:"Fashion",e:"👗",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GPVXNFKZ",img:"img/B0GPVXNFKZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"NEROSUN Wooden Nativity Scene Sets",c:"Home",e:"🏠",n:"50% off with code D2IQFHB6",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F8HJH5KN",img:"img/B0F8HJH5KN.jpg"},
 {t:"Furinno FRANS Toolless 3-Tier Coffee Table with Open Shelf, French Oak",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B08H7HJPTS",img:"img/B08H7HJPTS.jpg"},
 {t:"Geologie Retinol Anti-Aging Face Cream, Enhanced .2% Retinol Formula for Effective Results, Reduce Fine Lines",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B08F6M484Z",img:"img/B08F6M484Z.jpg"},
-{t:"Cordless Heating Pads for Back Pain",c:"Home",e:"🏠",n:"40% off with code UHFK3MMP",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H82L4FLS",img:"img/B0H82L4FLS.jpg"},
 ];
