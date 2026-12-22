@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CAT Mens Outline Steel Toe",c:"Pets",e:"🐾",dt:"Dec 22",l:"https://www.amazon.com/dp/B01FTFJDMQ",img:"img/B01FTFJDMQ.jpg"},
 {t:"16Pcs Extra Long Christmas Mahjong Bags, Line Readers, Dice & Shuffle Cards",c:"Home",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HFC7DS4L",img:"img/B0HFC7DS4L.jpg"},
 {t:"Dr Dennis Gross Alpha Beta Cleansing Gels",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B07CT6C6CR",img:"img/B07CT6C6CR.jpg"},
 {t:"Lenox Spice Village Christmas Embroidered Centerpiece, Multicolor - 14 in W x 36 in L",c:"Home",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HHFD426S",img:"img/B0HHFD426S.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CRAFTSMAN V20 Cordless Ratchet Wrench, Multi-Size 3/8 Ratchet, 1/4 and 1/2 Interchangeable Anvils, LED Light",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GX7P68PK",img:"img/B0GX7P68PK.jpg"},
 {t:"CRAFTSMAN V204 In. Cordless Handheld Grass Trimmer and 8 In. Mini Hedge Trimmer, Battery and Charger",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B08T6DRR3R",img:"img/B08T6DRR3R.jpg"},
 {t:"CRAFTSMAN V20 Cordless Drill/Driver Kit, 1/2 inch, Battery and Charger Included (CMCD700C1)",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B07KKGXFF5",img:"img/B07KKGXFF5.jpg"},
-{t:"Rubbermaid EasyStore Food Storage Containers, Stacking",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FD6Y1LVP",img:"img/B0FD6Y1LVP.jpg"},
 ];
