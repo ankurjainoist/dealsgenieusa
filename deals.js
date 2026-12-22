@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Short Sets",c:"Fashion",e:"👗",n:"50% off with code O7NQZVBD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HNPWWPSK",img:"img/B0HNPWWPSK.jpg"},
 {t:"Womens Short Sleeve Tops Lace Hem Striped Shirts Loose Tee",c:"Fashion",e:"👗",n:"34% off with code 6KBOQRYR",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HMZG9RDM",img:"img/B0HMZG9RDM.jpg"},
 {t:"Womens Workout Tops",c:"Fashion",e:"👗",n:"40% off with code 5G9Y9KZI",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HQNHB3GN",img:"img/B0HQNHB3GN.jpg"},
 {t:"Tank Top",c:"Home",e:"🏠",n:"40% off with code 4EKK3KME",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HLDGH3GN",img:"img/B0HLDGH3GN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"50% off with code VAKHYQR1",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FN4127SV",img:"img/B0FN4127SV.jpg"},
 {t:"Smart Watches for Women with 7 Interchangeable Bands,Gift Set",c:"Electronics",e:"🔌",n:"70% off with code TYDD3VBA",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HR52HK95",img:"img/B0HR52HK95.jpg"},
 {t:"Built-in GPS Military Smart Watch",c:"Electronics",e:"🔌",n:"50% off with code 2SMZFBON",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HMGLPRRN",img:"img/B0HMGLPRRN.jpg"},
-{t:"Solar Dog Statues with Lantern",c:"Pets",e:"🐾",n:"Use code SD8A1L4Z",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FMDGRBC1",img:"img/B0FMDGRBC1.jpg"},
 ];
