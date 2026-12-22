@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bentgo Kids Bento-Style 5-Compartment Leak-Proof Lunch Box",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B07DTLNZ5B",img:"img/B07DTLNZ5B.jpg"},
 {t:"EKU Dinosaur Park Playsets",c:"Toys",e:"🧸",n:"Use code ZWEKUW123",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D76GZTXQ",img:"img/B0D76GZTXQ.jpg"},
 {t:"Wind-Resistant Ski Mask Fleece Balaclava Winter Sherpa Warm Hat",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B09L4GDHSQ",img:"img/B09L4GDHSQ.jpg"},
 {t:"CAT Mens Outline Steel Toe",c:"Pets",e:"🐾",dt:"Dec 22",l:"https://www.amazon.com/dp/B01FTFJDMQ",img:"img/B01FTFJDMQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"FYY Warming Mats for Food",c:"Home",e:"🏠",n:"50% off with code AUQ33189",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DJY3RXMD",img:"img/B0DJY3RXMD.jpg"},
 {t:"Wegear 100W USB-C Chargers",c:"Electronics",e:"🔌",n:"47% off with code 3UZ9EIR3",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FDPNHKKV",img:"img/B0FDPNHKKV.jpg"},
 {t:"Pringles Potato Crisps Chips, Lunch Snacks, Office and Kids Snacks, Grab N Go, Sour Cream and Onion (12 Cans)",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B00C3YAF7O",img:"img/B00C3YAF7O.jpg"},
-{t:"CRAFTSMAN V20 Cordless Ratchet Wrench, Multi-Size 3/8 Ratchet, 1/4 and 1/2 Interchangeable Anvils, LED Light",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GX7P68PK",img:"img/B0GX7P68PK.jpg"},
 ];
