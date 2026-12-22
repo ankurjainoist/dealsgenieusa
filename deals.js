@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KHISCHMO Counter Height Barstools",c:"Home",e:"🏠",n:"Use code YK166KCD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DSFP3TX9",img:"img/B0DSFP3TX9.jpg"},
 {t:"Womens Trench Coat",c:"Fashion",e:"👗",n:"50% off with code GLFRBDDI",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H89QCKBZ",img:"img/B0H89QCKBZ.jpg"},
 {t:"Womens Two Piece Set",c:"Fashion",e:"👗",n:"61% off with code AEL9JZBI",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HL7K5T1K",img:"img/B0HL7K5T1K.jpg"},
 {t:"Womens Sleeveless T-Shirt Midi Tank Dress",c:"Fashion",e:"👗",n:"50% off with code 0VY1RJG4",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DHVMRJFW",img:"img/B0DHVMRJFW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mutant Angler Fish Building Set with Light-Up Lure",c:"Home",e:"🏠",n:"Use code 0GLNQ3GE",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3TYHYN8",img:"img/B0H3TYHYN8.jpg"},
 {t:"Gothic Skull Rose Flowers Building Blocks Set",c:"Toys",e:"🧸",n:"Use code IQ7ZAGHG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HGY649RX",img:"img/B0HGY649RX.jpg"},
 {t:"73pcs Magnetic Tiles Marble Run for Kids",c:"Kids",e:"🎨",n:"Use code PCAETF9N",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GWLM91F4",img:"img/B0GWLM91F4.jpg"},
-{t:"YETI Roadie 8 Hard Cooler - Small Portable Insulated Ice Chest",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3CTBJL3",img:"img/B0H3CTBJL3.jpg"},
 ];
