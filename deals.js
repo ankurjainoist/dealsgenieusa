@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sourdough Starter Warmers",c:"Home",e:"🏠",n:"Use code OVT2W9CD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HQ476VT3",img:"img/B0HQ476VT3.jpg"},
 {t:"grace & stella Retinol Serum for Face with Hyaluronic Acid (50ml/1.7 fl oz)",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DTJ9GGR7",img:"img/B0DTJ9GGR7.jpg"},
 {t:"all free clear Original Liquid Laundry Detergent, 118oz, 94 Loads",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FZX226SL",img:"img/B0FZX226SL.jpg"},
 {t:"3-Tier Cupcake Stands",c:"Home",e:"🏠",n:"Use code HTF5S2XT",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D6YW956F",img:"img/B0D6YW956F.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"24-Day Christmas Advent Calendar with 24 Unique Accessories, Jewelry, Hair Accessories, Stickers, Keychains",c:"Beauty",e:"🎄",n:"Use code GM2QJIS7",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HJ22RFNN",img:"img/B0HJ22RFNN.jpg"},
 {t:"SKG Heated Knee Massagers",c:"Health",e:"💊",n:"Use code VKX3S8TM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FLDXBB8N",img:"img/B0FLDXBB8N.jpg"},
 {t:"Funny Cutting Board, Funny Charcuterie Board, Funny HoUsewarming Gifts, Funny Kitchen Decor, Funny Kitchen",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DDL5LWKQ",img:"img/B0DDL5LWKQ.jpg"},
-{t:"Remote Control Foam Airplanes",c:"Home",e:"🏠",n:"Use code TUGLH5CL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HHF6FSLF",img:"img/B0HHF6FSLF.jpg"},
 ];
