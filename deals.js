@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Scalloped Kitchen Rugs (Blue)",c:"Kitchen",e:"🍳",n:"Use code KGB3HDF3",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GHTZQMS7",img:"img/B0GHTZQMS7.jpg"},
 {t:"Mini Portable WiFi Projectors",c:"Electronics",e:"🔌",n:"Use code 87LV7A2I",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HPG3X4J5",img:"img/B0HPG3X4J5.jpg"},
 {t:"Keenray Luxury Towel Warmers",c:"Home",e:"🏠",n:"Use code TQ2TY34N",dt:"Dec 21",l:"https://www.amazon.com/dp/B08ZMXQRPZ",img:"img/B08ZMXQRPZ.jpg"},
 {t:"Wireless CarPlay Adapters",c:"Home",e:"🏠",n:"50% off with code VC32D1R8",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HGSJJ7PX",img:"img/B0HGSJJ7PX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lexibook, Unicorn Karaoke Bag, K102UNI",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C3GP2ZGP",img:"img/B0C3GP2ZGP.jpg"},
 {t:"NEROSUN Wooden Nativity Scene Sets",c:"Home",e:"🏠",n:"50% off with code D2IQFHB6",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F8HJH5KN",img:"img/B0F8HJH5KN.jpg"},
 {t:"Furinno FRANS Toolless 3-Tier Coffee Table with Open Shelf, French Oak",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B08H7HJPTS",img:"img/B08H7HJPTS.jpg"},
-{t:"Geologie Retinol Anti-Aging Face Cream, Enhanced .2% Retinol Formula for Effective Results, Reduce Fine Lines",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B08F6M484Z",img:"img/B08F6M484Z.jpg"},
 ];
