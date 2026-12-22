@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"64oz Glass Pitcher with Handle and Flip Lid, Leak-Proof Seal, 2 Pack",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GL81LKZL",img:"img/B0GL81LKZL.jpg"},
 {t:"Lash Clusters Fairy Eyelash Extension D Curl 192Pcs Eyelash",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H24VVWDJ",img:"img/B0H24VVWDJ.jpg"},
 {t:"Christmas Mugs Set of 4, Festive Design Coffee Mugs with Santa Snowman Reindeer",c:"Kitchen",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CF2KNH96",img:"img/B0CF2KNH96.jpg"},
 {t:"CHAOREN Mens Leather Ratchet Belt - Customizable Fit (35mm)",c:"Fashion",e:"👗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H2DQN628",img:"img/B0H2DQN628.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"EKU Dinosaur Toy Trucks",c:"Auto",e:"🚗",n:"40% off with code ZWEKUF104A",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H2Z9DRMP",img:"img/B0H2Z9DRMP.jpg"},
 {t:"Silver Buffalo Harry Potter Crest, Stainless Steel Water Bottle, 27oz",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B099MFGZ38",img:"img/B099MFGZ38.jpg"},
 {t:"FIT KING Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code 5E2LQM4G",dt:"Dec 18",l:"https://www.amazon.com/dp/B0C7CL7TGQ",img:"img/B0C7CL7TGQ.jpg"},
-{t:"bella 5 Piece Tool Set with Magnetic Rack, Non-toxic, Food-grade, Slate",c:"Tools",e:"🔧",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G4SF5JVH",img:"img/B0G4SF5JVH.jpg"},
 ];
