@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lyeasw Solar Butterfly Lanterns",c:"Home",e:"🏠",n:"50% off with code P4WIMNZ8",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FHWK1H54",img:"img/B0FHWK1H54.jpg"},
 {t:"Magnetic LED Motion Sensor Night Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H5462SJW",img:"img/B0H5462SJW.jpg"},
 {t:"Temple Street Equipment Lightweight Camping Chairs",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FGCB1VYT",img:"img/B0FGCB1VYT.jpg"},
 {t:"Amazon Essentials Mens Soap Body Wash, Sport Scent, 18 Fluid Ounce, Pack of 6 (Previously Amazon Basics)",c:"Fashion",e:"👗",n:"Subscribe & Save available",dt:"Dec 22",l:"https://www.amazon.com/dp/B09HH955ZK",img:"img/B09HH955ZK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"WOLFBOX Level 2 EV Chargers",c:"Electronics",e:"🔌",n:"Use code WOLFBOX42",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FFSP56YR",img:"img/B0FFSP56YR.jpg"},
 {t:"MAOKOT 4FT Christmas Trees with Lights",c:"Home",e:"🎄",n:"Use code X83IRBFQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HHSLJ1YP",img:"img/B0HHSLJ1YP.jpg"},
 {t:"Quilted Northern Ultra Plush Toilet Paper, 24 Mega Rolls = 96 Regular Rolls",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CQMJFR1S",img:"img/B0CQMJFR1S.jpg"},
-{t:"38PCS Christmas Gift Bags: Assorted Sizes Holiday Reusable Santa Gift Bags",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDCG1C2R",img:"img/B0HDCG1C2R.jpg"},
 ];
