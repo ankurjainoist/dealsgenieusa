@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3-in-1 Disc Retriever, Extends up to 16ft; Includes Carrying Bag, Stainless Steel Design",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B09Q6FX9P7",img:"img/B09Q6FX9P7.jpg"},
 {t:"medicube Mini Booster Pro Plus Cleansing Device Set - Portable, Beige",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GQXJHNQZ",img:"img/B0GQXJHNQZ.jpg"},
 {t:"10PCS Floor Gap Fixer Tool Kit for Wood Laminate Vinyl Flooring",c:"Tools",e:"🔧",n:"50% off with code 7XXFCTX9",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H2XMJ86D",img:"img/B0H2XMJ86D.jpg"},
 {t:"Urban Deco Ergonomic Seat Cushions",c:"Home",e:"🏠",n:"40% off with code L2UFI347",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GTKLY8J8",img:"img/B0GTKLY8J8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"COVERGIRL Lash Blast Volume Mascara - 800 Very Black",c:"Beauty",e:"💄",dt:"Dec 18",l:"https://www.amazon.com/dp/B00EMAM9BC",img:"img/B00EMAM9BC.jpg"},
 {t:"Urban Skin Rx Lip Balms",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G7KZWP83",img:"img/B0G7KZWP83.jpg"},
 {t:"Melissa & Doug Fresh Mart Grocery Store Companion Pretend Play Food Set",c:"Toys",e:"🧸",dt:"Dec 18",l:"https://www.amazon.com/dp/B072PZKLX9",img:"img/B072PZKLX9.jpg"},
-{t:"Reebok Flash Smart Audio Sunglasses, Berry Polarized, Powered by Lucyd",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F53V65G3",img:"img/B0F53V65G3.jpg"},
 ];
