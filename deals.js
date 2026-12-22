@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Meat Resting Blankets",c:"Home",e:"🏠",n:"50% off with code DJDHB0ML",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GGQ77G4C",img:"img/B0GGQ77G4C.jpg"},
 {t:"Red Light Therapy Back Massagers",c:"Health",e:"💊",n:"Use code 22JF15DA",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HJYSMTL4",img:"img/B0HJYSMTL4.jpg"},
 {t:"MOKiN 120W USB-C Chargers",c:"Electronics",e:"🔌",n:"Use code P98ORTQV",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HMCJY122",img:"img/B0HMCJY122.jpg"},
 {t:"Pressman Lets Go Fishin Games",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B00004YO0Y",img:"img/B00004YO0Y.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Tree Picture Frame Building Set",c:"Home",e:"🎄",n:"50% off with code ETCAZDFS",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HCV4BVKW",img:"img/B0HCV4BVKW.jpg"},
 {t:"Christmas Gift SET",c:"Home",e:"🎄",n:"50% off with code BRLVGOZO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HCV8SVVC",img:"img/B0HCV8SVVC.jpg"},
 {t:"Clear Plastic Cups--300 Pcs",c:"Home",e:"🏠",n:"50% off with code GG8LRSNL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDCPN3DK",img:"img/B0HDCPN3DK.jpg"},
-{t:"Bluetooth Speaker, Magnetic CLIP-On #ad",c:"Electronics",e:"🔌",n:"75% off with code GWAJR9J8",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H9KQ6SSX",img:"img/B0H9KQ6SSX.jpg"},
 ];
