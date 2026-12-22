@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HANDAOYOU U-Lace CLIP-in Hair Extensions",c:"Beauty",e:"💄",n:"50% off with code 65TS8S69",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GJKPNVJ7",img:"img/B0GJKPNVJ7.jpg"},
 {t:"Bluetooth OBD2 Diagnostic Scanners",c:"Electronics",e:"🔌",n:"50% off with code ZY3QZNMD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4LWKRVQ",img:"img/B0H4LWKRVQ.jpg"},
 {t:"ATV Storage Bags with Cooler",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GVDRHNG2",img:"img/B0GVDRHNG2.jpg"},
 {t:"Keymatic WK98 Mechanical Keyboards",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GTKHTZM7",img:"img/B0GTKHTZM7.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"60TH Gift Set",c:"Home",e:"🏠",n:"45% off with code O3HIEZZU",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GZVFWHB4",img:"img/B0GZVFWHB4.jpg"},
 {t:"Yogurt Maker with Timer and Temperature Control",c:"Home",e:"🏠",n:"50% off with code EG8RRJ93",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FRRL8SV1",img:"img/B0FRRL8SV1.jpg"},
 {t:"Letter Tracing Toy",c:"Toys",e:"🧸",n:"50% off with code ULA24IYQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HPTNQGPD",img:"img/B0HPTNQGPD.jpg"},
-{t:"Watermelon Slicers",c:"Home",e:"🏠",n:"Use code NAVYSNK7",dt:"Dec 18",l:"https://www.amazon.com/dp/B07NWP27W1",img:"img/B07NWP27W1.jpg"},
 ];
