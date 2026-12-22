@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Life360 Tile Bluetooth Trackers",c:"Electronics",e:"🔌",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H2QVMLQT",img:"img/B0H2QVMLQT.jpg"},
 {t:"ON GreenVita Creatine Gummies",c:"Home",e:"🏠",n:"Use code FNHKLX6B",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HK3B8XQ3",img:"img/B0HK3B8XQ3.jpg"},
 {t:"Air Quality Monitors (16-in-1)",c:"Electronics",e:"🔌",n:"50% off with code ZY2H4TEM",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H8WXYY2P",img:"img/B0H8WXYY2P.jpg"},
 {t:"Bosunre 10.4 Inch Industrial Displays",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GSR42CG6",img:"img/B0GSR42CG6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Acacia Wood Serving Tray",c:"Home",e:"🏠",n:"50% off with code DPLSY2MZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FPF3JWK2",img:"img/B0FPF3JWK2.jpg"},
 {t:"Taliska Flannel Fleece Throw Blanket for Couch",c:"Home",e:"🏠",n:"Use code L71RY5HY",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKRSSX65",img:"img/B0HKRSSX65.jpg"},
 {t:"Vacuum Bags for Travel with Electric Pump, 21 Pack",c:"Kitchen",e:"🍳",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY8XWN39",img:"img/B0GY8XWN39.jpg"},
-{t:"Projector Screen With Stand Set",c:"Electronics",e:"🔌",n:"50% off with code KDWY62JW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G44NHJ5M",img:"img/B0G44NHJ5M.jpg"},
 ];
