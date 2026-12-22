@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Country Kitchen Cookware Set with Removable Handle, Oven & RV Safe Pots and Pans Set, Black, Original",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BVNVB6FZ",img:"img/B0BVNVB6FZ.jpg"},
 {t:"Urban Skin Rx Collagen Lip Balms",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G7LVY9G9",img:"img/B0G7LVY9G9.jpg"},
 {t:"Coleman Classic 3-Burner Propane Stove, 28,000 BTUs",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B09HMZLSZT",img:"img/B09HMZLSZT.jpg"},
 {t:"GreenPan Frost Ice Cream Maker & Slushie Machine, Soft Serve, Sorbet, Margaritas, Milkshakes, Frozen Yogurt",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FFHLT7KV",img:"img/B0FFHLT7KV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"NETGEAR Nighthawk 5-Stream AX5 WiFi 6 Router (RAX43) AX4200 Wireless Speed (Up to 4.2 Gbps), 2,000 sq. ft.",c:"Electronics",e:"🔌",dt:"Dec 18",l:"https://www.amazon.com/dp/B08T1Z4PD1",img:"img/B08T1Z4PD1.jpg"},
 {t:"PAIHOME Battery Wall Sconces",c:"Electronics",e:"🔌",n:"Use code YTBLACK888",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F89YC1V1",img:"img/B0F89YC1V1.jpg"},
 {t:"Lectron Level 2 Tesla EV Chargers",c:"Electronics",e:"🔌",n:"40% off with code WB0FXQYM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HMW3X5J5",img:"img/B0HMW3X5J5.jpg"},
-{t:"2-in-1 Kids Lego Table with Storage Under Flip Top Lid for Playroom",c:"Toys",e:"🧸",n:"50% off with code FGCJ50",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HFRKSLXP",img:"img/B0HFRKSLXP.jpg"},
 ];
