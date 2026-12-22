@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LT120F Refrigerator Air Filters",c:"Home",e:"🏠",n:"50% off with code B0DYNP926X",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DYNP926X",img:"img/B0DYNP926X.jpg"},
 {t:"LEICHTEN Exfoliating Washcloths",c:"Home",e:"🏠",n:"Use code 0YK0E85J",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GPWN24T3",img:"img/B0GPWN24T3.jpg"},
 {t:"4pk Cotton Underwear for Women High Waisted Stretch Briefs",c:"Fashion",e:"👗",n:"40% off with code LMN9KHU5",dt:"Dec 21",l:"https://www.amazon.com/dp/B0H3GMN3L3",img:"img/B0H3GMN3L3.jpg"},
 {t:"ALORAIR Magnetic Dryer Vent Connectors",c:"Home",e:"🏠",n:"Use code 1XZN0U1N",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FLQ5B46F",img:"img/B0FLQ5B46F.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Spylt Chocolate Protein Shake, 20g Protein Milk, Ready to Drink, Zero Sugar",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CS2L66H6",img:"img/B0CS2L66H6.jpg"},
 {t:"BOSCH 65-Piece Drilling and Driving Mixed Set MS4065",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B015SR9HNU",img:"img/B015SR9HNU.jpg"},
 {t:"Vansoet Car Power Inverters",c:"Auto",e:"🚗",n:"43% off with code QC84KSYS",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H1LJD2VW",img:"img/B0H1LJD2VW.jpg"},
-{t:"CLIF BUILDERS Protein Bars, OREO-Flavored, 20g Protein, 12ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DZXJ7LJG",img:"img/B0DZXJ7LJG.jpg"},
 ];
