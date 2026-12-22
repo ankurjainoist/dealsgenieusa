@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Scooter Lock",c:"Home",e:"🏠",n:"40% off with code UTWIBMZZ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CBVGW4G1",img:"img/B0CBVGW4G1.jpg"},
 {t:"Handheld Vacuum Sealers (Rechargeable)",c:"Home",e:"🏠",n:"50% off with code SA56VEN5",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H2TPJ4BR",img:"img/B0H2TPJ4BR.jpg"},
 {t:"Heated Vest 16000mAh Battery Pack",c:"Electronics",e:"🔌",n:"40% off with code L6HB89RE",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H97K78YM",img:"img/B0H97K78YM.jpg"},
 {t:"Auto Face Tracking Tripod",c:"Home",e:"🏠",n:"40% off with code X5H2FJNC",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DCVZDL4F",img:"img/B0DCVZDL4F.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Elowen Rolling Laptop Desks",c:"Electronics",e:"🔌",n:"40% off with code QT9SO58V",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GY8P878Q",img:"img/B0GY8P878Q.jpg"},
 {t:"MFish 140W USB-C Chargers",c:"Electronics",e:"🔌",n:"40% off with code LPU2BGN2",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F2MM5XFB",img:"img/B0F2MM5XFB.jpg"},
 {t:"Starayglo Nail Glue Kits",c:"Beauty",e:"💄",n:"Use code E82DP990",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HKFKFX33",img:"img/B0HKFKFX33.jpg"},
-{t:"Tonyeee Diaper Bag Backpacks",c:"Baby",e:"👶",n:"Use code XP3HFL51",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GXZYK464",img:"img/B0GXZYK464.jpg"},
 ];
