@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"UtechSmart Sticker Printer Boxes",c:"Home",e:"🏠",n:"Use code 9SQY434F",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HWC8BL3S",img:"img/B0HWC8BL3S.jpg"},
 {t:"Silver Buffalo Winnie the Pooh Mugs",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HG2C7PX1",img:"img/B0HG2C7PX1.jpg"},
 {t:"HANDAOYOU U-Lace CLIP-in Hair Extensions",c:"Beauty",e:"💄",n:"50% off with code 65TS8S69",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GJKPNVJ7",img:"img/B0GJKPNVJ7.jpg"},
 {t:"Bluetooth OBD2 Diagnostic Scanners",c:"Electronics",e:"🔌",n:"50% off with code ZY3QZNMD",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4LWKRVQ",img:"img/B0H4LWKRVQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Berkshire Snoopy Plush Throw Blankets",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CDLQP396",img:"img/B0CDLQP396.jpg"},
 {t:"Renegade Game Studios Lanterns: The Harvest Festival, Harvest Board Game, Abstract Strategy Tile Placement",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B00UG238LK",img:"img/B00UG238LK.jpg"},
 {t:"60TH Gift Set",c:"Home",e:"🏠",n:"45% off with code O3HIEZZU",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GZVFWHB4",img:"img/B0GZVFWHB4.jpg"},
-{t:"Yogurt Maker with Timer and Temperature Control",c:"Home",e:"🏠",n:"50% off with code EG8RRJ93",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FRRL8SV1",img:"img/B0FRRL8SV1.jpg"},
 ];
