@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Two Piece Set",c:"Fashion",e:"👗",n:"61% off with code AEL9JZBI",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HL7K5T1K",img:"img/B0HL7K5T1K.jpg"},
 {t:"Womens Sleeveless T-Shirt Midi Tank Dress",c:"Fashion",e:"👗",n:"50% off with code 0VY1RJG4",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DHVMRJFW",img:"img/B0DHVMRJFW.jpg"},
 {t:"\\Women Short Sleeve Ruched Waist Lounge Sets",c:"Fashion",e:"👗",n:"Use code IELW5TKQ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HP9SFG1S",img:"img/B0HP9SFG1S.jpg"},
 {t:"Fidget Toy Set--35 Pcs",c:"Toys",e:"🧸",n:"50% off with code 8U9YB6PE",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HB9VS6HZ",img:"img/B0HB9VS6HZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"73pcs Magnetic Tiles Marble Run for Kids",c:"Kids",e:"🎨",n:"Use code PCAETF9N",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GWLM91F4",img:"img/B0GWLM91F4.jpg"},
 {t:"YETI Roadie 8 Hard Cooler - Small Portable Insulated Ice Chest",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3CTBJL3",img:"img/B0H3CTBJL3.jpg"},
 {t:"BARUBT Color-Changing Foundations",c:"Home",e:"🏠",n:"Use code 8V8ZQMXB",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HP9TX81Q",img:"img/B0HP9TX81Q.jpg"},
-{t:"Shark StainForce Cordless Stain, Odor & Urine Remover",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GWJYH29G",img:"img/B0GWJYH29G.jpg"},
 ];
