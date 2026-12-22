@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bedsure Christmas Reindeer Throw Blankets",c:"Home",e:"🎄",n:"Use code E872IWTC",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D4YQPB3L",img:"img/B0D4YQPB3L.jpg"},
 {t:"Smart Body Fat Scales (Pink)",c:"Electronics",e:"🔌",n:"Use code 7ABR4GR6",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GRMTCXBR",img:"img/B0GRMTCXBR.jpg"},
 {t:"Handmade Stoneware Dinnerware Sets",c:"Home",e:"🏠",n:"Use code GNJSQUYI",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GXYXMMD6",img:"img/B0GXYXMMD6.jpg"},
 {t:"Zeagoo Crewneck Knit Sweaters",c:"Fashion",e:"👗",n:"Use code 9UM48DCP",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H33NYVF5",img:"img/B0H33NYVF5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GJRFRW9Z",img:"img/B0GJRFRW9Z.jpg"},
 {t:"Galaxy Projector Night Light",c:"Electronics",e:"🔌",n:"36% off with code LTAL5U1N",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FRLT8Q7Q",img:"img/B0FRLT8Q7Q.jpg"},
 {t:"Levoit Superior 6000S Humidifier Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FXGLJ3YN",img:"img/B0FXGLJ3YN.jpg"},
-{t:"Extendable Red White C9 Christmas Lights",c:"Home",e:"🎄",n:"50% off with code CC5NC3XW",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H691Z5S7",img:"img/B0H691Z5S7.jpg"},
 ];
