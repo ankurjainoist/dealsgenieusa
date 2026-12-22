@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Heated Blanket - Christmas Gift for Family #ad",c:"Home",e:"🎄",n:"50% off with code JW236ZET",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HCYR2MR4",img:"img/B0HCYR2MR4.jpg"},
 {t:"Tote Bag for Women 15.6 Inch Laptop #ad",c:"Electronics",e:"🔌",n:"50% off with code 36NXJGWV",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GXS2MJCX",img:"img/B0GXS2MJCX.jpg"},
 {t:"LAURA GELLER Own Your Age Makeup Set",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4WZ7GY5",img:"img/B0H4WZ7GY5.jpg"},
 {t:"Love Wellness Hair Probiotics",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B09RTRR7SL",img:"img/B09RTRR7SL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Apasiri Bacon Flavored Dog Chew Toys",c:"Pets",e:"🐾",n:"50% off with code K5Y5H3PZ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H75LWRKH",img:"img/B0H75LWRKH.jpg"},
 {t:"Wireless Charging Stations for Apple Devices",c:"Home",e:"🏠",n:"Use code NRMZ906F",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDBQQWCD",img:"img/B0HDBQQWCD.jpg"},
 {t:"Pritech Dual Voltage Hair Dryer Brushes",c:"Beauty",e:"💄",n:"Use code 0JZJAVMM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HM33M4G9",img:"img/B0HM33M4G9.jpg"},
-{t:"Memorial Wind Chimes (Black)",c:"Home",e:"🏠",n:"44% off with code 3XGHLT4Q",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GX5D1Z98",img:"img/B0GX5D1Z98.jpg"},
 ];
