@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lovevook Work Laptop Tote Bags",c:"Electronics",e:"🔌",n:"Use code MR7CRPPW",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GXS17HCC",img:"img/B0GXS17HCC.jpg"},
 {t:"Casual Wedding Guest Dresses",c:"Fashion",e:"👗",n:"Use code 50T8MJY0",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HCHDVMNF",img:"img/B0HCHDVMNF.jpg"},
 {t:"Britney Spears Fantasy Perfumes",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B000I6BMQ2",img:"img/B000I6BMQ2.jpg"},
 {t:"Ba Suns Rechargeable Book Lamps (Blue)",c:"Home",e:"🏠",n:"50% off with code D05RGGU6",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GZNSSHQB",img:"img/B0GZNSSHQB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Russell Athletic Pullover Hoodies",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B007JPMMM8",img:"img/B007JPMMM8.jpg"},
 {t:"Frida 3-in-1 Infrared Thermometer for Ear, Forehead & Touchless",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B08NYPPQ85",img:"img/B08NYPPQ85.jpg"},
 {t:"Pets Couch Covers (Brown)",c:"Pets",e:"🐾",n:"Use code RBAPCL41",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FC6KGB8L",img:"img/B0FC6KGB8L.jpg"},
-{t:"Rechargeable Heated Gloves",c:"Fashion",e:"👗",n:"Use code 4W3A3EFG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FJXT8JLF",img:"img/B0FJXT8JLF.jpg"},
 ];
