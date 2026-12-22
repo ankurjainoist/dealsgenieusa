@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric Nail CLIPpers (3-in-1)",c:"Beauty",e:"💄",n:"50% off with code 33KK22F5",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GR9VCLSG",img:"img/B0GR9VCLSG.jpg"},
 {t:"Housolution Golf Advent Calendar 2026, Christmas Golf Gifts for Adults Men",c:"Home",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H6WS5YTP",img:"img/B0H6WS5YTP.jpg"},
 {t:"YETI Rambler 18 oz Insulated Water Bottle - Chug Cap - Tropical Pink",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CZYYDZ73",img:"img/B0CZYYDZ73.jpg"},
 {t:"Torriden CELLMAZING Firming Patch 2 patches * 10 (10 Pairs), Hydrating Under Eye, Smile Line, and Neck Patch",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GW87HS3P",img:"img/B0GW87HS3P.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"FeeMeFee Wild Yam Creams",c:"Beauty",e:"💄",n:"Use code K7A9CJPQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DQ1BT9NM",img:"img/B0DQ1BT9NM.jpg"},
 {t:"URMYWO Press-to-Go Car Toys",c:"Auto",e:"🚗",n:"40% off with code 8G069MWM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H62KT11K",img:"img/B0H62KT11K.jpg"},
 {t:"Pilates Reformer Boards",c:"Home",e:"🏠",n:"Use code JOZBXI7E",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HJHMMYVR",img:"img/B0HJHMMYVR.jpg"},
-{t:"Rectangle Tablecloths (60x120)",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H7HRY7W9",img:"img/B0H7HRY7W9.jpg"},
 ];
