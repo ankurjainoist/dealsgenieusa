@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CRAFTSMAN V20 Handheld Car Vacuum with Battery and Charger (CMCVH003D1)",c:"Auto",e:"🚗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HHFPTW49",img:"img/B0HHFPTW49.jpg"},
 {t:"Cascade Platinum Plus Dishwasher Detergent Pods Dish Soap Lemon 57 Count",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DPLMTPFN",img:"img/B0DPLMTPFN.jpg"},
 {t:"Electric Nail CLIPpers (3-in-1)",c:"Beauty",e:"💄",n:"50% off with code 33KK22F5",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GR9VCLSG",img:"img/B0GR9VCLSG.jpg"},
 {t:"Housolution Golf Advent Calendar 2026, Christmas Golf Gifts for Adults Men",c:"Home",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H6WS5YTP",img:"img/B0H6WS5YTP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"22 Port Charging Stations",c:"Home",e:"🏠",n:"Use code UCKO8C9G",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HNJHYPC8",img:"img/B0HNJHYPC8.jpg"},
 {t:"Cordless Vacuum Cleaners",c:"Home",e:"🏠",n:"Use code NAN29FUO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H41JWSNZ",img:"img/B0H41JWSNZ.jpg"},
 {t:"FeeMeFee Wild Yam Creams",c:"Beauty",e:"💄",n:"Use code K7A9CJPQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DQ1BT9NM",img:"img/B0DQ1BT9NM.jpg"},
-{t:"URMYWO Press-to-Go Car Toys",c:"Auto",e:"🚗",n:"40% off with code 8G069MWM",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H62KT11K",img:"img/B0H62KT11K.jpg"},
 ];
