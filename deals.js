@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hyperice Venom 2 Back Heated Vibration Massage Therapy Wrap Pain Relief",c:"Health",e:"💊",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BCL5QKNY",img:"img/B0BCL5QKNY.jpg"},
 {t:"Wavytalk Blown Away Ionic Hair Dryer with DiffUser for Curly Hair",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0C5R836QJ",img:"img/B0C5R836QJ.jpg"},
 {t:"Creativity for Kids Rock Painting Kit - Glow in the Dark Rock Kit: Crafts for Kids, Painting Rocks Arts and",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B07SXLYQ6S",img:"img/B07SXLYQ6S.jpg"},
 {t:"Melissa & Doug Mine to Love Bassinet Play Set Portable Carrier for Dolls with Crinkle Toy, Nursery Rhyme Book",c:"Baby",e:"👶",dt:"Dec 22",l:"https://www.amazon.com/dp/B07VQJMFSK",img:"img/B07VQJMFSK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Guess Who Board Games",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B00S732WJE",img:"img/B00S732WJE.jpg"},
 {t:"Hanging Flower Pots, Fence Planters for Deck Patio Garden with Drain Holes & Detachable Hooks",c:"Home",e:"🏠",n:"Use code 26VTYYMV",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H1C8XZ3W",img:"img/B0H1C8XZ3W.jpg"},
 {t:"Collapsible Shopping Carts with Wheels",c:"Home",e:"🏠",n:"Use code DMZICNMQ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H69HS5R5",img:"img/B0H69HS5R5.jpg"},
-{t:"4 Inch Memory Foam Mattress Toppers (Queen)",c:"Home",e:"🏠",n:"Use code ZSPBL47V",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H3NXF38M",img:"img/B0H3NXF38M.jpg"},
 ];
