@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Swig Life 40oz Insulated Mugs",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GJ5PPCB7",img:"img/B0GJ5PPCB7.jpg"},
 {t:"Teeth Whitening Strips (Peroxide-Free)",c:"Home",e:"🏠",n:"Use code GV7PKINC",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HB2XQJL9",img:"img/B0HB2XQJL9.jpg"},
 {t:"Wegear 100W USB-C Chargers",c:"Electronics",e:"🔌",n:"Use code M4TUT0KW",dt:"Dec 22",l:"https://www.amazon.com/dp/B0F99DY1TV",img:"img/B0F99DY1TV.jpg"},
 {t:"Ryl Iced Tea, Variety Front Porch (Sweet Tea/Half & Half)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0F79CWL9Y",img:"img/B0F79CWL9Y.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Heated Electric Socks",c:"Home",e:"🏠",n:"Use code Z8VPJMY1",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GFNNXHFY",img:"img/B0GFNNXHFY.jpg"},
 {t:"Business & Pleasure Co. Rio Umbrella Scalloped Brim For Beach, Patio or Picnic - 6 Boho Beach Umbrella, 7",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DFKD111P",img:"img/B0DFKD111P.jpg"},
 {t:"Led Mask Light Up Mask",c:"Beauty",e:"💄",n:"40% off with code XHONT8HE",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DGC9G7GH",img:"img/B0DGC9G7GH.jpg"},
-{t:"2 IN 1 Kids Scooter",c:"Kids",e:"🎨",n:"50% off with code X50GLAMUP (works on 1003-1A-Purple and 1007-Purple2))",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHSN9H9V",img:"img/B0HHSN9H9V.jpg"},
 ];
