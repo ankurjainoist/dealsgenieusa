@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Torriden CELLMAZING Firming Patch 2 patches * 10 (10 Pairs), Hydrating Under Eye, Smile Line, and Neck Patch",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GW87HS3P",img:"img/B0GW87HS3P.jpg"},
 {t:"Wooden Rolling Baskets",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FCYFFN7X",img:"img/B0FCYFFN7X.jpg"},
 {t:"5 Pack Solar Christmas Pathway Lights, Lollipop Pathway Lights, Outdoor Christmas Decorations, Candy Cane",c:"Grocery",e:"🎄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HV4TXPRT",img:"img/B0HV4TXPRT.jpg"},
 {t:"Hyperice Venom 2 Back Heated Vibration Massage Therapy Wrap Pain Relief",c:"Health",e:"💊",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BCL5QKNY",img:"img/B0BCL5QKNY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Rectangle Tablecloths (60x120)",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H7HRY7W9",img:"img/B0H7HRY7W9.jpg"},
 {t:"Casual Lounge Sets",c:"Home",e:"🏠",n:"Use code BZK054DG",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GDXPVPPP",img:"img/B0GDXPVPPP.jpg"},
 {t:"Cordless Pressure Washers",c:"Home",e:"🏠",n:"Use code 9UNNMF6H",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HTXYJN94",img:"img/B0HTXYJN94.jpg"},
-{t:"Guess Who Board Games",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B00S732WJE",img:"img/B00S732WJE.jpg"},
 ];
