@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dresses for Wome V Neck Ruffle Sleeve Midi Dress",c:"Fashion",e:"👗",n:"Use code FZT1ZBYR",dt:"Dec 21",l:"https://www.amazon.com/dp/B0HK7LDFTR",img:"img/B0HK7LDFTR.jpg"},
 {t:"Stanley Quencher H2.0 Tumblers",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G77SVPCZ",img:"img/B0G77SVPCZ.jpg"},
 {t:"Spin Master Tetris Board Games",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DZ8JRMTV",img:"img/B0DZ8JRMTV.jpg"},
 {t:"Nativity Scene Yard Signs",c:"Home",e:"🏠",n:"50% off with code CPT6XE8T",dt:"Dec 21",l:"https://www.amazon.com/dp/B0CHPDJX4P",img:"img/B0CHPDJX4P.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CEEOUTSY Starlink Magnetic Car Mounts",c:"Auto",e:"🚗",n:"Clip the 50% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDNYK4DK",img:"img/B0HDNYK4DK.jpg"},
 {t:"Hawaiian Shaved Ice Syrup Assortment, 6 Flavors, 16oz",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B078H38V8F",img:"img/B078H38V8F.jpg"},
 {t:"Elsjoy 30 Pack Christmas Cookie Boxes with Window, Christmas Treat Boxes Paper Candy Box with Tags & Ribbons",c:"Grocery",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CFQJSR4R",img:"img/B0CFQJSR4R.jpg"},
-{t:"JUOIFIP Foam Climbing Blocks",c:"Toys",e:"🧸",n:"Use code 55PPWJ1203",dt:"Dec 18",l:"https://www.amazon.com/dp/B0G6RJKND7",img:"img/B0G6RJKND7.jpg"},
 ];
