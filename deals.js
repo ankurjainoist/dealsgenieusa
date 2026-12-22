@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Assassins Creed Black Flag Resynced - PlayStation 5",c:"Games",e:"🎮",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GY5YZC4P",img:"img/B0GY5YZC4P.jpg"},
 {t:"Nike Mens Air Max Excee Shoes",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FQN383F6",img:"img/B0FQN383F6.jpg"},
 {t:"Nike Womens Studio Fleece Quarter Zip Pullover Sweatshirt",c:"Fashion",e:"👗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GPVV6WJD",img:"img/B0GPVV6WJD.jpg"},
 {t:"64oz Glass Pitcher with Handle and Flip Lid, Leak-Proof Seal, 2 Pack",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GL81LKZL",img:"img/B0GL81LKZL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"School Memory Scrapbook Albums",c:"Home",e:"🏠",n:"50% off with code JGVQE3PR",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVL2H249",img:"img/B0GVL2H249.jpg"},
 {t:"Water Bressvi GE Compatible Water Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HQC67TN2",img:"img/B0HQC67TN2.jpg"},
 {t:"Wooden Tea Party Sets",c:"Grocery",e:"🛒",n:"Use code 3HH45K5U",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GSZQNNKK",img:"img/B0GSZQNNKK.jpg"},
-{t:"EKU Dinosaur Toy Trucks",c:"Auto",e:"🚗",n:"40% off with code ZWEKUF104A",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H2Z9DRMP",img:"img/B0H2Z9DRMP.jpg"},
 ];
