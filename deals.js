@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"POP Funko Comics: TMNT - Brothers 4 Pack - Amazon Exclusive",c:"Home",e:"🏠",dt:"Dec 21",l:"https://www.amazon.com/dp/B0DBPJCCG5",img:"img/B0DBPJCCG5.jpg"},
 {t:"Vvinca Dinosaur Walkie Talkies",c:"Home",e:"🏠",n:"Use code SZ9DLQ4L",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FDPZK1QK",img:"img/B0FDPZK1QK.jpg"},
 {t:"OIAHOMY Extra Large Storage Baskets",c:"Home",e:"🏠",n:"40% off with code EX00PW1Y",dt:"Dec 21",l:"https://www.amazon.com/dp/B0FB3SLWJC",img:"img/B0FB3SLWJC.jpg"},
 {t:"Smart Fingerprint Door Locks",c:"Electronics",e:"🔌",n:"Use code IW3E6XNN",dt:"Dec 21",l:"https://www.amazon.com/dp/B0G414NJHG",img:"img/B0G414NJHG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Bath Tub Pillows with Suction Cups",c:"Home",e:"🏠",n:"Use code IO2ZAE8B",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FWWBX4MD",img:"img/B0FWWBX4MD.jpg"},
 {t:"Clay Sculpting Tools Kits",c:"Tools",e:"🔧",n:"50% off with code 2ITE02LI",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GK7J9CL8",img:"img/B0GK7J9CL8.jpg"},
 {t:"MOSIECH Ceramic Cookware Sets",c:"Kitchen",e:"🍳",n:"Use code MPDS711I",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GKP89893",img:"img/B0GKP89893.jpg"},
-{t:"Weighted Shoulder Heating Pads",c:"Home",e:"🏠",n:"Use code GXUX9MTO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GTYC44C4",img:"img/B0GTYC44C4.jpg"},
 ];
