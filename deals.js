@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sleep Headphones for Side Sleepers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HS4GFKBR",img:"img/B0HS4GFKBR.jpg"},
 {t:"BQXX Camera Recording Glasses",c:"Electronics",e:"🔌",n:"40% off with code 8Y39WYVG",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GHWPH1YN",img:"img/B0GHWPH1YN.jpg"},
 {t:"95W 3-Port Fast Car Chargers",c:"Auto",e:"🚗",n:"Use code GECC3UWH",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GZP5FDXC",img:"img/B0GZP5FDXC.jpg"},
 {t:"Vintage Padded Motorcycle Goggles",c:"Home",e:"🏠",n:"50% off with code L7I9R1L7",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HVNYJ59Y",img:"img/B0HVNYJ59Y.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Winter Snow Duck Boots",c:"Home",e:"🏠",n:"Use code C5YNT9DD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC3RHSQV",img:"img/B0HC3RHSQV.jpg"},
 {t:"Moissanite Wedding Bands",c:"Home",e:"🏠",n:"Use code I82LKFJV",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BJNVGTVW",img:"img/B0BJNVGTVW.jpg"},
 {t:"Mens Snow Boots",c:"Fashion",e:"👗",n:"58% off with code 6122M6IT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HM7Z2SK6",img:"img/B0HM7Z2SK6.jpg"},
-{t:"Mens Button Down Shirt",c:"Fashion",e:"👗",n:"50% off with code MX2U7O7P",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FNMQK569",img:"img/B0FNMQK569.jpg"},
 ];
