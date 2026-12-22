@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ONE REESE’S Peanut Butter Chocolate Flavored 18g Protein Bars, 12 Count",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GXLHV15Q",img:"img/B0GXLHV15Q.jpg"},
 {t:"Bearhug Heated Blanket Full Size 77 in x 84 in Electric Blanket, Reversible Brown Plaid Sherpa Heating",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CRHLXY9S",img:"img/B0CRHLXY9S.jpg"},
 {t:"Acer USB-C Hubs (5-in-1)",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DCJFGW9R",img:"img/B0DCJFGW9R.jpg"},
 {t:"Tommy Hilfiger Ashere Wide Calf",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H9B1HJJV",img:"img/B0H9B1HJJV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Degree Men UltraClear Antiperspirant Deodorant, 4 Count, 2.7 oz",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B072J2ZBPY",img:"img/B072J2ZBPY.jpg"},
 {t:"FULFIL Chocolate Salted Caramel, 20g Protein (12ct)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0DNTZKVQ3",img:"img/B0DNTZKVQ3.jpg"},
 {t:"Brown Dragonfly Stained Glass Sun Catchers",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GVSFM4VJ",img:"img/B0GVSFM4VJ.jpg"},
-{t:"Portable Waist CLIP Fans",c:"Home",e:"🏠",n:"Use code L8888MWL",dt:"Dec 18",l:"https://www.amazon.com/dp/B0F9Y89VCL",img:"img/B0F9Y89VCL.jpg"},
 ];
