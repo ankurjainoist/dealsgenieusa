@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ceretone Hearing Aids",c:"Home",e:"🏠",n:"Use code HHD171N2",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H7J39D18",img:"img/B0H7J39D18.jpg"},
 {t:"iVANKY 4K Gaming Docks",c:"Home",e:"🏠",n:"Use code E7M853EZ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G5QKBV37",img:"img/B0G5QKBV37.jpg"},
 {t:"Plush Jack Tree Toppers",c:"Home",e:"🏠",n:"62% off with code VZJREH45",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D87BKVSH",img:"img/B0D87BKVSH.jpg"},
 {t:"LISEN MagSafe Power Banks",c:"Home",e:"🏠",n:"Use code NQGNDEFA",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G241ZP3B",img:"img/B0G241ZP3B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Gihuo Womens Fleece Pajamas Set Winter Warm Fluffy Pjs",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FPBCVRSZ",img:"img/B0FPBCVRSZ.jpg"},
 {t:"Rectangular Plastic Trash Cans",c:"Home",e:"🏠",n:"50% off with code CDBDD7AJ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HTK34HX6",img:"img/B0HTK34HX6.jpg"},
 {t:"Ruby Kisses Matte Liquid Lipsticks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B08F951RH4",img:"img/B08F951RH4.jpg"},
-{t:"Exptmsn Apple Watch Bands (Gold)",c:"Electronics",e:"🔌",n:"Use code XNQ15YDF",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FR2C329G",img:"img/B0FR2C329G.jpg"},
 ];
