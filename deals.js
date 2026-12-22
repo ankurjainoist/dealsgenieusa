@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Temple Street Equipment Lightweight Camping Chairs",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FGCB1VYT",img:"img/B0FGCB1VYT.jpg"},
 {t:"Amazon Essentials Mens Soap Body Wash, Sport Scent, 18 Fluid Ounce, Pack of 6 (Previously Amazon Basics)",c:"Fashion",e:"👗",n:"Subscribe & Save available",dt:"Dec 22",l:"https://www.amazon.com/dp/B09HH955ZK",img:"img/B09HH955ZK.jpg"},
 {t:"Womens Striped Open Front Cardigan Sweaters V Neck Outerwear",c:"Fashion",e:"👗",n:"50% off with code TOLQSHS4",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H2TPHF87",img:"img/B0H2TPHF87.jpg"},
 {t:"Summer Dresses for Women V Neck Bow Strap A Line Vacation Sundress",c:"Fashion",e:"👗",n:"75% off with code K7KC9N49",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HNWB54BK",img:"img/B0HNWB54BK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Quilted Northern Ultra Plush Toilet Paper, 24 Mega Rolls = 96 Regular Rolls",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0CQMJFR1S",img:"img/B0CQMJFR1S.jpg"},
 {t:"38PCS Christmas Gift Bags: Assorted Sizes Holiday Reusable Santa Gift Bags",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HDCG1C2R",img:"img/B0HDCG1C2R.jpg"},
 {t:"Yungyan 48 Pcs Christmas Gift Sets Bulk for Coworkers Women Party Favors",c:"Fashion",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HGPYVNH6",img:"img/B0HGPYVNH6.jpg"},
-{t:"HOMESPHERE Acacia Wood Cake Stand with Lid, 2-in-1 Charcuterie Board, 17x13",c:"Home",e:"🏠",dt:"Dec 18",l:"https://www.amazon.com/dp/B0BQNCXSRX",img:"img/B0BQNCXSRX.jpg"},
 ];
