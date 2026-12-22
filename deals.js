@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Add 2, CLIP coupon & s&s",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 21",l:"https://www.amazon.com/dp/B09P1V89KL",img:"img/B09P1V89KL.jpg"},
 {t:"Snapple Kiwi Strawberry Juice Drink, 16 Oz Bottles, 12 Count",c:"Grocery",e:"🛒",dt:"Dec 21",l:"https://www.amazon.com/dp/B079H3B1K7",img:"img/B079H3B1K7.jpg"},
 {t:"Jungle Safari Party Supplies Sets",c:"Home",e:"🏠",n:"Use code ZWCE8EOO",dt:"Dec 21",l:"https://www.amazon.com/dp/B0GTQGK3NY",img:"img/B0GTQGK3NY.jpg"},
 {t:"Ninja Foodi DualZone Air Fryers",c:"Kitchen",e:"🍳",dt:"Dec 21",l:"https://www.amazon.com/dp/B089TQWJKK",img:"img/B089TQWJKK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Campbells Chunky Soup, Creamy Chicken Noodle Soup, 18.8 Oz Can (Case of 12)",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 18",l:"https://www.amazon.com/dp/B01FNVHAX0",img:"img/B01FNVHAX0.jpg"},
 {t:"GarveeHome Christmas Area Rug 3x5 Rug Washable Soft Bedroom Rugs, Stain Resistant Beige Christmas Rug",c:"Home",e:"🎄",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FH2JXZVC",img:"img/B0FH2JXZVC.jpg"},
 {t:"NYLGOXITK Personalized Makeup Bags",c:"Beauty",e:"💄",n:"49% off with code 5A6ZC1KO",dt:"Dec 18",l:"https://www.amazon.com/dp/B0H14YXKNL",img:"img/B0H14YXKNL.jpg"},
-{t:"Likuofiw iPhone 17 Cases (Pink)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GTL8ZKSG",img:"img/B0GTL8ZKSG.jpg"},
 ];
