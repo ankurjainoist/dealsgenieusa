@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Trakiom Memory Foam Travel Pillows",c:"Home",e:"🏠",n:"Use code TI5GRNHA",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GWMN1GZD",img:"img/B0GWMN1GZD.jpg"},
 {t:"13 Inch Laminator Machines",c:"Home",e:"🏠",n:"50% off with code 23P8G0BK",dt:"Dec 22",l:"https://www.amazon.com/dp/B09N7668W8",img:"img/B09N7668W8.jpg"},
 {t:"Ceretone Hearing Aids",c:"Home",e:"🏠",n:"Use code HHD171N2",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H7J39D18",img:"img/B0H7J39D18.jpg"},
 {t:"iVANKY 4K Gaming Docks",c:"Home",e:"🏠",n:"Use code E7M853EZ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G5QKBV37",img:"img/B0G5QKBV37.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Christmas Decorations - Indoor Christmas Village Set of 3 Lighted Ceramic HoUses with Trees",c:"Home",e:"🎄",n:"Use code EPTGNFS1",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FG78W1QQ",img:"img/B0FG78W1QQ.jpg"},
 {t:"100 LED C6 Solar Christmas Lights Outdoor 33FT String Lights Red White",c:"Home",e:"🎄",n:"Use code 5376C77L",dt:"Dec 18",l:"https://www.amazon.com/dp/B0GXDR886R",img:"img/B0GXDR886R.jpg"},
 {t:"Gihuo Womens Fleece Pajamas Set Winter Warm Fluffy Pjs",c:"Fashion",e:"👗",dt:"Dec 18",l:"https://www.amazon.com/dp/B0FPBCVRSZ",img:"img/B0FPBCVRSZ.jpg"},
-{t:"Rectangular Plastic Trash Cans",c:"Home",e:"🏠",n:"50% off with code CDBDD7AJ",dt:"Dec 18",l:"https://www.amazon.com/dp/B0HTK34HX6",img:"img/B0HTK34HX6.jpg"},
 ];
