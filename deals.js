@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cordless Heating Pads for Back",c:"Home",e:"🏠",n:"Use code ISZM5BWK",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H82L4FLS",img:"img/B0H82L4FLS.jpg"},
 {t:"Virgin Mary Prayer Statue Outdoor garden religious gardening Outdoor statue",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HCP3JR79",img:"img/B0HCP3JR79.jpg"},
 {t:"Commercial Dust Mops 24 in",c:"Home",e:"🏠",n:"Use code FJOHZIND",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HHXMHD19",img:"img/B0HHXMHD19.jpg"},
 {t:"Indoor Digital TV Antennas",c:"Home",e:"🏠",n:"50% off with code FFM36FHX",dt:"Dec 22",l:"https://www.amazon.com/dp/B09C83D486",img:"img/B09C83D486.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Roomena Titanium Frying Pans",c:"Kitchen",e:"🍳",n:"50% off with code 56RV8DTB",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H1N5T2FH",img:"img/B0H1N5T2FH.jpg"},
 {t:"Christmas Cat Throw Blanket- Ultra Soft,Fleece,Lightweight,Cute Festive Kitten,Santa Hat,Scarve,Snowflake and",c:"Pets",e:"🎄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D9QBL28B",img:"img/B0D9QBL28B.jpg"},
 {t:"FROGG TOGGS Mens WayPoint Angler Waterproof Jacket",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B09P4BS4K9",img:"img/B09P4BS4K9.jpg"},
-{t:"FIT KING Leg Massager Recovery Boots",c:"Health",e:"💊",n:"64% off with code H21AT7PB",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F5QHCSN2",img:"img/B0F5QHCSN2.jpg"},
 ];
