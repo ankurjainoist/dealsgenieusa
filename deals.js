@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hybrid Active Noise Cancelling Headphones (Pink)",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4W2NB1Y",img:"img/B0H4W2NB1Y.jpg"},
 {t:"SC Johnson Professional Glade PlugIns Air Freshener Refill, Hawaiian Breeze",c:"Auto",e:"🚗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GFXQQY92",img:"img/B0GFXQQY92.jpg"},
 {t:"iPhone 16 Pro Cat Dog Cases",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FQ4X6VVV",img:"img/B0FQ4X6VVV.jpg"},
 {t:"Bentgo Kids Bento-Style 5-Compartment Leak-Proof Lunch Box",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B07DTLNZ5B",img:"img/B07DTLNZ5B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ring Front Door Security Essentials Kit, Battery Doorbell 2K, Speckled Gray with entry & motion alerts for",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GGLGV5VZ",img:"img/B0GGLGV5VZ.jpg"},
 {t:"Size M",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GBY3J2VJ",img:"img/B0GBY3J2VJ.jpg"},
 {t:"Dr.Jart+ Cryo Sorbet Icy Face Mask 4 Pack to Visibly Depuff, Stocking Stuffers, Korean Skin Care",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H8FK2MDW",img:"img/B0H8FK2MDW.jpg"},
-{t:"FYY Warming Mats for Food",c:"Home",e:"🏠",n:"50% off with code AUQ33189",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DJY3RXMD",img:"img/B0DJY3RXMD.jpg"},
 ];
