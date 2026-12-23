@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dual Voltage Travel Hair Dryers",c:"Beauty",e:"💄",n:"50% off with code PROHIGHSPE",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H41PK464",img:"img/B0H41PK464.jpg"},
 {t:"Apple iPhone FineWoven Wallet with MagSafe – Black ​​​​​​​",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HJB2PN4W",img:"img/B0HJB2PN4W.jpg"},
 {t:"JUOVI Power Bank 25W 10000mAh Portable Charger with Built-in Cable",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FQBVGF25",img:"img/B0FQBVGF25.jpg"},
 {t:"Pura Baby Diapers, Hypoallergenic, Size 1 (7-14lbs), 80 Count",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GQSRRGYN",img:"img/B0GQSRRGYN.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"SHINE WELL Leg Compression Boots",c:"Health",e:"💊",n:"Use code 9Q5TCFGC",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CT8PX93R",img:"img/B0CT8PX93R.jpg"},
 {t:"Rechargeable Camping Lanterns",c:"Home",e:"🏠",n:"50% off with code 2NRFJ7QP",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FD9RKP11",img:"img/B0FD9RKP11.jpg"},
 {t:"NTONPOWER 8-Outlet Power Strips",c:"Electronics",e:"🔌",n:"Use code ZYIOPFI4",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BP245YVM",img:"img/B0BP245YVM.jpg"},
-{t:"Toy Storage Organizer",c:"Toys",e:"🧸",n:"50% off with code Q4J7YQAQ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJTGL88Z",img:"img/B0HJTGL88Z.jpg"},
 ];
