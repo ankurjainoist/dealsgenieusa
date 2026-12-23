@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AOC Wireless Gaming Headsets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H7X5F6ND",img:"img/B0H7X5F6ND.jpg"},
 {t:"ZHATS NBA Unisex-Adult NBA Officially Licensed Adjustable Snapback Hat Contender Under Visor Icon",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DTTGMJHR",img:"img/B0DTTGMJHR.jpg"},
 {t:"Michael Kors Women’s May Small Convertible Pouchette Crossbody",c:"Fashion",e:"👗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GWP5JPK6",img:"img/B0GWP5JPK6.jpg"},
 {t:"Hudson Baby Unisex Baby Long Sleeve Plush Faux Fur Sleeping Bag, Wearable Blanket",c:"Baby",e:"👶",dt:"Dec 22",l:"https://www.amazon.com/dp/B0F8RD4114",img:"img/B0F8RD4114.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Dual Port USB-C Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4GBV36D",img:"img/B0H4GBV36D.jpg"},
 {t:"PHF Diamond Pattern Luxury Velvet Quilt Set Twin Size, Sand",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DT93MFMY",img:"img/B0DT93MFMY.jpg"},
 {t:"Cordless Automatic Curling Irons",c:"Home",e:"🏠",n:"Use code 1LDIRIGJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G3X52YGH",img:"img/B0G3X52YGH.jpg"},
-{t:"Spigen Metal Armor Pro Apple Watch Cases",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CTRXP3R4",img:"img/B0CTRXP3R4.jpg"},
 ];
