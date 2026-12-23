@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ghirardelli Chocolate Gift Tower by Wine Country Gift-Baskets Gift for Families College Students Appreciation",c:"Grocery",e:"🛒",dt:"Dec 23",l:"https://www.amazon.com/dp/B00F4WIL8C",img:"img/B00F4WIL8C.jpg"},
 {t:"Eva Naturals Matrixyl 3000 & Argireline Peptide Serum, Vitamin C, 2 fl oz",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0BZB29NZY",img:"img/B0BZB29NZY.jpg"},
 {t:"Electric Scalp Massagers",c:"Health",e:"💊",n:"50% off with code L7UYC3IX",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GQYVF3K3",img:"img/B0GQYVF3K3.jpg"},
 {t:"KODAK PIXPRO FZ4516MP Compact Digital Camera, 4X Optical Zoom, AA, Black",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0B8PDHRWY",img:"img/B0B8PDHRWY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Promise Jennifer Lopez Perfumes",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C46R5FRT",img:"img/B0C46R5FRT.jpg"},
 {t:"Gain Flings Laundry Detergent Pods",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HBZGRPDD",img:"img/B0HBZGRPDD.jpg"},
 {t:"Astercook 15-Piece Knife Sets",c:"Kitchen",e:"🍳",n:"Use code G7W4QXFW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4LV352H",img:"img/B0G4LV352H.jpg"},
-{t:"Donut Pillow Seat Cushions",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G7Y6KT4T",img:"img/B0G7Y6KT4T.jpg"},
 ];
