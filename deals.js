@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Amazon Basics Sheet Sets (Burgundy)",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B06X9VPPLL",img:"img/B06X9VPPLL.jpg"},
 {t:"UKVOA Retinol Neck & Face Creams",c:"Beauty",e:"💄",n:"63% off with code 1S7UX5ZZ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H487CK1H",img:"img/B0H487CK1H.jpg"},
 {t:"Gaiam Kids Peanut Ball Chairs",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CJGWH5BB",img:"img/B0CJGWH5BB.jpg"},
 {t:"Prime Wooden Cooking Utensils",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FD7G48D4",img:"img/B0FD7G48D4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"PURITO Retinol 0.1% + Retinal 0.1% Serum for Sensitive Skin, 1.01 fl.oz",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GWLKCFSM",img:"img/B0GWLKCFSM.jpg"},
 {t:"Shark SpeedStyle Pro Ionic Hair Dryer, Scalp Shield, Curly-Coily, HD732",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DDZ87H4P",img:"img/B0DDZ87H4P.jpg"},
 {t:"Owala FreeSip Stainless Steel Water Bottle 32 oz Sweet Talk",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HD8THRRT",img:"img/B0HD8THRRT.jpg"},
-{t:"Marshall Acton III Bluetooth Home Speaker - Cream",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BBYF2SXX",img:"img/B0BBYF2SXX.jpg"},
 ];
