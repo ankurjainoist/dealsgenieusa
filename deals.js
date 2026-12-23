@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Christmas Comforter Sets (Queen)",c:"Home",e:"🎄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0D91ZBG7R",img:"img/B0D91ZBG7R.jpg"},
 {t:"New Years Party Decoration Set",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HG4ZFFBK",img:"img/B0HG4ZFFBK.jpg"},
 {t:"GobiDex Magnetic Tile Doll HoUses",c:"Toys",e:"🧸",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F4CL4B6V",img:"img/B0F4CL4B6V.jpg"},
 {t:"Modern Cat Tree",c:"Pets",e:"🐾",n:"40% off with code R7M3EY0N (works on SCT004 new-1 and SCT001 new))",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F8HRR41T",img:"img/B0F8HRR41T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHG2SP93",img:"img/B0HHG2SP93.jpg"},
 {t:"Bliss Fabgirl Firm Firming & Contouring Body Cream with Caffeine, 6 oz",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GM32GLRB",img:"img/B0GM32GLRB.jpg"},
 {t:"Fever-Tree Ginger Beer Mixer, 3-Ginger Blend, 24 Pack, 6.8 Fl Oz Bottles",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B002NVZDR4",img:"img/B002NVZDR4.jpg"},
-{t:"SweeTARTS Original Candy Roll, Sweet & Tart, 1.8 oz, 36 Ct",c:"Grocery",e:"🛒",dt:"Dec 19",l:"https://www.amazon.com/dp/B000E5C1YE",img:"img/B000E5C1YE.jpg"},
 ];
