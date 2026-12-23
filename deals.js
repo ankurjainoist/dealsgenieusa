@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Full Mattress Toppers (2 Inch)",c:"Home",e:"🏠",n:"Use code P4I2Z0XQ",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H7XCMSJ3",img:"img/B0H7XCMSJ3.jpg"},
 {t:"Weighted Heating Pads XXL",c:"Home",e:"🏠",n:"Use code Y19F3TJR",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HFZX8VFR",img:"img/B0HFZX8VFR.jpg"},
 {t:"X-TIGER Youth Polarized Sports Sunglasses",c:"Home",e:"🏠",n:"Use code C6ZJYZMQ",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CM3PM56V",img:"img/B0CM3PM56V.jpg"},
 {t:"Acacia Wood Charcuterie Boards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FMJZV4FV",img:"img/B0FMJZV4FV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Satechi Mac Mini Hubs & Stands",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DV6WJ88D",img:"img/B0DV6WJ88D.jpg"},
 {t:"The Beard Club Derma Roller and Biotin Beard Balm Bundle - Mens Grooming Kit with 540 Titanium Microneedle",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC89RRJ5",img:"img/B0HC89RRJ5.jpg"},
 {t:"Bump Boxes 2nd Trimester Gift Set, Complete Pregnancy Care Package with Belly Butter, Bath Soak, Baby Footed",c:"Baby",e:"👶",dt:"Dec 19",l:"https://www.amazon.com/dp/B06XBHF42Q",img:"img/B06XBHF42Q.jpg"},
-{t:"Mini 4K WiFi Projectors",c:"Electronics",e:"🔌",n:"Use code H9MCVA9F",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G1GDWL1N",img:"img/B0G1GDWL1N.jpg"},
 ];
