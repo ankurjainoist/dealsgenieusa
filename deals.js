@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Liquid Death Energy Variety Pack, Zero Sugar Energy Drink, Unextreme Caffeine 100mg, Essential Vitamins, 3",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GMTN74CB",img:"img/B0GMTN74CB.jpg"},
 {t:"Pamo Babe Pack and Play with Bassinet, Portable Playard, Foldable Travel Crib for Baby, Playpen for Babies",c:"Baby",e:"👶",dt:"Dec 23",l:"https://www.amazon.com/dp/B08CMPTJ2S",img:"img/B08CMPTJ2S.jpg"},
 {t:"NCAA Arkansas Razorbacks Bluetooth Speakers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B07T2FZVFX",img:"img/B07T2FZVFX.jpg"},
 {t:"FIFINE AmpliGame AM8 USB/XLR Dynamic Microphone for Gaming Streaming",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0BMFQP2ZZ",img:"img/B0BMFQP2ZZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"THE NORTH FACE Jester Lumbar Pack, Fanny Pack With Water Repellent Finish, 2.2 Liters, Crossbody Adjustable",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F98N1ZNY",img:"img/B0F98N1ZNY.jpg"},
 {t:"Satechi 7-in-1 USB-C Hubs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BV4BVSGR",img:"img/B0BV4BVSGR.jpg"},
 {t:"Wheel Lock Lug Nuts",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY4F9Y2P",img:"img/B0GY4F9Y2P.jpg"},
-{t:"Beistle Flying Saucer Whirls & Galaxy Backdrop Set – 12 UFO Hanging Swirl Decorations and 4 x 30 Space Scene",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4SPXG67",img:"img/B0G4SPXG67.jpg"},
 ];
