@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LED Christmas Tree Lights with Ring 10×6.6FT, Timer&Waterproof",c:"Fashion",e:"🎄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FFSPG292",img:"img/B0FFSPG292.jpg"},
 {t:"LEXIVON 2 in 1 Digital Laser Tape Measure, 130ft/40m Laser Distance Meter Display On Backlit LCD Screen with",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B07MP1JB2Z",img:"img/B07MP1JB2Z.jpg"},
 {t:"Geologie Moisturizing Dandruff Shampoo - 1% Zinc Pyrithione",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0D1Z7QYM6",img:"img/B0D1Z7QYM6.jpg"},
 {t:"SKLZ Hit-A-Way Batting Swing Trainer for Baseball and Softball",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0000ATXQI",img:"img/B0000ATXQI.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Candle Warmer Lamps with Timer",c:"Home",e:"🏠",n:"Use code 0WV7R1DW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D25XZ6J6",img:"img/B0D25XZ6J6.jpg"},
 {t:"Listerine Cool Mint Mouthwashes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B08MFWB9DY",img:"img/B08MFWB9DY.jpg"},
 {t:"Electric Nail CLIPpers (White)",c:"Beauty",e:"💄",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HMBH5P33",img:"img/B0HMBH5P33.jpg"},
-{t:"Desktop Punching Bags",c:"Home",e:"🏠",n:"Use code ZEOE7HIM",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D227QNCP",img:"img/B0D227QNCP.jpg"},
 ];
