@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LEGO Speed Champions F1 ACADEMY Race Car 77258",c:"Auto",e:"🚗",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FMYYFBQ2",img:"img/B0FMYYFBQ2.jpg"},
 {t:"Franco Collectibles Wicked Super Soft Cotton Bath/Pool/Beach Towel, 60 in x 30 in, (Official Licensed Product)",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DDVNM6MB",img:"img/B0DDVNM6MB.jpg"},
 {t:"Easuntec Dusk to Dawn Night Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FWKMNXJ9",img:"img/B0FWKMNXJ9.jpg"},
 {t:"SAIMON Baby Swaddle Sleep Sacks",c:"Baby",e:"👶",n:"Clip the 50% coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GQQJDKJP",img:"img/B0GQQJDKJP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"BlessLiving Pumpkin Fall Quilts",c:"Home",e:"🎃",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D6RG6VDD",img:"img/B0D6RG6VDD.jpg"},
 {t:"Sonos Era 300 Wireless Smart Speaker with Dolby Atmos - White",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BW28GFZ2",img:"img/B0BW28GFZ2.jpg"},
 {t:"Swarovski Ariana Grande Heart All-Around Tennis Style Crystal Necklace in Rhodium Finish - Part of the Ariana",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DQ54X5XM",img:"img/B0DQ54X5XM.jpg"},
-{t:"Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Silver",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F3QJLD3B",img:"img/B0F3QJLD3B.jpg"},
 ];
