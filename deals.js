@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AFMAT Electric Pencil Sharpeners",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HGQCKR8S",img:"img/B0HGQCKR8S.jpg"},
 {t:"Swiffer Mop & Go Deluxe Kits",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DWNDSNKD",img:"img/B0DWNDSNKD.jpg"},
 {t:"Washable Christmas Area Rugs",c:"Home",e:"🎄",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HCYH2T6R",img:"img/B0HCYH2T6R.jpg"},
 {t:"Electric Train Sets (Glow-in-the-Dark)",c:"Home",e:"🏠",n:"Use code IKLO8028",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H5WCLZNK",img:"img/B0H5WCLZNK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"DJI Mic Mini (1 TX + 1 RX), Ultralight, Detail-Rich Audio",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DDLCLFFX",img:"img/B0DDLCLFFX.jpg"},
 {t:"Urban Skin Rx Collagen Lip Balms",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G7L1T2J7",img:"img/B0G7L1T2J7.jpg"},
 {t:"DYPER Charcoal Enhanced Diapers, Baby Diapers from Plant-Based* & Honest Materials, Day & Overnight Diapers",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CSQL3SRM",img:"img/B0CSQL3SRM.jpg"},
-{t:"Hitch Mount Cargo Carrier Luggage Bag Waterproof 16 Cubic Feet Luggage Rack",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B09PMSL69J",img:"img/B09PMSL69J.jpg"},
 ];
