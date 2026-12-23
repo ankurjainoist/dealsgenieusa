@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GEMBED Summer Cooling Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GGBH6N81",img:"img/B0GGBH6N81.jpg"},
 {t:"LC-dolida Bluetooth Sleep Masks",c:"Electronics",e:"🔌",n:"50% off with code 2WH0NO10",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HFVTKXN9",img:"img/B0HFVTKXN9.jpg"},
 {t:"BONDIBOOST HG Anti-Thinning Shampoo & Conditioner Set, 16.9 fl oz Each",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BPQ5KWLT",img:"img/B0BPQ5KWLT.jpg"},
 {t:"Cossy Magnetic Tiles",c:"Home",e:"🏠",n:"Use code P0QFCIS4",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DXVFCNK6",img:"img/B0DXVFCNK6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Tydse Rechargeable Hand Warmers",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DG91RWW1",img:"img/B0DG91RWW1.jpg"},
 {t:"11 Inch Android Tablets with Keyboard",c:"Home",e:"🏠",n:"Use code QOEQVMD5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HDSCJ7QC",img:"img/B0HDSCJ7QC.jpg"},
 {t:"Tailwag Turtle Tanks",c:"Home",e:"🏠",n:"40% off with code 4N9FN6XN",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC64HCN3",img:"img/B0HC64HCN3.jpg"},
-{t:"AI Translation Earbuds",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HN7NQ3NQ",img:"img/B0HN7NQ3NQ.jpg"},
 ];
