@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Womens Golf Shirt Long Sleeve Athletic Quarter Zip Pullover Sun Protection with Pocket",c:"Fashion",e:"👗",n:"67% off with code D7ANXOA6",dt:"Dec 23",l:"https://www.amazon.com/dp/B0B9G7XQ6W",img:"img/B0B9G7XQ6W.jpg"},
 {t:"Bone Conduction Wireless Headphones",c:"Electronics",e:"🔌",n:"Clip the 45% coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HTPHH1KS",img:"img/B0HTPHH1KS.jpg"},
 {t:"Mini Thermal Sticker Printer",c:"Home",e:"🏠",n:"48% off with code D3RXFQM4",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F5VCCG5W",img:"img/B0F5VCCG5W.jpg"},
 {t:"Kiara Sky Dip Powder Nails",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B01LBHS64M",img:"img/B01LBHS64M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Crayola Magic Light Up Stamper Sets",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DTB3742V",img:"img/B0DTB3742V.jpg"},
 {t:"Digital Torque Wrenches (1/2 Drive)",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FX23MGXX",img:"img/B0FX23MGXX.jpg"},
 {t:"TONYMOLY Tako Blackhead Scrub Stick Ornament, Charcoal + Sea Salt Pore Care",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HD2MF4T5",img:"img/B0HD2MF4T5.jpg"},
-{t:"WESTHEY Digital Shipping Scales",c:"Home",e:"🏠",n:"Use code W9RSY4V2",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DFLTVGP7",img:"img/B0DFLTVGP7.jpg"},
 ];
