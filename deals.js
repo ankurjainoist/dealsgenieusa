@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Queen Size Lightweight Comforters",c:"Home",e:"🏠",n:"Use code P0RZA9ST",dt:"Dec 22",l:"https://www.amazon.com/dp/B07PSGJ3R7",img:"img/B07PSGJ3R7.jpg"},
 {t:"Keurig K-Mini Mate Ultra Compact Single Serve Coffee Maker, Pink Sands",c:"Kitchen",e:"🍳",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G6NCZ3WK",img:"img/B0G6NCZ3WK.jpg"},
 {t:"AOC Wireless Gaming Headsets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H7X5F6ND",img:"img/B0H7X5F6ND.jpg"},
 {t:"ZHATS NBA Unisex-Adult NBA Officially Licensed Adjustable Snapback Hat Contender Under Visor Icon",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DTTGMJHR",img:"img/B0DTTGMJHR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Seenda Wireless Bluetooth MoUses (Pink)",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GDF9RBK1",img:"img/B0GDF9RBK1.jpg"},
 {t:"Portable Sound Machines with Cry Detection",c:"Home",e:"🏠",n:"67% off with code WZE7HM4P",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4V35Y2M",img:"img/B0H4V35Y2M.jpg"},
 {t:"Dual Port USB-C Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4GBV36D",img:"img/B0H4GBV36D.jpg"},
-{t:"PHF Diamond Pattern Luxury Velvet Quilt Set Twin Size, Sand",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DT93MFMY",img:"img/B0DT93MFMY.jpg"},
 ];
