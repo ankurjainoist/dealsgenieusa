@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Xtend Original BCAA Powder with Zero Sugar, Knockout Fruit Punch, 30 Serv",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B00N1PKR36",img:"img/B00N1PKR36.jpg"},
 {t:"Nood Flasher Pro, IPL Laser Hair Removal Device, Forbes Best Product 2026",c:"Beauty",e:"💄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DWBHXLGS",img:"img/B0DWBHXLGS.jpg"},
 {t:"CRAFTSMAN V20 Hot Glue Gun Full Size, Cordless Glue Gun and Sticks Set with LED Light, Interchangeable",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GT76L7GY",img:"img/B0GT76L7GY.jpg"},
 {t:"Prevail Bladder Control Pads for Women, Moderate Absorbency, 180 Count",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B000NNB31O",img:"img/B000NNB31O.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Magnetic Impact Driver Socket Sets",c:"Home",e:"🏠",n:"Use code GMZ5NGHW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DKSRR1Z2",img:"img/B0DKSRR1Z2.jpg"},
 {t:"3 Pack 20W USB-C Fast Wall Charger",c:"Electronics",e:"🔌",n:"57% off with code JT66AT7H",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CLNKND2H",img:"img/B0CLNKND2H.jpg"},
 {t:"Beats Studio Pro Premium Wireless Over-Ear Headphones- Up to 40-Hour Battery Life, Active Noise Cancelling",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H7YZHZ4C",img:"img/B0H7YZHZ4C.jpg"},
-{t:"Ulta Beauty eGift Card",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQN9WCBT",img:"img/B0FQN9WCBT.jpg"},
 ];
