@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NSYNSY Travel Steamers & Irons",c:"Home",e:"🏠",n:"56% off with code DAOHEBQ2",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HBXKS8ZB",img:"img/B0HBXKS8ZB.jpg"},
 {t:"AI Smart Glasses with Video & Translation",c:"Electronics",e:"🔌",n:"Use code XWLLTJOG",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HDSCRGR2",img:"img/B0HDSCRGR2.jpg"},
 {t:"belVita Crunchy Bite Size Snacks Variety Pack, 3 Flavors, 40 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0D7NRQ5XJ",img:"img/B0D7NRQ5XJ.jpg"},
 {t:"Sol de Janeiro Travel Shower Kits",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DS6L2L3D",img:"img/B0DS6L2L3D.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Google Fitbit Inspire 3 Smartwatches",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0B5F9SZW7",img:"img/B0B5F9SZW7.jpg"},
 {t:"LEPESTORY Cordless Cat Water Fountains",c:"Pets",e:"🐾",n:"50% off with code IU94YQOT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GSVFKZGK",img:"img/B0GSVFKZGK.jpg"},
 {t:"KISS WOW Concealers",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CVHFFJ3X",img:"img/B0CVHFFJ3X.jpg"},
-{t:"Add to cart",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC425594",img:"img/B0HC425594.jpg"},
 ];
