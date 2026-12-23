@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Govee Smart RGBWIC Light Bars, 15-Inch WiFi TV Backlight for 45-70-Inch TVs",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0B14V95FJ",img:"img/B0B14V95FJ.jpg"},
 {t:"Dual Voltage Travel Hair Dryers",c:"Beauty",e:"💄",n:"50% off with code PROHIGHSPE",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H41PK464",img:"img/B0H41PK464.jpg"},
 {t:"Apple iPhone FineWoven Wallet with MagSafe – Black ​​​​​​​",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HJB2PN4W",img:"img/B0HJB2PN4W.jpg"},
 {t:"JUOVI Power Bank 25W 10000mAh Portable Charger with Built-in Cable",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FQBVGF25",img:"img/B0FQBVGF25.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Loungefly Universal Monsters: Invisible Man - Mini Backpack - Exclusive in-HoUse Artwork - Collectible Bags",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G63R6CGX",img:"img/B0G63R6CGX.jpg"},
 {t:"SHINE WELL Leg Compression Boots",c:"Health",e:"💊",n:"Use code 9Q5TCFGC",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CT8PX93R",img:"img/B0CT8PX93R.jpg"},
 {t:"Rechargeable Camping Lanterns",c:"Home",e:"🏠",n:"50% off with code 2NRFJ7QP",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FD9RKP11",img:"img/B0FD9RKP11.jpg"},
-{t:"NTONPOWER 8-Outlet Power Strips",c:"Electronics",e:"🔌",n:"Use code ZYIOPFI4",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BP245YVM",img:"img/B0BP245YVM.jpg"},
 ];
