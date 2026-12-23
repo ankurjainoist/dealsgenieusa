@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Remote Control Helicopters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FJXQZWZ6",img:"img/B0FJXQZWZ6.jpg"},
 {t:"Amazon Basics Extra Strong & Flex Tall Kitchen Drawstring Trash Bags, 13 Gallon, 90 Count, Packaging May Vary",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B092VKZB89",img:"img/B092VKZB89.jpg"},
 {t:"Cordless Heating Pads for Back",c:"Home",e:"🏠",n:"Use code ISZM5BWK",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H82L4FLS",img:"img/B0H82L4FLS.jpg"},
 {t:"Virgin Mary Prayer Statue Outdoor garden religious gardening Outdoor statue",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HCP3JR79",img:"img/B0HCP3JR79.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Breville Espresso Cleaning Tablets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HSMQV8HV",img:"img/B0HSMQV8HV.jpg"},
 {t:"Large Desk Calendars 2027-2028",c:"Home",e:"🏠",n:"50% off with code E7HHB72R",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GH876NHX",img:"img/B0GH876NHX.jpg"},
 {t:"Roomena Titanium Frying Pans",c:"Kitchen",e:"🍳",n:"50% off with code 56RV8DTB",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H1N5T2FH",img:"img/B0H1N5T2FH.jpg"},
-{t:"Christmas Cat Throw Blanket- Ultra Soft,Fleece,Lightweight,Cute Festive Kitten,Santa Hat,Scarve,Snowflake and",c:"Pets",e:"🎄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D9QBL28B",img:"img/B0D9QBL28B.jpg"},
 ];
