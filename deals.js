@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"2 Tier Bathroom Counter Shelves",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HDRW9HMT",img:"img/B0HDRW9HMT.jpg"},
 {t:"Crocs Classic Clogs",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0BX7HPWTK",img:"img/B0BX7HPWTK.jpg"},
 {t:"Toddler Boys Sweatpants 1T",c:"Baby",e:"👶",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H3P428H1",img:"img/B0H3P428H1.jpg"},
 {t:"Amazon Basics Trash Bags",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B093X8QQ12",img:"img/B093X8QQ12.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"PSVR2 Headset Protective Covers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FV4NWDKC",img:"img/B0FV4NWDKC.jpg"},
 {t:"Monopoly: A Court of Thorns and Roses Special Edition Board Game for Adults, Officially Licensed, Ages 17+",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GK2MJZD7",img:"img/B0GK2MJZD7.jpg"},
 {t:"10X Travel Makeup Mirror with Lights",c:"Beauty",e:"💄",n:"Use code PI62YNT4",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HFWK5XLZ"},
-{t:"Womens Striped Oversized Sweaters",c:"Fashion",e:"👗",n:"Use code ZJHTG7F9",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H8RCFKN9"},
 ];
