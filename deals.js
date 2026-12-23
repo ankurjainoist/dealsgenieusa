@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"CINCOM Leg Massagers with Heat",c:"Health",e:"💊",n:"Use code VK03UAUW",dt:"Dec 23",l:"https://www.amazon.com/dp/B08CXN8QF2",img:"img/B08CXN8QF2.jpg"},
 {t:"Satechi 5-in-1 USB-C Hubs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H5NKZQ4R",img:"img/B0H5NKZQ4R.jpg"},
 {t:"Yunari Cervical Traction Neck Braces",c:"Home",e:"🏠",n:"67% off with code TCZEFXHB",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GXFCZ977",img:"img/B0GXFCZ977.jpg"},
 {t:"Oura Ring Charging Cases",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H7CNHW6L",img:"img/B0H7CNHW6L.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Digital & disk restocked",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FRGMYJMG",img:"img/B0FRGMYJMG.jpg"},
 {t:"Kids Instant Print Cameras (Pink)",c:"Electronics",e:"🔌",n:"Use code 364MQ7FJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HFWYQ8RD",img:"img/B0HFWYQ8RD.jpg"},
 {t:"JBL Live Pro 2 Earbuds (Blue)",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B09V9ZZTYY",img:"img/B09V9ZZTYY.jpg"},
-{t:"Miisso Ultra Slim Power Banks",c:"Home",e:"🏠",n:"50% off with code PNHNYSP9",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H3NL4HG3",img:"img/B0H3NL4HG3.jpg"},
 ];
