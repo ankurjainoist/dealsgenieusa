@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Cossy Magnetic Tiles",c:"Home",e:"🏠",n:"Use code P0QFCIS4",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DXVFCNK6",img:"img/B0DXVFCNK6.jpg"},
 {t:"2-In-1 Slot Car Race Tracks",c:"Auto",e:"🚗",n:"Use code OMR10THF",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HGMBCQZ3",img:"img/B0HGMBCQZ3.jpg"},
 {t:"Remote Control Helicopters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FJXQZWZ6",img:"img/B0FJXQZWZ6.jpg"},
 {t:"Amazon Basics Extra Strong & Flex Tall Kitchen Drawstring Trash Bags, 13 Gallon, 90 Count, Packaging May Vary",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B092VKZB89",img:"img/B092VKZB89.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"AI Translation Earbuds",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HN7NQ3NQ",img:"img/B0HN7NQ3NQ.jpg"},
 {t:"GUEOQTC Heated Chicken Waterers",c:"Home",e:"🏠",n:"50% off with code CALPVHZG",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D97KPYLC",img:"img/B0D97KPYLC.jpg"},
 {t:"Breville Espresso Cleaning Tablets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HSMQV8HV",img:"img/B0HSMQV8HV.jpg"},
-{t:"Large Desk Calendars 2027-2028",c:"Home",e:"🏠",n:"50% off with code E7HHB72R",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GH876NHX",img:"img/B0GH876NHX.jpg"},
 ];
