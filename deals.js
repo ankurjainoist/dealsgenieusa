@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Facial Neck Massagers (Red)",c:"Health",e:"💊",n:"Use code ISFCYY2X",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HVJR1G8R",img:"img/B0HVJR1G8R.jpg"},
 {t:"LOVEVOOK Puffer Laptop Backpack for Women, Fits 15.6 inch Laptop",c:"Electronics",e:"🔌",n:"Use code 9IE2BW87",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HMBSK2KS",img:"img/B0HMBSK2KS.jpg"},
 {t:"ARCCTV Indoor Security Camera, 5G&2.4GHz Pet Camera with WiFi 6",c:"Pets",e:"🐾",n:"Use code KOUPONY",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FT3C1T2H",img:"img/B0FT3C1T2H.jpg"},
 {t:"3-in-1 Adapter for Apple Watch, 20W USB C Fast Charging",c:"Electronics",e:"🔌",n:"Use code P03SYSYV",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FRFR8MWB",img:"img/B0FRFR8MWB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Rouge Bows",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HJB42Q2X",img:"img/B0HJB42Q2X.jpg"},
 {t:"Mini Brands Mini Masterpieces Advent Calendar Series 1 By ZURU",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GCGSPB8K",img:"img/B0GCGSPB8K.jpg"},
 {t:"Little Tikes Huge Inflatable Backyard Soccer & Basketball Court for Multiple Kids, Blower with GFCI Plug",c:"Kids",e:"🎨",dt:"Dec 20",l:"https://www.amazon.com/dp/B08L72DR2F",img:"img/B08L72DR2F.jpg"},
-{t:"Cozila Portable Dog Crates",c:"Pets",e:"🐾",n:"40% off with code HJH92FTQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GFCQ58GK",img:"img/B0GFCQ58GK.jpg"},
 ];
