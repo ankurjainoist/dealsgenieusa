@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nafnti Solar Bird Feeders with Camera",c:"Electronics",e:"🔌",n:"Clip the 42% coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H6W3CHY8",img:"img/B0H6W3CHY8.jpg"},
 {t:"Casa and Beyond Shower Mats (Gray)",c:"Home",e:"🏠",n:"50% off with code 7C0QZCO5",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H9Y6XSJH",img:"img/B0H9Y6XSJH.jpg"},
 {t:"LVPIMAN Smart Body Scales",c:"Electronics",e:"🔌",n:"55% off with code RNHLD7DP",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HN2D95SB",img:"img/B0HN2D95SB.jpg"},
 {t:"LED Christmas Tree Lights with Ring 10×6.6FT, Timer&Waterproof",c:"Fashion",e:"🎄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FFSPG292",img:"img/B0FFSPG292.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Thymes Pura DiffUser Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BWBVM5HJ",img:"img/B0BWBVM5HJ.jpg"},
 {t:"Check for stock",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DV4BCCHV",img:"img/B0DV4BCCHV.jpg"},
 {t:"Contigo SnapSeal Travel Mugs",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B09RNC6BB9",img:"img/B09RNC6BB9.jpg"},
-{t:"Candle Warmer Lamps with Timer",c:"Home",e:"🏠",n:"Use code 0WV7R1DW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D25XZ6J6",img:"img/B0D25XZ6J6.jpg"},
 ];
