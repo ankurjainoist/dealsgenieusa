@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Nike Unisex Adult Apex Futura Washed Bucket Hat, Mens and Womens",c:"Fashion",e:"👗",dt:"Dec 23",l:"https://www.amazon.com/dp/B0C9R73MVS",img:"img/B0C9R73MVS.jpg"},
 {t:"Gigilli Gesture Sensing RC Stunt Car Remote Control",c:"Auto",e:"🚗",n:"Use code 9L7VTVTD",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F7R8YSYQ",img:"img/B0F7R8YSYQ.jpg"},
 {t:"Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CZPHPJLN",img:"img/B0CZPHPJLN.jpg"},
 {t:"STEM 13-in-1 Education Solar Power Robots Toys",c:"Toys",e:"🧸",n:"Use code K07CTKW7",dt:"Dec 23",l:"https://www.amazon.com/dp/B0C6KK8Q9V",img:"img/B0C6KK8Q9V.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Sol de Janeiro Travel Shower Kits",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0B4HKNDLQ",img:"img/B0B4HKNDLQ.jpg"},
 {t:"Nekteck Shiatsu Neck Massagers with Heat",c:"Health",e:"💊",dt:"Dec 20",l:"https://www.amazon.com/dp/B01BZOKLOO",img:"img/B01BZOKLOO.jpg"},
 {t:"Calphalon 10-Piece Non-Stick Kitchen Cookware Set Black Pots & Pans with Stay-Cool Stainless Steel Handles",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B001AS94TY",img:"img/B001AS94TY.jpg"},
-{t:"Nesugar Dual-Head Fabric Shavers",c:"Home",e:"🏠",n:"50% off with code K3LDESIH",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GXDW665J",img:"img/B0GXDW665J.jpg"},
 ];
