@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PYRMONT Wheat Straw Dinnerware Sets",c:"Home",e:"🏠",n:"Use code 43O4J9NA",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GY8VR6CJ",img:"img/B0GY8VR6CJ.jpg"},
 {t:"RMR Shower Shield Cleaning Kits",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FZPGJDLX",img:"img/B0FZPGJDLX.jpg"},
 {t:"Liquid Death Energy Variety Pack, Zero Sugar Energy Drink, Unextreme Caffeine 100mg, Essential Vitamins, 3",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GMTN74CB",img:"img/B0GMTN74CB.jpg"},
 {t:"Pamo Babe Pack and Play with Bassinet, Portable Playard, Foldable Travel Crib for Baby, Playpen for Babies",c:"Baby",e:"👶",dt:"Dec 23",l:"https://www.amazon.com/dp/B08CMPTJ2S",img:"img/B08CMPTJ2S.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Butane Kitchen Torches",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FBGM6ZFD",img:"img/B0FBGM6ZFD.jpg"},
 {t:"Oregano Oil Softgels",c:"Health",e:"💊",n:"Use code 53UYGJJG",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F83KTBJN",img:"img/B0F83KTBJN.jpg"},
 {t:"THE NORTH FACE Jester Lumbar Pack, Fanny Pack With Water Repellent Finish, 2.2 Liters, Crossbody Adjustable",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F98N1ZNY",img:"img/B0F98N1ZNY.jpg"},
-{t:"Satechi 7-in-1 USB-C Hubs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BV4BVSGR",img:"img/B0BV4BVSGR.jpg"},
 ];
