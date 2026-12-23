@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Oura Ring Charging Cases",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H7CNHW6L",img:"img/B0H7CNHW6L.jpg"},
 {t:"Magnetic Wireless iPhone Chargers",c:"Electronics",e:"🔌",n:"50% off with code 76RNDTEY",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GQYWMMVS",img:"img/B0GQYWMMVS.jpg"},
 {t:"QLTYPRI Polka Dot iPhone Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FXMGVBHD",img:"img/B0FXMGVBHD.jpg"},
 {t:"Lavazza Super Crema Ground Coffee, Medium Roast, Arabica and Robusta Blend, 32 oz Bag (Pack of 1)",c:"Kitchen",e:"🍳",n:"Subscribe & Save available",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DV1Q3BN4",img:"img/B0DV1Q3BN4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Miisso Ultra Slim Power Banks",c:"Home",e:"🏠",n:"50% off with code PNHNYSP9",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H3NL4HG3",img:"img/B0H3NL4HG3.jpg"},
 {t:"Travel Makeup Bag",c:"Beauty",e:"💄",n:"50% off with code POU3A241",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HKG3JC6P",img:"img/B0HKG3JC6P.jpg"},
 {t:"FIT KING Cordless Calf Massagers",c:"Health",e:"💊",n:"Use code C35567OI",dt:"Dec 19",l:"https://www.amazon.com/dp/B091Y7TKSX",img:"img/B091Y7TKSX.jpg"},
-{t:"Dzrige Rotating Necklace Stands",c:"Fashion",e:"👗",n:"50% off with code CACPCAU5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H5WRZBBM",img:"img/B0H5WRZBBM.jpg"},
 ];
