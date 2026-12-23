@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bedsure Christmas Reindeer Bedding Sets",c:"Home",e:"🎄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0D4YPB6JX",img:"img/B0D4YPB6JX.jpg"},
 {t:"Just Love Satin Pajama Sets",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GSS8B4NS",img:"img/B0GSS8B4NS.jpg"},
 {t:"Memory Foam Moccasin Booties",c:"Home",e:"🏠",n:"Use code J34C962H",dt:"Dec 23",l:"https://www.amazon.com/dp/B07RK6ZJVY",img:"img/B07RK6ZJVY.jpg"},
 {t:"Jolly Chef Plastic Cups with Lids",c:"Home",e:"🏠",n:"Use code 7K8TLZ2S",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DZMTCKTC",img:"img/B0DZMTCKTC.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Beekeepers Naturals Raw Bee Pollen Sticks",c:"Home",e:"🏠",n:"Use code PAULY20",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D44NH5H4",img:"img/B0D44NH5H4.jpg"},
 {t:"Keurig K-Supreme Gen 2 Customizable Iced & Hot Single Serve Coffee Maker, Warm Stone",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H88C9MD7",img:"img/B0H88C9MD7.jpg"},
 {t:"Ussybaby Musical Crawling Toys",c:"Toys",e:"🧸",n:"Use code XQ19J6Q9",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BX43Z8LV",img:"img/B0BX43Z8LV.jpg"},
-{t:"Ralph Lauren Polo Eau de Toilette - Woody Spicy Cologne for Men",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C9KPBSV2",img:"img/B0C9KPBSV2.jpg"},
 ];
