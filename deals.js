@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"QLTYPRI Polka Dot iPhone Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FXMGVBHD",img:"img/B0FXMGVBHD.jpg"},
 {t:"Lavazza Super Crema Ground Coffee, Medium Roast, Arabica and Robusta Blend, 32 oz Bag (Pack of 1)",c:"Kitchen",e:"🍳",n:"Subscribe & Save available",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DV1Q3BN4",img:"img/B0DV1Q3BN4.jpg"},
 {t:"LEGO Speed Champions F1 ACADEMY Race Car 77258",c:"Auto",e:"🚗",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FMYYFBQ2",img:"img/B0FMYYFBQ2.jpg"},
 {t:"Franco Collectibles Wicked Super Soft Cotton Bath/Pool/Beach Towel, 60 in x 30 in, (Official Licensed Product)",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DDVNM6MB",img:"img/B0DDVNM6MB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"FIT KING Cordless Calf Massagers",c:"Health",e:"💊",n:"Use code C35567OI",dt:"Dec 19",l:"https://www.amazon.com/dp/B091Y7TKSX",img:"img/B091Y7TKSX.jpg"},
 {t:"Dzrige Rotating Necklace Stands",c:"Fashion",e:"👗",n:"50% off with code CACPCAU5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H5WRZBBM",img:"img/B0H5WRZBBM.jpg"},
 {t:"BlessLiving Pumpkin Fall Quilts",c:"Home",e:"🎃",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D6RG6VDD",img:"img/B0D6RG6VDD.jpg"},
-{t:"Sonos Era 300 Wireless Smart Speaker with Dolby Atmos - White",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BW28GFZ2",img:"img/B0BW28GFZ2.jpg"},
 ];
