@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"SC Johnson Professional Glade PlugIns Air Freshener Refill, Hawaiian Breeze",c:"Auto",e:"🚗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GFXQQY92",img:"img/B0GFXQQY92.jpg"},
 {t:"iPhone 16 Pro Cat Dog Cases",c:"Pets",e:"🐾",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FQ4X6VVV",img:"img/B0FQ4X6VVV.jpg"},
 {t:"Bentgo Kids Bento-Style 5-Compartment Leak-Proof Lunch Box",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B07DTLNZ5B",img:"img/B07DTLNZ5B.jpg"},
 {t:"EKU Dinosaur Park Playsets",c:"Toys",e:"🧸",n:"Use code ZWEKUW123",dt:"Dec 22",l:"https://www.amazon.com/dp/B0D76GZTXQ",img:"img/B0D76GZTXQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Size M",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GBY3J2VJ",img:"img/B0GBY3J2VJ.jpg"},
 {t:"Dr.Jart+ Cryo Sorbet Icy Face Mask 4 Pack to Visibly Depuff, Stocking Stuffers, Korean Skin Care",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H8FK2MDW",img:"img/B0H8FK2MDW.jpg"},
 {t:"FYY Warming Mats for Food",c:"Home",e:"🏠",n:"50% off with code AUQ33189",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DJY3RXMD",img:"img/B0DJY3RXMD.jpg"},
-{t:"Wegear 100W USB-C Chargers",c:"Electronics",e:"🔌",n:"47% off with code 3UZ9EIR3",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FDPNHKKV",img:"img/B0FDPNHKKV.jpg"},
 ];
