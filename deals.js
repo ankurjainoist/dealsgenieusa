@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dinosaur Walkie Talkie Watches",c:"Electronics",e:"🔌",n:"Use code JO6WVYYS",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CCJC14QV",img:"img/B0CCJC14QV.jpg"},
 {t:"Kids Guitar and Microphone Set",c:"Kids",e:"🎨",n:"Use code 5FFF8DN9",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DPHLB2F4",img:"img/B0DPHLB2F4.jpg"},
 {t:"Wooden 8 Tiers Vertical Shoe Rack with Hooks",c:"Home",e:"🏠",n:"Use code 0C333UE1",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HDYMTTKK",img:"img/B0HDYMTTKK.jpg"},
 {t:"FurniNova Floating TV Stand,78 Wall Mounted TV Console,Walnut",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DPN5YW74",img:"img/B0DPN5YW74.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"DKNY Be Delicious Eau de Parfum Perfume Spray For Women, 3.4 Fl. Oz.",c:"Beauty",e:"💄",dt:"Dec 20",l:"https://www.amazon.com/dp/B000E7STLQ",img:"img/B000E7STLQ.jpg"},
 {t:"+ amazon giftcard",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GXLJ9N66",img:"img/B0GXLJ9N66.jpg"},
 {t:"XINIFOOT Carbon Fiber Arch Support Insoles",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GVS89F7M",img:"img/B0GVS89F7M.jpg"},
-{t:"Fire Truck Toy for Kids 3+, 22-Piece Set with Water Spray & Lights",c:"Auto",e:"🚗",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HCNSLY1P",img:"img/B0HCNSLY1P.jpg"},
 ];
