@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"2 Pack Large White Ceramic Vase Set 10.8 Inch Zen Style Vase",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H7J88RCT",img:"img/B0H7J88RCT.jpg"},
 {t:"C4 Cherry Popsicle Energy Drinks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CQRVCSXL",img:"img/B0CQRVCSXL.jpg"},
 {t:"PDP Afterglow Wireless RGB Gaming Controller for Nintendo Switch 2, Lite",c:"Games",e:"🎮",dt:"Dec 23",l:"https://www.amazon.com/dp/B07VFCJHFQ",img:"img/B07VFCJHFQ.jpg"},
 {t:"Hadley Designs Book Reading Journals",c:"Home",e:"🏠",n:"Use code BMGKD7XM",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F78YN3GL",img:"img/B0F78YN3GL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Blink Outdoor XR+ — Extended Range Wireless Outdoor 4 Camera with 10x security coverage powered by Blinks",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GGDF1M6P",img:"img/B0GGDF1M6P.jpg"},
 {t:"3 Tier Bamboo Bookshelves with LED Lights",c:"Home",e:"🏠",n:"Use code 0UKHELPU",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GSVTRHDN",img:"img/B0GSVTRHDN.jpg"},
 {t:"Milk Makeup Pore ECLIPse Mattifying Primer – Blurs Pores, Controls Shine + Holds Makeup for Up to 12 Hours –",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GDW4X6LL",img:"img/B0GDW4X6LL.jpg"},
-{t:"DRALYTHIO Glutathione Supplement Sticks",c:"Health",e:"💊",n:"Use code P3I6LF4Z",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GYS4YV8R",img:"img/B0GYS4YV8R.jpg"},
 ];
