@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Aegend Kids Swim Goggles",c:"Kids",e:"🎨",n:"Use code RWKJ3DDX",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G2L178NR",img:"img/B0G2L178NR.jpg"},
 {t:"WeRBestie Mahjong Mats (Blue Mandala)",c:"Home",e:"🏠",n:"50% off with code 0IU68XFS",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H48RWSFV",img:"img/B0H48RWSFV.jpg"},
 {t:"USB Heated MoUse Pads",c:"Home",e:"🏠",n:"Use code 75K7H5GH",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HQMTQYMW",img:"img/B0HQMTQYMW.jpg"},
 {t:"SIUQ 100 Pack 16 oz Christmas Disposable Coffee Cups with Lids, Xmas Cups",c:"Kitchen",e:"🎄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DBQ5GSYH",img:"img/B0DBQ5GSYH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"2 Piece Striped Short Lounge Set",c:"Home",e:"🏠",n:"Use code MW7HX27O",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HGFWCF9Y"},
 {t:"JINGUS Ceramic Soup Bowls (Blue & White)",c:"Home",e:"🏠",n:"Use code XLDWQ8N7",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G1BRL1DF",img:"img/B0G1BRL1DF.jpg"},
 {t:"TruSkin Vitamin C Serums",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B01EKUBU5Y",img:"img/B01EKUBU5Y.jpg"},
-{t:"Pibkay Vehicle Repair Kits",c:"Home",e:"🏠",n:"Use code D45XW1PF",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQN9RT88",img:"img/B0FQN9RT88.jpg"},
 ];
