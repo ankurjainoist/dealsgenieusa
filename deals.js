@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Victorias Secret Gift Cards",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FQN9QYDQ",img:"img/B0FQN9QYDQ.jpg"},
 {t:"Melissa & Doug Dinosaur Puzzles",c:"Toys",e:"🧸",dt:"Dec 23",l:"https://www.amazon.com/dp/B000MP20BU",img:"img/B000MP20BU.jpg"},
 {t:"Toniebox Lite Starter Sets",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GP97BRL2",img:"img/B0GP97BRL2.jpg"},
 {t:"Portable Laptop Screen Extenders",c:"Electronics",e:"🔌",n:"Use code SOL65VAV",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H3KRZNSD",img:"img/B0H3KRZNSD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4F2Y397",img:"img/B0G4F2Y397.jpg"},
 {t:"Permanent Match Infinity Lighters",c:"Home",e:"🏠",n:"Use code FFLOQ08Z",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4VW7CPQ",img:"img/B0G4VW7CPQ.jpg"},
 {t:"Rapoo MT760 Pro Wireless Mice",c:"Home",e:"🏠",n:"Use code SGRNLY0A",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F1YHS5T1",img:"img/B0F1YHS5T1.jpg"},
-{t:"Hammered Ceramic Dinnerware Sets",c:"Home",e:"🏠",n:"Use code IHX5QOG8",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GHY8BTWN",img:"img/B0GHY8BTWN.jpg"},
 ];
