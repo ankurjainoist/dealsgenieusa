@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ancheer Kids Trampolines (38 Inch)",c:"Kids",e:"🎨",n:"Use code 9Q1HFH95",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H94SS1DQ",img:"img/B0H94SS1DQ.jpg"},
 {t:"Size 4 but check all",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F2FBRFKD",img:"img/B0F2FBRFKD.jpg"},
 {t:"Chefman Everything Warmer Electric Warming Tray, 20” x 16” Modular Expanding Design, Graphene Full-Surface",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G4XMH74C",img:"img/B0G4XMH74C.jpg"},
 {t:"Luggage Sets 3 Piece Hardshell (Grey)",c:"Home",e:"🏠",n:"Use code TY91AVMK",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GQ6326XL",img:"img/B0GQ6326XL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Victorinox Swiss Army Super Tinker Pocket Tool - Red",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B073FWNVRD",img:"img/B073FWNVRD.jpg"},
 {t:"Homicozy Magnetic Fraction Playbooks",c:"Home",e:"🏠",n:"50% off with code EZRFKXGX",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H1RBQQ7F",img:"img/B0H1RBQQ7F.jpg"},
 {t:"Horizon Group USA Slimygloop Gelli Gels, Hershey",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9M8V3NM",img:"img/B0H9M8V3NM.jpg"},
-{t:"80 Inch LED Display Screens",c:"Home",e:"🏠",n:"Use code TI0AB88Q",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F6C246W9",img:"img/B0F6C246W9.jpg"},
 ];
