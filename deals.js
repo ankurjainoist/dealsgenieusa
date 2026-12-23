@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WiFi Video Smart Locks",c:"Electronics",e:"🔌",n:"48% off with code LLK1C3JW",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HKFP1NV2",img:"img/B0HKFP1NV2.jpg"},
 {t:"ISCREM Wireless Bluetooth Headsets",c:"Electronics",e:"🔌",n:"Use code DBJ7ZLNS",dt:"Dec 23",l:"https://www.amazon.com/dp/B07CG6TXY1",img:"img/B07CG6TXY1.jpg"},
 {t:"98 Oz Dehumidifier for Home, 1000 Sq Ft Small Dehumidifier With Drain Hose",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HMWWY5VZ",img:"img/B0HMWWY5VZ.jpg"},
 {t:"Ring Pan-Tilt Indoor Cam, 3-pack, 360° pan coverage, Two-Way Talk, 2024 release, White",c:"Fashion",e:"👗",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CXDN9TV3",img:"img/B0CXDN9TV3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ninja Professional Plus Kitchen Systems",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B08559K7CN",img:"img/B08559K7CN.jpg"},
 {t:"Juicy Couture Printed Microfiber Sheet Set, 3-Piece Twin, Butterfly Script",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GWNB6JGD",img:"img/B0GWNB6JGD.jpg"},
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CQ2XNQ79",img:"img/B0CQ2XNQ79.jpg"},
-{t:"Rainbow High Jr. High Bestie Babysitters – Iris Bow, 9” Fashion Doll",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GCC4K27N",img:"img/B0GCC4K27N.jpg"},
 ];
