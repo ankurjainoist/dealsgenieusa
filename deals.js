@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ceramic Christmas Village Sets",c:"Home",e:"🎄",n:"Use code B5TLYR9W",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DHS46ZZB",img:"img/B0DHS46ZZB.jpg"},
 {t:"Rechargeable Waterproof Shower Lamps",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GHPVHY1Q",img:"img/B0GHPVHY1Q.jpg"},
 {t:"Aegend Kids Swim Goggles",c:"Kids",e:"🎨",n:"Use code RWKJ3DDX",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G2L178NR",img:"img/B0G2L178NR.jpg"},
 {t:"WeRBestie Mahjong Mats (Blue Mandala)",c:"Home",e:"🏠",n:"50% off with code 0IU68XFS",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H48RWSFV",img:"img/B0H48RWSFV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Vest Pants Suits",c:"Fashion",e:"👗",n:"50% off with code R6GO5YAT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DJW6TG1P"},
 {t:"2 Piece Sets for Women Matching Lounge Spring Summer Outfits Casual",c:"Fashion",e:"👗",n:"69% off with code F16AJMHJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HLNWMQPX"},
 {t:"2 Piece Striped Short Lounge Set",c:"Home",e:"🏠",n:"Use code MW7HX27O",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HGFWCF9Y"},
-{t:"JINGUS Ceramic Soup Bowls (Blue & White)",c:"Home",e:"🏠",n:"Use code XLDWQ8N7",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G1BRL1DF",img:"img/B0G1BRL1DF.jpg"},
 ];
