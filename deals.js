@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Prevail Bladder Control Pads for Women, Moderate Absorbency, 180 Count",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B000NNB31O",img:"img/B000NNB31O.jpg"},
 {t:"Gold Bond Scented Hand Cream Set, Everyday Hand Cream to Hydrate the Skin, Assorted Scents, 3 oz, 4 pk",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FX5X9579",img:"img/B0FX5X9579.jpg"},
 {t:"LUMINESS Color Adjusting Tinted Moisturizer - CA Tint with Volufiline + SPF502PC Kit – Hydrating Skin Tint",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H88GJ3RP",img:"img/B0H88GJ3RP.jpg"},
 {t:"GoPro MAX2360 Waterproof Video Action Camera 8K, Battery & 128GB Card, Kit",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FZX5NZG8",img:"img/B0FZX5NZG8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ulta Beauty eGift Card",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQN9WCBT",img:"img/B0FQN9WCBT.jpg"},
 {t:"Telena Travel Backpacks for Women",c:"Fashion",e:"👗",n:"Use code Y68ATPVP",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D54JKGJ9",img:"img/B0D54JKGJ9.jpg"},
 {t:"GAP Options(Multibrand) Physical Gift Card",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FKGN5NV5",img:"img/B0FKGN5NV5.jpg"},
-{t:"LISEN Portable Power Banks",c:"Home",e:"🏠",n:"Use code CDP4GADD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H6M5YQFZ",img:"img/B0H6M5YQFZ.jpg"},
 ];
