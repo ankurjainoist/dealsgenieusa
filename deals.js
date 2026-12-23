@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"120FT RGB LED Outdoor Lights",c:"Home",e:"🏠",n:"Use code K3DRQHI0",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FFH78T8X",img:"img/B0FFH78T8X.jpg"},
 {t:"Cosmody Rechargeable LED Drawing Boards",c:"Home",e:"🏠",n:"Use code FRQRVLI3",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HW1CH6YX",img:"img/B0HW1CH6YX.jpg"},
 {t:"Lays Classic Potato Chips",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B072M1NC4M",img:"img/B072M1NC4M.jpg"},
 {t:"BlueWood Portable Toddler Travel Beds",c:"Baby",e:"👶",n:"45% off with code OIKMWURM",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HGY7NM1M",img:"img/B0HGY7NM1M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CTJ8BSWN",img:"img/B0CTJ8BSWN.jpg"},
 {t:"Harrys Plus Shaving Kit for Men - 5 Razor Blade Cartridges, 2 oz Shave Gel",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FHQX45XJ",img:"img/B0FHQX45XJ.jpg"},
 {t:"Razer BlackShark V2 HyperSpeed Wireless PC Gaming Headset, 2.4GHz, Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CF3LHQSM",img:"img/B0CF3LHQSM.jpg"},
-{t:"Razer USB 4 Dock, 14 Ports, Windows & Mac Compatible, Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DKB3GQBM",img:"img/B0DKB3GQBM.jpg"},
 ];
