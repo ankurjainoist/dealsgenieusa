@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Champion Foam Bat & Baseball Sets (Red/Black)",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G4VBHLG6",img:"img/B0G4VBHLG6.jpg"},
 {t:"PYRMONT Wheat Straw Dinnerware Sets",c:"Home",e:"🏠",n:"Use code 43O4J9NA",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GY8VR6CJ",img:"img/B0GY8VR6CJ.jpg"},
 {t:"RMR Shower Shield Cleaning Kits",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FZPGJDLX",img:"img/B0FZPGJDLX.jpg"},
 {t:"Liquid Death Energy Variety Pack, Zero Sugar Energy Drink, Unextreme Caffeine 100mg, Essential Vitamins, 3",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GMTN74CB",img:"img/B0GMTN74CB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Qundicy Convertible Corduroy Sofas",c:"Home",e:"🏠",n:"40% off with code CGS7E1HK",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GG8ZCLG1",img:"img/B0GG8ZCLG1.jpg"},
 {t:"Butane Kitchen Torches",c:"Kitchen",e:"🍳",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FBGM6ZFD",img:"img/B0FBGM6ZFD.jpg"},
 {t:"Oregano Oil Softgels",c:"Health",e:"💊",n:"Use code 53UYGJJG",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F83KTBJN",img:"img/B0F83KTBJN.jpg"},
-{t:"THE NORTH FACE Jester Lumbar Pack, Fanny Pack With Water Repellent Finish, 2.2 Liters, Crossbody Adjustable",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F98N1ZNY",img:"img/B0F98N1ZNY.jpg"},
 ];
