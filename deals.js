@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Gaiam Kids Peanut Ball Chairs",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CJGWH5BB",img:"img/B0CJGWH5BB.jpg"},
 {t:"Prime Wooden Cooking Utensils",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FD7G48D4",img:"img/B0FD7G48D4.jpg"},
 {t:"120FT RGB LED Outdoor Lights",c:"Home",e:"🏠",n:"Use code K3DRQHI0",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FFH78T8X",img:"img/B0FFH78T8X.jpg"},
 {t:"Cosmody Rechargeable LED Drawing Boards",c:"Home",e:"🏠",n:"Use code FRQRVLI3",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HW1CH6YX",img:"img/B0HW1CH6YX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Owala FreeSip Stainless Steel Water Bottle 32 oz Sweet Talk",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HD8THRRT",img:"img/B0HD8THRRT.jpg"},
 {t:"Marshall Acton III Bluetooth Home Speaker - Cream",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BBYF2SXX",img:"img/B0BBYF2SXX.jpg"},
 {t:"Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CTJ8BSWN",img:"img/B0CTJ8BSWN.jpg"},
-{t:"Harrys Plus Shaving Kit for Men - 5 Razor Blade Cartridges, 2 oz Shave Gel",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FHQX45XJ",img:"img/B0FHQX45XJ.jpg"},
 ];
