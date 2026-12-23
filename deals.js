@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"ProSlam Professional Basketball Nets",c:"Home",e:"🏠",n:"50% off with code C9199HWO",dt:"Dec 23",l:"https://www.amazon.com/dp/B07HGT77MP",img:"img/B07HGT77MP.jpg"},
 {t:"Ruby Kisses Broadway Vita-Lip Glosses",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CGVTWKB8",img:"img/B0CGVTWKB8.jpg"},
 {t:"BaseGoal Pop-Up Soccer Goals",c:"Home",e:"🏠",n:"Use code SOCCER001",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GG92Z29M",img:"img/B0GG92Z29M.jpg"},
 {t:"Nafnti Solar Bird Feeders with Camera",c:"Electronics",e:"🔌",n:"Clip the 42% coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H6W3CHY8",img:"img/B0H6W3CHY8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"grace & stella Lip Balm Butter Trio, 3 Lip Balms & Moisturizers in 1 Set",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HF969S9R",img:"img/B0HF969S9R.jpg"},
 {t:"Flexispot L-Shaped Standing Desks",c:"Home",e:"🏠",n:"Use code 7YPCCC16",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HNK9FVYG",img:"img/B0HNK9FVYG.jpg"},
 {t:"Magnetic Mini Selfie Sticks with Light",c:"Home",e:"🏠",n:"50% off with code UGXB819K",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FPLFC6W4",img:"img/B0FPLFC6W4.jpg"},
-{t:"Thymes Pura DiffUser Refills",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BWBVM5HJ",img:"img/B0BWBVM5HJ.jpg"},
 ];
