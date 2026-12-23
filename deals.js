@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"3 Pack Womens Fleece Lined Leggings with Pockets High Waist",c:"Fashion",e:"👗",dt:"Dec 23",l:"https://www.amazon.com/dp/B0C7GFK353",img:"img/B0C7GFK353.jpg"},
 {t:"Waterless DiffUser",c:"Home",e:"🏠",n:"30% off with code K29CB72Z",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HF815VYL",img:"img/B0HF815VYL.jpg"},
 {t:"No-Touch Sink Drain Hair Catcher",c:"Beauty",e:"💄",n:"50% off with code 0EK4LM8W",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H1KLF7PX",img:"img/B0H1KLF7PX.jpg"},
 {t:"Magnetic Phone Coolers with Battery",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FR4G9SZZ",img:"img/B0FR4G9SZZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"adidas Men’s Dayready Open Hem Trackpants",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F8YQ1KLJ",img:"img/B0F8YQ1KLJ.jpg"},
 {t:"The North Face Women’s Osito Full Zip Fleece Jacket (Standard & Plus Size) - Soft Lightweight Fleece Coat",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FX3BK8ZF",img:"img/B0FX3BK8ZF.jpg"},
 {t:"Keurig K-Express Coffee Makers",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B09715G57M",img:"img/B09715G57M.jpg"},
-{t:"HUGO, Everett Big Front Pocket Backpack, brindle, One Size",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FXHK4J2B",img:"img/B0FXHK4J2B.jpg"},
 ];
