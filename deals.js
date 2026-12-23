@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Aqwxc Heavy Duty Landing Nets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H7MQWPX7",img:"img/B0H7MQWPX7.jpg"},
 {t:"Airheads Variety Pack with Xtremes Belts, Bites, and Bars, 18 Count",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H3QN8NB5",img:"img/B0H3QN8NB5.jpg"},
 {t:"Jorilan Cordless Heated Foot Massagers",c:"Health",e:"💊",n:"Use code K6ZU602N",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GX68LW41",img:"img/B0GX68LW41.jpg"},
 {t:"Amcrest 1080P Webcams",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B087Y7SMMW",img:"img/B087Y7SMMW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Soap Dish Bar Soap Holders",c:"Home",e:"🏠",n:"Use code P2FQ568D",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4RT61NH",img:"img/B0H4RT61NH.jpg"},
 {t:"Zvaiv Cat Water Fountains",c:"Pets",e:"🐾",n:"50% off with code RC2KGKOD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GC63SGKK",img:"img/B0GC63SGKK.jpg"},
 {t:"Backless Maxi Dresses",c:"Fashion",e:"👗",n:"Use code QKDJMUQJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BSC54J4K",img:"img/B0BSC54J4K.jpg"},
-{t:"Purple Teeth Whitening Strips",c:"Home",e:"🏠",n:"Use code OWY24UEQ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GXFQFFZN",img:"img/B0GXFQFFZN.jpg"},
 ];
