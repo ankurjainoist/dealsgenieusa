@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"NIIMBOT B1 Label Makers",c:"Home",e:"🏠",n:"41% off with code 4HTE30U4",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CKZ46B2B",img:"img/B0CKZ46B2B.jpg"},
 {t:"Fusion Select 100 Pcs Mini Candy Canes",c:"Grocery",e:"🛒",n:"Use code 0FQ8P1LR",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FX7473WK",img:"img/B0FX7473WK.jpg"},
 {t:"Dinosaur Walkie Talkie Watches",c:"Electronics",e:"🔌",n:"Use code JO6WVYYS",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CCJC14QV",img:"img/B0CCJC14QV.jpg"},
 {t:"Kids Guitar and Microphone Set",c:"Kids",e:"🎨",n:"Use code 5FFF8DN9",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DPHLB2F4",img:"img/B0DPHLB2F4.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"DURATECH Cordless Angle Grinders",c:"Home",e:"🏠",n:"52% off with code 78I6NQML",dt:"Dec 20",l:"https://www.amazon.com/dp/B09WQKDKFG",img:"img/B09WQKDKFG.jpg"},
 {t:"HLXY Squishy Fidget Toys",c:"Toys",e:"🧸",n:"Use code XPWNVQZD",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H949RLXG",img:"img/B0H949RLXG.jpg"},
 {t:"DKNY Be Delicious Eau de Parfum Perfume Spray For Women, 3.4 Fl. Oz.",c:"Beauty",e:"💄",dt:"Dec 20",l:"https://www.amazon.com/dp/B000E7STLQ",img:"img/B000E7STLQ.jpg"},
-{t:"+ amazon giftcard",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GXLJ9N66",img:"img/B0GXLJ9N66.jpg"},
 ];
