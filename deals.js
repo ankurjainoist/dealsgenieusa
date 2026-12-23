@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Bamboo Cutting Boards with Stand",c:"Home",e:"🏠",n:"Use code QY8CR0OT",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HBQ3K927",img:"img/B0HBQ3K927.jpg"},
 {t:"Fluffy Plush Comforter Sets",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HHND2D8W",img:"img/B0HHND2D8W.jpg"},
 {t:"Christmas Comforter Sets (Queen)",c:"Home",e:"🎄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0D91ZBG7R",img:"img/B0D91ZBG7R.jpg"},
 {t:"New Years Party Decoration Set",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HG4ZFFBK",img:"img/B0HG4ZFFBK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code YX5OZ7Q4",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HTBK2WPQ",img:"img/B0HTBK2WPQ.jpg"},
 {t:"Skillmatics Foil Fun Animal Crafts",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H7B8KX7K",img:"img/B0H7B8KX7K.jpg"},
 {t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHG2SP93",img:"img/B0HHG2SP93.jpg"},
-{t:"Bliss Fabgirl Firm Firming & Contouring Body Cream with Caffeine, 6 oz",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GM32GLRB",img:"img/B0GM32GLRB.jpg"},
 ];
