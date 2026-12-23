@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Commercial Dust Mops 24 in",c:"Home",e:"🏠",n:"Use code FJOHZIND",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HHXMHD19",img:"img/B0HHXMHD19.jpg"},
 {t:"Indoor Digital TV Antennas",c:"Home",e:"🏠",n:"50% off with code FFM36FHX",dt:"Dec 22",l:"https://www.amazon.com/dp/B09C83D486",img:"img/B09C83D486.jpg"},
 {t:"Amazon Basics Sheet Sets (Burgundy)",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B06X9VPPLL",img:"img/B06X9VPPLL.jpg"},
 {t:"UKVOA Retinol Neck & Face Creams",c:"Beauty",e:"💄",n:"63% off with code 1S7UX5ZZ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H487CK1H",img:"img/B0H487CK1H.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"FROGG TOGGS Mens WayPoint Angler Waterproof Jacket",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B09P4BS4K9",img:"img/B09P4BS4K9.jpg"},
 {t:"FIT KING Leg Massager Recovery Boots",c:"Health",e:"💊",n:"64% off with code H21AT7PB",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F5QHCSN2",img:"img/B0F5QHCSN2.jpg"},
 {t:"PURITO Retinol 0.1% + Retinal 0.1% Serum for Sensitive Skin, 1.01 fl.oz",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GWLKCFSM",img:"img/B0GWLKCFSM.jpg"},
-{t:"Shark SpeedStyle Pro Ionic Hair Dryer, Scalp Shield, Curly-Coily, HD732",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DDZ87H4P",img:"img/B0DDZ87H4P.jpg"},
 ];
