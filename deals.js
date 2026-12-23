@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"belVita Crunchy Bite Size Snacks Variety Pack, 3 Flavors, 40 Snack Packs",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0D7NRQ5XJ",img:"img/B0D7NRQ5XJ.jpg"},
 {t:"Sol de Janeiro Travel Shower Kits",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DS6L2L3D",img:"img/B0DS6L2L3D.jpg"},
 {t:"Victorias Secret Gift Cards",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FQN9QYDQ",img:"img/B0FQN9QYDQ.jpg"},
 {t:"Melissa & Doug Dinosaur Puzzles",c:"Toys",e:"🧸",dt:"Dec 23",l:"https://www.amazon.com/dp/B000MP20BU",img:"img/B000MP20BU.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"KISS WOW Concealers",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CVHFFJ3X",img:"img/B0CVHFFJ3X.jpg"},
 {t:"Add to cart",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC425594",img:"img/B0HC425594.jpg"},
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4F2Y397",img:"img/B0G4F2Y397.jpg"},
-{t:"Permanent Match Infinity Lighters",c:"Home",e:"🏠",n:"Use code FFLOQ08Z",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4VW7CPQ",img:"img/B0G4VW7CPQ.jpg"},
 ];
