@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"98 Oz Dehumidifier for Home, 1000 Sq Ft Small Dehumidifier With Drain Hose",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HMWWY5VZ",img:"img/B0HMWWY5VZ.jpg"},
 {t:"Ring Pan-Tilt Indoor Cam, 3-pack, 360° pan coverage, Two-Way Talk, 2024 release, White",c:"Fashion",e:"👗",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CXDN9TV3",img:"img/B0CXDN9TV3.jpg"},
 {t:"Satechi FindAll Luggage Tags",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F8STS9FB",img:"img/B0F8STS9FB.jpg"},
 {t:"POROLIR Faucet Covers Winter",c:"Home",e:"🏠",n:"50% off with code 8YVUF440",dt:"Dec 23",l:"https://www.amazon.com/dp/B0BJZ9L5VL",img:"img/B0BJZ9L5VL.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"check all",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CQ2XNQ79",img:"img/B0CQ2XNQ79.jpg"},
 {t:"Rainbow High Jr. High Bestie Babysitters – Iris Bow, 9” Fashion Doll",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GCC4K27N",img:"img/B0GCC4K27N.jpg"},
 {t:"Gecko Run: Marble Run - Starter Set, Construction Set",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CRCKNN51",img:"img/B0CRCKNN51.jpg"},
-{t:"Anne Klein Bracelet Watches",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B08G1XQ99P",img:"img/B08G1XQ99P.jpg"},
 ];
