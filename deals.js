@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Phixbear Magnetic Cabinet Catches",c:"Home",e:"🏠",n:"Use code 4X3T3Q6V",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GWDG6S8R",img:"img/B0GWDG6S8R.jpg"},
 {t:"Ancheer Kids Trampolines (38 Inch)",c:"Kids",e:"🎨",n:"Use code 9Q1HFH95",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H94SS1DQ",img:"img/B0H94SS1DQ.jpg"},
 {t:"Size 4 but check all",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F2FBRFKD",img:"img/B0F2FBRFKD.jpg"},
 {t:"Chefman Everything Warmer Electric Warming Tray, 20” x 16” Modular Expanding Design, Graphene Full-Surface",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G4XMH74C",img:"img/B0G4XMH74C.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ordovibe Over-Door Storage Organizers",c:"Home",e:"🏠",n:"Use code WMF9Z08O",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJQG32Z7",img:"img/B0HJQG32Z7.jpg"},
 {t:"Victorinox Swiss Army Super Tinker Pocket Tool - Red",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B073FWNVRD",img:"img/B073FWNVRD.jpg"},
 {t:"Homicozy Magnetic Fraction Playbooks",c:"Home",e:"🏠",n:"50% off with code EZRFKXGX",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H1RBQQ7F",img:"img/B0H1RBQQ7F.jpg"},
-{t:"Horizon Group USA Slimygloop Gelli Gels, Hershey",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9M8V3NM",img:"img/B0H9M8V3NM.jpg"},
 ];
