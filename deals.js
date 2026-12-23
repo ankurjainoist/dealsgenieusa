@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Ritz Reindeer Hand Towels",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0G1NBNSS5",img:"img/B0G1NBNSS5.jpg"},
 {t:"SOME BY MI AHA BHA PHA 30 Days Miracle Toner – 5.07oz, 150ml – Korean Refining Face Toner for All Skin Types",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B07BYJF7L7",img:"img/B07BYJF7L7.jpg"},
 {t:"SEIGA Mini Massage Guns",c:"Home",e:"🏠",n:"Use code 2DZ0Z5MY",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H1CGQL9P",img:"img/B0H1CGQL9P.jpg"},
 {t:"PrimeZone Acoustic Wall Panels",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HMQSJ6Q5",img:"img/B0HMQSJ6Q5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"HUIPUSHE 2-Burner Electric Cooktops",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHHPDDNX",img:"img/B0HHHPDDNX.jpg"},
 {t:"Cmokifuly Jet75 Gaming Keyboards",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F4JZ1YGN",img:"img/B0F4JZ1YGN.jpg"},
 {t:"LED Drawing Tablets",c:"Home",e:"🏠",n:"Use code 47XGKWZM",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9YLFRDC",img:"img/B0H9YLFRDC.jpg"},
-{t:"HOSOM Passage Door Knobs",c:"Home",e:"🏠",n:"Use code XJMVM05R",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY8727C5",img:"img/B0GY8727C5.jpg"},
 ];
