@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lenovo IdeaPad Slim-3i Laptops",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HGLWJ7MW",img:"img/B0HGLWJ7MW.jpg"},
 {t:"Military Smart Watches for Men",c:"Electronics",e:"🔌",n:"Use code OLMR5CDK",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HH94R1JT",img:"img/B0HH94R1JT.jpg"},
 {t:"DJI Mic 3 (1 TX + 1 RX), Wireless Lavalier Mic for iPhone/Camera/Android",c:"Electronics",e:"🔌",dt:"Dec 22",l:"https://www.amazon.com/dp/B0F995JNBZ",img:"img/B0F995JNBZ.jpg"},
 {t:"Jacksons Sweet Potato Kettle Chips, Sea Salt, Avocado Oil (7oz, 6ct)",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DYVT62KY",img:"img/B0DYVT62KY.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"KERRAM Acoustic Wall Panels",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GDFFWZN9",img:"img/B0GDFFWZN9.jpg"},
 {t:"Gardenora Wooden Ring Toss Games",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HCSWFLGY",img:"img/B0HCSWFLGY.jpg"},
 {t:"Invera Chin Compression Garments",c:"Health",e:"💊",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B08PYTMQSH",img:"img/B08PYTMQSH.jpg"},
-{t:"Thymes Frasier Fir Reed DiffUsers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B074KL8KPP",img:"img/B074KL8KPP.jpg"},
 ];
