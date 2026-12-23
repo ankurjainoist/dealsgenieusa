@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"HW Rechargeable AAA Batteries",c:"Home",e:"🏠",n:"Use code 79I07WPH",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GX5PDQQD",img:"img/B0GX5PDQQD.jpg"},
 {t:"Icymi",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B00JADN6ZY",img:"img/B00JADN6ZY.jpg"},
 {t:"WORX Trivac 3-in-1 Electric Leaf Blower/Leaf Vacuum/Leaf Mulcher, WG512",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B07PGX4SXW",img:"img/B07PGX4SXW.jpg"},
 {t:"M&G Magnetic Whiteboard Calendars",c:"Home",e:"🏠",n:"50% off with code 0RWCXWWP",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FGDJYKPH",img:"img/B0FGDJYKPH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Every Man Jack Beard + Face Washes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G3Y34VZM",img:"img/B0G3Y34VZM.jpg"},
 {t:"FRIXCHUR Crystal Chandeliers",c:"Home",e:"🏠",n:"Use code 6TEEE7IX",dt:"Dec 19",l:"https://www.amazon.com/dp/B08F4VRLRJ",img:"img/B08F4VRLRJ.jpg"},
 {t:"SMOCEN Golf Cart Seat Covers",c:"Home",e:"🏠",n:"Use code 3NE4JBWO",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HC2SR5FX",img:"img/B0HC2SR5FX.jpg"},
-{t:"Salt and Pepper Grinder Set, Acrylic Pepper Mill with Adjustable",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FCS23N3Y",img:"img/B0FCS23N3Y.jpg"},
 ];
