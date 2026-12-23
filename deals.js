@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Paper Mate EverStrong #2 Pencils, Break-Resistant Lead, 72 Count",c:"Kids",e:"🎨",n:"Subscribe & Save available",dt:"Dec 23",l:"https://www.amazon.com/dp/B07YVXR594",img:"img/B07YVXR594.jpg"},
 {t:"Space Heater Large Room with Thermostat",c:"Home",e:"🏠",n:"40% off with code UK0R0YCA",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H8N82V4H",img:"img/B0H8N82V4H.jpg"},
 {t:"Warming Mat for Food",c:"Home",e:"🏠",n:"35% off with code 5AMNXE54",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HG1RDR6T",img:"img/B0HG1RDR6T.jpg"},
 {t:"Travel Case Compatible with MagicBand 1/2/Plus, Fits 5 Bands, Black",c:"Home",e:"🏠",n:"50% off with code C5K1V9QZ",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HKHW6RT2",img:"img/B0HKHW6RT2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CirKa GameCube Controllers (Black)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BPDWLHZY",img:"img/B0BPDWLHZY.jpg"},
 {t:"Bamboo Cutting Boards",c:"Home",e:"🏠",n:"Use code QY8CR0OT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HBQ3K927",img:"img/B0HBQ3K927.jpg"},
 {t:"Beekeepers Naturals Saline Nasal Mists",c:"Home",e:"🏠",n:"Use code JEMFOWLER20",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DNRCWJ5Z",img:"img/B0DNRCWJ5Z.jpg"},
-{t:"Globlazer S74G Sturdy Heavy Duty Cat Tree for Large Cats, 74in, Beige",c:"Pets",e:"🐾",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GQPPN48F",img:"img/B0GQPPN48F.jpg"},
 ];
