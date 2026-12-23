@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Pamo Babe Pack and Play with Bassinet, Portable Playard, Foldable Travel Crib for Baby, Playpen for Babies",c:"Baby",e:"👶",dt:"Dec 23",l:"https://www.amazon.com/dp/B08CMPTJ2S",img:"img/B08CMPTJ2S.jpg"},
 {t:"NCAA Arkansas Razorbacks Bluetooth Speakers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B07T2FZVFX",img:"img/B07T2FZVFX.jpg"},
 {t:"FIFINE AmpliGame AM8 USB/XLR Dynamic Microphone for Gaming Streaming",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0BMFQP2ZZ",img:"img/B0BMFQP2ZZ.jpg"},
 {t:"Fanttik X10 Nano+ Electric Ball Pumps",c:"Home",e:"🏠",n:"42% off with code JBNC2V7R",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GVS68C6Y",img:"img/B0GVS68C6Y.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Satechi 7-in-1 USB-C Hubs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BV4BVSGR",img:"img/B0BV4BVSGR.jpg"},
 {t:"Wheel Lock Lug Nuts",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY4F9Y2P",img:"img/B0GY4F9Y2P.jpg"},
 {t:"Beistle Flying Saucer Whirls & Galaxy Backdrop Set – 12 UFO Hanging Swirl Decorations and 4 x 30 Space Scene",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G4SPXG67",img:"img/B0G4SPXG67.jpg"},
-{t:"Electric Kids Dirt Bikes",c:"Kids",e:"🎨",n:"Use code AEADN4D5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HM7W8PKS",img:"img/B0HM7W8PKS.jpg"},
 ];
