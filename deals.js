@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LEGO Kpop Demon Hunters Derpy Tiger and Sussie Bird 72537",c:"Toys",e:"🧸",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GDRDWR16",img:"img/B0GDRDWR16.jpg"},
 {t:"Degree Men Ultra Fresh Antiperspirant Deodorant Stick Cool Rush, 2.6oz 4 Pk",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DFD4J6PZ",img:"img/B0DFD4J6PZ.jpg"},
 {t:"NSYNSY Travel Steamers & Irons",c:"Home",e:"🏠",n:"56% off with code DAOHEBQ2",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HBXKS8ZB",img:"img/B0HBXKS8ZB.jpg"},
 {t:"AI Smart Glasses with Video & Translation",c:"Electronics",e:"🔌",n:"Use code XWLLTJOG",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HDSCRGR2",img:"img/B0HDSCRGR2.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"KUZARO Pedal Resistance Bands",c:"Home",e:"🏠",n:"Use code 7F41AG2J",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FZG3NSBL",img:"img/B0FZG3NSBL.jpg"},
 {t:"Massage Guns with Heat & Cold",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQ5PLP9Y",img:"img/B0FQ5PLP9Y.jpg"},
 {t:"Google Fitbit Inspire 3 Smartwatches",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0B5F9SZW7",img:"img/B0B5F9SZW7.jpg"},
-{t:"LEPESTORY Cordless Cat Water Fountains",c:"Pets",e:"🐾",n:"50% off with code IU94YQOT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GSVFKZGK",img:"img/B0GSVFKZGK.jpg"},
 ];
