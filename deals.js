@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Yunari Cervical Traction Neck Braces",c:"Home",e:"🏠",n:"67% off with code TCZEFXHB",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GXFCZ977",img:"img/B0GXFCZ977.jpg"},
 {t:"Oura Ring Charging Cases",c:"Fashion",e:"👗",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H7CNHW6L",img:"img/B0H7CNHW6L.jpg"},
 {t:"Magnetic Wireless iPhone Chargers",c:"Electronics",e:"🔌",n:"50% off with code 76RNDTEY",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GQYWMMVS",img:"img/B0GQYWMMVS.jpg"},
 {t:"QLTYPRI Polka Dot iPhone Cases",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FXMGVBHD",img:"img/B0FXMGVBHD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"JBL Live Pro 2 Earbuds (Blue)",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B09V9ZZTYY",img:"img/B09V9ZZTYY.jpg"},
 {t:"Miisso Ultra Slim Power Banks",c:"Home",e:"🏠",n:"50% off with code PNHNYSP9",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H3NL4HG3",img:"img/B0H3NL4HG3.jpg"},
 {t:"Travel Makeup Bag",c:"Beauty",e:"💄",n:"50% off with code POU3A241",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HKG3JC6P",img:"img/B0HKG3JC6P.jpg"},
-{t:"FIT KING Cordless Calf Massagers",c:"Health",e:"💊",n:"Use code C35567OI",dt:"Dec 19",l:"https://www.amazon.com/dp/B091Y7TKSX",img:"img/B091Y7TKSX.jpg"},
 ];
