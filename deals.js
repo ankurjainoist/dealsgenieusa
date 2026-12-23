@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"GoPro MAX2360 Waterproof Video Action Camera 8K, Battery & 128GB Card, Kit",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FZX5NZG8",img:"img/B0FZX5NZG8.jpg"},
 {t:"Phixbear Magnetic Cabinet Catches",c:"Home",e:"🏠",n:"Use code 4X3T3Q6V",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GWDG6S8R",img:"img/B0GWDG6S8R.jpg"},
 {t:"Ancheer Kids Trampolines (38 Inch)",c:"Kids",e:"🎨",n:"Use code 9Q1HFH95",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H94SS1DQ",img:"img/B0H94SS1DQ.jpg"},
 {t:"Size 4 but check all",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F2FBRFKD",img:"img/B0F2FBRFKD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"LISEN Portable Power Banks",c:"Home",e:"🏠",n:"Use code CDP4GADD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H6M5YQFZ",img:"img/B0H6M5YQFZ.jpg"},
 {t:"Ordovibe Over-Door Storage Organizers",c:"Home",e:"🏠",n:"Use code WMF9Z08O",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJQG32Z7",img:"img/B0HJQG32Z7.jpg"},
 {t:"Victorinox Swiss Army Super Tinker Pocket Tool - Red",c:"Tools",e:"🔧",dt:"Dec 19",l:"https://www.amazon.com/dp/B073FWNVRD",img:"img/B073FWNVRD.jpg"},
-{t:"Homicozy Magnetic Fraction Playbooks",c:"Home",e:"🏠",n:"50% off with code EZRFKXGX",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H1RBQQ7F",img:"img/B0H1RBQQ7F.jpg"},
 ];
