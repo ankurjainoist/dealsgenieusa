@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lays Classic Potato Chips",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B072M1NC4M",img:"img/B072M1NC4M.jpg"},
 {t:"BlueWood Portable Toddler Travel Beds",c:"Baby",e:"👶",n:"45% off with code OIKMWURM",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HGY7NM1M",img:"img/B0HGY7NM1M.jpg"},
 {t:"AFMAT Electric Pencil Sharpeners",c:"Kids",e:"🎨",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HGQCKR8S",img:"img/B0HGQCKR8S.jpg"},
 {t:"Swiffer Mop & Go Deluxe Kits",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DWNDSNKD",img:"img/B0DWNDSNKD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Razer BlackShark V2 HyperSpeed Wireless PC Gaming Headset, 2.4GHz, Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CF3LHQSM",img:"img/B0CF3LHQSM.jpg"},
 {t:"Razer USB 4 Dock, 14 Ports, Windows & Mac Compatible, Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DKB3GQBM",img:"img/B0DKB3GQBM.jpg"},
 {t:"DJI Mic Mini (1 TX + 1 RX), Ultralight, Detail-Rich Audio",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DDLCLFFX",img:"img/B0DDLCLFFX.jpg"},
-{t:"Urban Skin Rx Collagen Lip Balms",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G7L1T2J7",img:"img/B0G7L1T2J7.jpg"},
 ];
