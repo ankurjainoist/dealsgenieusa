@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"LilyAna Naturals Retinol Cream - Anti-Aging Moisturizer for Face & Neck, Made in USA, Wrinkle Reduction -",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B08K3WTYD4",img:"img/B08K3WTYD4.jpg"},
 {t:"Aqara 2K Indoor Security Camera E1, HomeKit Secure Video Indoor Camera",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CCHQ38D2",img:"img/B0CCHQ38D2.jpg"},
 {t:"Govee Smart RGBWIC Light Bars, 15-Inch WiFi TV Backlight for 45-70-Inch TVs",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0B14V95FJ",img:"img/B0B14V95FJ.jpg"},
 {t:"Dual Voltage Travel Hair Dryers",c:"Beauty",e:"💄",n:"50% off with code PROHIGHSPE",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H41PK464",img:"img/B0H41PK464.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Amazon Essentials Mens Regular-Fit Short-Sleeve T-Shirt, Pack of 6",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F9FMTXNX",img:"img/B0F9FMTXNX.jpg"},
 {t:"Handheld Game Consoles for Kids",c:"Kids",e:"🎨",n:"Use code ERWPRFA3",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FWJJGMCJ",img:"img/B0FWJJGMCJ.jpg"},
 {t:"Loungefly Universal Monsters: Invisible Man - Mini Backpack - Exclusive in-HoUse Artwork - Collectible Bags",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G63R6CGX",img:"img/B0G63R6CGX.jpg"},
-{t:"SHINE WELL Leg Compression Boots",c:"Health",e:"💊",n:"Use code 9Q5TCFGC",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CT8PX93R",img:"img/B0CT8PX93R.jpg"},
 ];
