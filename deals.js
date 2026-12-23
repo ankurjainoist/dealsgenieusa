@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Youocomu Potty Training Toilet Seats (Grey)",c:"Home",e:"🏠",n:"40% off with code QLQOHX9W",dt:"Dec 23",l:"https://www.amazon.com/dp/B0D72NQZ2T",img:"img/B0D72NQZ2T.jpg"},
 {t:"Bamboo Cutting Boards with Stand",c:"Home",e:"🏠",n:"Use code QY8CR0OT",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HBQ3K927",img:"img/B0HBQ3K927.jpg"},
 {t:"Fluffy Plush Comforter Sets",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HHND2D8W",img:"img/B0HHND2D8W.jpg"},
 {t:"Christmas Comforter Sets (Queen)",c:"Home",e:"🎄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0D91ZBG7R",img:"img/B0D91ZBG7R.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Little Tikes Cozy E-Charging Station with Interactive Lights, Sounds for Pretend Play for Kids, Children",c:"Toys",e:"🧸",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BN4TX47G",img:"img/B0BN4TX47G.jpg"},
 {t:"Portable Tire Inflators",c:"Auto",e:"🚗",n:"Use code YX5OZ7Q4",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HTBK2WPQ",img:"img/B0HTBK2WPQ.jpg"},
 {t:"Skillmatics Foil Fun Animal Crafts",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H7B8KX7K",img:"img/B0H7B8KX7K.jpg"},
-{t:"Subscribe and save",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HHG2SP93",img:"img/B0HHG2SP93.jpg"},
 ];
