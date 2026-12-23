@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kiara Sky Clear Dip Powders",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B08T65DZ3N",img:"img/B08T65DZ3N.jpg"},
 {t:"Silver Buffalo Disney Lilo and Stitch Coconut, Milk Carton Bottle, 16.2oz",c:"Kitchen",e:"🍳",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CM51XGQD",img:"img/B0CM51XGQD.jpg"},
 {t:"Hsility Bluetooth Headsets with Mic",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HSTXP8VB",img:"img/B0HSTXP8VB.jpg"},
 {t:"FINENUT Silicone Cooking Spoons",c:"Home",e:"🏠",n:"45% off with code QRAUBQYV",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GVDDW32G",img:"img/B0GVDDW32G.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Baby Snowsuit for Boys Girls, Bear Ear Hooded Winter Romper, 0-3Y",c:"Baby",e:"👶",n:"Use code KX3C8FZ0",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FDVHRJ1Z",img:"img/B0FDVHRJ1Z.jpg"},
 {t:"Slushie Machine for Home, Ice Cream Maker, 6 Presets, Black, 1 Pack",c:"Beauty",e:"💄",n:"Use code 9YVSJ215",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJDNGP6D",img:"img/B0HJDNGP6D.jpg"},
 {t:"Pastel Scalloped Bulletin Board Borders",c:"Home",e:"🏠",n:"Use code NSQWVEMM",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQ6PKLYL",img:"img/B0FQ6PKLYL.jpg"},
-{t:"Sharpie S-Note Highlighters",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GP8QMQG7",img:"img/B0GP8QMQG7.jpg"},
 ];
