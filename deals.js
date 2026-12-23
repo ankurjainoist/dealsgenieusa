@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Homdox Power Lift Recliners (Grey)",c:"Home",e:"🏠",n:"Use code NGFUGB7W",dt:"Dec 22",l:"https://www.amazon.com/dp/B0DQY5JL5M",img:"img/B0DQY5JL5M.jpg"},
 {t:"Ginger Lily Farms Shea Indulgence Body Lotion, 128oz, Vanilla Sugar Bliss",c:"Beauty",e:"💄",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FVP8TWVT",img:"img/B0FVP8TWVT.jpg"},
 {t:"Hybrid Active Noise Cancelling Headphones (Pink)",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H4W2NB1Y",img:"img/B0H4W2NB1Y.jpg"},
 {t:"SC Johnson Professional Glade PlugIns Air Freshener Refill, Hawaiian Breeze",c:"Auto",e:"🚗",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GFXQQY92",img:"img/B0GFXQQY92.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Thames & Kosmos Tasty Labs: Pinball Machine Maker",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CRJVYWK1",img:"img/B0CRJVYWK1.jpg"},
 {t:"Truly Beauty The Viral Edit, TikTok Viral 4-Piece Glow & Hydration Set",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GQ5C21KF",img:"img/B0GQ5C21KF.jpg"},
 {t:"Ring Front Door Security Essentials Kit, Battery Doorbell 2K, Speckled Gray with entry & motion alerts for",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GGLGV5VZ",img:"img/B0GGLGV5VZ.jpg"},
-{t:"Size M",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GBY3J2VJ",img:"img/B0GBY3J2VJ.jpg"},
 ];
