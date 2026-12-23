@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Waterless DiffUser",c:"Home",e:"🏠",n:"30% off with code K29CB72Z",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HF815VYL",img:"img/B0HF815VYL.jpg"},
 {t:"No-Touch Sink Drain Hair Catcher",c:"Beauty",e:"💄",n:"50% off with code 0EK4LM8W",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H1KLF7PX",img:"img/B0H1KLF7PX.jpg"},
 {t:"Magnetic Phone Coolers with Battery",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FR4G9SZZ",img:"img/B0FR4G9SZZ.jpg"},
 {t:"Paper Mate EverStrong #2 Pencils, Break-Resistant Lead, 72 Count",c:"Kids",e:"🎨",n:"Subscribe & Save available",dt:"Dec 23",l:"https://www.amazon.com/dp/B07YVXR594",img:"img/B07YVXR594.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"The North Face Women’s Osito Full Zip Fleece Jacket (Standard & Plus Size) - Soft Lightweight Fleece Coat",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FX3BK8ZF",img:"img/B0FX3BK8ZF.jpg"},
 {t:"Keurig K-Express Coffee Makers",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B09715G57M",img:"img/B09715G57M.jpg"},
 {t:"HUGO, Everett Big Front Pocket Backpack, brindle, One Size",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FXHK4J2B",img:"img/B0FXHK4J2B.jpg"},
-{t:"CirKa GameCube Controllers (Black)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BPDWLHZY",img:"img/B0BPDWLHZY.jpg"},
 ];
