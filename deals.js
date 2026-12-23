@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kitusi Lymphatic Drainage Massagers",c:"Health",e:"💊",n:"50% off with code FQPZ4E92",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FVSMQZMV",img:"img/B0FVSMQZMV.jpg"},
 {t:"RVgolf Cabin Air Filters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DJR5H2Q4",img:"img/B0DJR5H2Q4.jpg"},
 {t:"Roll-On Wax Hair Removal Kits",c:"Beauty",e:"💄",n:"Use code NMUZEUUA",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H334S1DN",img:"img/B0H334S1DN.jpg"},
 {t:"Wooden Tree Trivets",c:"Home",e:"🏠",n:"Use code AXGP6KF5",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DM823WBT",img:"img/B0DM823WBT.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ms. Rachel Sing & Learn Tractor, Interactive Toy with Sounds & Figure",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GH2SV5Z1",img:"img/B0GH2SV5Z1.jpg"},
 {t:"JBL Tune 680NC (2026): Wireless on-ear Noise Cancelling headphones (Black)",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GV1X9P2J",img:"img/B0GV1X9P2J.jpg"},
 {t:"Rechargeable Magnetic Headlamps",c:"Home",e:"🏠",n:"Use code I9OF678K",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H6MDZT2B",img:"img/B0H6MDZT2B.jpg"},
-{t:"CLIF BAR Protein Energy Bars, Variety Pack, 4 Flavors, 12ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DWHQ3F39",img:"img/B0DWHQ3F39.jpg"},
 ];
