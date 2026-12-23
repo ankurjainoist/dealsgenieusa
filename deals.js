@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Easuntec Dusk to Dawn Night Lights",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FWKMNXJ9",img:"img/B0FWKMNXJ9.jpg"},
 {t:"SAIMON Baby Swaddle Sleep Sacks",c:"Baby",e:"👶",n:"Clip the 50% coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GQQJDKJP",img:"img/B0GQQJDKJP.jpg"},
 {t:"Aqwxc Heavy Duty Landing Nets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H7MQWPX7",img:"img/B0H7MQWPX7.jpg"},
 {t:"Airheads Variety Pack with Xtremes Belts, Bites, and Bars, 18 Count",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H3QN8NB5",img:"img/B0H3QN8NB5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Swarovski Ariana Grande Heart All-Around Tennis Style Crystal Necklace in Rhodium Finish - Part of the Ariana",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DQ54X5XM",img:"img/B0DQ54X5XM.jpg"},
 {t:"Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Silver",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F3QJLD3B",img:"img/B0F3QJLD3B.jpg"},
 {t:"Soap Dish Bar Soap Holders",c:"Home",e:"🏠",n:"Use code P2FQ568D",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4RT61NH",img:"img/B0H4RT61NH.jpg"},
-{t:"Zvaiv Cat Water Fountains",c:"Pets",e:"🐾",n:"50% off with code RC2KGKOD",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GC63SGKK",img:"img/B0GC63SGKK.jpg"},
 ];
