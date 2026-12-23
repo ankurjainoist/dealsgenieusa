@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PrimeZone Acoustic Wall Panels",c:"Home",e:"🏠",n:"Coupon: 40% off",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HMQSJ6Q5",img:"img/B0HMQSJ6Q5.jpg"},
 {t:"Stained Glass Sunflower Sun Catchers",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GVWT8KPC",img:"img/B0GVWT8KPC.jpg"},
 {t:"Polaris Snowmobile Accessories",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B01D50HWWU",img:"img/B01D50HWWU.jpg"},
 {t:"Pfaltzgraff Mirage Frost 42-Piece 18/0 Flatware Set & Caddy",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BLFP4DMX",img:"img/B0BLFP4DMX.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"HOSOM Passage Door Knobs",c:"Home",e:"🏠",n:"Use code XJMVM05R",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY8727C5",img:"img/B0GY8727C5.jpg"},
 {t:"Fair Harbor Kids SeaBreeze Hoodie –– Kids Classic Lightweight Hoodie –– Incredibly Soft and Breathable, UPF 50",c:"Fashion",e:"👗",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DCKWWKM4",img:"img/B0DCKWWKM4.jpg"},
 {t:"Cozy Bliss Leopard Print Throw Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D632WS9J",img:"img/B0D632WS9J.jpg"},
-{t:"Fair Harbor The Anchor –– Men’s Swimsuits with BreezeKnit Liner, 8-inch Inseam –– Anti- Chafe, Performance",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F9HN84F5",img:"img/B0F9HN84F5.jpg"},
 ];
