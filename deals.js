@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"In stock Amazon business",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B07HN89TDM",img:"img/B07HN89TDM.jpg"},
 {t:"RevFit Pilates Reformer Boards",c:"Home",e:"🏠",n:"Use code AU1HC4BC",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GDFTZW73",img:"img/B0GDFTZW73.jpg"},
 {t:"AARDWO Beaded Plant Kits",c:"Home",e:"🏠",n:"50% off with code DD6YJDB9",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HGQPKG9Z",img:"img/B0HGQPKG9Z.jpg"},
 {t:"Ceramic Christmas Village Sets",c:"Home",e:"🎄",n:"Use code B5TLYR9W",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DHS46ZZB",img:"img/B0DHS46ZZB.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Berkshire Reversible Microfiber Comforter Sets",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GGHJ44VW",img:"img/B0GGHJ44VW.jpg"},
 {t:"Apple 3-in-1 Wireless Charging Stations (Silver)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F9PDBDSS",img:"img/B0F9PDBDSS.jpg"},
 {t:"Milk Makeup Line + Fill Lip Liner and Lip Color",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H3LX86Z6",img:"img/B0H3LX86Z6.jpg"},
-{t:"Vest Pants Suits",c:"Fashion",e:"👗",n:"50% off with code R6GO5YAT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DJW6TG1P"},
 ];
