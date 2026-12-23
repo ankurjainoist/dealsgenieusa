@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Jolly Chef Plastic Cups with Lids",c:"Home",e:"🏠",n:"Use code 7K8TLZ2S",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DZMTCKTC",img:"img/B0DZMTCKTC.jpg"},
 {t:"Snow Brush and Ice Scraper",c:"Home",e:"🏠",n:"50% off with code PHEQOZOD",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FP2MFC9S",img:"img/B0FP2MFC9S.jpg"},
 {t:"Silicone Solid Turner Spatulas",c:"Home",e:"🏠",n:"50% off with code EUGKGHNH",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CPWCHYCH",img:"img/B0CPWCHYCH.jpg"},
 {t:"14-Piece Black Kitchen Knife Block Set with Built-In Sharpener",c:"Kitchen",e:"🍳",n:"45% off with code 41FQ6OQQ",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FXX4Q21N",img:"img/B0FXX4Q21N.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Ralph Lauren Polo Eau de Toilette - Woody Spicy Cologne for Men",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C9KPBSV2",img:"img/B0C9KPBSV2.jpg"},
 {t:"True Wireless in-Ear Bluetooth",c:"Electronics",e:"🔌",n:"50% off with code 4NPJ4V0T",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9Y2JXZN",img:"img/B0H9Y2JXZN.jpg"},
 {t:"Billie Eilish No. 2 Perfumes",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FC469PC7",img:"img/B0FC469PC7.jpg"},
-{t:"Light Therapy Sun Lamp",c:"Health",e:"💊",n:"Use code U83ENG3V",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GY8V6CR3",img:"img/B0GY8V6CR3.jpg"},
 ];
