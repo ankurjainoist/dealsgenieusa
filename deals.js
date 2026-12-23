@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"UKVOA Retinol Neck & Face Creams",c:"Beauty",e:"💄",n:"63% off with code 1S7UX5ZZ",dt:"Dec 22",l:"https://www.amazon.com/dp/B0H487CK1H",img:"img/B0H487CK1H.jpg"},
 {t:"Gaiam Kids Peanut Ball Chairs",c:"Kids",e:"🎨",dt:"Dec 22",l:"https://www.amazon.com/dp/B0CJGWH5BB",img:"img/B0CJGWH5BB.jpg"},
 {t:"Prime Wooden Cooking Utensils",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FD7G48D4",img:"img/B0FD7G48D4.jpg"},
 {t:"120FT RGB LED Outdoor Lights",c:"Home",e:"🏠",n:"Use code K3DRQHI0",dt:"Dec 22",l:"https://www.amazon.com/dp/B0FFH78T8X",img:"img/B0FFH78T8X.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Shark SpeedStyle Pro Ionic Hair Dryer, Scalp Shield, Curly-Coily, HD732",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DDZ87H4P",img:"img/B0DDZ87H4P.jpg"},
 {t:"Owala FreeSip Stainless Steel Water Bottle 32 oz Sweet Talk",c:"Kitchen",e:"🍳",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HD8THRRT",img:"img/B0HD8THRRT.jpg"},
 {t:"Marshall Acton III Bluetooth Home Speaker - Cream",c:"Electronics",e:"🔌",dt:"Dec 19",l:"https://www.amazon.com/dp/B0BBYF2SXX",img:"img/B0BBYF2SXX.jpg"},
-{t:"Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CTJ8BSWN",img:"img/B0CTJ8BSWN.jpg"},
 ];
