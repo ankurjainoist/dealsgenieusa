@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Memory Foam Insoles--2 Pairs",c:"Home",e:"🏠",n:"50% off with code RV4DBHIF",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HHJD5TMC",img:"img/B0HHJD5TMC.jpg"},
 {t:"Fanttik Electric Screwdrivers",c:"Tools",e:"🔧",n:"Use code NPNI1H6Z",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CQX9ZFKF",img:"img/B0CQX9ZFKF.jpg"},
 {t:"Winter Snow Boots",c:"Home",e:"🏠",n:"37% off with code 4VX6FOWB",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FQN1CKRF",img:"img/B0FQN1CKRF.jpg"},
 {t:"LEGO Kpop Demon Hunters Derpy Tiger and Sussie Bird 72537",c:"Toys",e:"🧸",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GDRDWR16",img:"img/B0GDRDWR16.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"SMINDER Microfiber Car Drying Towels",c:"Auto",e:"🚗",n:"50% off with code XDV9AQ3X",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GTV36KV7",img:"img/B0GTV36KV7.jpg"},
 {t:"The Elf on the Shelf Harry Potter Hogwarts Great Hall Pop-Up Prop Set",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GMKYSBQY",img:"img/B0GMKYSBQY.jpg"},
 {t:"Bezgar RC Boats (Red)",c:"Home",e:"🏠",n:"40% off with code H1Q9QVRR",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DBLFXX37",img:"img/B0DBLFXX37.jpg"},
-{t:"KUZARO Pedal Resistance Bands",c:"Home",e:"🏠",n:"Use code 7F41AG2J",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FZG3NSBL",img:"img/B0FZG3NSBL.jpg"},
 ];
