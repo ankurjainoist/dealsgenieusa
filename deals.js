@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Women Knit Slouchy Beanie Chunky Baggy Hat with Faux Fur Pompom Winter Soft Warm Ski Cap",c:"Fashion",e:"👗",dt:"Dec 23",l:"https://www.amazon.com/dp/B07FQDTS96",img:"img/B07FQDTS96.jpg"},
 {t:"DHC Astaxanthin Collagen All-in-One Gel, Brightening Daytime Facial Moisturizer, Lightweight, Toning",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B00IX6ASN2",img:"img/B00IX6ASN2.jpg"},
 {t:"Shameless Snacks So Cool Cola Bottle Gummy Candy & Fruit Snacks - Keto",c:"Grocery",e:"🛒",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FS6HDKSN",img:"img/B0FS6HDKSN.jpg"},
 {t:"Bentgo Modern Adult Bento Lunch Box with 3-4 Compartments",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B08R6BTL4W",img:"img/B08R6BTL4W.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Charlotte Tilbury Beauty Light Wand Liquid Highlighter Makeup - Soft-Focus Highlighter & Blush for Cheeks -",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H4SCGNRJ",img:"img/B0H4SCGNRJ.jpg"},
 {t:"Lip Gloss Making Kits",c:"Home",e:"🏠",n:"Use code OHLF1YIP",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DQXRFS3C",img:"img/B0DQXRFS3C.jpg"},
 {t:"WD_Black 1TB C50 Storage Expansion Card, Officially Licensed for Xbox – Quick Resume, Plug & Play, NVMe SSD",c:"Games",e:"🎮",dt:"Dec 19",l:"https://www.amazon.com/dp/B0C44XVWCH",img:"img/B0C44XVWCH.jpg"},
-{t:"The North Face Osito Fleece Jackets",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0CMRZNP49",img:"img/B0CMRZNP49.jpg"},
 ];
