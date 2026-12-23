@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hsility Bluetooth Headsets with Mic",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HSTXP8VB",img:"img/B0HSTXP8VB.jpg"},
 {t:"FINENUT Silicone Cooking Spoons",c:"Home",e:"🏠",n:"45% off with code QRAUBQYV",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GVDDW32G",img:"img/B0GVDDW32G.jpg"},
 {t:"CINCOM Leg Massagers with Heat",c:"Health",e:"💊",n:"Use code VK03UAUW",dt:"Dec 23",l:"https://www.amazon.com/dp/B08CXN8QF2",img:"img/B08CXN8QF2.jpg"},
 {t:"Satechi 5-in-1 USB-C Hubs",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H5NKZQ4R",img:"img/B0H5NKZQ4R.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Pastel Scalloped Bulletin Board Borders",c:"Home",e:"🏠",n:"Use code NSQWVEMM",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQ6PKLYL",img:"img/B0FQ6PKLYL.jpg"},
 {t:"Sharpie S-Note Highlighters",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GP8QMQG7",img:"img/B0GP8QMQG7.jpg"},
 {t:"Digital & disk restocked",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FRGMYJMG",img:"img/B0FRGMYJMG.jpg"},
-{t:"Kids Instant Print Cameras (Pink)",c:"Electronics",e:"🔌",n:"Use code 364MQ7FJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HFWYQ8RD",img:"img/B0HFWYQ8RD.jpg"},
 ];
