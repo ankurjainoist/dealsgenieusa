@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Gears Building Toy Sets",c:"Toys",e:"🧸",n:"Use code EFSM9NLV",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GL81LP91",img:"img/B0GL81LP91.jpg"},
 {t:"Drunk Elephant Sili Whipped Body Lotion - 240 ml/8 fl oz - Rich Daily Moisturizing Lotion - Clean Clinical",c:"Beauty",e:"💄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0B6QB12XK",img:"img/B0B6QB12XK.jpg"},
 {t:"The Honest Company Diapers, Club Box, All the Alpacas, Size 1, 78 Count",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CKV2ZL1Y",img:"img/B0CKV2ZL1Y.jpg"},
 {t:"CITTA Christmas Gift for Couples, Mr & Mrs Apron Set, Bridal Shower Gifts",c:"Home",e:"🎄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0BFBLZZNG",img:"img/B0BFBLZZNG.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MulWark 63-Piece Impact Driver Bit Sets",c:"Tools",e:"🔧",n:"Use code EQQD3ICZ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GL89Y3ZM",img:"img/B0GL89Y3ZM.jpg"},
 {t:"LEXA 12 inch Handcrafted Bamboo Serving Plates, Set of 4 Spun Bamboo Platters for Snacks, Tea, Coffee",c:"Grocery",e:"🛒",dt:"Dec 19",l:"https://www.amazon.com/dp/B0G44VNC48",img:"img/B0G44VNC48.jpg"},
 {t:"Fshyos Portable Folding Stools",c:"Home",e:"🏠",n:"40% off with code 61DWG5LW",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HS11GWL4",img:"img/B0HS11GWL4.jpg"},
-{t:"Educational Insights Hot Dots Kindergarten Reading Set",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B00GFCHMIK",img:"img/B00GFCHMIK.jpg"},
 ];
