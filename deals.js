@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Chefman Everything Warmer Electric Warming Tray, 20” x 16” Modular Expanding Design, Graphene Full-Surface",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G4XMH74C",img:"img/B0G4XMH74C.jpg"},
 {t:"Luggage Sets 3 Piece Hardshell (Grey)",c:"Home",e:"🏠",n:"Use code TY91AVMK",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GQ6326XL",img:"img/B0GQ6326XL.jpg"},
 {t:"Foldable Wireless Charging Stations",c:"Home",e:"🏠",n:"Use code GHBSLQ4M",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DSJ2PW59",img:"img/B0DSJ2PW59.jpg"},
 {t:"Champion Foam Bat & Baseball Sets (Red/Black)",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G4VBHLG6",img:"img/B0G4VBHLG6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Horizon Group USA Slimygloop Gelli Gels, Hershey",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H9M8V3NM",img:"img/B0H9M8V3NM.jpg"},
 {t:"80 Inch LED Display Screens",c:"Home",e:"🏠",n:"Use code TI0AB88Q",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F6C246W9",img:"img/B0F6C246W9.jpg"},
 {t:"Annie & Mia Egg Cookers",c:"Home",e:"🏠",n:"Use code 202612DEAL30",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DP2MN5XT",img:"img/B0DP2MN5XT.jpg"},
-{t:"Qundicy Convertible Corduroy Sofas",c:"Home",e:"🏠",n:"40% off with code CGS7E1HK",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GG8ZCLG1",img:"img/B0GG8ZCLG1.jpg"},
 ];
