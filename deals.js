@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Polaris Snowmobile Accessories",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B01D50HWWU",img:"img/B01D50HWWU.jpg"},
 {t:"Pfaltzgraff Mirage Frost 42-Piece 18/0 Flatware Set & Caddy",c:"Home",e:"🏠",dt:"Dec 22",l:"https://www.amazon.com/dp/B0BLFP4DMX",img:"img/B0BLFP4DMX.jpg"},
 {t:"GEMBED Summer Cooling Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 22",l:"https://www.amazon.com/dp/B0GGBH6N81",img:"img/B0GGBH6N81.jpg"},
 {t:"LC-dolida Bluetooth Sleep Masks",c:"Electronics",e:"🔌",n:"50% off with code 2WH0NO10",dt:"Dec 22",l:"https://www.amazon.com/dp/B0HFVTKXN9",img:"img/B0HFVTKXN9.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Cozy Bliss Leopard Print Throw Blankets",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0D632WS9J",img:"img/B0D632WS9J.jpg"},
 {t:"Fair Harbor The Anchor –– Men’s Swimsuits with BreezeKnit Liner, 8-inch Inseam –– Anti- Chafe, Performance",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0F9HN84F5",img:"img/B0F9HN84F5.jpg"},
 {t:"Tydse Rechargeable Hand Warmers",c:"Home",e:"🏠",n:"Clip the 40% coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DG91RWW1",img:"img/B0DG91RWW1.jpg"},
-{t:"11 Inch Android Tablets with Keyboard",c:"Home",e:"🏠",n:"Use code QOEQVMD5",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HDSCJ7QC",img:"img/B0HDSCJ7QC.jpg"},
 ];
