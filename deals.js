@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AARDWO Beaded Plant Kits",c:"Home",e:"🏠",n:"50% off with code DD6YJDB9",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HGQPKG9Z",img:"img/B0HGQPKG9Z.jpg"},
 {t:"Ceramic Christmas Village Sets",c:"Home",e:"🎄",n:"Use code B5TLYR9W",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DHS46ZZB",img:"img/B0DHS46ZZB.jpg"},
 {t:"Rechargeable Waterproof Shower Lamps",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GHPVHY1Q",img:"img/B0GHPVHY1Q.jpg"},
 {t:"Aegend Kids Swim Goggles",c:"Kids",e:"🎨",n:"Use code RWKJ3DDX",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G2L178NR",img:"img/B0G2L178NR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Milk Makeup Line + Fill Lip Liner and Lip Color",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H3LX86Z6",img:"img/B0H3LX86Z6.jpg"},
 {t:"Vest Pants Suits",c:"Fashion",e:"👗",n:"50% off with code R6GO5YAT",dt:"Dec 19",l:"https://www.amazon.com/dp/B0DJW6TG1P"},
 {t:"2 Piece Sets for Women Matching Lounge Spring Summer Outfits Casual",c:"Fashion",e:"👗",n:"69% off with code F16AJMHJ",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HLNWMQPX"},
-{t:"2 Piece Striped Short Lounge Set",c:"Home",e:"🏠",n:"Use code MW7HX27O",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HGFWCF9Y"},
 ];
