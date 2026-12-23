@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Wooden Tree Trivets",c:"Home",e:"🏠",n:"Use code AXGP6KF5",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DM823WBT",img:"img/B0DM823WBT.jpg"},
 {t:"2 Pack Large White Ceramic Vase Set 10.8 Inch Zen Style Vase",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H7J88RCT",img:"img/B0H7J88RCT.jpg"},
 {t:"C4 Cherry Popsicle Energy Drinks",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CQRVCSXL",img:"img/B0CQRVCSXL.jpg"},
 {t:"PDP Afterglow Wireless RGB Gaming Controller for Nintendo Switch 2, Lite",c:"Games",e:"🎮",dt:"Dec 23",l:"https://www.amazon.com/dp/B07VFCJHFQ",img:"img/B07VFCJHFQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CLIF BAR Protein Energy Bars, Variety Pack, 4 Flavors, 12ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DWHQ3F39",img:"img/B0DWHQ3F39.jpg"},
 {t:"Blink Outdoor XR+ — Extended Range Wireless Outdoor 4 Camera with 10x security coverage powered by Blinks",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GGDF1M6P",img:"img/B0GGDF1M6P.jpg"},
 {t:"3 Tier Bamboo Bookshelves with LED Lights",c:"Home",e:"🏠",n:"Use code 0UKHELPU",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GSVTRHDN",img:"img/B0GSVTRHDN.jpg"},
-{t:"Milk Makeup Pore ECLIPse Mattifying Primer – Blurs Pores, Controls Shine + Holds Makeup for Up to 12 Hours –",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GDW4X6LL",img:"img/B0GDW4X6LL.jpg"},
 ];
