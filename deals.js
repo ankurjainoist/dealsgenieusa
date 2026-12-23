@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Energizer Find Me Keychain Light, Apple Find My Bluetooth Tracker, Black",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GH93LK8V",img:"img/B0GH93LK8V.jpg"},
 {t:"M&LD Foam Dart Blasters",c:"Home",e:"🏠",n:"40% off with code D84YO8EW",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DD3PDDLS",img:"img/B0DD3PDDLS.jpg"},
 {t:"Kiara Sky Clear Dip Powders",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B08T65DZ3N",img:"img/B08T65DZ3N.jpg"},
 {t:"Silver Buffalo Disney Lilo and Stitch Coconut, Milk Carton Bottle, 16.2oz",c:"Kitchen",e:"🍳",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CM51XGQD",img:"img/B0CM51XGQD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Seventh Generation Disinfecting Wipes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B01GJKFKTK",img:"img/B01GJKFKTK.jpg"},
 {t:"Hasbro Games Junior Collection (Amazon Exclusive) - Nintendo Switch 2",c:"Games",e:"🎮",dt:"Dec 19",l:"https://www.amazon.com/dp/B0H6H1RPRM",img:"img/B0H6H1RPRM.jpg"},
 {t:"Baby Snowsuit for Boys Girls, Bear Ear Hooded Winter Romper, 0-3Y",c:"Baby",e:"👶",n:"Use code KX3C8FZ0",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FDVHRJ1Z",img:"img/B0FDVHRJ1Z.jpg"},
-{t:"Slushie Machine for Home, Ice Cream Maker, 6 Presets, Black, 1 Pack",c:"Beauty",e:"💄",n:"Use code 9YVSJ215",dt:"Dec 19",l:"https://www.amazon.com/dp/B0HJDNGP6D",img:"img/B0HJDNGP6D.jpg"},
 ];
