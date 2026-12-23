@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"USB Heated MoUse Pads",c:"Home",e:"🏠",n:"Use code 75K7H5GH",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HQMTQYMW",img:"img/B0HQMTQYMW.jpg"},
 {t:"SIUQ 100 Pack 16 oz Christmas Disposable Coffee Cups with Lids, Xmas Cups",c:"Kitchen",e:"🎄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DBQ5GSYH",img:"img/B0DBQ5GSYH.jpg"},
 {t:"2 Tier Bathroom Counter Shelves",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HDRW9HMT",img:"img/B0HDRW9HMT.jpg"},
 {t:"Crocs Classic Clogs",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0BX7HPWTK",img:"img/B0BX7HPWTK.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"TruSkin Vitamin C Serums",c:"Beauty",e:"💄",dt:"Dec 19",l:"https://www.amazon.com/dp/B01EKUBU5Y",img:"img/B01EKUBU5Y.jpg"},
 {t:"Pibkay Vehicle Repair Kits",c:"Home",e:"🏠",n:"Use code D45XW1PF",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FQN9RT88",img:"img/B0FQN9RT88.jpg"},
 {t:"PSVR2 Headset Protective Covers",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 19",l:"https://www.amazon.com/dp/B0FV4NWDKC",img:"img/B0FV4NWDKC.jpg"},
-{t:"Monopoly: A Court of Thorns and Roses Special Edition Board Game for Adults, Officially Licensed, Ages 17+",c:"Home",e:"🏠",dt:"Dec 19",l:"https://www.amazon.com/dp/B0GK2MJZD7",img:"img/B0GK2MJZD7.jpg"},
 ];
