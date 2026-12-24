@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Digital Indoor TV Antennas",c:"Home",e:"🏠",n:"Use code ISLXRBQF",dt:"Dec 24",l:"https://www.amazon.com/dp/B0D5MDBVD3",img:"img/B0D5MDBVD3.jpg"},
 {t:"Zegerid OTC Heartburn Relief, Omeprazole 20mg + Bicarbonate, 42 Ct",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 24",l:"https://www.amazon.com/dp/B0033AGVBG",img:"img/B0033AGVBG.jpg"},
 {t:"Travel Jewelry Organizer Cases",c:"Fashion",e:"👗",dt:"Dec 24",l:"https://www.amazon.com/dp/B081DN9XDN",img:"img/B081DN9XDN.jpg"},
 {t:"iRobot Roomba 105 Vac Robot Vacuum with Charging Base",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DX6KZR9T",img:"img/B0DX6KZR9T.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Colibri Butane Refill Cans",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B00A8MRW2E",img:"img/B00A8MRW2E.jpg"},
 {t:"Musical Toddler Ball Drop Montessori Toy",c:"Baby",e:"👶",n:"50% off with code XR04GR4B",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F5W5R4TM",img:"img/B0F5W5R4TM.jpg"},
 {t:"Christmas Throw Blanket for Couch",c:"Home",e:"🎄",n:"60% off with code UBES1SK1",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CBNBZGQK",img:"img/B0CBNBZGQK.jpg"},
-{t:"Smart Watch for Women, Bluetooth Calling, Alexa built-in, iOS Android",c:"Electronics",e:"🔌",n:"60% off with code 0U5DDM65",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GL21PPL3",img:"img/B0GL21PPL3.jpg"},
 ];
