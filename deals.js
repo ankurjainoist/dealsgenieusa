@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"myQ Smart Garage Door Video Keypad 2K with Wide-Angle Camera,Customizable PIN CODEs,and Smartphone Control",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GVFJ4BS8",img:"img/B0GVFJ4BS8.jpg"},
 {t:"Billie Eilish Eau de Parfum Perfume for Women",c:"Beauty",e:"💄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FYS332D1",img:"img/B0FYS332D1.jpg"},
 {t:"Deli Electric Pencil Sharpeners",c:"Kids",e:"🎨",n:"40% off with code DNJZO99U",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GFTB8J53",img:"img/B0GFTB8J53.jpg"},
 {t:"First Aid Beauty KP Bump Eraser Body Scrub, 10% AHA Body Exfoliator",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GSWZ96FS",img:"img/B0GSWZ96FS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CRAFTSMAN CMXEVBE175909 Gallon 4.25 Peak HP Wet Dry Shop Vacuum",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B07BZSZLBM",img:"img/B07BZSZLBM.jpg"},
 {t:"POSADINA Beaded Stone Phone Charms",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HJCVVRCV",img:"img/B0HJCVVRCV.jpg"},
 {t:"VAVA Night Lights for Kids",c:"Kids",e:"🎨",n:"61% off with code JSL5UYFR",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HSNWKRHK",img:"img/B0HSNWKRHK.jpg"},
-{t:"ALFHEIM Coffee Hair Care Sets",c:"Beauty",e:"💄",n:"Use code 5R72YSZY",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DZ2D2DQY",img:"img/B0DZ2D2DQY.jpg"},
 ];
