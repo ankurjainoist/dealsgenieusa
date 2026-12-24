@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"M&G Whiteboard Rolls",c:"Home",e:"🏠",n:"50% off with code D3V3ZOW1",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FGDDNHK4",img:"img/B0FGDDNHK4.jpg"},
 {t:"Baby Rattles Toys (0-6 Months)",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DJNV23JH",img:"img/B0DJNV23JH.jpg"},
 {t:"Swig Life Insulated Mega Mugs",c:"Kitchen",e:"🍳",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GJ78HG8R",img:"img/B0GJ78HG8R.jpg"},
 {t:"Norton 360 with LifeLock Select, 10 Devices, 1 Yr [Subscribescription]",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DN318QCW",img:"img/B0DN318QCW.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"KIRUNDO Cardigan Sweaters for Women 2026 Fall Knit Jackets",c:"Fashion",e:"👗",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DBPSF545",img:"img/B0DBPSF545.jpg"},
 {t:"Red Light Therapy for Face, 6 in 1 LED Light Therapy Eye Equipment for Skin,Face Wand with Facial Massager",c:"Health",e:"💊",n:"50% off with code 0UYE50NW",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CY2BC366",img:"img/B0CY2BC366.jpg"},
 {t:"Military Helicopter Building Block Sets",c:"Home",e:"🏠",n:"50% off with code BFBZQT45",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GX5XYC6M",img:"img/B0GX5XYC6M.jpg"},
-{t:"Snow Sleds",c:"Home",e:"🏠",n:"Use code DE5LB0EF",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HW25W2PZ",img:"img/B0HW25W2PZ.jpg"},
 ];
