@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Lab Syringes 3ml 23G (100-Pack)",c:"Home",e:"🏠",n:"44% off with code 40IIKLT0",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HKWH3PPB",img:"img/B0HKWH3PPB.jpg"},
 {t:"68 PCS Food Storage Containers with Lids",c:"Home",e:"🏠",n:"Use code 8FIXWKSF",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H3TNNC5Y",img:"img/B0H3TNNC5Y.jpg"},
 {t:"Facial Neck Massagers (Red)",c:"Health",e:"💊",n:"Use code ISFCYY2X",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HVJR1G8R",img:"img/B0HVJR1G8R.jpg"},
 {t:"LOVEVOOK Puffer Laptop Backpack for Women, Fits 15.6 inch Laptop",c:"Electronics",e:"🔌",n:"Use code 9IE2BW87",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HMBSK2KS",img:"img/B0HMBSK2KS.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Lemme Creatine Monohydrate Gummies, Blue Raspberry (60 Gummies)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H1NS5Y6R",img:"img/B0H1NS5Y6R.jpg"},
 {t:"Primal Hatch Megalodon Hatching Shark Egg Interactive Toy",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GHBKG64Q",img:"img/B0GHBKG64Q.jpg"},
 {t:"STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Rouge Bows",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HJB42Q2X",img:"img/B0HJB42Q2X.jpg"},
-{t:"Mini Brands Mini Masterpieces Advent Calendar Series 1 By ZURU",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GCGSPB8K",img:"img/B0GCGSPB8K.jpg"},
 ];
