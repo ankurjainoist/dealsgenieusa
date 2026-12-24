@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Stens Air Filters",c:"Home",e:"🏠",n:"Coupon: 46% off",dt:"Dec 24",l:"https://www.amazon.com/dp/B00RYA8XQM",img:"img/B00RYA8XQM.jpg"},
 {t:"Keep Shining Crystal Wall Sconces",c:"Home",e:"🏠",n:"Use code EN1S5LXT",dt:"Dec 24",l:"https://www.amazon.com/dp/B0FLY1FZBR",img:"img/B0FLY1FZBR.jpg"},
 {t:"Steel Tongue Drums (Malachite)",c:"Home",e:"🏠",n:"50% off with code 4RCJSGHB",dt:"Dec 24",l:"https://www.amazon.com/dp/B09QG82QCF",img:"img/B09QG82QCF.jpg"},
 {t:"SOLIOM S600 Solar Security Cameras",c:"Electronics",e:"🔌",n:"50% off with code DML5WFFQ",dt:"Dec 24",l:"https://www.amazon.com/dp/B09V2JG9G1",img:"img/B09V2JG9G1.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Baby Soft Stuffed Animal Toys with Multi Textures,Rattle,Crinkle, Green",c:"Baby",e:"👶",n:"45% off with code UJWIE9N5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BKKVP55P",img:"img/B0BKKVP55P.jpg"},
 {t:"Platform Heels for Women Block Chunky High Heeled Open Toe Sandals",c:"Fashion",e:"👗",n:"50% off with code SDXTKUYA",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2BZ57HP",img:"img/B0G2BZ57HP.jpg"},
 {t:"Eureka Upright Vacuum Cleaners, PowerSpeed Lightweight, NEU280",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B08MF9HQVX",img:"img/B08MF9HQVX.jpg"},
-{t:"Checkered Nylon Wristlet Wallets for Women RFID Blocking Purse With Credit Card Holder & Crossbody Strap",c:"Fashion",e:"👗",n:"50% off with code 09EP1MEP",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FCG3LH1D",img:"img/B0FCG3LH1D.jpg"},
 ];
