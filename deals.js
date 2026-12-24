@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"WOOMADA Velvet Jewelry Organizers",c:"Fashion",e:"👗",n:"50% off with code G9UEK2AP",dt:"Dec 24",l:"https://www.amazon.com/dp/B0HCC8BBD1",img:"img/B0HCC8BBD1.jpg"},
 {t:"Spindrift Sparkling Water, 4 Flavor Variety Pack, Made with Real Squeezed Fruit, 12 Fl Oz (Pack of 20)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 24",l:"https://www.amazon.com/dp/B07FCQKZ4F",img:"img/B07FCQKZ4F.jpg"},
 {t:"Mud Pie Reactive Tree Platters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 24",l:"https://www.amazon.com/dp/B0H4MJ9N7S",img:"img/B0H4MJ9N7S.jpg"},
 {t:"Hiwawind Magnetic Building Blocks",c:"Toys",e:"🧸",n:"44% off with code XJC495WU",dt:"Dec 24",l:"https://www.amazon.com/dp/B0GTVMY6BQ",img:"img/B0GTVMY6BQ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Mens Fleece Hoodies Pullover Athletic Hooded Sweatshirt for Men",c:"Fashion",e:"👗",n:"44% off with code 529SPW6U",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FMJK612D",img:"img/B0FMJK612D.jpg"},
 {t:"Full Body Bath Pillow for Tub Luxury Bathtub Cushion Christmas Gifts",c:"Home",e:"🎄",n:"50% off with code BP50OFF",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CDL1CBW9",img:"img/B0CDL1CBW9.jpg"},
 {t:"WGHNXT Memory Foam Seat Cushions",c:"Home",e:"🏠",n:"50% off with code IWV73OI6",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GYWBWY9W",img:"img/B0GYWBWY9W.jpg"},
-{t:"Scalloped Non-Slip Kitchen Rugs for Floor, 1-2pcs",c:"Kitchen",e:"🍳",n:"50% off with code RJ76EFMS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H32V9CPC",img:"img/B0H32V9CPC.jpg"},
 ];
