@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Starlink Mini Hard Cases",c:"Home",e:"🏠",n:"Use code SMY89H82",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GWZPBG25",img:"img/B0GWZPBG25.jpg"},
 {t:"Giant Valentine Stationery Sets",c:"Home",e:"🏠",n:"Coupon: 50% off",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HJZNKQTG",img:"img/B0HJZNKQTG.jpg"},
 {t:"Baseus MagSafe Power Banks",c:"Home",e:"🏠",n:"Use code 2UEWKEJK",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G474J6GD",img:"img/B0G474J6GD.jpg"},
 {t:"myQ Smart Garage Door Video Keypad 2K with Wide-Angle Camera,Customizable PIN CODEs,and Smartphone Control",c:"Electronics",e:"🔌",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GVFJ4BS8",img:"img/B0GVFJ4BS8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"2-Pack 5-Tier Metal Storage Shelves, 18.4 inx12.6 inx57.4 in, Black",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DPBW3G4G",img:"img/B0DPBW3G4G.jpg"},
 {t:"Fit King Compression Recovery Boots",c:"Health",e:"💊",n:"57% off with code ECUWHWX5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G19XP9MX",img:"img/B0G19XP9MX.jpg"},
 {t:"Spigen MagSafe Wireless Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DLY22NB1",img:"img/B0DLY22NB1.jpg"},
-{t:"CRAFTSMAN CMXEVBE175909 Gallon 4.25 Peak HP Wet Dry Shop Vacuum",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B07BZSZLBM",img:"img/B07BZSZLBM.jpg"},
 ];
