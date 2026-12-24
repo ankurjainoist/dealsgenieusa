@@ -276,16 +276,16 @@ function makeFallbackEl(store) {
   return wrap;
 }
 
-// Detect true store from title first if mismatched
 function displayStore(d) {
   const t = (d.t || '').toLowerCase();
-  if (/myntra/.test(t)) return 'Myntra';
-  if (/flipkart/.test(t)) return 'Flipkart';
-  if (/ajio/.test(t)) return 'Ajio';
-  if (/meesho/.test(t)) return 'Meesho';
-  if (/nykaa/.test(t)) return 'Nykaa';
-  if (/wondergifts/.test(t)) return 'Wondergifts';
-  if (/amazon/.test(t)) return 'Amazon';
+  const l = (d.l || '').toLowerCase();
+  if (/myntra|myntr\.it|tokyo\s*talkies/.test(t) || /myntr\.it|myntra\.com/.test(l)) return 'Myntra';
+  if (/flipkart|fkrt\.|fktr\./.test(t) || /fkrt\.|flipkart\.com/.test(l)) return 'Flipkart';
+  if (/ajio|ajiio/.test(t) || /ajio\.com|ajiio\.in/.test(l)) return 'Ajio';
+  if (/meesho/.test(t) || /meesho\.com/.test(l)) return 'Meesho';
+  if (/nykaa/.test(t) || /nykaa\.com/.test(l)) return 'Nykaa';
+  if (/wondergifts/.test(t) || /wondergifts/.test(l)) return 'Wondergifts';
+  if (/amazon|amzn\./.test(t) || /amazon\.in|amzn\./.test(l)) return 'Amazon';
   return d.s || 'Deal';
 }
 
@@ -359,7 +359,6 @@ function render() {
     const card = document.createElement('article');
     card.className = 'card';
 
-    // Thumbnail (safe DOM creation — fixes broken "> bug)
     const thumb = document.createElement('div');
     thumb.className = 'thumb';
     if (d.img) {
@@ -390,19 +389,20 @@ function render() {
     thumb.appendChild(wlBtn);
     card.appendChild(thumb);
 
-    // Meta line
     const meta = document.createElement('div');
     meta.className = 'cat-tag';
     meta.textContent = `${st} · ${d.c || 'Deals'}${d.dt ? ' · ' + d.dt : ''}`;
     card.appendChild(meta);
 
-    // Title
     const title = document.createElement('h3');
     title.className = 'title';
-    title.textContent = d.t || 'Check Deal';
+    let niceTitle = d.t || '';
+    if (/^(offer|store|deal)\s*(deal\s*)?#\d+/i.test(niceTitle) || /^flipkart\s*store\s*\d*/i.test(niceTitle)) {
+      niceTitle = `🔥 Limited-Time ${st} Loot Deal — Tap to Check Offer Price`;
+    }
+    title.textContent = niceTitle;
     card.appendChild(title);
 
-    // Prices
     if (d.p || d.m) {
       const pr = document.createElement('div');
       pr.className = 'prices';
@@ -411,7 +411,6 @@ function render() {
       card.appendChild(pr);
     }
 
-    // Coupon / Note
     if (d.cp) {
       const cb = document.createElement('button');
       cb.type = 'button'; cb.className = 'cp'; cb.textContent = '🎟 ' + d.cp;
@@ -423,20 +422,21 @@ function render() {
       card.appendChild(nt);
     }
 
-    // Multi-link chips inside same uniform card
     if (d.items && d.items.length >= 2) {
       const chips = document.createElement('div');
       chips.className = 'chips';
-      d.items.slice(0, 4).forEach(it => {
-        const a = document.createElement('a');
-        a.className = 'chip'; a.href = it.u; a.target = '_blank'; a.rel = 'nofollow sponsored noopener';
-        a.textContent = (it.t || 'Offer').replace(/\s*:\s*$/, '') + (it.p ? ' ' + it.p : '');
-        chips.appendChild(a);
-      });
+      d.items
+        .filter(it => !/join\s+and\s+share|near\s+and\s+dear|t\.me|telegram/i.test(it.t || ''))
+        .slice(0, 4)
+        .forEach(it => {
+          const a = document.createElement('a');
+          a.className = 'chip'; a.href = it.u; a.target = '_blank'; a.rel = 'nofollow sponsored noopener';
+          a.textContent = (it.t || 'Offer').replace(/\s*:\s*$/, '') + (it.p ? ' ' + it.p : '');
+          chips.appendChild(a);
+        });
       card.appendChild(chips);
     }
 
-    // Actions
     const acts = document.createElement('div');
     acts.className = 'acts';
     const buy = document.createElement('a');
@@ -444,7 +444,7 @@ function render() {
     buy.textContent = 'View offer ↗';
     const sh = document.createElement('button');
     sh.type = 'button'; sh.className = 'btn sh'; sh.textContent = '↗'; sh.title = 'Share on WhatsApp';
-    sh.onclick = () => open('https://wa.me/?text=' + encodeURIComponent(`🔥 ${d.t}${d.p ? '\n💰 ' + d.p : ''}${d.d ? ' (' + d.d + ')' : ''}\n🛒 ${d.l}`), '_blank');
+    sh.onclick = () => open('https://wa.me/?text=' + encodeURIComponent(`🔥 ${niceTitle}${d.p ? '\n💰 ' + d.p : ''}${d.d ? ' (' + d.d + ')' : ''}\n🛒 ${d.l}`), '_blank');
     acts.appendChild(buy); acts.appendChild(sh);
     card.appendChild(acts);
 
