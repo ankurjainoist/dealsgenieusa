@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"COSTWAY 3.2Qt/3L Deep Fryer with Basket, Adjustable Temperature & Timer",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B08351TQC9",img:"img/B08351TQC9.jpg"},
 {t:"Mutant GEAAR Orange Rush",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0C7HHY88S",img:"img/B0C7HHY88S.jpg"},
 {t:"Kiara Sky Reflective Gel Polishes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B09S4WDL7K",img:"img/B09S4WDL7K.jpg"},
 {t:"Sage Green White Gold Balloon Garland Arch Kit",c:"Home",e:"🏠",n:"Use code X8K8TEKY",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FF2VS3Z6",img:"img/B0FF2VS3Z6.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Flamingo Glow Shave",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FHHZ43SH",img:"img/B0FHHZ43SH.jpg"},
 {t:"True Fresh Washing Machine Cleaner Tablets, Washer Cleaner, Deep Cleaning",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B08P3HF1H7",img:"img/B08P3HF1H7.jpg"},
 {t:"JBL Quantum Stream Wireless USB-C - Wireless Streaming Microphone - Black",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CW4PKBH9",img:"img/B0CW4PKBH9.jpg"},
-{t:"Smart Bird Feeder with Camera Solar, Auto Capture Bird Videos & Motion Detection, Birds Watching Camera",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CJY378QD",img:"img/B0CJY378QD.jpg"},
 ];
