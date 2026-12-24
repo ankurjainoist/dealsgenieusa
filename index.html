@@ -78,7 +78,6 @@ body{top:0!important}
 .cnt{font-size:.8rem;color:var(--muted);font-weight:600;white-space:nowrap}
 .sort{height:34px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.8rem;font-weight:700;outline:none;cursor:pointer}
 
-/* Uniform Equal-Size Grid */
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 @media(max-width:1080px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:780px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -210,14 +209,17 @@ function googleTranslateElementInit() {
 <script>document.write('<script src="deals.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
 <script>
 const RAW = window.DEALS || [];
-// Auto-deduplicate deals by normalized title + link
 const D = (function(){
   const seen = new Set(), out = [];
   for (const d of RAW) {
-    const keyT = String(d.t || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 60);
+    const rawT = String(d.t || '').trim();
+    const isGen = /^(offer|store|deal)\s*(deal\s*)?#\d+/i.test(rawT) || /^flipkart\s*store\s*\d*/i.test(rawT);
+    const keyC = d.canon ? 'c:' + d.canon : '';
+    const keyT = isGen ? 'g:' + (d.s || 'Deal') + ':' + (d.dt || '') : 't:' + rawT.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 60);
     const keyL = String(d.l || '').trim();
-    if ((keyT && seen.has('t:' + keyT)) || (keyL && seen.has('l:' + keyL))) continue;
-    if (keyT) seen.add('t:' + keyT);
+    if ((keyC && seen.has(keyC)) || (keyT && seen.has(keyT)) || (keyL && seen.has('l:' + keyL))) continue;
+    if (keyC) seen.add(keyC);
+    if (keyT) seen.add(keyT);
     if (keyL) seen.add('l:' + keyL);
     out.push(d);
   }
