@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134760","t":"Offer Deal #134760","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/WwcTP1w","img":"img/DG134760.jpg"},
 {"id":"DG134759","t":"Flat 50-60% Off On U.S Polo Assn Men Innerwear.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 24","l":"https://myntr.it/xsG3b04","items":[{"t":"Briefs :","u":"https://myntr.it/xsG3b04"},{"t":"Trunks :","u":"https://myntr.it/lxapMNS"}]},
 {"id":"DG134758","t":"Flat 50-60% Off On U.S Polo Assn Men Innerwear.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 24","l":"https://myntr.it/t9OpEUQ","items":[{"t":"Briefs :","u":"https://myntr.it/t9OpEUQ"},{"t":"Trunks :","u":"https://myntr.it/hA6iuM0"}]},
 {"id":"DG134757","t":"Khadi Pure Herbal Lavender Youth Hand Wash Soothing & Moisturizing at ₹134","c":"Deals","e":"🔥","s":"Amazon","p":"₹134","dt":"Dec 24","l":"https://bitli.in/rKZU36o","img":"img/DG134757.jpg"},
