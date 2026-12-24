@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Kiara Sky Reflective Gel Polishes",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B09S4WDL7K",img:"img/B09S4WDL7K.jpg"},
 {t:"Sage Green White Gold Balloon Garland Arch Kit",c:"Home",e:"🏠",n:"Use code X8K8TEKY",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FF2VS3Z6",img:"img/B0FF2VS3Z6.jpg"},
 {t:"Bovita Colostrum Powder Supplements",c:"Health",e:"💊",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GWKHLLB2",img:"img/B0GWKHLLB2.jpg"},
 {t:"Leaf Blower Cordless, Electric Leaf Blower with 2 Batteries \\",c:"Home",e:"🏠",n:"Use code ZUROXBY7",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HHDZBCQV",img:"img/B0HHDZBCQV.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"JBL Quantum Stream Wireless USB-C - Wireless Streaming Microphone - Black",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CW4PKBH9",img:"img/B0CW4PKBH9.jpg"},
 {t:"Smart Bird Feeder with Camera Solar, Auto Capture Bird Videos & Motion Detection, Birds Watching Camera",c:"Electronics",e:"🔌",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CJY378QD",img:"img/B0CJY378QD.jpg"},
 {t:"Baby Rattles & Teethers Sets",c:"Baby",e:"👶",n:"50% off with code TSG0HKVV",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HDSM9X2F",img:"img/B0HDSM9X2F.jpg"},
-{t:"Heavy Duty Tow Straps",c:"Home",e:"🏠",n:"40% off with code XY5JC0LP",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H69VS839",img:"img/B0H69VS839.jpg"},
 ];
