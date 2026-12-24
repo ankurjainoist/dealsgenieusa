@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Mud Pie Reactive Tree Platters",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 24",l:"https://www.amazon.com/dp/B0H4MJ9N7S",img:"img/B0H4MJ9N7S.jpg"},
 {t:"Hiwawind Magnetic Building Blocks",c:"Toys",e:"🧸",n:"44% off with code XJC495WU",dt:"Dec 24",l:"https://www.amazon.com/dp/B0GTVMY6BQ",img:"img/B0GTVMY6BQ.jpg"},
 {t:"Kids Metal Detectors",c:"Kids",e:"🎨",n:"Use code URAHW0T6",dt:"Dec 24",l:"https://www.amazon.com/dp/B0H97NN89J",img:"img/B0H97NN89J.jpg"},
 {t:"Baby Rattles & Teethers Sets",c:"Baby",e:"👶",n:"Use code RTM4XYVN",dt:"Dec 24",l:"https://www.amazon.com/dp/B0HDSVM9LZ",img:"img/B0HDSVM9LZ.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"WGHNXT Memory Foam Seat Cushions",c:"Home",e:"🏠",n:"50% off with code IWV73OI6",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GYWBWY9W",img:"img/B0GYWBWY9W.jpg"},
 {t:"Scalloped Non-Slip Kitchen Rugs for Floor, 1-2pcs",c:"Kitchen",e:"🍳",n:"50% off with code RJ76EFMS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H32V9CPC",img:"img/B0H32V9CPC.jpg"},
 {t:"MIHEAL UV LED Black Light Floodlights",c:"Home",e:"🏠",n:"Use code Z0CXW2N4",dt:"Dec 20",l:"https://www.amazon.com/dp/B09VXKNTQL",img:"img/B09VXKNTQL.jpg"},
-{t:"Disposable Forks and Spoons--150 or 300 Pcs",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GZT7J88V",img:"img/B0GZT7J88V.jpg"},
 ];
