@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134772","t":"Offer Deal #134772","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/s821X9e","img":"img/DG134772.jpg"},
 {"id":"DG134771","t":"Offer Deal #134771","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/L1cUgzm","img":"img/DG134771.jpg"},
 {"id":"DG134770","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 24","l":"https://fktr.in/UfqGw2A","img":"img/DG134770.jpg"},
 {"id":"DG134769","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 24","l":"https://fktr.in/xe5gllU","img":"img/DG134769.jpg"},
