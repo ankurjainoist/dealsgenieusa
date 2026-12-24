@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG7386","t":"Upto 90% Off On Tokyo Talkies + Extra 10% Off","c":"Deals","e":"🔥","s":"Deal","d":"Up to 90% OFF","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 24","l":"https://bittli.in/LUUmERRn","items":[{"t":"Dresses :","u":"https://bittli.in/LUUmERRn"},{"t":"Tops :","u":"https://bittli.in/ezfnEiuQ"},{"t":"Skirts :","u":"https://bittli.in/aDWdVsFC"},{"t":"Co-Ords :","u":"https://bittli.in/BkQzkgSZ"}]},
 {"id":"DG134756","t":"Store Deal #134756","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/AdjstyQ","img":"img/DG134756.jpg"},
 {"id":"DG134755","t":"Cello Opalware Glossy Dinner Set 27 Pieces","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 24","l":"https://myntr.it/cYGG337","img":"img/DG134755.jpg"},
 {"id":"DG134754","t":"Store Deal #134754","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/61f8Fdu","img":"img/DG134754.jpg"},
