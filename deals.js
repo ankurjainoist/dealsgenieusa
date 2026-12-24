@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Hi-Lyte K1000 Keto Electrolyte Powder, Raspberry Lemon, 50 Servings",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B07KDRL5ZD",img:"img/B07KDRL5ZD.jpg"},
 {t:"The Man Silicone Body Scrubbers",c:"Home",e:"🏠",n:"Use code BODYOFF9",dt:"Dec 23",l:"https://www.amazon.com/dp/B0BW7TBT9V",img:"img/B0BW7TBT9V.jpg"},
 {t:"Dual Arc USB Candle Lighters",c:"Home",e:"🏠",n:"Use code EO2LPP5I",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FMDYNG8T",img:"img/B0FMDYNG8T.jpg"},
 {t:"Berkshire Heated Reversible Throws",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FJ1M6HL5",img:"img/B0FJ1M6HL5.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"28 Pack Animal Building Blocks Set",c:"Toys",e:"🧸",n:"40% off with code ONIMVVCE",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BMVTCVP2",img:"img/B0BMVTCVP2.jpg"},
 {t:"Countertop Water Filtration System",c:"Home",e:"🏠",n:"35% off with code WSZYIA9T",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HP1KY5CQ",img:"img/B0HP1KY5CQ.jpg"},
 {t:"2 Pack Sonic Electric Toothbrush Sets",c:"Home",e:"🏠",n:"77% off with code HEY56FJ9",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HMWFNTK5",img:"img/B0HMWFNTK5.jpg"},
-{t:"Stove Gap Covers",c:"Home",e:"🏠",n:"50% off with code LSJ3RI1I",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H2CTCVMM",img:"img/B0H2CTCVMM.jpg"},
 ];
