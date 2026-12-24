@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134763","t":"Upto 90% Off On Tokyo Talkies + Extra 10% Off","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 90% OFF","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 24","l":"https://myntr.it/Tcqtdwb","items":[{"t":"Dresses :","u":"https://myntr.it/Tcqtdwb"},{"t":"Tops :","u":"https://myntr.it/l0cq16t"},{"t":"Skirts :","u":"https://myntr.it/un7TIPG"},{"t":"Co-Ords :","u":"https://myntr.it/agJLe7r"}]},
 {"id":"DG134762","t":"Offer Deal #134762","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/pVBWSjN","img":"img/DG134762.jpg"},
 {"id":"DG134761","t":"Flat 50-60% Off On U.S Polo Assn Men Innerwear.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 24","l":"https://myntr.it/Jbp86gH","items":[{"t":"Briefs :","u":"https://myntr.it/Jbp86gH"},{"t":"Trunks : Join and Share to your Near and Dear Ones","u":"https://myntr.it/md0KUti"}]},
 {"id":"DG134760","t":"Offer Deal #134760","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/WwcTP1w","img":"img/DG134760.jpg"},
