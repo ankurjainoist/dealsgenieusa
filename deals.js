@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Phomemo M20Pro Label Makers",c:"Home",e:"🏠",n:"Use code VZR6B9DB",dt:"Dec 24",l:"https://www.amazon.com/dp/B0HCYXS4SH",img:"img/B0HCYXS4SH.jpg"},
 {t:"ROSSO CAFFÈ Espresso Pods for Nespresso Original Machines, Variety Pack 120",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 24",l:"https://www.amazon.com/dp/B07RQHB4T8",img:"img/B07RQHB4T8.jpg"},
 {t:"Cozy Bliss Heated Blankets (Gray)",c:"Home",e:"🏠",n:"Use code QD0E5GHQ",dt:"Dec 24",l:"https://www.amazon.com/dp/B0H4T9P9Y1",img:"img/B0H4T9P9Y1.jpg"},
 {t:"The Grinch 2: Saving Christmas - PlayStation 5",c:"Games",e:"🎄",dt:"Dec 24",l:"https://www.amazon.com/dp/B0H5YGZW1R",img:"img/B0H5YGZW1R.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Leather Buckle Punk Hobo Clutch Purses Bags for Ladies",c:"Home",e:"🏠",n:"50% off with code BRV9M1UQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GHQ59DNB",img:"img/B0GHQ59DNB.jpg"},
 {t:"Cotton Underwear for Women High Waisted Stretch Briefs Full Coverage Soft Ladies Panties 4 Pack",c:"Fashion",e:"👗",n:"40% off with code LMN9KHU5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3GJYWCN",img:"img/B0H3GJYWCN.jpg"},
 {t:"Portable Jump Starters",c:"Home",e:"🏠",n:"Use code FKLRC8BX",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HP1562QT",img:"img/B0HP1562QT.jpg"},
-{t:"ENEPHE Wall Climbing RC Cars",c:"Auto",e:"🚗",n:"Use code WR2LCRVD",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H8S5SRCQ",img:"img/B0H8S5SRCQ.jpg"},
 ];
