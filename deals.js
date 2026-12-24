@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Leaf Blower Cordless, Electric Leaf Blower with 2 Batteries \\",c:"Home",e:"🏠",n:"Use code ZUROXBY7",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HHDZBCQV",img:"img/B0HHDZBCQV.jpg"},
 {t:"Lenovo Yoga 7i 2-in-1 Laptops",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HNVQ6NCG",img:"img/B0HNVQ6NCG.jpg"},
 {t:"Lab Syringes 3ml 23G (100-Pack)",c:"Home",e:"🏠",n:"44% off with code 40IIKLT0",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HKWH3PPB",img:"img/B0HKWH3PPB.jpg"},
 {t:"68 PCS Food Storage Containers with Lids",c:"Home",e:"🏠",n:"Use code 8FIXWKSF",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H3TNNC5Y",img:"img/B0H3TNNC5Y.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Heavy Duty Tow Straps",c:"Home",e:"🏠",n:"40% off with code XY5JC0LP",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H69VS839",img:"img/B0H69VS839.jpg"},
 {t:"Lewhoo Interchangeable Circular Knitting Needles",c:"Home",e:"🏠",n:"Clip the 50% coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FY34H2L8",img:"img/B0FY34H2L8.jpg"},
 {t:"Lemme Creatine Monohydrate Gummies, Blue Raspberry (60 Gummies)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H1NS5Y6R",img:"img/B0H1NS5Y6R.jpg"},
-{t:"Primal Hatch Megalodon Hatching Shark Egg Interactive Toy",c:"Toys",e:"🧸",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GHBKG64Q",img:"img/B0GHBKG64Q.jpg"},
 ];
