@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Electric BBQ Grill Brushes",c:"Kitchen",e:"🍳",n:"Use code B465QVOH",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H332VL2V",img:"img/B0H332VL2V.jpg"},
 {t:"Lifepro HexaPlate Vibration Plates",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CKWKMC6K",img:"img/B0CKWKMC6K.jpg"},
 {t:"Keenray Towel Warmer Buckets",c:"Home",e:"🏠",n:"Use code LN5F8WMG",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GKLTQ9MC",img:"img/B0GKLTQ9MC.jpg"},
 {t:"ZABOUL Electric Foot Callus Removers",c:"Home",e:"🏠",n:"Use code NC8JN8U8",dt:"Dec 23",l:"https://www.amazon.com/dp/B0D2D7ZRV3",img:"img/B0D2D7ZRV3.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Hand Warmers 2 Pack",c:"Home",e:"🏠",n:"46% off with code VGW228JS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HF4HVN65",img:"img/B0HF4HVN65.jpg"},
 {t:"Spa Gift Basket 11pcs",c:"Home",e:"🏠",n:"60% off with code DCJJ1IOS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GTHWV143",img:"img/B0GTHWV143.jpg"},
 {t:"16 Pairs Toddler Knit Mittens Magic Stretch Gloves Winter Warm Kids Knit Gloves for Girls and Boys",c:"Baby",e:"👶",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HF1BPD44",img:"img/B0HF1BPD44.jpg"},
-{t:"Vibrating Alarm Wristband",c:"Home",e:"🏠",n:"54% off with code 5XFH57U5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HNJZD488",img:"img/B0HNJZD488.jpg"},
 ];
