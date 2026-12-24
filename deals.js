@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Soccer Training Mats with App",c:"Home",e:"🏠",n:"50% off with code MJDZQD50",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FR22Q767",img:"img/B0FR22Q767.jpg"},
 {t:"Starlink Mini Hard Cases",c:"Home",e:"🏠",n:"Use code SMY89H82",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GWZPBG25",img:"img/B0GWZPBG25.jpg"},
 {t:"Giant Valentine Stationery Sets",c:"Home",e:"🏠",n:"Coupon: 50% off",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HJZNKQTG",img:"img/B0HJZNKQTG.jpg"},
 {t:"Baseus MagSafe Power Banks",c:"Home",e:"🏠",n:"Use code 2UEWKEJK",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G474J6GD",img:"img/B0G474J6GD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"CINCOM Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code TXGZEZTQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BNKBTFJM",img:"img/B0BNKBTFJM.jpg"},
 {t:"2-Pack 5-Tier Metal Storage Shelves, 18.4 inx12.6 inx57.4 in, Black",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DPBW3G4G",img:"img/B0DPBW3G4G.jpg"},
 {t:"Fit King Compression Recovery Boots",c:"Health",e:"💊",n:"57% off with code ECUWHWX5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G19XP9MX",img:"img/B0G19XP9MX.jpg"},
-{t:"Spigen MagSafe Wireless Chargers",c:"Electronics",e:"🔌",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DLY22NB1",img:"img/B0DLY22NB1.jpg"},
 ];
