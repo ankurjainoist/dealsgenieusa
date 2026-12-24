@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"KOOPOOL Click Torque Wrenches",c:"Tools",e:"🔧",n:"Use code KOOPOOLNLBS",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F1X6FJ9B",img:"img/B0F1X6FJ9B.jpg"},
 {t:"Pamlulu Interactive Dog Balls with LED Lights",c:"Pets",e:"🐾",n:"50% off with code 0RN2OK88",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HH8ZJT1L",img:"img/B0HH8ZJT1L.jpg"},
 {t:"CVLIFE WolfCloak Red Dot Sights",c:"Home",e:"🏠",n:"Use code 9WK3PRMR",dt:"Dec 23",l:"https://www.amazon.com/dp/B0G2KTJVGH",img:"img/B0G2KTJVGH.jpg"},
 {t:"Fun Memories Picture Frames (8.5x11)",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DCDDXXX8",img:"img/B0DCDDXXX8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Travel Vacuum Seal Bags",c:"Home",e:"🏠",n:"40% off with code 5S398HEH",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2L3J3RV",img:"img/B0G2L3J3RV.jpg"},
 {t:"NS209W Platter, 9-1/2 in x 6-3/4 in, Rectangular, Break-Resistant, Dishwasher Safe, BPA Free, Melamine",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DV1QGJM9",img:"img/B0DV1QGJM9.jpg"},
 {t:"Cremo Cologne for Men, Spice & Black Vanilla, Gift for Men, 3.4 fl oz",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B079C2P64T",img:"img/B079C2P64T.jpg"},
-{t:"Creativity for Kids Grow N Glow Terrarium Kit - Educational STEM Science Kit for Kids, for Boys and Girls",c:"Kids",e:"🎨",dt:"Dec 20",l:"https://www.amazon.com/dp/B00I9KDFK0",img:"img/B00I9KDFK0.jpg"},
 ];
