@@ -1,4 +1,5 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134750","t":"Loot Back : Apply ₹500 Off Coupon","c":"Electronics","e":"🔌","s":"Store","p":"₹500","n":"Loot Back : Apply ₹500 Off Coupon","dt":"Dec 24","l":"https://bitli.in/GJTPi40"},
 {"id":"DG134749","t":"Fast 599 :","c":"Deals","e":"🔥","s":"Store","dt":"Dec 24","l":"https://bitli.in/Uko1RZI"},
 ];
