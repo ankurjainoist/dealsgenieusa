@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"The Man Silicone Body Scrubbers",c:"Home",e:"🏠",n:"Use code BODYOFF9",dt:"Dec 23",l:"https://www.amazon.com/dp/B0BW7TBT9V",img:"img/B0BW7TBT9V.jpg"},
 {t:"Dual Arc USB Candle Lighters",c:"Home",e:"🏠",n:"Use code EO2LPP5I",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FMDYNG8T",img:"img/B0FMDYNG8T.jpg"},
 {t:"Berkshire Heated Reversible Throws",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FJ1M6HL5",img:"img/B0FJ1M6HL5.jpg"},
 {t:"Frost Buddy Thicc Buddy 40 oz Tumbler (Texas A&M Aggies Maroon)",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FMYBK54H",img:"img/B0FMYBK54H.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Countertop Water Filtration System",c:"Home",e:"🏠",n:"35% off with code WSZYIA9T",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HP1KY5CQ",img:"img/B0HP1KY5CQ.jpg"},
 {t:"2 Pack Sonic Electric Toothbrush Sets",c:"Home",e:"🏠",n:"77% off with code HEY56FJ9",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HMWFNTK5",img:"img/B0HMWFNTK5.jpg"},
 {t:"Stove Gap Covers",c:"Home",e:"🏠",n:"50% off with code LSJ3RI1I",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H2CTCVMM",img:"img/B0H2CTCVMM.jpg"},
-{t:"ALLJOY Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code N11B47XS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HCC67TM5",img:"img/B0HCC67TM5.jpg"},
 ];
