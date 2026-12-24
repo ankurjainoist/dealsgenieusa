@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134758","t":"Flat 50-60% Off On U.S Polo Assn Men Innerwear.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 24","l":"https://myntr.it/t9OpEUQ","items":[{"t":"Briefs :","u":"https://myntr.it/t9OpEUQ"},{"t":"Trunks :","u":"https://myntr.it/hA6iuM0"}]},
 {"id":"DG134757","t":"Khadi Pure Herbal Lavender Youth Hand Wash Soothing & Moisturizing at ₹134","c":"Deals","e":"🔥","s":"Amazon","p":"₹134","dt":"Dec 24","l":"https://bitli.in/rKZU36o","img":"img/DG134757.jpg"},
 {"id":"DG7386","t":"Upto 90% Off On Tokyo Talkies + Extra 10% Off","c":"Deals","e":"🔥","s":"Deal","d":"Up to 90% OFF","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 24","l":"https://bittli.in/LUUmERRn","items":[{"t":"Dresses :","u":"https://bittli.in/LUUmERRn"},{"t":"Tops :","u":"https://bittli.in/ezfnEiuQ"},{"t":"Skirts :","u":"https://bittli.in/aDWdVsFC"},{"t":"Co-Ords :","u":"https://bittli.in/BkQzkgSZ"}]},
 {"id":"DG134756","t":"Store Deal #134756","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/AdjstyQ","img":"img/DG134756.jpg"},
