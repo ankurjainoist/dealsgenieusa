@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Sweatsuits Women 2 Piece Outfit Lounge Sets",c:"Fashion",e:"👗",n:"Use code IR9LUHR2",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H3412J7C",img:"img/B0H3412J7C.jpg"},
 {t:"JOYIN Monster Truck Toys",c:"Auto",e:"🚗",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CCCZSR4W",img:"img/B0CCCZSR4W.jpg"},
 {t:"JOVA Dinosaur Monster Trucks",c:"Auto",e:"🚗",n:"Use code 78W1DX95",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DN6H584S",img:"img/B0DN6H584S.jpg"},
 {t:"KOOPOOL Click Torque Wrenches",c:"Tools",e:"🔧",n:"Use code KOOPOOLNLBS",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F1X6FJ9B",img:"img/B0F1X6FJ9B.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Parmedu Small Paper Gift Bags with Handles, 6 Colors, 30 Pack",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FNWRWB8H",img:"img/B0FNWRWB8H.jpg"},
 {t:"Electric Warming Trays",c:"Home",e:"🏠",n:"50% off with code 1HKG7QHZ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H54CDDXB",img:"img/B0H54CDDXB.jpg"},
 {t:"Portable food vacuum sealer,Handheld Vacuum Sealer, Compact Food Storage System, 15 Reusable Sous Vide Bags",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FRG2JMR8",img:"img/B0FRG2JMR8.jpg"},
-{t:"Travel Vacuum Seal Bags",c:"Home",e:"🏠",n:"40% off with code 5S398HEH",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2L3J3RV",img:"img/B0G2L3J3RV.jpg"},
 ];
