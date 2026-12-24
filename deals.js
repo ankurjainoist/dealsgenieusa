@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134755","t":"Cello Opalware Glossy Dinner Set 27 Pieces","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 24","l":"https://myntr.it/cYGG337","img":"img/DG134755.jpg"},
 {"id":"DG134754","t":"Store Deal #134754","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/61f8Fdu","img":"img/DG134754.jpg"},
 {"id":"DG134753","t":"Wondergifts : Year-End Special – Hotels & Restaurants at Upto 50% Off","c":"Fashion","e":"👗","s":"Store","d":"50% OFF","cp":"XMAS26","n":"Use code XMAS26","dt":"Dec 24","l":"https://bitli.in/e2V8pjq","img":"img/DG134753.jpg"},
 {"id":"DG134752","t":"76% Off: Head & Shoulders Shampoo 1L @381.","c":"Beauty","e":"💄","s":"Myntra","d":"76% OFF","dt":"Dec 24","l":"https://myntr.it/xBoZdY5"},
