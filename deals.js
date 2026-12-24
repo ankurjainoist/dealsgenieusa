@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"PHIXBEAR Double Sided Mounting Tapes",c:"Home",e:"🏠",n:"Use code 3S6WMCLX",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F7XDGVK1",img:"img/B0F7XDGVK1.jpg"},
 {t:"Add 3 & s&s",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CMW73F5M",img:"img/B0CMW73F5M.jpg"},
 {t:"Soccer Training Mats with App",c:"Home",e:"🏠",n:"50% off with code MJDZQD50",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FR22Q767",img:"img/B0FR22Q767.jpg"},
 {t:"Starlink Mini Hard Cases",c:"Home",e:"🏠",n:"Use code SMY89H82",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GWZPBG25",img:"img/B0GWZPBG25.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"MagSafe 3-in-1 Wireless Chargers",c:"Electronics",e:"🔌",n:"Use code LWMSVBU1",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GT949V5P",img:"img/B0GT949V5P.jpg"},
 {t:"Vibration Plate Exercise Machine",c:"Home",e:"🏠",n:"50% off with code V9199P5Y",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F8R1HYVZ",img:"img/B0F8R1HYVZ.jpg"},
 {t:"CINCOM Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code TXGZEZTQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BNKBTFJM",img:"img/B0BNKBTFJM.jpg"},
-{t:"2-Pack 5-Tier Metal Storage Shelves, 18.4 inx12.6 inx57.4 in, Black",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DPBW3G4G",img:"img/B0DPBW3G4G.jpg"},
 ];
