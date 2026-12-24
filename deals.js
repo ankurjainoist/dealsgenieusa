@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Keep Shining Crystal Wall Sconces",c:"Home",e:"🏠",n:"Use code EN1S5LXT",dt:"Dec 24",l:"https://www.amazon.com/dp/B0FLY1FZBR",img:"img/B0FLY1FZBR.jpg"},
 {t:"Steel Tongue Drums (Malachite)",c:"Home",e:"🏠",n:"50% off with code 4RCJSGHB",dt:"Dec 24",l:"https://www.amazon.com/dp/B09QG82QCF",img:"img/B09QG82QCF.jpg"},
 {t:"SOLIOM S600 Solar Security Cameras",c:"Electronics",e:"🔌",n:"50% off with code DML5WFFQ",dt:"Dec 24",l:"https://www.amazon.com/dp/B09V2JG9G1",img:"img/B09V2JG9G1.jpg"},
 {t:"Phomemo M20Pro Label Makers",c:"Home",e:"🏠",n:"Use code VZR6B9DB",dt:"Dec 24",l:"https://www.amazon.com/dp/B0HCYXS4SH",img:"img/B0HCYXS4SH.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Platform Heels for Women Block Chunky High Heeled Open Toe Sandals",c:"Fashion",e:"👗",n:"50% off with code SDXTKUYA",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2BZ57HP",img:"img/B0G2BZ57HP.jpg"},
 {t:"Eureka Upright Vacuum Cleaners, PowerSpeed Lightweight, NEU280",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B08MF9HQVX",img:"img/B08MF9HQVX.jpg"},
 {t:"Checkered Nylon Wristlet Wallets for Women RFID Blocking Purse With Credit Card Holder & Crossbody Strap",c:"Fashion",e:"👗",n:"50% off with code 09EP1MEP",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FCG3LH1D",img:"img/B0FCG3LH1D.jpg"},
-{t:"Leather Buckle Punk Hobo Clutch Purses Bags for Ladies",c:"Home",e:"🏠",n:"50% off with code BRV9M1UQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GHQ59DNB",img:"img/B0GHQ59DNB.jpg"},
 ];
