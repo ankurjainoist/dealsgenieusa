@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Berkshire Heated Reversible Throws",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FJ1M6HL5",img:"img/B0FJ1M6HL5.jpg"},
 {t:"Frost Buddy Thicc Buddy 40 oz Tumbler (Texas A&M Aggies Maroon)",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FMYBK54H",img:"img/B0FMYBK54H.jpg"},
 {t:"Electric BBQ Grill Brushes",c:"Kitchen",e:"🍳",n:"Use code B465QVOH",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H332VL2V",img:"img/B0H332VL2V.jpg"},
 {t:"Lifepro HexaPlate Vibration Plates",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CKWKMC6K",img:"img/B0CKWKMC6K.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Stove Gap Covers",c:"Home",e:"🏠",n:"50% off with code LSJ3RI1I",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H2CTCVMM",img:"img/B0H2CTCVMM.jpg"},
 {t:"ALLJOY Hand Massagers with Heat",c:"Health",e:"💊",n:"Use code N11B47XS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HCC67TM5",img:"img/B0HCC67TM5.jpg"},
 {t:"Hand Warmers 2 Pack",c:"Home",e:"🏠",n:"46% off with code VGW228JS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HF4HVN65",img:"img/B0HF4HVN65.jpg"},
-{t:"Spa Gift Basket 11pcs",c:"Home",e:"🏠",n:"60% off with code DCJJ1IOS",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GTHWV143",img:"img/B0GTHWV143.jpg"},
 ];
