@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Steel Tongue Drums (Malachite)",c:"Home",e:"🏠",n:"50% off with code 4RCJSGHB",dt:"Dec 24",l:"https://www.amazon.com/dp/B09QG82QCF",img:"img/B09QG82QCF.jpg"},
 {t:"SOLIOM S600 Solar Security Cameras",c:"Electronics",e:"🔌",n:"50% off with code DML5WFFQ",dt:"Dec 24",l:"https://www.amazon.com/dp/B09V2JG9G1",img:"img/B09V2JG9G1.jpg"},
 {t:"Phomemo M20Pro Label Makers",c:"Home",e:"🏠",n:"Use code VZR6B9DB",dt:"Dec 24",l:"https://www.amazon.com/dp/B0HCYXS4SH",img:"img/B0HCYXS4SH.jpg"},
 {t:"ROSSO CAFFÈ Espresso Pods for Nespresso Original Machines, Variety Pack 120",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 24",l:"https://www.amazon.com/dp/B07RQHB4T8",img:"img/B07RQHB4T8.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Eureka Upright Vacuum Cleaners, PowerSpeed Lightweight, NEU280",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B08MF9HQVX",img:"img/B08MF9HQVX.jpg"},
 {t:"Checkered Nylon Wristlet Wallets for Women RFID Blocking Purse With Credit Card Holder & Crossbody Strap",c:"Fashion",e:"👗",n:"50% off with code 09EP1MEP",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FCG3LH1D",img:"img/B0FCG3LH1D.jpg"},
 {t:"Leather Buckle Punk Hobo Clutch Purses Bags for Ladies",c:"Home",e:"🏠",n:"50% off with code BRV9M1UQ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GHQ59DNB",img:"img/B0GHQ59DNB.jpg"},
-{t:"Cotton Underwear for Women High Waisted Stretch Briefs Full Coverage Soft Ladies Panties 4 Pack",c:"Fashion",e:"👗",n:"40% off with code LMN9KHU5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H3GJYWCN",img:"img/B0H3GJYWCN.jpg"},
 ];
