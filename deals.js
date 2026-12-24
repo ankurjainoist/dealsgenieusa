@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"First Aid Beauty KP Bump Eraser Body Scrub, 10% AHA Body Exfoliator",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GSWZ96FS",img:"img/B0GSWZ96FS.jpg"},
 {t:"Fiber Optic Tool Kits",c:"Tools",e:"🔧",n:"Clip the 50% coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GZSTWY6M",img:"img/B0GZSTWY6M.jpg"},
 {t:"ReliefRX Heating Pads (Neck & Shoulders)",c:"Home",e:"🏠",n:"50% off with code 4ZBWJADH",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GBSVH131",img:"img/B0GBSVH131.jpg"},
 {t:"Portable Clothes Dryers",c:"Home",e:"🏠",n:"Use code JTQE35OC",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H8PN72TP",img:"img/B0H8PN72TP.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"ALFHEIM Coffee Hair Care Sets",c:"Beauty",e:"💄",n:"Use code 5R72YSZY",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DZ2D2DQY",img:"img/B0DZ2D2DQY.jpg"},
 {t:"Phydge Portable Bottle Warmers",c:"Kitchen",e:"🍳",n:"Use code KV7QQFD8",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HVBY6NHX",img:"img/B0HVBY6NHX.jpg"},
 {t:"Coffee Gator Moka Pot Aluminum - 6 Cup, 12oz Stovetop Espresso Maker",c:"Kitchen",e:"🍳",dt:"Dec 20",l:"https://www.amazon.com/dp/B07DW1J5BV",img:"img/B07DW1J5BV.jpg"},
-{t:"Shower Filters with 25 Stages (Gold)",c:"Home",e:"🏠",n:"Use code U6OE0VHM",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FMJJWGJK",img:"img/B0FMJJWGJK.jpg"},
 ];
