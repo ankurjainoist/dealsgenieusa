@@ -3,112 +3,276 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>DealsGenie India – Live Loot Deals, Mega Sales &amp; Coupons</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧞</text></svg>">
-<meta name="description" content="Hand-picked Indian loot deals, mega sale roundups, coupon codes &amp; instant price drops from Amazon, Flipkart, Myntra, Ajio and more.">
-<meta name="theme-color" content="#0b0920">
-<script>try{var t=localStorage.getItem("th");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<title>DealsGenie India – Live Price Drops, Coupons &amp; Loot Deals</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+<meta name="description" content="Curated Indian online shopping deals, real-time price drops, and verified coupon codes from Amazon, Flipkart, Myntra, Ajio and more.">
+<meta name="theme-color" content="#f7f7f5">
+<script>try{var t=localStorage.getItem("th");if(t==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <style>
-:root{--bg:#0b0920;--card:#151136;--card2:#1c1646;--text:#f5f3ff;--muted:#a9a1d6;--gold:#ffc83d;--pink:#ff4d9e;--green:#22c55e;--border:#2d2563;--ong:#161038}
-:root[data-theme="light"]{--bg:#f5f3ff;--card:#ffffff;--card2:#faf8ff;--text:#18123b;--muted:#5b509c;--gold:#d97706;--pink:#db2777;--green:#15803d;--border:#ddd6fe;--ong:#ffffff}
+:root{
+  --bg:#f7f7f5;
+  --surface:#ffffff;
+  --surface-2:#f0f0ec;
+  --ink:#111827;
+  --muted:#6b7280;
+  --line:#e5e7eb;
+  --accent:#ff5a1f;
+  --accent-ink:#ffffff;
+  --wa:#16a34a;
+  --tg:#0284c7;
+  --deal-bg:#fff3ed;
+  --deal-ink:#c2410c;
+  --shadow:0 2px 10px rgba(17,24,39,.04),0 1px 2px rgba(17,24,39,.03);
+  --shadow-hover:0 12px 28px rgba(17,24,39,.08);
+}
+:root[data-theme="dark"]{
+  --bg:#0b0c10;
+  --surface:#14161d;
+  --surface-2:#1c1f29;
+  --ink:#f3f4f6;
+  --muted:#9ca3af;
+  --line:#262a36;
+  --accent:#ff6b35;
+  --accent-ink:#ffffff;
+  --deal-bg:rgba(255,107,53,.14);
+  --deal-ink:#ff9a73;
+  --shadow:0 2px 10px rgba(0,0,0,.25);
+  --shadow-hover:0 14px 32px rgba(0,0,0,.4);
+}
 *{box-sizing:border-box}
-body{margin:0;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);background-image:radial-gradient(circle at 10% 0%,#7c3aed2e,transparent 42%),radial-gradient(circle at 90% 8%,#ff4d9e22,transparent 38%)}
-.tick{background:linear-gradient(90deg,var(--pink),var(--gold));color:var(--ong);font-weight:800;font-size:.82rem;overflow:hidden;white-space:nowrap}
-.tick div{display:inline-block;padding:8px 0;animation:m 36s linear infinite}
-@keyframes m{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.wrap{max-width:1200px;margin:0 auto;padding:0 16px 80px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:16px 0 10px;gap:10px}
-.logo{font-weight:900;font-size:1.5rem;letter-spacing:-.4px}.logo b{color:var(--gold)}
-.top-r{display:flex;gap:8px;align-items:center}
-.pill{background:var(--card);border:1px solid var(--border);border-radius:99px;padding:7px 14px;font-size:.84rem;font-weight:700;color:var(--text);cursor:pointer;text-decoration:none}
-.hero{text-align:center;padding:14px 0 18px}
-.hero h1{margin:6px 0;font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.08}
-.hero h1 span{background:linear-gradient(90deg,var(--gold),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
-.muted{color:var(--muted);font-size:.92rem;margin:6px 0}
-.search-wrap{max-width:520px;margin:16px auto 0}
-.search{width:100%;padding:12px 18px;border-radius:99px;border:1.5px solid var(--border);background:var(--card);color:var(--text);font-size:.94rem;outline:none}
-.search:focus{border-color:var(--gold)}
-.cats{display:flex;gap:8px;overflow-x:auto;padding:14px 0 10px;scrollbar-width:none}
-.cat{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:99px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:.85rem;white-space:nowrap}
-.cat.on{background:var(--gold);color:var(--ong);border-color:var(--gold)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px;margin-top:10px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.ticker{
+  background:var(--ink);
+  color:var(--surface);
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.2px;
+  overflow:hidden;
+  white-space:nowrap;
+}
+.ticker-in{display:inline-block;padding:8px 0;animation:scroll 38s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
-/* Normal Deal Card */
-.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:16px;display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
-.card:hover{transform:translateY(-3px);border-color:var(--gold)}
-.badge-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;flex-wrap:wrap}
-.store{background:#7c3aed2b;border:1px solid var(--border);color:var(--text);font-size:.72rem;font-weight:800;padding:4px 10px;border-radius:99px}
-.off{background:var(--pink);color:#fff;font-size:.73rem;font-weight:900;padding:4px 10px;border-radius:99px}
-.row{display:flex;gap:14px;align-items:flex-start}
-.em{width:106px;height:106px;flex:none;border-radius:14px;background:#ffffff10;display:flex;align-items:center;justify-content:center;font-size:2.6rem;overflow:hidden}
-.em img{width:100%;height:100%;object-fit:cover;display:block}
-.t{font-weight:800;font-size:1.02rem;line-height:1.35;margin-bottom:6px}
-.prices{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:4px 0}
-.p{font-size:1.38rem;font-weight:900;color:var(--gold)}
-.m{color:var(--muted);text-decoration:line-through;font-size:.88rem}
-.cp{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:5px 12px;border:1.5px dashed var(--gold);border-radius:10px;background:transparent;color:var(--gold);font:800 .86rem ui-monospace,monospace;cursor:pointer}
-.cp.done{background:var(--gold);color:var(--ong);border-style:solid}
-.note{font-size:.82rem;color:var(--green);font-weight:700;margin-top:6px}
-.meta{font-size:.74rem;color:var(--muted);margin-top:6px}
-.acts{display:flex;gap:8px;margin-top:auto;padding-top:14px}
-.acts a,.acts button{flex:1;min-height:44px;border:0;border-radius:12px;font-weight:800;font-size:.9rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
-.buy{background:var(--gold);color:var(--ong)}
-.sh{background:#25d366;color:#fff;flex:0 0 92px!important}
+.header{
+  position:sticky;top:0;z-index:30;
+  background:rgba(247,247,245,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+:root[data-theme="dark"] .header{background:rgba(11,12,16,.84)}
+.header-in{
+  max-width:1200px;margin:0 auto;padding:12px 16px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:1.22rem;letter-spacing:-.4px;text-decoration:none;color:var(--ink)}
+.brand-dot{width:28px;height:28px;border-radius:9px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:.95rem}
+.brand span{color:var(--accent)}
+.h-actions{display:flex;align-items:center;gap:8px}
+.icon-btn,.nav-pill{
+  height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);font-size:.82rem;font-weight:700;
+  display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;
+}
+.nav-pill.wa{background:rgba(22,163,74,.1);border-color:rgba(22,163,74,.25);color:var(--wa)}
+.nav-pill.tg{background:rgba(2,132,199,.1);border-color:rgba(2,132,199,.25);color:var(--tg)}
+@media(max-width:600px){.nav-pill .lbl{display:none}}
 
-/* Big Multi-Link Mega Deal Block */
-.mega{grid-column:1/-1;background:linear-gradient(135deg,var(--card),var(--card2));border:1.5px solid var(--gold);border-radius:24px;padding:20px;box-shadow:0 16px 40px #00000033}
-.mega-grid{display:grid;grid-template-columns:280px 1fr;gap:22px;align-items:start}
-.mega-img{width:100%;aspect-ratio:4/3;border-radius:16px;background:#ffffff10;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:4rem}
+.wrap{max-width:1200px;margin:0 auto;padding:22px 16px 96px}
+
+/* Hero */
+.hero{
+  display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:stretch;margin-bottom:20px;
+}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.hero-main{
+  background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:6px;width:max-content;
+  background:var(--deal-bg);color:var(--deal-ink);font-size:.74rem;font-weight:800;
+  padding:5px 11px;border-radius:99px;margin-bottom:12px;letter-spacing:.2px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{margin:0;font-size:clamp(1.75rem,3.4vw,2.5rem);line-height:1.12;letter-spacing:-.8px}
+.sub{color:var(--muted);font-size:.94rem;margin:10px 0 18px;line-height:1.5}
+.search-box{position:relative;max-width:520px}
+.search{
+  width:100%;height:46px;padding:0 16px 0 42px;border-radius:14px;
+  border:1.5px solid var(--line);background:var(--bg);color:var(--ink);
+  font-size:.92rem;outline:none;transition:border-color .15s;
+}
+.search:focus{border-color:var(--accent)}
+.search-ico{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.55;font-size:.95rem}
+
+/* Community Card */
+.comm-card{
+  background:var(--ink);color:var(--surface);border-radius:22px;padding:22px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-shadow:var(--shadow);
+}
+:root[data-theme="dark"] .comm-card{background:linear-gradient(145deg,#1b1f2c,#11131a);border:1px solid var(--line);color:#f3f4f6}
+.comm-card h2{margin:0;font-size:1.2rem;letter-spacing:-.3px}
+.comm-card p{margin:4px 0 0;font-size:.84rem;opacity:.8;line-height:1.45}
+.comm-btns{display:flex;flex-direction:column;gap:9px}
+.cbtn{
+  height:44px;border-radius:12px;font-weight:800;font-size:.88rem;
+  display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;
+  transition:transform .15s,opacity .15s;
+}
+.cbtn:hover{transform:translateY(-1px);opacity:.95}
+.cbtn.wa{background:var(--wa)}
+.cbtn.tg{background:var(--tg)}
+
+/* Filters */
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 14px;flex-wrap:wrap}
+.cats{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;max-width:100%}
+.cat{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:99px;padding:7px 14px;font-size:.83rem;font-weight:700;cursor:pointer;white-space:nowrap;
+  transition:all .15s;
+}
+.cat:hover{border-color:var(--ink)}
+.cat.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+:root[data-theme="dark"] .cat.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.count{font-size:.82rem;color:var(--muted);font-weight:600;white-space:nowrap}
+
+/* Deals Grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:var(--accent)}
+.img-wrap{
+  position:relative;width:100%;aspect-ratio:16/10;border-radius:12px;background:var(--surface-2);
+  overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:2.8rem;margin-bottom:12px;
+}
+.img-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.badges{position:absolute;top:8px;left:8px;right:8px;display:flex;justify-content:space-between;gap:6px;pointer-events:none}
+.store{background:rgba(17,24,39,.82);color:#fff;font-size:.69rem;font-weight:800;padding:4px 9px;border-radius:99px;backdrop-filter:blur(4px)}
+.off{background:var(--accent);color:#fff;font-size:.7rem;font-weight:900;padding:4px 9px;border-radius:99px}
+.title{font-weight:800;font-size:.96rem;line-height:1.38;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prices{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.p{font-size:1.28rem;font-weight:900;color:var(--ink);letter-spacing:-.3px}
+.m{font-size:.84rem;color:var(--muted);text-decoration:line-through}
+.cp{
+  align-self:flex-start;margin:4px 0 6px;padding:4px 10px;border:1.5px dashed var(--accent);
+  background:var(--deal-bg);color:var(--deal-ink);border-radius:8px;font:800 .78rem ui-monospace,monospace;cursor:pointer;
+}
+.cp.done{background:var(--wa);border-color:var(--wa);color:#fff;border-style:solid}
+.note{font-size:.78rem;color:var(--wa);font-weight:700;margin-bottom:6px}
+.meta{font-size:.72rem;color:var(--muted);margin-bottom:10px}
+.acts{display:flex;gap:8px;margin-top:auto}
+.btn{
+  flex:1;height:40px;border-radius:11px;border:0;font-weight:800;font-size:.86rem;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;text-decoration:none;
+}
+.btn.buy{background:var(--accent);color:#fff}
+.btn.sh{flex:0 0 42px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line)}
+
+/* Mega Spotlight Block */
+.mega{
+  grid-column:1/-1;background:var(--surface);border:1.5px solid var(--accent);border-radius:22px;
+  padding:20px;box-shadow:var(--shadow);
+}
+.mega-grid{display:grid;grid-template-columns:300px 1fr;gap:22px;align-items:start}
+@media(max-width:780px){.mega-grid{grid-template-columns:1fr}}
+.mega-img{
+  width:100%;aspect-ratio:4/3;border-radius:14px;background:var(--surface-2);overflow:hidden;
+  display:flex;align-items:center;justify-content:center;font-size:4rem;position:relative;
+}
 .mega-img img{width:100%;height:100%;object-fit:cover;display:block}
-.mega-title{font-size:clamp(1.25rem,2.4vw,1.65rem);font-weight:900;line-height:1.25;margin:4px 0 8px}
-.sub-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:14px 0}
-.sub-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:12px;background:var(--bg);border:1px solid var(--border);color:var(--text);text-decoration:none;font-size:.86rem;font-weight:700;transition:border-color .15s,transform .15s}
-.sub-item:hover{border-color:var(--gold);transform:translateY(-1px)}
-.sub-item span.sp{color:var(--gold);font-weight:900;white-space:nowrap}
-@media(max-width:760px){.mega-grid{grid-template-columns:1fr}.mega-img{max-height:240px}}
+.mega-title{font-size:clamp(1.2rem,2.2vw,1.55rem);font-weight:900;line-height:1.25;margin:8px 0;letter-spacing:-.4px}
+.sub-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:9px;margin:14px 0}
+.sub-item{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;
+  border-radius:11px;background:var(--bg);border:1px solid var(--line);color:var(--ink);
+  text-decoration:none;font-size:.83rem;font-weight:700;transition:border-color .15s;
+}
+.sub-item:hover{border-color:var(--accent)}
+.sub-item b{color:var(--accent);font-weight:900;white-space:nowrap}
 
-.empty{grid-column:1/-1;text-align:center;padding:50px 20px;background:var(--card);border:1px dashed var(--border);border-radius:18px;color:var(--muted)}
-footer{text-align:center;color:var(--muted);font-size:.78rem;padding:34px 0 0}
-footer a{color:var(--gold)}
+.empty{grid-column:1/-1;text-align:center;padding:56px 20px;background:var(--surface);border:1px dashed var(--line);border-radius:18px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.78rem;padding:36px 0 10px;line-height:1.6}
+footer a{color:var(--ink);font-weight:700;text-decoration:none}
 
-/* Sticky Telegram Bar */
-.tg-bar{position:fixed;left:12px;right:12px;bottom:12px;max-width:680px;margin:0 auto;background:linear-gradient(135deg,#2aabee,#1e88e5);color:#fff;border-radius:16px;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 12px 30px #00000055;z-index:20}
-.tg-bar b{font-size:.9rem}.tg-bar span{font-size:.74rem;opacity:.92;display:block}
-.tg-bar a{background:#fff;color:#0d47a1;font-weight:900;font-size:.84rem;padding:8px 14px;border-radius:10px;text-decoration:none;white-space:nowrap}
+/* Sticky Dual Community Bar */
+.sticky-bar{
+  position:fixed;left:12px;right:12px;bottom:12px;max-width:540px;margin:0 auto;z-index:40;
+  background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:8px;
+  display:grid;grid-template-columns:1fr 1fr;gap:8px;box-shadow:0 12px 34px rgba(0,0,0,.18);
+}
+.sticky-bar a{
+  height:40px;border-radius:11px;color:#fff;font-weight:800;font-size:.82rem;
+  display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;
+}
+.sticky-bar a.wa{background:var(--wa)}
+.sticky-bar a.tg{background:var(--tg)}
 </style>
 </head>
 <body>
-<div class="tick"><div id="tick">🔥 Live Indian Deals &amp; Mega Sale Alerts from @DealsGenieChannel &nbsp;•&nbsp; 🔥 Grab deals before they sell out! &nbsp;•&nbsp;</div></div>
+<div class="ticker"><div class="ticker-in" id="tick">⚡ LIVE INDIAN DEALS · Updated every few minutes from @DealsGenieChannel &amp; WhatsApp Community &nbsp;&nbsp;•&nbsp;&nbsp; ⚡ LIVE INDIAN DEALS · Updated every few minutes &nbsp;&nbsp;•&nbsp;&nbsp;</div></div>
 
-<div class="wrap">
-  <div class="top">
-    <div class="logo">Deals<b>Genie</b> India 🇮🇳</div>
-    <div class="top-r">
-      <a class="pill" href="https://t.me/DealsGenieChannel" target="_blank" rel="noopener">✈️ Telegram</a>
-      <button id="tg" class="pill" aria-label="Toggle theme">☀️</button>
+<header class="header">
+  <div class="header-in">
+    <a class="brand" href="#"><div class="brand-dot">⚡</div>Deals<span>Genie</span></a>
+    <div class="h-actions">
+      <a class="nav-pill wa" href="https://chat.whatsapp.com/D1Yd0hn8atDHLxknq61FwP" target="_blank" rel="noopener">💬 <span class="lbl">WhatsApp</span></a>
+      <a class="nav-pill tg" href="https://t.me/DealsGenieChannel" target="_blank" rel="noopener">✈️ <span class="lbl">Telegram</span></a>
+      <button id="thBtn" class="icon-btn" aria-label="Toggle theme">🌙</button>
     </div>
   </div>
+</header>
 
-  <div class="hero">
-    <h1>Today’s Best <span>Indian Deals</span></h1>
-    <p class="muted">Real-time price drops, mega sale collections &amp; verified coupon codes.</p>
-    <div class="search-wrap">
-      <input id="q" class="search" type="search" placeholder="Search deals (e.g. Wondergifts, Myntra, shoes, earbuds)...">
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-main">
+      <span class="eyebrow"><i></i>LIVE PRICE DROPS · INDIA</span>
+      <h1>Hand-picked deals, zero noise.</h1>
+      <p class="sub">Real-time loot deals, coupon codes, and mega sale collections from Amazon, Flipkart, Myntra, Ajio &amp; more.</p>
+      <div class="search-box">
+        <span class="search-ico">🔍</span>
+        <input id="q" class="search" type="search" placeholder="Search earbuds, shoes, Myntra, Wondergifts...">
+      </div>
     </div>
+    <div class="comm-card">
+      <div>
+        <h2>Get alerts before deals sell out</h2>
+        <p>Join our free Indian shopping communities for instant price drops &amp; glitch loot alerts.</p>
+      </div>
+      <div class="comm-btns">
+        <a class="cbtn wa" href="https://chat.whatsapp.com/D1Yd0hn8atDHLxknq61FwP" target="_blank" rel="noopener">💬 Join WhatsApp Community</a>
+        <a class="cbtn tg" href="https://t.me/DealsGenieChannel" target="_blank" rel="noopener">✈️ Join Telegram Channel</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="bar">
+    <div class="cats" id="cats"></div>
+    <div class="count" id="cnt"></div>
   </div>
 
-  <div class="cats" id="cats"></div>
   <div class="grid" id="list"></div>
 
   <footer>
-    Prices and offers can change anytime on the store page. Always check final price before ordering.<br>
-    <a href="https://t.me/DealsGenieChannel" target="_blank" rel="noopener">@DealsGenieChannel</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a>
+    Prices and offers can change anytime on the merchant site. Always verify final price before checkout.<br>
+    <a href="https://chat.whatsapp.com/D1Yd0hn8atDHLxknq61FwP" target="_blank" rel="noopener">WhatsApp Community</a> ·
+    <a href="https://t.me/DealsGenieChannel" target="_blank" rel="noopener">Telegram @DealsGenieChannel</a> ·
+    <a href="about.html">About</a> ·
+    <a href="privacy.html">Privacy</a>
   </footer>
-</div>
+</main>
 
-<div class="tg-bar">
-  <div><b>🧞 Don’t miss loot drops!</b><span>Join @DealsGenieChannel for instant alerts</span></div>
-  <a href="https://t.me/DealsGenieChannel" target="_blank" rel="noopener">Join Free</a>
+<div class="sticky-bar">
+  <a class="wa" href="https://chat.whatsapp.com/D1Yd0hn8atDHLxknq61FwP" target="_blank" rel="noopener">💬 Join WhatsApp</a>
+  <a class="tg" href="https://t.me/DealsGenieChannel" target="_blank" rel="noopener">✈️ Join Telegram</a>
 </div>
 
 <script>document.write('<script src="deals.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
@@ -117,23 +281,27 @@ const D = window.DEALS || [];
 const $ = (id) => document.getElementById(id);
 let cat = 'All';
 
+// Theme
 (function(){
-  const r = document.documentElement, b = $('tg');
-  let s = 'dark'; try { s = localStorage.getItem('th') || 'dark'; } catch(e) {}
-  const ap = (v) => { r.setAttribute('data-theme', v); b.textContent = v === 'dark' ? '☀️' : '🌙'; };
+  const r = document.documentElement, b = $('thBtn');
+  let s = 'light'; try { s = localStorage.getItem('th') || 'light'; } catch(e) {}
+  const ap = (v) => {
+    if (v === 'dark') { r.setAttribute('data-theme', 'dark'); b.textContent = '☀️'; }
+    else { r.removeAttribute('data-theme'); b.textContent = '🌙'; }
+  };
   ap(s);
   b.onclick = () => { s = s === 'dark' ? 'light' : 'dark'; ap(s); try { localStorage.setItem('th', s); } catch(e) {} };
 })();
 
+// Ticker
 if (D.length) {
-  const t = D.slice(0, 8).map(d => `🔥 ${d.t}${d.d ? ' (' + d.d + ')' : ''}${d.p ? ' — ' + d.p : ''}`).join(' &nbsp;•&nbsp; ');
-  $('tick').innerHTML = (t + ' &nbsp;•&nbsp; ').repeat(2);
+  const t = D.slice(0, 8).map(d => `⚡ ${d.t}${d.p ? ' — ' + d.p : ''}${d.d ? ' (' + d.d + ')' : ''}`).join(' &nbsp;&nbsp;•&nbsp;&nbsp; ');
+  $('tick').innerHTML = (t + ' &nbsp;&nbsp;•&nbsp;&nbsp; ').repeat(2);
 }
 
 function copyCode(code, btn) {
   const done = () => {
-    btn.classList.add('done');
-    btn.textContent = 'Copied: ' + code;
+    btn.classList.add('done'); btn.textContent = '✓ Copied: ' + code;
     setTimeout(() => { btn.classList.remove('done'); btn.textContent = '🎟 Code: ' + code; }, 1600);
   };
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(code).then(done);
@@ -145,11 +313,12 @@ function copyCode(code, btn) {
 
 function render() {
   const query = ($('q').value || '').trim().toLowerCase();
-  const baseCats = ['All', '🔥 Mega Deals', ...new Set(D.map(d => d.c || 'Deals'))];
-  if (!baseCats.includes(cat)) cat = 'All';
+  const hasMega = D.some(d => d.items && d.items.length >= 2);
+  const cats = ['All', ...(hasMega ? ['🔥 Mega Deals'] : []), ...new Set(D.map(d => d.c || 'Deals'))];
+  if (!cats.includes(cat)) cat = 'All';
 
   $('cats').innerHTML = '';
-  baseCats.forEach(c => {
+  cats.forEach(c => {
     const b = document.createElement('button');
     b.className = 'cat' + (c === cat ? ' on' : '');
     b.textContent = c;
@@ -159,150 +328,101 @@ function render() {
 
   const filtered = D.filter(d => {
     if (cat === '🔥 Mega Deals' && !(d.items && d.items.length >= 2)) return false;
-    else if (cat !== 'All' && cat !== '🔥 Mega Deals' && (d.c || 'Deals') !== cat) return false;
+    if (cat !== 'All' && cat !== '🔥 Mega Deals' && (d.c || 'Deals') !== cat) return false;
     if (query) {
-      const subTxt = (d.items || []).map(x => x.t).join(' ');
-      const hay = ((d.t || '') + ' ' + (d.s || '') + ' ' + (d.c || '') + ' ' + (d.n || '') + ' ' + subTxt).toLowerCase();
-      if (!hay.includes(query)) return false;
+      const sub = (d.items || []).map(x => x.t).join(' ');
+      if (!((d.t || '') + ' ' + (d.s || '') + ' ' + (d.c || '') + ' ' + (d.n || '') + ' ' + sub).toLowerCase().includes(query)) return false;
     }
     return true;
   });
 
+  $('cnt').textContent = filtered.length + ' deal' + (filtered.length === 1 ? '' : 's');
   const list = $('list');
   list.innerHTML = '';
+
   if (!filtered.length) {
-    list.innerHTML = '<div class="empty">🧞 Deals are syncing from <b>@DealsGenieChannel</b>. Check back shortly!</div>';
+    list.innerHTML = '<div class="empty">⚡ Deals are syncing from <b>@DealsGenieChannel</b>. Check back in a moment!</div>';
     return;
   }
 
   filtered.forEach(d => {
     const isMega = d.items && d.items.length >= 2;
-
     if (isMega) {
-      const box = document.createElement('div');
+      const box = document.createElement('article');
       box.className = 'mega';
-
-      const badges = document.createElement('div');
-      badges.className = 'badge-row';
-      badges.innerHTML = `<div><span class="store">🔥 MEGA COLLECTION · ${d.s || 'Offer'}</span></div>` + (d.d ? `<span class="off">${d.d}</span>` : '');
-      box.appendChild(badges);
-
-      const mg = document.createElement('div');
-      mg.className = 'mega-grid';
-
-      const im = document.createElement('div');
-      im.className = 'mega-img';
-      if (d.img) {
-        const img = document.createElement('img');
-        img.src = d.img; img.alt = d.t || ''; img.loading = 'lazy';
-        img.onerror = () => { im.innerHTML = d.e || '🎁'; };
-        im.appendChild(img);
-      } else im.textContent = d.e || '🎁';
-      mg.appendChild(im);
-
-      const right = document.createElement('div');
-      const title = document.createElement('div');
-      title.className = 'mega-title';
-      title.textContent = d.t;
-      right.appendChild(title);
-
+      box.innerHTML = `<div class="mega-grid">
+        <div class="mega-img">
+          <div class="badges"><span class="store">🔥 MEGA · ${d.s || 'Offer'}</span>${d.d ? `<span class="off">${d.d}</span>` : ''}</div>
+          ${d.img ? `<img src="${d.img}" alt="" loading="lazy" onerror="this.parentElement.innerHTML='${d.e || '🎁'}'">` : (d.e || '🎁')}
+        </div>
+        <div class="mega-body">
+          <h3 class="mega-title"></h3>
+          <div class="sub-list"></div>
+          <div class="acts">
+            <a class="btn buy" href="${d.l}" target="_blank" rel="nofollow sponsored noopener">Open Main Sale Page ↗</a>
+            <button class="btn sh" title="Share on WhatsApp">↗</button>
+          </div>
+        </div>
+      </div>`;
+      box.querySelector('.mega-title').textContent = d.t;
+      const body = box.querySelector('.mega-body');
+      const sl = box.querySelector('.sub-list');
       if (d.cp) {
         const cb = document.createElement('button');
         cb.type = 'button'; cb.className = 'cp'; cb.textContent = '🎟 Code: ' + d.cp;
         cb.onclick = () => copyCode(d.cp, cb);
-        right.appendChild(cb);
+        body.insertBefore(cb, sl);
       } else if (d.n) {
         const nt = document.createElement('div');
         nt.className = 'note'; nt.textContent = '✨ ' + d.n;
-        right.appendChild(nt);
+        body.insertBefore(nt, sl);
       }
-
-      const subList = document.createElement('div');
-      subList.className = 'sub-list';
       d.items.forEach(it => {
         const a = document.createElement('a');
-        a.className = 'sub-item';
-        a.href = it.u; a.target = '_blank'; a.rel = 'nofollow sponsored noopener';
-        a.innerHTML = `<span>${it.t}</span>${it.p ? `<span class="sp">${it.p}</span>` : '<span>↗</span>'}`;
-        subList.appendChild(a);
+        a.className = 'sub-item'; a.href = it.u; a.target = '_blank'; a.rel = 'nofollow sponsored noopener';
+        a.innerHTML = `<span>${it.t}</span><b>${it.p || '↗'}</b>`;
+        sl.appendChild(a);
       });
-      right.appendChild(subList);
-
-      const acts = document.createElement('div');
-      acts.className = 'acts';
-      acts.innerHTML = `<a class="buy" href="${d.l}" target="_blank" rel="nofollow sponsored noopener">Open Main Sale Page ↗</a>`;
-      const sh = document.createElement('button');
-      sh.className = 'sh'; sh.textContent = 'Share';
-      sh.onclick = () => open('https://wa.me/?text=' + encodeURIComponent(`🔥 ${d.t}${d.cp ? '\n🎟 Code: ' + d.cp : ''}\n🛒 ${d.l}`), '_blank');
-      acts.appendChild(sh);
-      right.appendChild(acts);
-
-      mg.appendChild(right);
-      box.appendChild(mg);
+      box.querySelector('.sh').onclick = () => open('https://wa.me/?text=' + encodeURIComponent(`🔥 ${d.t}${d.cp ? '\n🎟 Code: ' + d.cp : ''}\n🛒 ${d.l}`), '_blank');
       list.appendChild(box);
       return;
     }
 
-    // Normal Single Deal Card
-    const card = document.createElement('div');
+    const card = document.createElement('article');
     card.className = 'card';
-
-    const badges = document.createElement('div');
-    badges.className = 'badge-row';
-    badges.innerHTML = `<span class="store">${d.s || 'Deal'}</span>` + (d.d ? `<span class="off">${d.d}</span>` : '');
-    card.appendChild(badges);
-
-    const row = document.createElement('div');
-    row.className = 'row';
-    const em = document.createElement('div');
-    em.className = 'em';
-    if (d.img) {
-      const img = document.createElement('img');
-      img.src = d.img; img.alt = d.t || ''; img.loading = 'lazy';
-      img.onerror = () => { em.innerHTML = d.e || '🔥'; };
-      em.appendChild(img);
-    } else em.textContent = d.e || '🔥';
-    row.appendChild(em);
-
-    const info = document.createElement('div');
-    info.style.flex = '1'; info.style.minWidth = '0';
-    const title = document.createElement('div');
-    title.className = 't'; title.textContent = d.t || 'Check Deal';
-    info.appendChild(title);
-
+    card.innerHTML = `
+      <div class="img-wrap">
+        <div class="badges"><span class="store">${d.s || 'Deal'}</span>${d.d ? `<span class="off">${d.d}</span>` : ''}</div>
+        ${d.img ? `<img src="${d.img}" alt="" loading="lazy" onerror="this.remove()">` : ''}
+        ${d.img ? '' : (d.e || '🔥')}
+      </div>
+      <h3 class="title"></h3>
+      <div class="slot"></div>
+      <div class="meta">${d.dt ? 'Posted ' + d.dt : ''}</div>
+      <div class="acts">
+        <a class="btn buy" href="${d.l}" target="_blank" rel="nofollow sponsored noopener">Grab Deal ↗</a>
+        <button class="btn sh" title="Share on WhatsApp">↗</button>
+      </div>`;
+    card.querySelector('.title').textContent = d.t || 'Check Deal';
+    const slot = card.querySelector('.slot');
     if (d.p || d.m) {
       const pr = document.createElement('div');
       pr.className = 'prices';
       if (d.p) pr.innerHTML += `<span class="p">${d.p}</span>`;
       if (d.m) pr.innerHTML += `<span class="m">MRP ${d.m}</span>`;
-      info.appendChild(pr);
+      slot.appendChild(pr);
     }
     if (d.cp) {
       const cb = document.createElement('button');
       cb.type = 'button'; cb.className = 'cp'; cb.textContent = '🎟 Code: ' + d.cp;
       cb.onclick = () => copyCode(d.cp, cb);
-      info.appendChild(cb);
+      slot.appendChild(cb);
     } else if (d.n) {
       const nt = document.createElement('div');
       nt.className = 'note'; nt.textContent = '✨ ' + d.n;
-      info.appendChild(nt);
+      slot.appendChild(nt);
     }
-    if (d.dt) {
-      const mt = document.createElement('div');
-      mt.className = 'meta'; mt.textContent = 'Posted ' + d.dt;
-      info.appendChild(mt);
-    }
-    row.appendChild(info);
-    card.appendChild(row);
-
-    const acts = document.createElement('div');
-    acts.className = 'acts';
-    acts.innerHTML = `<a class="buy" href="${d.l}" target="_blank" rel="nofollow sponsored noopener">Grab Deal ↗</a>`;
-    const sh = document.createElement('button');
-    sh.className = 'sh'; sh.textContent = 'Share';
-    sh.onclick = () => open('https://wa.me/?text=' + encodeURIComponent(`🔥 ${d.t}${d.p ? '\n💰 ' + d.p : ''}${d.d ? ' (' + d.d + ')' : ''}\n🛒 ${d.l}`), '_blank');
-    acts.appendChild(sh);
-    card.appendChild(acts);
+    card.querySelector('.sh').onclick = () => open('https://wa.me/?text=' + encodeURIComponent(`🔥 ${d.t}${d.p ? '\n💰 ' + d.p : ''}${d.d ? ' (' + d.d + ')' : ''}\n🛒 ${d.l}`), '_blank');
     list.appendChild(card);
   });
 }
