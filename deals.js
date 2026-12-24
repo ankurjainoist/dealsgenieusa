@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134782","t":"Amazonbasics 16-Inch Table Fan @953.","c":"Home","e":"🏠","s":"Amazon","p":"₹953","cp":"HTTPS","n":"Apply Coupon: HTTPS","canon":"https://trackingv3.linkredirect.in/visitretailer/1100","dt":"Dec 25","l":"https://bitli.in/lOMuq50","img":"img/DG134782.jpg"},
 {"id":"DG134778","t":"Upto 73% Off On Guess Men's Jeans.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 73% OFF","cp":"GUESSDEAL","n":"Apply Coupon: GUESSDEAL","canon":"https://trackingv3.linkredirect.in/visitretailer/2468","dt":"Dec 24","l":"https://myntr.it/drb8poi"},
 {"id":"DG134777","t":"Lowest: vivo T5x 5G @24,499 ( Effectively )","c":"Deals","e":"🔥","s":"Flipkart","n":"• Get Upto 2,500 Off Using Bank Offers.","canon":"https://trackingv3.linkredirect.in/visitretailer/2276","dt":"Dec 24","l":"https://fktr.in/8dBX118","items":[{"t":"Lowest: vivo T5x 5G @24,499 ( Effectively )","p":"₹24,499","u":"https://fktr.in/8dBX118"},{"t":"8GB | 128GB:","u":"https://fktr.in/73D12nb"}],"img":"img/DG134777.jpg"},
 {"id":"DG134775","t":"Cello Plastic Pedal Bin, 6 litres @234.","c":"Deals","e":"🔥","s":"Amazon","p":"₹234","dt":"Dec 24","l":"https://bitli.in/x4htiuw","img":"img/DG134775.jpg"},
