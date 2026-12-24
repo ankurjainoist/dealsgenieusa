@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Portable Clothes Dryers",c:"Home",e:"🏠",n:"Use code JTQE35OC",dt:"Dec 23",l:"https://www.amazon.com/dp/B0H8PN72TP",img:"img/B0H8PN72TP.jpg"},
 {t:"M&G Whiteboard Rolls",c:"Home",e:"🏠",n:"50% off with code D3V3ZOW1",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FGDDNHK4",img:"img/B0FGDDNHK4.jpg"},
 {t:"Baby Rattles Toys (0-6 Months)",c:"Baby",e:"👶",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DJNV23JH",img:"img/B0DJNV23JH.jpg"},
 {t:"Swig Life Insulated Mega Mugs",c:"Kitchen",e:"🍳",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GJ78HG8R",img:"img/B0GJ78HG8R.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Shower Filters with 25 Stages (Gold)",c:"Home",e:"🏠",n:"Use code U6OE0VHM",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FMJJWGJK",img:"img/B0FMJJWGJK.jpg"},
 {t:"KIRUNDO Cardigan Sweaters for Women 2026 Fall Knit Jackets",c:"Fashion",e:"👗",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DBPSF545",img:"img/B0DBPSF545.jpg"},
 {t:"Red Light Therapy for Face, 6 in 1 LED Light Therapy Eye Equipment for Skin,Face Wand with Facial Massager",c:"Health",e:"💊",n:"50% off with code 0UYE50NW",dt:"Dec 20",l:"https://www.amazon.com/dp/B0CY2BC366",img:"img/B0CY2BC366.jpg"},
-{t:"Military Helicopter Building Block Sets",c:"Home",e:"🏠",n:"50% off with code BFBZQT45",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GX5XYC6M",img:"img/B0GX5XYC6M.jpg"},
 ];
