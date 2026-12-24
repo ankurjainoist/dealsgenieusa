@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"AI Translation Earbuds",c:"Electronics",e:"🔌",n:"Clip the 50% coupon",dt:"Dec 24",l:"https://www.amazon.com/dp/B0HN7NQ3NQ",img:"img/B0HN7NQ3NQ.jpg"},
 {t:"Peaciar Magnetic Bird Feeding Games",c:"Home",e:"🏠",n:"Use code BUZ7BYLI",dt:"Dec 24",l:"https://www.amazon.com/dp/B0GYYYNPKK",img:"img/B0GYYYNPKK.jpg"},
 {t:"Stens Air Filters",c:"Home",e:"🏠",n:"Coupon: 46% off",dt:"Dec 24",l:"https://www.amazon.com/dp/B00RYA8XQM",img:"img/B00RYA8XQM.jpg"},
 {t:"Keep Shining Crystal Wall Sconces",c:"Home",e:"🏠",n:"Use code EN1S5LXT",dt:"Dec 24",l:"https://www.amazon.com/dp/B0FLY1FZBR",img:"img/B0FLY1FZBR.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Front Closure Jelly Bras for Women, Wireless Mesh V-Neck Bra",c:"Fashion",e:"👗",n:"50% off with code CPZMTYE0",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HD6S7LF6",img:"img/B0HD6S7LF6.jpg"},
 {t:"6Pcs Christmas Drawstring Gift Bags 20x16/12x16 in Assorted Sizes",c:"Home",e:"🎄",n:"40% off with code JEEVKCR5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DFGTMHGV",img:"img/B0DFGTMHGV.jpg"},
 {t:"Baby Soft Stuffed Animal Toys with Multi Textures,Rattle,Crinkle, Green",c:"Baby",e:"👶",n:"45% off with code UJWIE9N5",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BKKVP55P",img:"img/B0BKKVP55P.jpg"},
-{t:"Platform Heels for Women Block Chunky High Heeled Open Toe Sandals",c:"Fashion",e:"👗",n:"50% off with code SDXTKUYA",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2BZ57HP",img:"img/B0G2BZ57HP.jpg"},
 ];
