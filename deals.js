@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Billie Eilish Eau de Parfum Perfume for Women",c:"Beauty",e:"💄",dt:"Dec 23",l:"https://www.amazon.com/dp/B0FYS332D1",img:"img/B0FYS332D1.jpg"},
 {t:"Deli Electric Pencil Sharpeners",c:"Kids",e:"🎨",n:"40% off with code DNJZO99U",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GFTB8J53",img:"img/B0GFTB8J53.jpg"},
 {t:"First Aid Beauty KP Bump Eraser Body Scrub, 10% AHA Body Exfoliator",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GSWZ96FS",img:"img/B0GSWZ96FS.jpg"},
 {t:"Fiber Optic Tool Kits",c:"Tools",e:"🔧",n:"Clip the 50% coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GZSTWY6M",img:"img/B0GZSTWY6M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"POSADINA Beaded Stone Phone Charms",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HJCVVRCV",img:"img/B0HJCVVRCV.jpg"},
 {t:"VAVA Night Lights for Kids",c:"Kids",e:"🎨",n:"61% off with code JSL5UYFR",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HSNWKRHK",img:"img/B0HSNWKRHK.jpg"},
 {t:"ALFHEIM Coffee Hair Care Sets",c:"Beauty",e:"💄",n:"Use code 5R72YSZY",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DZ2D2DQY",img:"img/B0DZ2D2DQY.jpg"},
-{t:"Phydge Portable Bottle Warmers",c:"Kitchen",e:"🍳",n:"Use code KV7QQFD8",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HVBY6NHX",img:"img/B0HVBY6NHX.jpg"},
 ];
