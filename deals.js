@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Dr. Scholls Cracked Skin, Ultra Hydrating Foot Mask Socks, 3 Pairs",c:"Beauty",e:"💄",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B08YZ7B2QC",img:"img/B08YZ7B2QC.jpg"},
 {t:"BLACK+DECKER iPhone 16 Magnetic Stands",c:"Home",e:"🏠",n:"Clip the coupon",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F1N55LVB",img:"img/B0F1N55LVB.jpg"},
 {t:"PHIXBEAR Double Sided Mounting Tapes",c:"Home",e:"🏠",n:"Use code 3S6WMCLX",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F7XDGVK1",img:"img/B0F7XDGVK1.jpg"},
 {t:"Add 3 & s&s",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CMW73F5M",img:"img/B0CMW73F5M.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"SET OF 8 STEAK KNIVES",c:"Home",e:"🏠",n:"Use code 4VFOC0QC",dt:"Dec 20",l:"https://www.amazon.com/dp/B07TC8WMPZ",img:"img/B07TC8WMPZ.jpg"},
 {t:"WIFI FINGERPRINT DOOR LOCK SET",c:"Electronics",e:"🔌",n:"Use code 53O5ZGYI",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FMRJDW81",img:"img/B0FMRJDW81.jpg"},
 {t:"MagSafe 3-in-1 Wireless Chargers",c:"Electronics",e:"🔌",n:"Use code LWMSVBU1",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GT949V5P",img:"img/B0GT949V5P.jpg"},
-{t:"Vibration Plate Exercise Machine",c:"Home",e:"🏠",n:"50% off with code V9199P5Y",dt:"Dec 20",l:"https://www.amazon.com/dp/B0F8R1HYVZ",img:"img/B0F8R1HYVZ.jpg"},
 ];
