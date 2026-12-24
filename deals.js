@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"Swig Life Insulated Mega Mugs",c:"Kitchen",e:"🍳",dt:"Dec 23",l:"https://www.amazon.com/dp/B0GJ78HG8R",img:"img/B0GJ78HG8R.jpg"},
 {t:"Norton 360 with LifeLock Select, 10 Devices, 1 Yr [Subscribescription]",c:"Home",e:"🏠",n:"Subscribe & Save available",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DN318QCW",img:"img/B0DN318QCW.jpg"},
 {t:"ZOA Zero Sugar Energy Drink, White Peach, 12 Pack, 16 Fl Oz Cans",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B09LZ89NNG",img:"img/B09LZ89NNG.jpg"},
 {t:"Hi-Lyte K1000 Keto Electrolyte Powder, Raspberry Lemon, 50 Servings",c:"Home",e:"🏠",dt:"Dec 23",l:"https://www.amazon.com/dp/B07KDRL5ZD",img:"img/B07KDRL5ZD.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Military Helicopter Building Block Sets",c:"Home",e:"🏠",n:"50% off with code BFBZQT45",dt:"Dec 20",l:"https://www.amazon.com/dp/B0GX5XYC6M",img:"img/B0GX5XYC6M.jpg"},
 {t:"Snow Sleds",c:"Home",e:"🏠",n:"Use code DE5LB0EF",dt:"Dec 20",l:"https://www.amazon.com/dp/B0HW25W2PZ",img:"img/B0HW25W2PZ.jpg"},
 {t:"Talking Flash Cards SET",c:"Home",e:"🏠",n:"50% off with code 5I5BLB0J",dt:"Dec 20",l:"https://www.amazon.com/dp/B09DKS28YX",img:"img/B09DKS28YX.jpg"},
-{t:"28 Pack Animal Building Blocks Set",c:"Toys",e:"🧸",n:"40% off with code ONIMVVCE",dt:"Dec 20",l:"https://www.amazon.com/dp/B0BMVTCVP2",img:"img/B0BMVTCVP2.jpg"},
 ];
