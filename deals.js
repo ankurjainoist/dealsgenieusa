@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134774","t":"Crompton DX 750W Mixer Grinder 4 Jars 3 Stainless Steel 1L @3,099","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹3","dt":"Dec 24","l":"https://bitli.in/31eUeRD","img":"img/DG134774.jpg"},
 {"id":"DG134773","t":"Offer Deal #134773","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/nuf75nn","img":"img/DG134773.jpg"},
 {"id":"DG134772","t":"Offer Deal #134772","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/s821X9e","img":"img/DG134772.jpg"},
 {"id":"DG134771","t":"Offer Deal #134771","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/L1cUgzm","img":"img/DG134771.jpg"},
