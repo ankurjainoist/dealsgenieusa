@@ -3,6 +3,7 @@
 //         pin:1 = keep as Deal of the Day while still active (optional), l=full https://www.amazon.com/dp/ASIN link.
 // Do NOT add prices. The site adds your Associates tag to every link by itself.
 window.DEALS=[
+{t:"JOYIN Monster Truck Toys",c:"Auto",e:"🚗",dt:"Dec 23",l:"https://www.amazon.com/dp/B0CCCZSR4W",img:"img/B0CCCZSR4W.jpg"},
 {t:"JOVA Dinosaur Monster Trucks",c:"Auto",e:"🚗",n:"Use code 78W1DX95",dt:"Dec 23",l:"https://www.amazon.com/dp/B0DN6H584S",img:"img/B0DN6H584S.jpg"},
 {t:"KOOPOOL Click Torque Wrenches",c:"Tools",e:"🔧",n:"Use code KOOPOOLNLBS",dt:"Dec 23",l:"https://www.amazon.com/dp/B0F1X6FJ9B",img:"img/B0F1X6FJ9B.jpg"},
 {t:"Pamlulu Interactive Dog Balls with LED Lights",c:"Pets",e:"🐾",n:"50% off with code 0RN2OK88",dt:"Dec 23",l:"https://www.amazon.com/dp/B0HH8ZJT1L",img:"img/B0HH8ZJT1L.jpg"},
@@ -802,5 +803,4 @@ window.DEALS=[
 {t:"Electric Warming Trays",c:"Home",e:"🏠",n:"50% off with code 1HKG7QHZ",dt:"Dec 20",l:"https://www.amazon.com/dp/B0H54CDDXB",img:"img/B0H54CDDXB.jpg"},
 {t:"Portable food vacuum sealer,Handheld Vacuum Sealer, Compact Food Storage System, 15 Reusable Sous Vide Bags",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0FRG2JMR8",img:"img/B0FRG2JMR8.jpg"},
 {t:"Travel Vacuum Seal Bags",c:"Home",e:"🏠",n:"40% off with code 5S398HEH",dt:"Dec 20",l:"https://www.amazon.com/dp/B0G2L3J3RV",img:"img/B0G2L3J3RV.jpg"},
-{t:"NS209W Platter, 9-1/2 in x 6-3/4 in, Rectangular, Break-Resistant, Dishwasher Safe, BPA Free, Melamine",c:"Home",e:"🏠",dt:"Dec 20",l:"https://www.amazon.com/dp/B0DV1QGJM9",img:"img/B0DV1QGJM9.jpg"},
 ];
