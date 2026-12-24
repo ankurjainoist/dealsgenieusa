@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134766","t":"Myntra : Upto 70% Off On Under Armour Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 70% OFF","dt":"Dec 24","l":"https://myntr.it/zH2yMP8","items":[{"t":"Men :","u":"https://myntr.it/zH2yMP8"},{"t":"Shoes :","u":"https://myntr.it/lbA4Bul"},{"t":"Women :","u":"https://myntr.it/s33X6qA"},{"t":"Shoes :","u":"https://myntr.it/b9JJ26q"}]},
 {"id":"DG134765","t":"Myntra : Upto 84% Off On Dollar Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 84% OFF","dt":"Dec 24","l":"https://myntr.it/MZeWjJW"},
 {"id":"DG134764","t":"Myntra : Upto 84% Off On Dollar Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 84% OFF","dt":"Dec 24","l":"https://myntr.it/pmsBUvp"},
 {"id":"DG134763","t":"Upto 90% Off On Tokyo Talkies + Extra 10% Off","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 90% OFF","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 24","l":"https://myntr.it/Tcqtdwb","items":[{"t":"Dresses :","u":"https://myntr.it/Tcqtdwb"},{"t":"Tops :","u":"https://myntr.it/l0cq16t"},{"t":"Skirts :","u":"https://myntr.it/un7TIPG"},{"t":"Co-Ords :","u":"https://myntr.it/agJLe7r"}]},
