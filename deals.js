@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134976","t":"Offer Deal #134976","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/SpGJA8r","img":"img/DG134976.jpg"},
 {"id":"DG134975","t":"Oversized TShirts Starts @121","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/3soXpcC","items":[{"t":"Men's :","u":"https://myntr.it/3soXpcC"},{"t":"Women's :","u":"https://myntr.it/wH5jsnj"}]},
 {"id":"DG134973","t":"Myntra : Oversized TShirts Starts Rs.121","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/7Dorw4R","items":[{"t":"Men's :","u":"https://myntr.it/7Dorw4R"},{"t":"Women's :","u":"https://myntr.it/G1o30kh"}]},
 {"id":"DG134971","t":"AJIO Direct","c":"Deals","e":"🔥","s":"Ajio","d":"Up to 70% OFF","dt":"Dec 25","l":"https://ajiio.in/yzMH2lo","img":"img/DG134971.jpg"},
