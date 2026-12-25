@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134926","t":"Cello Nonstick 12 Cavity Appam Maker @491","c":"Deals","e":"🔥","s":"Amazon","p":"₹491","dt":"Dec 25","l":"https://bitli.in/L3HL3vo","img":"img/DG134926.jpg"},
 {"id":"DG134925","t":"Vaseline Care Kissing Tinted Lip Balm Stick 3g 3 @583","c":"Deals","e":"🔥","s":"Amazon","p":"₹583","dt":"Dec 25","l":"https://bitli.in/Wee4qee","img":"img/DG134925.jpg"},
 {"id":"DG134924","t":"76% Off : Head & Shoulders Shampoo 1 Ltr @381.","c":"Beauty","e":"💄","s":"Myntra","p":"₹381","d":"Up to 76% OFF","dt":"Dec 25","l":"https://myntr.it/7k7Mo9h"},
 {"id":"DG134923","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","cp":"FAST","n":"Apply Coupon: FAST","dt":"Dec 25","l":"https://bitli.in/bo9Uroq","img":"img/DG134923.jpg"},
