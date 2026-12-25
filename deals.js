@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134882","t":"Upto 90% Off On Caprese Handbags + Apply Coupons","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/7YoMEpV"},
 {"id":"DG134881","t":"Upto 80% Off On Duke Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 25","l":"https://myntr.it/Qlz7q2t","items":[{"t":"Men :","u":"https://myntr.it/Qlz7q2t"},{"t":"Women :","u":"https://myntr.it/p744lG0"},{"t":"Men :","u":"https://myntr.it/iZL5wUW"},{"t":"Women :","u":"https://myntr.it/UfOV7Yz"},{"t":"Mens :","u":"https://myntr.it/V2962b5"},{"t":"Womens :","u":"https://myntr.it/ms5WAMX"}]},
 {"id":"DG134880","t":"Lux Nitro Men’s Modal Brief (Pack of 2) @221","c":"Deals","e":"🔥","s":"Amazon","p":"₹221","dt":"Dec 25","l":"https://bitli.in/7u92anY","img":"img/DG134880.jpg"},
 {"id":"DG134879","t":"Free Loot : Buy Free Samsung Mobile & Apple Ipad With Scapia Coins","c":"Electronics","e":"🔌","s":"Offer","p":"₹1,000","dt":"Dec 25","l":"https://bitli.in/FR56T3b","img":"img/DG134879.jpg"},
