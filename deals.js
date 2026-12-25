@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135004","t":"Lakme Buy 1 Get 1 Free Offer","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/3NoNdYh","img":"img/DG135004.jpg"},
 {"id":"DG135003","t":"Myntra Loot : Upto 80% Off On Reebok Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/si892e9"},
 {"id":"DG135000","t":"Sony Wired Headphones @649","c":"Deals","e":"🔥","s":"Myntra","p":"₹649","dt":"Dec 26","l":"https://myntr.it/TaaJZ2l"},
 {"id":"DG134999","t":"Treo Ceramic Mugs Pack Of 6 @399","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/gFaw6gw","items":[{"t":"Treo Ceramic Mugs Pack Of 6 @399","p":"₹399","u":"https://bitli.in/gFaw6gw"},{"t":"Treo Opalware Dinner Set of 20 @917.","p":"₹917","u":"https://bitli.in/BxvIAmr"}],"img":"img/DG134999.jpg"},
