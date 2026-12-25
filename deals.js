@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134924","t":"76% Off : Head & Shoulders Shampoo 1 Ltr @381.","c":"Beauty","e":"💄","s":"Myntra","p":"₹381","d":"Up to 76% OFF","dt":"Dec 25","l":"https://myntr.it/7k7Mo9h"},
 {"id":"DG134923","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","cp":"FAST","n":"Apply Coupon: FAST","dt":"Dec 25","l":"https://bitli.in/bo9Uroq","img":"img/DG134923.jpg"},
 {"id":"DG134921","t":"Digihaat Loot | Grab","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 25","l":"https://bitli.in/kUWs0T0","items":[{"t":"Dual Sided Mobile Holder/Stand Desktop Universal Hard Plastic Mobile Holder- Rs 49","p":"₹49","u":"https://bitli.in/kUWs0T0"},{"t":"Cable Protector Data Cable - 2 Set Saver Charging Cord Protective Cable Cover- Rs 50","p":"₹50","u":"https://bitli.in/DjIpxp0"},{"t":"Wireless Bluetooth Neckband BT-12 up to 20H Playtime & AI Technology- Rs 125","p":"₹125","u":"https://bitli.in/3Ap7z4K"}],"img":"img/DG134921.jpg"},
 {"id":"DG134920","t":"Sonata Watch @₹322","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹322","dt":"Dec 25","l":"https://fktr.in/XshiqTK","img":"img/DG134920.jpg"},
