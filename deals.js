@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134971","t":"AJIO Direct","c":"Deals","e":"🔥","s":"Ajio","d":"Up to 70% OFF","dt":"Dec 25","l":"https://ajiio.in/yzMH2lo","img":"img/DG134971.jpg"},
 {"id":"DG134970","t":"Lakmé Eyeconic Sparkling 0.35G Cream Shimmering @149","c":"Beauty","e":"💄","s":"Amazon","p":"₹149","dt":"Dec 25","l":"https://bitli.in/4xrzwY2","img":"img/DG134970.jpg"},
 {"id":"DG134969","t":"580+ VMware vSphere Technical Interview Questions","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 25","l":"https://www.udemy.com/course/vmware-vsphere-technical-interview-questions/?couponCode=2B06B1157302E7F6C81B"},
 {"id":"DG7406","t":"jQuery Practice Tests: Interview Questions & Scenarios","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 25","l":"https://www.udemy.com/course/jquery-practice-tests-interview-questions-scenarios/?couponCode=117B6AFAA3E7F89C8AC3"},
