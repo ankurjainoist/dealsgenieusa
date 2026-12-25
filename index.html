@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
-<title>DealsGenie – India Live Deals &amp; USA Offers</title>
+<title>DealsGenie – India Live Deals, Free Udemy Courses &amp; USA Offers</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
-<meta name="description" content="Good finds. Better prices. Live Indian shopping deals, price drops, and coupons from Amazon, Flipkart, Myntra, Ajio and more — plus DealsGenie USA coming soon.">
+<meta name="description" content="Good finds. Better prices. Live Indian shopping deals, price drops, verified coupon codes from Amazon, Flipkart, Myntra, Ajio, and free Udemy courses — plus DealsGenie USA coming soon.">
 <meta name="theme-color" content="#2874f0">
 <script>try{var t=localStorage.getItem("th");if(t==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <style>
@@ -63,14 +63,15 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 
 .wrap{max-width:1240px;margin:0 auto;padding:16px 14px calc(92px + env(safe-area-inset-bottom,0px))}
 
-/* Region Switcher Tabs */
+/* Region & Section Switcher Tabs */
 .region-bar{display:flex;gap:8px;margin-bottom:14px}
 .reg-tab{
   flex:1;height:42px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);
-  color:var(--ink);font-size:.86rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:var(--shadow);transition:.15s;
+  color:var(--ink);font-size:.84rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:var(--shadow);transition:.15s;white-space:nowrap;padding:0 8px;
 }
 .reg-tab.on{background:var(--blue);border-color:var(--blue);color:#fff}
-.reg-badge{font-size:.64rem;font-weight:900;padding:2px 7px;border-radius:99px;text-transform:uppercase}
+.reg-tab.course-tab.on{background:#7c3aed;border-color:#7c3aed;color:#fff}
+.reg-badge{font-size:.62rem;font-weight:900;padding:2px 7px;border-radius:99px;text-transform:uppercase}
 .reg-tab.on .reg-badge{background:var(--yellow);color:#172337}
 .reg-tab:not(.on) .reg-badge{background:var(--deal-bg);color:var(--deal-ink)}
 
@@ -209,6 +210,62 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 .btn.buy:hover{background:#ea580c}
 .btn.sh{flex:0 0 34px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line)}
 
+/* ====== Free Udemy Courses Section (DealsKaart Style) ====== */
+.courses-wrap{display:none}
+.courses-wrap.show{display:block}
+.crs-hero{display:grid;grid-template-columns:1.55fr .95fr;gap:14px;margin-bottom:18px}
+.crs-hero-l{
+  background:linear-gradient(135deg,#fff7ed 0%,#ffedd5 100%);border:1px solid #fed7aa;
+  border-radius:16px;padding:24px 26px;color:#1c1917;
+}
+:root[data-theme="dark"] .crs-hero-l{background:#1e293b;border-color:#334155;color:#f1f5f9}
+.crs-eyebrow{font-size:.66rem;font-weight:900;letter-spacing:.7px;color:#ea580c;text-transform:uppercase;margin-bottom:6px;display:block}
+.crs-hero-l h2{margin:0;font-size:clamp(1.5rem,3.2vw,2.25rem);line-height:1.12;letter-spacing:-.4px}
+.crs-hero-l p{margin:8px 0 0;font-size:.86rem;color:#57534e;max-width:460px;line-height:1.45}
+:root[data-theme="dark"] .crs-hero-l p{color:#94a3b8}
+.crs-hero-r{
+  background:linear-gradient(135deg,#7f1d1d 0%,#991b1b 100%);color:#fff;
+  border-radius:16px;padding:24px;display:flex;flex-direction:column;justify-content:center;
+}
+.crs-hero-r small{font-size:.64rem;font-weight:800;letter-spacing:.7px;opacity:.85;text-transform:uppercase;margin-bottom:6px}
+.crs-hero-r strong{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.15;font-weight:900}
+.crs-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}
+.crs-bar input{
+  flex:1 1 220px;max-width:320px;height:38px;padding:0 14px;border-radius:8px;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.84rem;outline:none;
+}
+.crs-bar select{
+  height:38px;padding:0 12px;border-radius:8px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);font-size:.82rem;font-weight:700;outline:none;cursor:pointer;
+}
+.crs-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;
+  display:flex;flex-direction:column;height:100%;box-shadow:var(--shadow);transition:transform .16s,border-color .16s;
+}
+.crs-card:hover{transform:translateY(-2px);border-color:#7c3aed}
+.crs-thumb{
+  position:relative;aspect-ratio:4/3;border-radius:10px;
+  background:linear-gradient(145deg,#fef3c7 0%,#fde68a 100%);
+  display:flex;align-items:center;justify-content:center;margin-bottom:8px;overflow:hidden;
+}
+.crs-badge{
+  position:absolute;top:7px;left:7px;background:#fff;color:#9a3412;border:1px solid #fed7aa;
+  font-size:.58rem;font-weight:900;letter-spacing:.4px;padding:2px 6px;border-radius:5px;text-transform:uppercase;
+}
+.crs-meta{font-size:.66rem;font-weight:800;color:#7c3aed;margin-bottom:3px;text-transform:uppercase}
+:root[data-theme="dark"] .crs-meta{color:#a78bfa}
+.crs-title{
+  font-size:.85rem;font-weight:800;line-height:1.32;margin:0 0 6px;min-height:2.25em;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.crs-note{font-size:.72rem;color:var(--muted);line-height:1.35;margin-bottom:10px}
+.crs-btn{
+  margin-top:auto;height:36px;border-radius:8px;background:#991b1b;color:#fff;
+  font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;
+  text-decoration:none;border:0;cursor:pointer;
+}
+.crs-btn:hover{background:#7f1d1d}
+
 .empty{grid-column:1/-1;text-align:center;padding:44px 16px;background:var(--surface);border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:.88rem}
 footer{text-align:center;color:var(--muted);font-size:.74rem;padding:28px 0 8px;line-height:1.6}
 footer a{color:var(--blue);font-weight:700;text-decoration:none}
@@ -222,15 +279,19 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
 .sticky-bar a{height:38px;border-radius:8px;color:#fff;font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;gap:5px;text-decoration:none}
 .sticky-bar a.wa{background:var(--wa)}.sticky-bar a.tg{background:var(--tg)}
 
+@media(max-width:760px){
+  .crs-hero{grid-template-columns:1fr;gap:10px}
+  .crs-hero-l,.crs-hero-r{padding:18px}
+}
 @media(max-width:680px){
   .hdr-in{padding:8px 12px;gap:7px}
   .h-search{order:3;max-width:none;flex:1 1 100%}
   .h-search input{height:35px;font-size:.84rem}
-  .pill-btn .lbl{display:none}
-  .pill-btn.wa,.pill-btn.tg{display:none}
+  .pill-btn .lbl,.pill-btn.wa,.pill-btn.tg{display:none}
   .lang-select{height:32px;font-size:.74rem;max-width:96px;padding:0 22px 0 8px}
   .wrap{padding:12px 10px calc(86px + env(safe-area-inset-bottom,0px))}
-  .reg-tab{height:38px;font-size:.78rem}
+  .reg-tab{height:38px;font-size:.72rem;gap:4px;padding:0 4px}
+  .reg-badge{font-size:.54rem;padding:2px 5px}
   .hero{padding:15px 16px;border-radius:12px;margin-bottom:10px;gap:10px}
   .hero h1{font-size:1.35rem}
   .hero p{font-size:.8rem;margin-top:4px}
@@ -287,7 +348,8 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
 <main class="wrap">
   <div class="region-bar">
     <button id="tabIN" class="reg-tab on" type="button">🇮🇳 India Deals <span class="reg-badge">Live</span></button>
-    <button id="tabUS" class="reg-tab" type="button">🇺🇸 USA Deals <span class="reg-badge">Coming Soon</span></button>
+    <button id="tabCRS" class="reg-tab course-tab" type="button">🎓 Free Courses <span class="reg-badge" id="crsBadge">Udemy</span></button>
+    <button id="tabUS" class="reg-tab" type="button">🇺🇸 USA Deals <span class="reg-badge">Soon</span></button>
   </div>
 
   <section id="usaSection" class="usa-box">
@@ -299,6 +361,31 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
       <a class="cta primary" href="https://www.facebook.com/share/1JYwxE9VrC/" target="_blank" rel="noopener">👍 Follow on Facebook</a>
       <button type="button" class="cta tg" style="background:var(--blue);border:0" onclick="switchRegion('in')">🇮🇳 Back to India Deals</button>
     </div>
+  </section>
+
+  <section id="coursesSection" class="courses-wrap">
+    <div class="crs-hero">
+      <div class="crs-hero-l">
+        <span class="crs-eyebrow">● Learn With DealsGenie</span>
+        <h2>Find your next course.</h2>
+        <p>Explore free Udemy coupon finds pulled automatically from @DealsGenieChannel. Free enrollment is available only while the coupon brings the Udemy price to ₹0.</p>
+      </div>
+      <div class="crs-hero-r">
+        <small>The DealsGenie Edit</small>
+        <strong>Learn more.<br>Spend ₹0.</strong>
+      </div>
+    </div>
+
+    <div class="sec-lbl" style="margin-top:4px">● The Course Collection</div>
+    <h2 style="margin:0 0 10px;font-size:1.35rem;letter-spacing:-.3px">Browse courses</h2>
+    <div class="crs-bar">
+      <input id="crsQ" type="search" placeholder="Search Python, Excel, AI, design...">
+      <select id="crsTopic" aria-label="Filter by topic">
+        <option value="All">All topics</option>
+      </select>
+      <span class="cnt" id="crsCnt">0 courses</span>
+    </div>
+    <div class="grid" id="crsList"></div>
   </section>
 
   <section class="hero" id="indiaHero">
@@ -397,18 +484,30 @@ const D = (function(){
 const $ = (id) => document.getElementById(id);
 let cat = 'All', storeFilter = 'All', sortBy = 'new', showWishlist = false;
 
+// Detect Udemy / Free Courses so they move to the Free Courses tab automatically
+const isUdemyCourse = (d) =>
+  /udemy\.com|udemy\.|course.*free|free.*course/i.test(`${d.l || ''} ${d.t || ''} ${d.s || ''}`);
+
+const SHOP_DEALS = D.filter(d => !isUdemyCourse(d));
+const COURSES = D.filter(isUdemyCourse);
+$('crsBadge').textContent = COURSES.length || 'Udemy';
+
 function switchRegion(reg) {
-  const isUS = reg === 'us';
-  $('tabIN').classList.toggle('on', !isUS);
+  const isUS = reg === 'us', isCRS = reg === 'crs', isIN = reg === 'in';
+  $('tabIN').classList.toggle('on', isIN);
+  $('tabCRS').classList.toggle('on', isCRS);
   $('tabUS').classList.toggle('on', isUS);
   $('usaSection').classList.toggle('show', isUS);
-  $('indiaHero').style.display = isUS ? 'none' : '';
-  $('storeLbl').style.display = isUS ? 'none' : '';
-  $('stores').style.display = isUS ? 'none' : '';
-  $('feed').style.display = isUS ? 'none' : '';
-  $('list').style.display = isUS ? 'none' : '';
+  $('coursesSection').classList.toggle('show', isCRS);
+  $('indiaHero').style.display = isIN ? '' : 'none';
+  $('storeLbl').style.display = isIN ? '' : 'none';
+  $('stores').style.display = isIN ? '' : 'none';
+  $('feed').style.display = isIN ? '' : 'none';
+  $('list').style.display = isIN ? '' : 'none';
+  if (isCRS) renderCourses();
 }
 $('tabIN').onclick = () => switchRegion('in');
+$('tabCRS').onclick = () => switchRegion('crs');
 $('tabUS').onclick = () => switchRegion('us');
 
 (function(){
@@ -462,43 +561,32 @@ const GENIE_SVG = `
       <stop offset="0%" stop-color="#38bdf8" stop-opacity=".95"/><stop offset="100%" stop-color="#2563eb"/>
     </linearGradient>
   </defs>
-  <!-- Magic Sparkles -->
   <path d="M24 44 L27 52 L35 55 L27 58 L24 66 L21 58 L13 55 L21 52 Z" fill="#fff"/>
   <path d="M154 28 L156 34 L162 36 L156 38 L154 44 L152 38 L146 36 L152 34 Z" fill="#fef08a"/>
   <circle cx="34" cy="96" r="3.5" fill="#fef08a"/>
-  <!-- Genie Smoke Tail -->
   <path d="M74 156 C55 174, 112 184, 88 205 L108 205 C132 182, 82 170, 108 156 Z" fill="url(#gSmoke)"/>
-  <!-- Muscular Genie Torso & Crossed Arms -->
   <path d="M44 102 C36 124, 52 158, 90 158 C128 158, 144 124, 136 102 C122 92, 58 92, 44 102 Z" fill="url(#gSkin)"/>
-  <!-- Red/Gold Sash -->
   <path d="M58 144 Q90 154 122 144 L116 158 Q90 166 64 158 Z" fill="#dc2626"/>
-  <!-- Crossed Arms -->
   <rect x="42" y="114" width="96" height="22" rx="11" fill="url(#gSkin)" stroke="#1d4ed8" stroke-width="2"/>
   <rect x="47" y="113" width="10" height="24" rx="4" fill="url(#gGold)"/>
   <rect x="123" y="113" width="10" height="24" rx="4" fill="url(#gGold)"/>
-  <!-- Genie Head -->
   <ellipse cx="90" cy="70" rx="28" ry="31" fill="url(#gSkin)"/>
-  <!-- Pointed Ears & Gold Earrings -->
   <path d="M62 66 L52 58 L61 78 Z" fill="#2563eb"/>
   <path d="M118 66 L128 58 L119 78 Z" fill="#2563eb"/>
   <circle cx="57" cy="81" r="5" fill="none" stroke="url(#gGold)" stroke-width="3"/>
   <circle cx="123" cy="81" r="5" fill="none" stroke="url(#gGold)" stroke-width="3"/>
-  <!-- Eyes & Eyebrows -->
   <path d="M72 60 Q80 54 86 60" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
   <path d="M94 60 Q100 54 108 60" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
   <circle cx="80" cy="66" r="4.5" fill="#fff"/><circle cx="81" cy="66" r="2.5" fill="#0f172a"/>
   <circle cx="100" cy="66" r="4.5" fill="#fff"/><circle cx="99" cy="66" r="2.5" fill="#0f172a"/>
-  <!-- Confident Smile & Goatee -->
   <path d="M78 81 Q90 91 102 81" fill="#fff" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
   <path d="M85 95 L90 107 L95 95 Z" fill="#0f172a"/>
-  <!-- Royal Turban + Ruby Jewel + Feather -->
   <path d="M60 52 C56 26, 124 26, 120 52 C106 44, 74 44, 60 52 Z" fill="url(#gTurban)"/>
   <path d="M66 36 Q90 22 114 36" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
   <path d="M90 26 C92 10, 108 8, 104 24 Z" fill="#facc15"/>
   <ellipse cx="90" cy="39" rx="6" ry="8" fill="#ef4444" stroke="url(#gGold)" stroke-width="2.5"/>
 </svg>`;
 
-// High-Resolution Vector Product Illustrations
 const PROD_SVGS = {
   watch: `<svg viewBox="0 0 64 64" fill="none"><rect x="23" y="4" width="18" height="14" rx="4" fill="#334155"/><rect x="23" y="46" width="18" height="14" rx="4" fill="#334155"/><circle cx="32" cy="32" r="18" fill="#f8fafc" stroke="#1e293b" stroke-width="4"/><path d="M32 21V32L39 36" stroke="#fb641b" stroke-width="3.5" stroke-linecap="round"/></svg>`,
   shoes: `<svg viewBox="0 0 64 64" fill="none"><path d="M8 42C8 35 16 32 24 26L32 20L42 29C49 32 56 35 56 42V47H8V42Z" fill="#2874f0" stroke="#1e293b" stroke-width="3"/><rect x="7" y="45" width="50" height="6" rx="3" fill="#fff" stroke="#1e293b" stroke-width="2.5"/><path d="M27 25L33 30M31 22L37 27" stroke="#ffe11b" stroke-width="2.5" stroke-linecap="round"/></svg>`,
@@ -534,13 +622,11 @@ function makeDealsKaartPoster(d, store) {
   const poster = document.createElement('div');
   poster.className = 'dk-poster';
 
-  // Clean Brand Header (no repetitive title clutter inside image)
   const top = document.createElement('div');
   top.className = 'dk-top';
   top.innerHTML = `<div class="dk-brand">⚡ <b>DealsGenie</b> Verified</div>`;
   poster.appendChild(top);
 
-  // Split Middle: Large HD Vector Genie on Left + Crisp Product Illustration on Right
   const mid = document.createElement('div');
   mid.className = 'dk-mid';
   mid.style.background = st.mid;
@@ -552,7 +638,6 @@ function makeDealsKaartPoster(d, store) {
     </div>`;
   poster.appendChild(mid);
 
-  // Dark Origin Store + Bold Price Bar
   const bot = document.createElement('div');
   bot.className = 'dk-bot';
   const priceTxt = d.p ? d.p : (d.d ? d.d : 'LOOT DEAL');
@@ -560,6 +645,78 @@ function makeDealsKaartPoster(d, store) {
   poster.appendChild(bot);
 
   return poster;
+}
+
+// ====== Free Udemy Courses Logic ======
+function guessCourseTopic(d) {
+  const txt = `${d.t || ''} ${d.c || ''}`;
+  if (/\b(python|java|javascript|react|node|aws|azure|cloud|cyber|linux|sql|ai|ml|data|software|web|html|css|c\+\+|devops|microsoft|cisco)\b/i.test(txt)) return 'IT & Software';
+  if (/\b(excel|word|powerpoint|office|teams|notion|productivity|outlook)\b/i.test(txt)) return 'Office Productivity';
+  if (/\b(pmp|scrum|agile|product\s*management|project|business|marketing|seo|sales|hr|mba|interview)\b/i.test(txt)) return 'Business';
+  if (/\b(finance|accounting|audit|tally|gst|stock|trading|investing|crypto)\b/i.test(txt)) return 'Finance & Accounting';
+  if (/\b(design|figma|photoshop|canva|illustrator|video|editing|ui|ux|3d)\b/i.test(txt)) return 'Design';
+  return 'Personal Growth';
+}
+
+const COURSE_SVG = `
+<svg viewBox="0 0 180 120" width="88%" height="88%" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="90" cy="60" r="46" fill="rgba(255,255,255,.55)"/>
+  <rect x="92" y="48" width="56" height="36" rx="5" fill="#1e293b" stroke="#0f172a" stroke-width="3"/>
+  <rect x="97" y="53" width="46" height="26" rx="2" fill="#38bdf8"/>
+  <path d="M108 66L113 61L113 71Z M132 66L127 61L127 71Z" fill="#fff"/>
+  <path d="M84 86H156L150 93H90Z" fill="#475569"/>
+  <circle cx="62" cy="54" r="21" fill="#2563eb"/>
+  <path d="M40 44 C38 24, 86 24, 84 44 C74 37, 50 37, 40 44 Z" fill="#fff"/>
+  <ellipse cx="62" cy="34" rx="4.5" ry="6" fill="#ef4444" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="55" cy="54" r="3" fill="#fff"/><circle cx="56" cy="54" r="1.6" fill="#0f172a"/>
+  <circle cx="69" cy="54" r="3" fill="#fff"/><circle cx="68" cy="54" r="1.6" fill="#0f172a"/>
+  <path d="M55 64 Q62 71 69 64" fill="#fff" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M43 75 C43 92, 81 92, 81 75 Z" fill="#1d4ed8"/>
+  <text x="115" y="40" font-size="11" font-weight="900" fill="#9a3412">&lt;/&gt;</text>
+</svg>`;
+
+function renderCourses() {
+  const q = ($('crsQ').value || '').trim().toLowerCase();
+  const topicSel = $('crsTopic');
+  const topics = ['All', ...new Set(COURSES.map(guessCourseTopic))];
+  const curTopic = topicSel.value || 'All';
+  if (topicSel.options.length !== topics.length) {
+    topicSel.innerHTML = topics.map(t => `<option value="${t}">${t === 'All' ? 'All topics' : t}</option>`).join('');
+    if (topics.includes(curTopic)) topicSel.value = curTopic;
+  }
+
+  const rows = COURSES.filter(d => {
+    const tp = guessCourseTopic(d);
+    if (topicSel.value !== 'All' && tp !== topicSel.value) return false;
+    if (q && !`${d.t || ''} ${tp}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  $('crsCnt').textContent = rows.length + ' course' + (rows.length === 1 ? '' : 's');
+  const list = $('crsList');
+  list.innerHTML = '';
+  if (!rows.length) {
+    list.innerHTML = `<div class="empty">No free Udemy courses found right now. Whenever a Udemy coupon drops on <b>@DealsGenieChannel</b>, it will automatically appear here!</div>`;
+    return;
+  }
+  rows.forEach(d => {
+    const tp = guessCourseTopic(d);
+    const card = document.createElement('article');
+    card.className = 'crs-card';
+    card.innerHTML = `
+      <div class="crs-thumb">
+        <span class="crs-badge">Coupon Preview</span>
+        ${COURSE_SVG}
+      </div>
+      <div class="crs-meta">${tp} · Free Coupon</div>
+      <h3 class="crs-title"></h3>
+      <div class="crs-note">Free only if the coupon still applies. Check for ₹0 on Udemy.</div>
+      <a class="crs-btn" target="_blank" rel="nofollow sponsored noopener">Get it for free ↗</a>
+    `;
+    card.querySelector('.crs-title').textContent = d.t || 'Free Udemy Course';
+    card.querySelector('.crs-btn').href = d.l;
+    list.appendChild(card);
+  });
 }
 
 function displayStore(d) {
@@ -589,7 +746,7 @@ function render() {
   const q = ($('q').value || '').trim().toLowerCase();
   const wl = getWL();
 
-  const stList = ['All', ...new Set(D.map(displayStore))];
+  const stList = ['All', ...new Set(SHOP_DEALS.map(displayStore))];
   if (!stList.includes(storeFilter)) storeFilter = 'All';
   $('stores').innerHTML = '';
   stList.forEach(st => {
@@ -600,7 +757,7 @@ function render() {
     $('stores').appendChild(b);
   });
 
-  const cList = ['All', ...new Set(D.map(d => d.c || 'Deals'))];
+  const cList = ['All', ...new Set(SHOP_DEALS.map(d => d.c || 'Deals'))];
   if (!cList.includes(cat)) cat = 'All';
   $('cats').innerHTML = '';
   cList.forEach(c => {
@@ -611,7 +768,7 @@ function render() {
     $('cats').appendChild(b);
   });
 
-  let rows = D.filter(d => {
+  let rows = SHOP_DEALS.filter(d => {
     const did = d.id || d.l;
     const st = displayStore(d);
     if (showWishlist && !wl.includes(did)) return false;
@@ -732,6 +889,8 @@ function render() {
 
 $('q').addEventListener('input', render);
 $('sort').addEventListener('change', (e) => { sortBy = e.target.value; render(); });
+$('crsQ').addEventListener('input', renderCourses);
+$('crsTopic').addEventListener('change', renderCourses);
 render();
 </script>
 </body>
