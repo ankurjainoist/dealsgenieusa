@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134983","t":"Upto 92% Off On Women's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 92% OFF","dt":"Dec 25","l":"https://bitli.in/OjR6cFI","items":[{"t":"Tokyo Talkies :","u":"https://bitli.in/OjR6cFI"},{"t":"Sassafras :","u":"https://bitli.in/gKHwihd"},{"t":"Kotty","u":"https://bitli.in/pPezfWM"}],"img":"img/DG134983.jpg"},
 {"id":"DG134981","t":"Offer Deal #134981","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/3ZZgH7n","img":"img/DG134981.jpg"},
 {"id":"DG134980","t":"Orient Electric Deco Cabinet Light 5W, Small Batten, 4000K (Pack of 1) LED @157","c":"Home","e":"🏠","s":"Amazon","p":"₹157","dt":"Dec 25","l":"https://bitli.in/C1QEpuc","img":"img/DG134980.jpg"},
 {"id":"DG134979","t":"1287","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/EyxEgsF","img":"img/DG134979.jpg"},
