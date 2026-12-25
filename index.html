@@ -558,12 +558,13 @@ function render() {
       card.appendChild(pr);
     }
 
-    if (d.cp) {
+    const BAD_CP = /^(HTTPS?|FAST|OFF|NOW|ONLY|HERE|FREE|DEAL|LINK|LOOT|SALE|GRAB|SHOP|SAVE|FLAT|UPTO|APPLY|CLICK)$/i;
+    if (d.cp && !BAD_CP.test(String(d.cp).trim())) {
       const cb = document.createElement('button');
       cb.type = 'button'; cb.className = 'cp'; cb.textContent = '🎟 ' + d.cp;
       cb.onclick = () => copyCode(d.cp, cb);
       card.appendChild(cb);
-    } else if (d.n) {
+    } else if (d.n && !/apply\s+coupon:\s*(https?|fast)\b/i.test(d.n)) {
       const nt = document.createElement('div');
       nt.className = 'note'; nt.textContent = '✨ ' + d.n;
       card.appendChild(nt);
