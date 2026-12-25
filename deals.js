@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134950","t":"Wooden Chopping Board 31x22 cm ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 25","l":"https://bitli.in/b2WeHcg","img":"img/DG134950.jpg"},
 {"id":"DG134949","t":"Halonix 2-In-1 Rechargeable LED Torch + Bulb ₹195","c":"Home","e":"🏠","s":"Amazon","p":"₹195","dt":"Dec 25","l":"https://bitli.in/6D6p1QF","img":"img/DG134949.jpg"},
 {"id":"DG134947","t":"Grab @470","c":"Deals","e":"🔥","s":"Amazon","p":"₹470","dt":"Dec 25","l":"https://bitli.in/zJp9rcv","img":"img/DG134947.jpg"},
 {"id":"DG134945","t":"Upto 88% Off On Lavie Womens Footwear","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 88% OFF","dt":"Dec 25","l":"https://myntr.it/IO6qERv"},
