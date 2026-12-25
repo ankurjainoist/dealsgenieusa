@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135007","t":"Upto 87% Off On The Indian Garage Co. Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/FVVYuyQ"},
 {"id":"DG135006","t":"Apply Coupon On Parachute Beauty Products","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/hwlisVI","img":"img/DG135006.jpg"},
 {"id":"DG135005","t":"Flat 70-80% Off On Jack & Jones Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 80% OFF","dt":"Dec 26","l":"https://bitli.in/3O10KMk","img":"img/DG135005.jpg"},
 {"id":"DG135004","t":"Lakme Buy 1 Get 1 Free Offer","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/3NoNdYh","img":"img/DG135004.jpg"},
