@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134892","t":"Loot 246","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/ZZ69hJa","img":"img/DG134892.jpg"},
 {"id":"DG134891","t":"Loot 246","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/6T0Pn2S","img":"img/DG134891.jpg"},
 {"id":"DG134890","t":"66% Off : BoroPlus Antiseptic Cream & Kesh King Shampoo @68","c":"Beauty","e":"💄","s":"Amazon","p":"₹68","d":"Up to 66% OFF","dt":"Dec 25","l":"https://bitli.in/1n8Slwq","img":"img/DG134890.jpg"},
 {"id":"DG134889","t":"Flat 70-77% Off On ONLY Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 25","l":"https://myntr.it/0pK0edT","items":[{"t":"Flat 70-77% Off On ONLY Women Clothing.","u":"https://myntr.it/0pK0edT"},{"t":"Dresses :","u":"https://myntr.it/nOPf0r1"},{"t":"Shirts :","u":"https://myntr.it/DGni6t5"},{"t":"Trousers :","u":"https://myntr.it/9BnxUaJ"},{"t":"Jeans :","u":"https://myntr.it/N8VSoKA"},{"t":"Tshirts :","u":"https://myntr.it/1VXNl1Z"},{"t":"Tops :","u":"https://myntr.it/5y2YSk1"}]},
