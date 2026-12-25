@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134885","t":"Banana Club Shacket @874","c":"Deals","e":"🔥","s":"Myntra","p":"₹874","dt":"Dec 25","l":"https://myntr.it/V5aIaU2"},
 {"id":"DG134884","t":"Upto 90% Off on Womens Jeans","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/7tiEkj2","items":[{"t":"Tokyo Talkies :","u":"https://myntr.it/7tiEkj2"},{"t":"Kotty :","u":"https://myntr.it/LEw5x30"},{"t":"Dressberry :","u":"https://myntr.it/Fz7AXIt"},{"t":"Roadster :","u":"https://myntr.it/vwa5RB9"},{"t":"Mast Harbour :","u":"https://myntr.it/HW0X6cD"}]},
 {"id":"DG134883","t":"Upto 80% Off On CULT Sports Clothing & Accessories.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 25","l":"https://myntr.it/35667lQ","items":[{"t":"Men :","u":"https://myntr.it/35667lQ"},{"t":"Women :","u":"https://myntr.it/pyYJFqN"},{"t":"Men :","u":"https://myntr.it/e0Rxn90"},{"t":"Women :","u":"https://myntr.it/xFyzjHL"}]},
 {"id":"DG134882","t":"Upto 90% Off On Caprese Handbags + Apply Coupons","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/7YoMEpV"},
