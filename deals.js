@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134961","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/aludcKb","items":[{"t":"1108","u":"https://myntr.it/aludcKb"},{"t":"1108","u":"https://myntr.it/4Dak8ua"}]},
 {"id":"DG134960","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/swnalte","items":[{"t":"1108","u":"https://myntr.it/swnalte"},{"t":"1576","u":"https://myntr.it/nroU5dU"}]},
 {"id":"DG134959","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/uUAHuWf","items":[{"t":"1108","u":"https://myntr.it/uUAHuWf"},{"t":"1108","u":"https://myntr.it/IqAojcE"},{"t":"1576","u":"https://myntr.it/vO9AhIh"}]},
 {"id":"DG134958","t":"Vw 8.5 kg Semi Automatic Top Load Black, Grey","c":"Fashion","e":"👗","s":"Flipkart","dt":"Dec 25","l":"https://fktr.in/0EoosCq","img":"img/DG134958.jpg"},
