@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135005","t":"Flat 70-80% Off On Jack & Jones Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 80% OFF","dt":"Dec 26","l":"https://bitli.in/3O10KMk","img":"img/DG135005.jpg"},
 {"id":"DG135004","t":"Lakme Buy 1 Get 1 Free Offer","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/3NoNdYh","img":"img/DG135004.jpg"},
 {"id":"DG135003","t":"Myntra Loot : Upto 80% Off On Reebok Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/si892e9"},
 {"id":"DG135000","t":"Sony Wired Headphones @649","c":"Deals","e":"🔥","s":"Myntra","p":"₹649","dt":"Dec 26","l":"https://myntr.it/TaaJZ2l"},
