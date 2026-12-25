@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134906","t":"Hamara Mall Loot: Philips DLC2528M USB Type-C Cable @ ₹398","c":"Electronics","e":"🔌","s":"Offer","cp":"WINTER20","n":"Apply Coupon: WINTER20","dt":"Dec 25","l":"https://bitli.in/bOZ1v8q","items":[{"t":"Hamara Mall Loot: Philips DLC2528M USB Type-C Cable @ ₹398","p":"₹398","u":"https://bitli.in/bOZ1v8q"},{"t":"HP LaserJet Pro P1108 Monochrome Printer @ ₹16,202","p":"₹16,202","u":"https://bitli.in/N4NXRfQ"},{"t":"Samsung Galaxy A07 5G (Light Green, 6/128 GB) @ ₹19,814","p":"₹19,814","u":"https://bitli.in/fr1IJ8q"},{"t":"NAFED Haldi Powder (100 g) @ ₹37","p":"₹37","u":"https://bitli.in/pipcqzk"}],"img":"img/DG134906.jpg"},
 {"id":"DG134905","t":"FAST ₹274 + Coupon.","c":"Deals","e":"🔥","s":"Amazon","p":"₹274","dt":"Dec 25","l":"https://bitli.in/W17b6DS","img":"img/DG134905.jpg"},
 {"id":"DG134904","t":"Tide Plus Detergent Washing Powder 10kg @854","c":"Grocery","e":"🛒","s":"Amazon","p":"₹854","dt":"Dec 25","l":"https://bitli.in/Pkt9lh1","img":"img/DG134904.jpg"},
 {"id":"DG134903","t":"Portronics Mobike 4 Plus Handlebar Mount Mobile Holder @399","c":"Electronics","e":"🔌","s":"Amazon","p":"₹399","dt":"Dec 25","l":"https://bitli.in/X61RPH4","img":"img/DG134903.jpg"},
