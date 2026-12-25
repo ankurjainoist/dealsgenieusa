@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134945","t":"Upto 88% Off On Lavie Womens Footwear","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 88% OFF","dt":"Dec 25","l":"https://myntr.it/IO6qERv"},
 {"id":"DG134944","t":"Special Year End Deal","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹300","dt":"Dec 25","l":"https://fktr.in/JTYd2t6","img":"img/DG134944.jpg"},
 {"id":"DG134943","t":"Offer Deal #134943","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/VophhC3","img":"img/DG134943.jpg"},
 {"id":"DG134941","t":"73% Off Raw Flax Seeds @₹260","c":"Deals","e":"🔥","s":"Flipkart","p":"₹260","d":"Up to 73% OFF","dt":"Dec 25","l":"https://fktr.in/oXLwEl0","img":"img/DG134941.jpg"},
