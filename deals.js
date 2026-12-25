@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134910","t":"Myntra : Upto 85% Off On Branded Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/nFt8Flx","items":[{"t":"Aeropostale :","u":"https://myntr.it/nFt8Flx"},{"t":"FCUK :","u":"https://myntr.it/w3jj1Eo"}]},
 {"id":"DG134909","t":"70% off: Polycab 1200 mm Ceiling","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 70% OFF","dt":"Dec 25","l":"https://fktr.in/pQb00N3","img":"img/DG134909.jpg"},
 {"id":"DG134908","t":"Offer Deal #134908","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/kqz1vVA","img":"img/DG134908.jpg"},
 {"id":"DG134906","t":"Hamara Mall Loot: Philips DLC2528M USB Type-C Cable @ ₹398","c":"Electronics","e":"🔌","s":"Offer","cp":"WINTER20","n":"Apply Coupon: WINTER20","dt":"Dec 25","l":"https://bitli.in/bOZ1v8q","items":[{"t":"Hamara Mall Loot: Philips DLC2528M USB Type-C Cable @ ₹398","p":"₹398","u":"https://bitli.in/bOZ1v8q"},{"t":"HP LaserJet Pro P1108 Monochrome Printer @ ₹16,202","p":"₹16,202","u":"https://bitli.in/N4NXRfQ"},{"t":"Samsung Galaxy A07 5G (Light Green, 6/128 GB) @ ₹19,814","p":"₹19,814","u":"https://bitli.in/fr1IJ8q"},{"t":"NAFED Haldi Powder (100 g) @ ₹37","p":"₹37","u":"https://bitli.in/pipcqzk"}],"img":"img/DG134906.jpg"},
