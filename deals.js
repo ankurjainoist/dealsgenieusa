@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134979","t":"1287","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/EyxEgsF","img":"img/DG134979.jpg"},
 {"id":"DG134978","t":"*MakeMyTrip Year-End Offer* : Flat 15% Off On All Outstation Cab Bookings.","c":"Deals","e":"🔥","s":"Offer","d":"15% OFF","cp":"MMTCAB15","n":"Apply Coupon: MMTCAB15","dt":"Dec 25","l":"https://bitli.in/jr70sN5"},
 {"id":"DG134977","t":"Offer Deal #134977","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/d6yYDAe","img":"img/DG134977.jpg"},
 {"id":"DG134976","t":"Offer Deal #134976","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/SpGJA8r","img":"img/DG134976.jpg"},
