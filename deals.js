@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134938","t":"iPhone 18 Pro Burgundy 256GB","c":"Electronics","e":"🔌","s":"Amazon","n":"4000 off with AXIS/SBI/ICICI Credit Card","dt":"Dec 25","l":"https://bitli.in/YzrpS9v","img":"img/DG134938.jpg"},
 {"id":"DG134937","t":"Myntra Loot : Ketch, Locomotive, Highlander Men's Clothing Starts @94.","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/4OMn1i8","items":[{"t":"T-Shirt :","u":"https://myntr.it/4OMn1i8"},{"t":"Shirt :","u":"https://myntr.it/XN2IEpw"},{"t":"Trouser :","u":"https://myntr.it/I6A5Zzw"},{"t":"Jeans :","u":"https://myntr.it/s94PlzU"},{"t":"Jacket :","u":"https://myntr.it/5wBAfcH"},{"t":"Sweatshirt :","u":"https://myntr.it/95fGuVf"},{"t":"Trackpant :","u":"https://myntr.it/i3h8D4n"},{"t":"Shorts :","u":"https://myntr.it/KLVx8Np"}]},
 {"id":"DG134936","t":"Timex Marlin Automatic Watch","c":"Electronics","e":"🔌","s":"Myntra","cp":"EXTRA4YOU","n":"Apply Coupon: EXTRA4YOU","dt":"Dec 25","l":"https://myntr.it/8h7K6JE"},
 {"id":"DG134935","t":"Fast 33","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/wMq6YRQ","img":"img/DG134935.jpg"},
