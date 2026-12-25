@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134904","t":"Tide Plus Detergent Washing Powder 10kg @854","c":"Grocery","e":"🛒","s":"Amazon","p":"₹854","dt":"Dec 25","l":"https://bitli.in/Pkt9lh1","img":"img/DG134904.jpg"},
 {"id":"DG134903","t":"Portronics Mobike 4 Plus Handlebar Mount Mobile Holder @399","c":"Electronics","e":"🔌","s":"Amazon","p":"₹399","dt":"Dec 25","l":"https://bitli.in/X61RPH4","img":"img/DG134903.jpg"},
 {"id":"DG134902","t":"Offer Deal #134902","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/4eBH2lZ","img":"img/DG134902.jpg"},
 {"id":"DG134901","t":"Hamara Mall: Bestsellers Upto 90% Off +Free Shipping","c":"Fashion","e":"👗","s":"Offer","d":"Up to 90% OFF","cp":"WINTER20","n":"Apply Coupon: WINTER20","dt":"Dec 25","l":"https://bitli.in/FlrwjGs","items":[{"t":"• YUM YUM Seedless Green Raisins 150g Jar – ₹109","p":"₹109","u":"https://bitli.in/FlrwjGs"},{"t":"• by NAKED fact Rose Water Facial Tonic Mist (100ml) – ₹150","p":"₹150","u":"https://bitli.in/fLPnp8Z"},{"t":"• Clove Ultra Soft Toothbrush (Pack of 3) – ₹149","p":"₹149","u":"https://bitli.in/Hwq27dE"},{"t":"• Maxs Sneaker Cleaner Shampoo – ₹103","p":"₹103","u":"https://bitli.in/CTcFsWw"}],"img":"img/DG134901.jpg"},
