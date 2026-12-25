@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG7395","t":"74% Off : BoroPlus Moisturising Cream, 300ml @128.","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","d":"Up to 74% OFF","dt":"Dec 25","l":"https://bitli.in/a5ucZq9","img":"img/DG7395.jpg"},
 {"id":"DG7394","t":"Upto 90% Off On Caprese Handbags.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/7NoXZsx"},
 {"id":"DG7388","t":"Havells Vitonica 500W Juicer Mixer Grinder at ₹2836","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹2,836","cp":"HTTPS","n":"Apply Coupon: HTTPS","canon":"amazon:B0H7SJM7PR","dt":"Dec 25","l":"https://amzn.to/4DhmL9u"},
 {"id":"DG7389","t":"KAMILIANT by American Tourister Selva Trolley Bag Set of 3 at ₹5699","c":"Fashion","e":"👗","s":"Amazon","p":"₹5,699","canon":"amazon:B0GSW1K1P5","dt":"Dec 25","l":"https://amzn.to/4unYeM4"},
