@@ -9,6 +9,26 @@
 <meta name="theme-color" content="#2874f0">
 <script>try{var t=localStorage.getItem("th");if(t==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <style>
+/* Region Switcher Tabs (India / USA) */
+.region-bar{display:flex;gap:8px;margin-bottom:14px}
+.reg-tab{
+  flex:1;height:42px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);
+  color:var(--ink);font-size:.86rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:var(--shadow);transition:.15s;
+}
+.reg-tab.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.reg-badge{font-size:.64rem;font-weight:900;padding:2px 7px;border-radius:99px;text-transform:uppercase}
+.reg-tab.on .reg-badge{background:var(--yellow);color:#172337}
+.reg-tab:not(.on) .reg-badge{background:var(--deal-bg);color:var(--deal-ink)}
+
+/* USA Coming Soon Panel */
+.usa-box{
+  display:none;background:var(--surface);border:1.5px dashed var(--blue);border-radius:14px;
+  padding:40px 20px;text-align:center;box-shadow:var(--shadow);margin:8px 0 24px;
+}
+.usa-box.show{display:block}
+.usa-box h2{margin:8px 0;font-size:clamp(1.3rem,3vw,1.8rem)}
+.usa-box p{margin:0 auto 18px;max-width:520px;color:var(--muted);font-size:.9rem;line-height:1.5}
+.usa-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 :root{
   --bg:#f1f3f6;--surface:#ffffff;--surface-2:#f4f7fb;--ink:#172337;--muted:#64748b;
   --line:#e2e8f0;--blue:#2874f0;--blue-d:#1a5cd6;--yellow:#ffe11b;--orange:#fb641b;
@@ -218,6 +238,21 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
 </header>
 
 <main class="wrap">
+  <div class="region-bar">
+    <button id="tabIN" class="reg-tab on" type="button">🇮🇳 India Deals <span class="reg-badge">Live</span></button>
+    <button id="tabUS" class="reg-tab" type="button">🇺🇸 USA Deals <span class="reg-badge">Coming Soon</span></button>
+  </div>
+
+  <section id="usaSection" class="usa-box">
+    <div style="font-size:2.4rem">🇺🇸 🛍️</div>
+    <h2>DealsGenie USA is Coming Soon!</h2>
+    <p>We’re upgrading our Amazon US deals &amp; coupon codes section. Until then, join our US channels below for instant alerts or browse live Indian deals.</p>
+    <div class="usa-actions">
+      <a class="cta wa" href="https://t.me/DealsgenieUSA" target="_blank" rel="noopener">✈️ Join USA Telegram</a>
+      <a class="cta primary" href="https://www.facebook.com/share/1JYwxE9VrC/" target="_blank" rel="noopener">👍 Follow on Facebook</a>
+      <button type="button" class="cta tg" style="background:var(--blue);border:0" onclick="switchRegion('in')">🇮🇳 Back to India Deals</button>
+    </div>
+  </section>
   <section class="hero">
     <div>
       <span class="eyebrow">⚡ Flash Loot Deals · India</span>
@@ -294,6 +329,20 @@ window.addEventListener('load', () => {
     if (pk && saved) pk.value = saved;
   } catch(e) {}
 });
+
+function switchRegion(reg) {
+  const isUS = reg === 'us';
+  $('tabIN').classList.toggle('on', !isUS);
+  $('tabUS').classList.toggle('on', isUS);
+  $('usaSection').classList.toggle('show', isUS);
+  document.querySelector('.hero').style.display = isUS ? 'none' : '';
+  document.querySelector('.sec-lbl').style.display = isUS ? 'none' : '';
+  $('stores').style.display = isUS ? 'none' : '';
+  $('feed').style.display = isUS ? 'none' : '';
+  $('list').style.display = isUS ? 'none' : '';
+}
+$('tabIN').onclick = () => switchRegion('in');
+$('tabUS').onclick = () => switchRegion('us');
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 <script>document.write('<script src="deals.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
