@@ -63,7 +63,7 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 
 .wrap{max-width:1240px;margin:0 auto;padding:16px 14px calc(92px + env(safe-area-inset-bottom,0px))}
 
-/* Region Switcher Tabs (India / USA) */
+/* Region Switcher Tabs */
 .region-bar{display:flex;gap:8px;margin-bottom:14px}
 .reg-tab{
   flex:1;height:42px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);
@@ -84,7 +84,7 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 .usa-box p{margin:0 auto 18px;max-width:520px;color:var(--muted);font-size:.9rem;line-height:1.5}
 .usa-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 
-/* Flash-Sale Hero Banner */
+/* Hero Banner */
 .hero{
   background:linear-gradient(125deg,#2874f0 0%,#1a56db 60%,#0f3a9e 100%);
   color:#fff;border-radius:14px;padding:22px 24px;box-shadow:var(--shadow);
@@ -99,14 +99,12 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 .cta.wa{background:#16a34a;color:#fff}
 .cta.tg{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.35)}
 
-/* Store Spotlight */
+/* Store Spotlight & Toolbar */
 .sec-lbl{font-size:.7rem;font-weight:800;letter-spacing:.6px;color:var(--muted);text-transform:uppercase;margin:12px 0 7px}
 .stores{display:flex;gap:7px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .stores::-webkit-scrollbar,.cats::-webkit-scrollbar{display:none}
 .st-pill{padding:7px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.8rem;font-weight:800;cursor:pointer;white-space:nowrap;flex:none;box-shadow:var(--shadow)}
 .st-pill.on{border-color:var(--blue);background:var(--blue);color:#fff}
-
-/* Toolbar */
 .toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:10px 0 12px}
 .cats{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;max-width:100%;-webkit-overflow-scrolling:touch}
 .cat{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 13px;font-size:.78rem;font-weight:700;cursor:pointer;white-space:nowrap;flex:none}
@@ -115,7 +113,7 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 .cnt{font-size:.78rem;color:var(--muted);font-weight:700;white-space:nowrap}
 .sort{height:34px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.78rem;font-weight:700;outline:none;cursor:pointer}
 
-/* Uniform Equal-Size Grid */
+/* Uniform Grid */
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 @media(max-width:1080px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
@@ -127,43 +125,51 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 }
 .card:hover{transform:translateY(-2px);box-shadow:var(--shadow-h);border-color:var(--blue)}
 .thumb{
-  position:relative;width:100%;aspect-ratio:4/3;border-radius:10px;background:var(--surface-2);
-  overflow:hidden;display:flex;align-items:center;justify-content:center;margin-bottom:8px;flex:none;
+  position:relative;width:100%;aspect-ratio:1/1;border-radius:10px;overflow:hidden;margin-bottom:8px;flex:none;
+  border:1px solid rgba(0,0,0,.06);
 }
-.thumb img{width:100%;height:100%;object-fit:contain;padding:4px;background:#fff;display:block}
 
-/* Dynamic DealsGenie Branded Poster Card (replaces boring repeated logos) */
-.poster{
-  position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  padding:10px 8px 20px;text-align:center;color:#fff;overflow:hidden;
+/* ====== DealsKaart-Style Genie Poster ====== */
+.dk-poster{
+  width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;
+  background:#fff;color:#111827;position:relative;overflow:hidden;
 }
-.poster::before{
-  content:"";position:absolute;top:-30%;right:-20%;width:110px;height:110px;border-radius:50%;
-  background:rgba(255,255,255,.12);pointer-events:none;
+.dk-top{
+  padding:8px 34px 4px 8px;text-align:center;background:#fff;
 }
-.poster::after{
-  content:"";position:absolute;bottom:-35%;left:-18%;width:90px;height:90px;border-radius:50%;
-  background:rgba(255,255,255,.08);pointer-events:none;
+.dk-brand{
+  font-size:.66rem;font-weight:900;color:#2874f0;letter-spacing:.3px;line-height:1;margin-bottom:3px;
 }
-.p-ico{font-size:2.1rem;line-height:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.22));margin-bottom:5px;z-index:1}
-.p-kw{
-  font-size:.76rem;font-weight:900;letter-spacing:.4px;text-transform:uppercase;line-height:1.15;
-  padding:3px 9px;border-radius:6px;background:rgba(0,0,0,.28);backdrop-filter:blur(4px);
-  max-width:94%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;z-index:1;
+.dk-title{
+  font-size:.68rem;font-weight:800;line-height:1.22;color:#172337;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
 }
-.p-sub{
-  font-size:.66rem;font-weight:800;opacity:.92;margin-top:4px;z-index:1;letter-spacing:.2px;
+.dk-mid{
+  flex:1;display:flex;align-items:center;justify-content:space-around;gap:6px;
+  padding:6px 10px;position:relative;
 }
-.p-wm{
-  position:absolute;bottom:5px;left:0;right:0;display:flex;align-items:center;justify-content:space-between;
-  padding:0 8px;font-size:.58rem;font-weight:800;letter-spacing:.3px;opacity:.9;z-index:1;
+.dk-genie{
+  width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.94);
+  display:grid;place-items:center;font-size:1.95rem;box-shadow:0 4px 10px rgba(0,0,0,.14);flex:none;
 }
-.p-store-pill{padding:2px 6px;border-radius:4px;background:rgba(255,255,255,.22);color:#fff;text-transform:uppercase}
+.dk-ico-box{
+  width:56px;height:56px;border-radius:14px;background:#fff;border:2px solid #172337;
+  display:grid;place-items:center;font-size:1.85rem;box-shadow:0 4px 10px rgba(0,0,0,.12);flex:none;
+}
+.dk-bot{
+  background:#111827;color:#fff;padding:5px 8px;display:flex;align-items:center;justify-content:space-between;gap:6px;
+}
+.dk-store{
+  font-size:.64rem;font-weight:900;letter-spacing:.3px;padding:2px 6px;border-radius:5px;color:#fff;text-transform:uppercase;
+}
+.dk-price{
+  font-size:.76rem;font-weight:900;color:#ffe11b;white-space:nowrap;
+}
 
-.off-tag{position:absolute;top:6px;left:6px;background:var(--yellow);color:#172337;font-size:.65rem;font-weight:900;padding:3px 7px;border-radius:6px;z-index:3;max-width:calc(100% - 42px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;box-shadow:0 2px 5px rgba(0,0,0,.16)}
+.off-tag{position:absolute;top:6px;left:6px;background:#fb641b;color:#fff;font-size:.6rem;font-weight:900;padding:2px 6px;border-radius:5px;z-index:3;box-shadow:0 2px 4px rgba(0,0,0,.15)}
 .wl-btn{
-  position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;border:0;
-  background:rgba(255,255,255,.94);color:#374151;display:grid;place-items:center;font-size:.88rem;cursor:pointer;padding:0;z-index:3;box-shadow:0 2px 6px rgba(0,0,0,.15);
+  position:absolute;top:6px;right:6px;width:26px;height:26px;border-radius:50%;border:1px solid #e5e7eb;
+  background:rgba(255,255,255,.95);color:#374151;display:grid;place-items:center;font-size:.82rem;cursor:pointer;padding:0;z-index:3;
 }
 .wl-btn.saved{color:#ef4444}
 .cat-tag{font-size:.64rem;font-weight:800;color:var(--blue);text-transform:uppercase;letter-spacing:.3px;margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -204,7 +210,6 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
 .sticky-bar a{height:38px;border-radius:8px;color:#fff;font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;gap:5px;text-decoration:none}
 .sticky-bar a.wa{background:var(--wa)}.sticky-bar a.tg{background:var(--tg)}
 
-/* Dedicated Mobile Tweaks */
 @media(max-width:680px){
   .hdr-in{padding:8px 12px;gap:7px}
   .h-search{order:3;max-width:none;flex:1 1 100%}
@@ -227,9 +232,11 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
   .p{font-size:1rem}
   .btn{height:34px;font-size:.74rem}
   .btn.sh{flex:0 0 32px}
-  .p-ico{font-size:1.75rem}
-  .p-kw{font-size:.66rem;padding:2px 7px}
-  .p-sub{font-size:.58rem}
+  .dk-genie{width:42px;height:42px;font-size:1.55rem}
+  .dk-ico-box{width:44px;height:44px;font-size:1.45rem;border-radius:11px}
+  .dk-title{font-size:.6rem}
+  .dk-price{font-size:.68rem}
+  .dk-store{font-size:.56rem}
 }
 </style>
 </head>
@@ -329,7 +336,6 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
 </div>
 
 <script>
-// Clean Google Translate controller
 function googleTranslateElementInit() {
   new google.translate.TranslateElement({
     pageLanguage: 'en',
@@ -339,13 +345,8 @@ function googleTranslateElementInit() {
 }
 function applyLanguage(lang) {
   const combo = document.querySelector('#google_translate_element .goog-te-combo');
-  if (combo) {
-    combo.value = lang;
-    combo.dispatchEvent(new Event('change'));
-  } else {
-    document.cookie = 'googtrans=/en/' + lang + ';path=/';
-    location.reload();
-  }
+  if (combo) { combo.value = lang; combo.dispatchEvent(new Event('change')); }
+  else { document.cookie = 'googtrans=/en/' + lang + ';path=/'; location.reload(); }
 }
 document.getElementById('langPicker').addEventListener('change', (e) => {
   const lang = e.target.value;
@@ -385,7 +386,6 @@ const D = (function(){
 const $ = (id) => document.getElementById(id);
 let cat = 'All', storeFilter = 'All', sortBy = 'new', showWishlist = false;
 
-// Region Switcher
 function switchRegion(reg) {
   const isUS = reg === 'us';
   $('tabIN').classList.toggle('on', !isUS);
@@ -400,7 +400,6 @@ function switchRegion(reg) {
 $('tabIN').onclick = () => switchRegion('in');
 $('tabUS').onclick = () => switchRegion('us');
 
-// Dark / Light Theme
 (function(){
   const r = document.documentElement, b = $('thBtn');
   let s = 'light'; try { s = localStorage.getItem('th') || 'light'; } catch(e) {}
@@ -409,7 +408,6 @@ $('tabUS').onclick = () => switchRegion('us');
   b.onclick = () => { s = s === 'dark' ? 'light' : 'dark'; ap(s); try { localStorage.setItem('th', s); } catch(e) {} };
 })();
 
-// Wishlist
 function getWL() { try { return JSON.parse(localStorage.getItem('dg_wl') || '[]'); } catch(e) { return []; } }
 function saveWL(arr) { try { localStorage.setItem('dg_wl', JSON.stringify(arr)); } catch(e) {} $('wlCnt').textContent = arr.length; }
 function toggleWL(id) {
@@ -420,97 +418,82 @@ function toggleWL(id) {
 $('wlCnt').textContent = getWL().length;
 $('wlToggle').onclick = () => { showWishlist = !showWishlist; $('wlToggle').classList.toggle('on', showWishlist); render(); };
 
-// Store Gradient Themes for Dynamic Poster Cards
-const STORE_GRAD = {
-  Amazon: 'linear-gradient(135deg,#232f3e 0%,#37475a 60%,#b45309 100%)',
-  Flipkart: 'linear-gradient(135deg,#1d4ed8 0%,#2874f0 65%,#0284c7 100%)',
-  Myntra: 'linear-gradient(135deg,#be123c 0%,#ff3f6c 65%,#f43f5e 100%)',
-  Ajio: 'linear-gradient(135deg,#0f172a 0%,#2c4152 65%,#475569 100%)',
-  Meesho: 'linear-gradient(135deg,#701a75 0%,#9f2089 65%,#d946ef 100%)',
-  Nykaa: 'linear-gradient(135deg,#9d174d 0%,#fc2779 65%,#fb7185 100%)',
-  Croma: 'linear-gradient(135deg,#065f46 0%,#059669 65%,#10b981 100%)',
-  'Tata CLiQ': 'linear-gradient(135deg,#831843 0%,#da1c5c 65%,#ec4899 100%)',
-  JioMart: 'linear-gradient(135deg,#0369a1 0%,#0078ad 65%,#0ea5e9 100%)',
-  Wondergifts: 'linear-gradient(135deg,#b45309 0%,#d97706 65%,#f59e0b 100%)',
-  Offer: 'linear-gradient(135deg,#c2410c 0%,#fb641b 65%,#f97316 100%)',
-  Deal: 'linear-gradient(135deg,#1e3a8a 0%,#2874f0 65%,#3b82f6 100%)'
+// Store Colors for DealsKaart-style Genie Poster
+const STORE_STYLE = {
+  Amazon:    { mid: 'linear-gradient(135deg,#ffe259 0%,#ffa751 100%)', pill: '#ff9900' },
+  Flipkart:  { mid: 'linear-gradient(135deg,#60a5fa 0%,#2874f0 100%)', pill: '#2874f0' },
+  Myntra:    { mid: 'linear-gradient(135deg,#ff9a9e 0%,#ff3f6c 100%)', pill: '#ff3f6c' },
+  Ajio:      { mid: 'linear-gradient(135deg,#94a3b8 0%,#2c4152 100%)', pill: '#2c4152' },
+  Meesho:    { mid: 'linear-gradient(135deg,#f0abfc 0%,#9f2089 100%)', pill: '#9f2089' },
+  Nykaa:     { mid: 'linear-gradient(135deg,#fbcfe8 0%,#fc2779 100%)', pill: '#fc2779' },
+  Croma:     { mid: 'linear-gradient(135deg,#6ee7b7 0%,#059669 100%)', pill: '#059669' },
+  'Tata CLiQ':{ mid: 'linear-gradient(135deg,#f9a8d4 0%,#da1c5c 100%)', pill: '#da1c5c' },
+  JioMart:   { mid: 'linear-gradient(135deg,#7dd3fc 0%,#0078ad 100%)', pill: '#0078ad' },
+  Wondergifts:{ mid: 'linear-gradient(135deg,#fde68a 0%,#d97706 100%)', pill: '#d97706' },
+  Offer:     { mid: 'linear-gradient(135deg,#fdba74 0%,#fb641b 100%)', pill: '#fb641b' },
+  Deal:      { mid: 'linear-gradient(135deg,#fde047 0%,#f59e0b 100%)', pill: '#2874f0' }
 };
 
-// Detect Smart Icon & Label from Deal Title
-const KW_RULES = [
-  [/\b(watch|smartwatch|timex|casio|sonata|titan|fastrack|fire.?boltt|boat\s*wave)\b/i, '⌚', 'WATCH DEAL'],
-  [/\b(fan|bldc|cooler|ac|heater|air\s*purifier)\b/i, '🌀', 'COOLING DEAL'],
-  [/\b(earbud|tws|headphone|neckband|airpod|speaker|bluetooth)\b/i, '🎧', 'AUDIO LOOT'],
-  [/\b(phone|mobile|iphone|samsung|redmi|realme|oneplus|vivo|oppo)\b/i, '📱', 'MOBILE DEAL'],
-  [/\b(laptop|tablet|ipad|monitor|keyboard|mouse|ssd|charger|cable|power\s*bank)\b/i, '💻', 'TECH DEAL'],
-  [/\b(shoe|sneaker|sandal|slipper|slide|heel|boot|red\s*tape|puma|nike|adidas)\b/i, '👟', 'FOOTWEAR'],
-  [/\b(shirt|t-?shirt|jeans|kurta|kurti|saree|dress|top|hoodie|jacket|clothing|thermal|lehenga)\b/i, '👕', 'FASHION LOOT'],
-  [/\b(shampoo|conditioner|hair\s*oil|serum|face\s*wash|cream|moisturizer|sunscreen)\b/i, '🧴', 'SKINCARE'],
-  [/\b(lip\s*balm|lipstick|makeup|perfume|deo|cosmetic|mascara|foundation)\b/i, '💄', 'BEAUTY DEAL'],
-  [/\b(appam|pan|kadhai|cooker|mixer|grinder|air\s*fryer|kettle|bottle|flask|tiffin|knife)\b/i, '🍳', 'KITCHEN PICK'],
-  [/\b(chocolate|energy\s*bar|oats|protein|coffee|tea|oil|ghee|biscuit|snack|dry\s*fruit)\b/i, '🛒', 'GROCERY LOOT'],
-  [/\b(bag|backpack|wallet|luggage|suitcase|trolley)\b/i, '🎒', 'BAGS & GEAR'],
-  [/\b(bedsheet|pillow|blanket|curtain|towel|lamp|light|led|decor)\b/i, '🏠', 'HOME DEAL'],
-  [/\b(coupon|code)\b/i, '🎟️', 'COUPON DROP'],
-  [/\b(fast)\b/i, '⚡', 'FAST LOOT'],
-  [/\b(loot|mega|dhamaka)\b/i, '🔥', 'MEGA LOOT']
+// Smart Icon Matcher from Deal Title
+const ICO_RULES = [
+  [/\b(toothbrush|holder|bathroom)\b/i, '🪥'],
+  [/\b(brush|mop|clean|wiper|scrub)\b/i, '🧹'],
+  [/\b(heater|geyser|room\s*heater|halogen|quartz)\b/i, '🔥'],
+  [/\b(torch|bulb|led|lamp|light)\b/i, '🔦'],
+  [/\b(chopping\s*board|knife|pan|appam|cooker|mixer|kitchen|bottle|flask)\b/i, '🍳'],
+  [/\b(watch|smartwatch|timex|casio|sonata|titan|fastrack|fire.?boltt)\b/i, '⌚'],
+  [/\b(fan|bldc|cooler|ac|air\s*purifier)\b/i, '🌀'],
+  [/\b(earbud|tws|headphone|neckband|airpod|speaker|bluetooth)\b/i, '🎧'],
+  [/\b(phone|mobile|iphone|samsung|redmi|realme|oneplus|vivo|oppo)\b/i, '📱'],
+  [/\b(laptop|tablet|ipad|monitor|keyboard|mouse|ssd|charger|cable)\b/i, '💻'],
+  [/\b(shoe|sneaker|sandal|slipper|slide|heel|footwear|lavie|red\s*tape|puma)\b/i, '👟'],
+  [/\b(saree|dress|kurti|kurta|top|lehenga|gown)\b/i, '👗'],
+  [/\b(shirt|t-?shirt|jeans|hoodie|jacket|clothing|thermal|men'?s)\b/i, '👕'],
+  [/\b(bag|backpack|tote|purse|wallet|luggage|suitcase)\b/i, '👜'],
+  [/\b(shampoo|conditioner|hair\s*oil|serum|face\s*wash|cream|sunscreen)\b/i, '🧴'],
+  [/\b(lip\s*balm|lipstick|makeup|perfume|deo|cosmetic|mascara)\b/i, '💄'],
+  [/\b(chocolate|energy\s*bar|oats|protein|coffee|tea|oil|ghee|snack)\b/i, '🛒'],
+  [/\b(coupon|code)\b/i, '🎟️'],
+  [/\b(gift|stay|hotel|resort|voucher)\b/i, '🎁']
 ];
 
-function getPosterMeta(d, store) {
+function getProductIcon(d) {
   const txt = `${d.t || ''} ${d.c || ''}`;
-  for (const [re, ico, lbl] of KW_RULES) {
-    if (re.test(txt)) return { ico, lbl };
-  }
-  const catIco = {
-    Electronics: ['🔌', 'ELECTRONICS'],
-    Fashion: ['👗', 'FASHION DEAL'],
-    Beauty: ['💄', 'BEAUTY DEAL'],
-    Kitchen: ['🍳', 'KITCHEN DEAL'],
-    Home: ['🏠', 'HOME DEAL'],
-    Grocery: ['🛒', 'GROCERY DEAL'],
-    Travel: ['🎁', 'GIFT & STAY'],
-    Baby: ['👶', 'BABY CARE'],
-    Toys: ['🧸', 'TOYS DEAL'],
-    Health: ['💊', 'HEALTH DEAL'],
-    Sports: ['🏅', 'SPORTS DEAL'],
-    Auto: ['🚗', 'AUTO GEAR']
+  for (const [re, ico] of ICO_RULES) if (re.test(txt)) return ico;
+  const fallback = {
+    Electronics:'🔌', Fashion:'👕', Beauty:'💄', Kitchen:'🍳', Home:'🏠',
+    Grocery:'🛒', Travel:'🎁', Baby:'👶', Toys:'🧸', Health:'💊', Sports:'🏅', Auto:'🚗'
   };
-  return catIco[d.c] ? { ico: catIco[d.c][0], lbl: catIco[d.c][1] } : { ico: '🔥', lbl: `${store.toUpperCase()} DEAL` };
+  return fallback[d.c] || '🏷️';
 }
 
-function makePosterEl(d, store) {
-  const meta = getPosterMeta(d, store);
-  const el = document.createElement('div');
-  el.className = 'poster';
-  el.style.background = STORE_GRAD[store] || STORE_GRAD.Deal;
+function makeDealsKaartPoster(d, store, niceTitle) {
+  const st = STORE_STYLE[store] || STORE_STYLE.Deal;
+  const poster = document.createElement('div');
+  poster.className = 'dk-poster';
 
-  const ico = document.createElement('div');
-  ico.className = 'p-ico';
-  ico.textContent = meta.ico;
-  el.appendChild(ico);
+  // Top Header (Brand + Short Deal Detail)
+  const top = document.createElement('div');
+  top.className = 'dk-top';
+  top.innerHTML = `<div class="dk-brand">⚡ DealsGenie</div><div class="dk-title"></div>`;
+  top.querySelector('.dk-title').textContent = niceTitle.length > 52 ? niceTitle.slice(0, 49) + '…' : niceTitle;
+  poster.appendChild(top);
 
-  const kw = document.createElement('div');
-  kw.className = 'p-kw';
-  kw.textContent = meta.lbl;
-  el.appendChild(kw);
+  // Middle Section (Genie Mascot + Product Icon)
+  const mid = document.createElement('div');
+  mid.className = 'dk-mid';
+  mid.style.background = st.mid;
+  mid.innerHTML = `<div class="dk-genie" title="DealsGenie">🧞</div><div class="dk-ico-box">${getProductIcon(d)}</div>`;
+  poster.appendChild(mid);
 
-  if (d.p || d.d) {
-    const sub = document.createElement('div');
-    sub.className = 'p-sub';
-    sub.textContent = d.p ? `NOW ${d.p}` : d.d;
-    el.appendChild(sub);
-  }
+  // Bottom Strip (Origin Store + Price)
+  const bot = document.createElement('div');
+  bot.className = 'dk-bot';
+  const priceTxt = d.p ? d.p : (d.d ? d.d : 'HOT DEAL');
+  bot.innerHTML = `<span class="dk-store" style="background:${st.pill}">${store}</span><span class="dk-price">${priceTxt}</span>`;
+  poster.appendChild(bot);
 
-  const wm = document.createElement('div');
-  wm.className = 'p-wm';
-  wm.innerHTML = `<span class="p-store-pill">${store}</span><span>⚡ DealsGenie</span>`;
-  el.appendChild(wm);
-
-  return el;
-}
-
-function isBadStoreLogo(url) {
-  return /logo|favicon|amazon\.png|flipkart|myntra.*logo|share[_-]?image|og[_-]?default/i.test(String(url || ''));
+  return poster;
 }
 
 function displayStore(d) {
@@ -595,25 +578,19 @@ function render() {
     const st = displayStore(d);
     const isSaved = wl.includes(did);
 
+    let niceTitle = d.t || '';
+    if (/^(offer|store|deal)\s*(deal\s*)?#\d+/i.test(niceTitle) || /^flipkart\s*store\s*\d*/i.test(niceTitle)) {
+      niceTitle = `Limited-Time ${st} Loot Deal — Check Price`;
+    }
+
     const card = document.createElement('article');
     card.className = 'card';
 
     const thumb = document.createElement('div');
     thumb.className = 'thumb';
-    // Use real product photo if available; otherwise show dynamic branded DealsGenie poster
-    if (d.img && !isBadStoreLogo(d.img)) {
-      const img = document.createElement('img');
-      img.src = d.img;
-      img.alt = d.t || '';
-      img.loading = 'lazy';
-      img.addEventListener('error', () => {
-        img.remove();
-        thumb.appendChild(makePosterEl(d, st));
-      });
-      thumb.appendChild(img);
-    } else {
-      thumb.appendChild(makePosterEl(d, st));
-    }
+    // Uniform DealsKaart-style Genie Poster Card for EVERY store (Amazon, Flipkart, Myntra, Ajio, etc.)
+    thumb.appendChild(makeDealsKaartPoster(d, st, niceTitle));
+
     if (d.d) {
       const off = document.createElement('span');
       off.className = 'off-tag';
@@ -636,10 +613,6 @@ function render() {
 
     const title = document.createElement('h3');
     title.className = 'title';
-    let niceTitle = d.t || '';
-    if (/^(offer|store|deal)\s*(deal\s*)?#\d+/i.test(niceTitle) || /^flipkart\s*store\s*\d*/i.test(niceTitle)) {
-      niceTitle = `🔥 Limited-Time ${st} Loot Deal — Tap to Check Offer Price`;
-    }
     title.textContent = niceTitle;
     card.appendChild(title);
 
