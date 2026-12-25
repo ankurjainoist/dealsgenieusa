@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134958","t":"Vw 8.5 kg Semi Automatic Top Load Black, Grey","c":"Fashion","e":"👗","s":"Flipkart","dt":"Dec 25","l":"https://fktr.in/0EoosCq","img":"img/DG134958.jpg"},
 {"id":"DG134957","t":"CELLO Chill-Up 740ml Stainless Steel Hot and Cold Water Bottle, @666","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹666","dt":"Dec 25","l":"https://bitli.in/CU8i6MF","img":"img/DG134957.jpg"},
 {"id":"DG134956","t":"Solimo Stainless Steel Insulated Flask 1000 ml @459.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹459","dt":"Dec 25","l":"https://bitli.in/bAQZe1Y","img":"img/DG134956.jpg"},
 {"id":"DG134955","t":"Asian Running Shoes @ ₹499","c":"Sports","e":"🏅","s":"Amazon","p":"₹499","dt":"Dec 25","l":"https://bitli.in/MmttVyp","img":"img/DG134955.jpg"},
