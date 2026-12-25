@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134900","t":"Myntra : Flat 70-77% Off On ONLY Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 25","l":"https://myntr.it/Cbk6RC3","items":[{"t":"Myntra : Flat 70-77% Off On ONLY Women Clothing.","u":"https://myntr.it/Cbk6RC3"},{"t":"Dresses :","u":"https://myntr.it/8Fibekz"},{"t":"Shirts :","u":"https://myntr.it/7fpsLWk"},{"t":"Trousers :","u":"https://myntr.it/GcE2oZ7"},{"t":"Jeans :","u":"https://myntr.it/eLm8ziM"},{"t":"Tshirts :","u":"https://myntr.it/7x8Zud1"},{"t":"Tops :","u":"https://myntr.it/FgeTsNS"}]},
 {"id":"DG134899","t":"Offer Deal #134899","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/j9WZd2o","img":"img/DG134899.jpg"},
 {"id":"DG134898","t":"Myntra : Upto 73% Off On Wildcraft Backpacks.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 73% OFF","dt":"Dec 25","l":"https://myntr.it/YPxYf3g"},
 {"id":"DG134897","t":"Offer Deal #134897","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/exBpNl3","img":"img/DG134897.jpg"},
