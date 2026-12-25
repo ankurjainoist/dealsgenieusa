@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134981","t":"Offer Deal #134981","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/3ZZgH7n","img":"img/DG134981.jpg"},
 {"id":"DG134980","t":"Orient Electric Deco Cabinet Light 5W, Small Batten, 4000K (Pack of 1) LED @157","c":"Home","e":"🏠","s":"Amazon","p":"₹157","dt":"Dec 25","l":"https://bitli.in/C1QEpuc","img":"img/DG134980.jpg"},
 {"id":"DG134979","t":"1287","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/EyxEgsF","img":"img/DG134979.jpg"},
 {"id":"DG134978","t":"*MakeMyTrip Year-End Offer* : Flat 15% Off On All Outstation Cab Bookings.","c":"Deals","e":"🔥","s":"Offer","d":"15% OFF","cp":"MMTCAB15","n":"Apply Coupon: MMTCAB15","dt":"Dec 25","l":"https://bitli.in/jr70sN5"},
