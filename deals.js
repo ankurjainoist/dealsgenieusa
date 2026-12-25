@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134916","t":"65% Off : Himalaya Turmeric Skin Care Combo @352","c":"Deals","e":"🔥","s":"Myntra","p":"₹352","d":"Up to 65% OFF","dt":"Dec 25","l":"https://myntr.it/h5uGLmE"},
 {"id":"DG134915","t":"Offer Deal #134915","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/z73wJKC","img":"img/DG134915.jpg"},
 {"id":"DG134914","t":"CASIO Youth Digital Watch @393","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹393","dt":"Dec 25","l":"https://fktr.in/7FevKfc","img":"img/DG134914.jpg"},
 {"id":"DG134913","t":"Upto 82% Off On Thermal Set","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 82% OFF","dt":"Dec 25","l":"https://myntr.it/Gs6Wpqw","items":[{"t":"Men's","u":"https://myntr.it/Gs6Wpqw"},{"t":"Women's","u":"https://myntr.it/3qXW9uV"},{"t":"Kid's :","u":"https://myntr.it/f9632mR"}]},
