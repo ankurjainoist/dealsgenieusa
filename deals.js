@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134935","t":"Fast 33","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/wMq6YRQ","img":"img/DG134935.jpg"},
 {"id":"DG134934","t":"Polycab Mega Dhamaka Sale : Premium BLDC Fans.","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 25","l":"https://fktr.in/CyskCg8","items":[{"t":"2920 :","u":"https://fktr.in/CyskCg8"},{"t":"2674 : |","u":"https://fktr.in/8Q45G1L"},{"t":"2674 : |","u":"https://fktr.in/bZ88lpw"},{"t":"3154 :","u":"https://fktr.in/r58K796"},{"t":"2846 :","u":"https://fktr.in/E0DvfGv"}],"img":"img/DG134934.jpg"},
 {"id":"DG134933","t":"Offer Deal #134933","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/j7jiYCr","img":"img/DG134933.jpg"},
 {"id":"DG134932","t":"Loot ₹499","c":"Deals","e":"🔥","s":"Amazon","p":"₹499","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 25","l":"https://bitli.in/Mzndgwt","img":"img/DG134932.jpg"},
