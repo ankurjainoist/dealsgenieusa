@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134969","t":"580+ VMware vSphere Technical Interview Questions","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 25","l":"https://www.udemy.com/course/vmware-vsphere-technical-interview-questions/?couponCode=2B06B1157302E7F6C81B"},
 {"id":"DG7406","t":"jQuery Practice Tests: Interview Questions & Scenarios","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 25","l":"https://www.udemy.com/course/jquery-practice-tests-interview-questions-scenarios/?couponCode=117B6AFAA3E7F89C8AC3"},
 {"id":"DG7404","t":"Gradle Build Tool Interview Prep: Beginner to Advanced","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 25","l":"https://www.udemy.com/course/gradle-build-tool-interview-prep-beginner-to-advanced/?couponCode=DB499A5FD405401F2F29"},
 {"id":"DG134965","t":"Kanjivaram Saree ₹199","c":"Fashion","e":"👗","s":"Amazon","p":"₹199","m":"₹799","d":"Up to 75% OFF","dt":"Dec 25","l":"https://bitli.in/yJeDDmS","img":"img/DG134965.jpg"},
