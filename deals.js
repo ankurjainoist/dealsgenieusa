@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134932","t":"Loot ₹499","c":"Deals","e":"🔥","s":"Amazon","p":"₹499","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 25","l":"https://bitli.in/Mzndgwt","img":"img/DG134932.jpg"},
 {"id":"DG134931","t":"Upto 85% Off On Cahoot Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/3mhb9fU"},
 {"id":"DG134929","t":"Myntra Loot : Upto 85% Off On Cahoot Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/CFZp5bc"},
 {"id":"DG134928","t":"Coupon","c":"Deals","e":"🔥","s":"Amazon","cp":"HTTPS","n":"Apply Coupon: HTTPS","dt":"Dec 25","l":"https://bitli.in/yd8WYPD","img":"img/DG134928.jpg"},
