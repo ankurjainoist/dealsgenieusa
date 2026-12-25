@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134905","t":"FAST ₹274 + Coupon.","c":"Deals","e":"🔥","s":"Amazon","p":"₹274","dt":"Dec 25","l":"https://bitli.in/W17b6DS","img":"img/DG134905.jpg"},
 {"id":"DG134904","t":"Tide Plus Detergent Washing Powder 10kg @854","c":"Grocery","e":"🛒","s":"Amazon","p":"₹854","dt":"Dec 25","l":"https://bitli.in/Pkt9lh1","img":"img/DG134904.jpg"},
 {"id":"DG134903","t":"Portronics Mobike 4 Plus Handlebar Mount Mobile Holder @399","c":"Electronics","e":"🔌","s":"Amazon","p":"₹399","dt":"Dec 25","l":"https://bitli.in/X61RPH4","img":"img/DG134903.jpg"},
 {"id":"DG134902","t":"Offer Deal #134902","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/4eBH2lZ","img":"img/DG134902.jpg"},
