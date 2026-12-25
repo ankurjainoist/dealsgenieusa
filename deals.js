@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134988","t":"Offer Deal #134988","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/r6lEQOg","img":"img/DG134988.jpg"},
 {"id":"DG134987","t":"Offer Deal #134987","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/j2aAAIf","img":"img/DG134987.jpg"},
 {"id":"DG134984","t":"Loot @₹234","c":"Deals","e":"🔥","s":"Amazon","p":"₹234","dt":"Dec 25","l":"https://bitli.in/3KdAYSJ","img":"img/DG134984.jpg"},
 {"id":"DG134983","t":"Upto 92% Off On Women's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 92% OFF","dt":"Dec 25","l":"https://bitli.in/OjR6cFI","items":[{"t":"Tokyo Talkies :","u":"https://bitli.in/OjR6cFI"},{"t":"Sassafras :","u":"https://bitli.in/gKHwihd"},{"t":"Kotty","u":"https://bitli.in/pPezfWM"}],"img":"img/DG134983.jpg"},
