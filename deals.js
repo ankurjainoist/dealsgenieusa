@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134929","t":"Myntra Loot : Upto 85% Off On Cahoot Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/CFZp5bc"},
 {"id":"DG134928","t":"Coupon","c":"Deals","e":"🔥","s":"Amazon","cp":"HTTPS","n":"Apply Coupon: HTTPS","dt":"Dec 25","l":"https://bitli.in/yd8WYPD","img":"img/DG134928.jpg"},
 {"id":"DG134927","t":"Coupon","c":"Deals","e":"🔥","s":"Amazon","cp":"HTTPS","n":"Apply Coupon: HTTPS","dt":"Dec 25","l":"https://bitli.in/9gHfB8p","img":"img/DG134927.jpg"},
 {"id":"DG134926","t":"Cello Nonstick 12 Cavity Appam Maker @491","c":"Deals","e":"🔥","s":"Amazon","p":"₹491","dt":"Dec 25","l":"https://bitli.in/L3HL3vo","img":"img/DG134926.jpg"},
