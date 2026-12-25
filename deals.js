@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134872","t":"Upto 90% Off Readiprint Lehenga Choli For Girl's","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/s2cx0cx"},
 {"id":"DG134871","t":"Hamara Mall Loot: GetmyMettle Energy Bars @₹17 + Free Delivery","c":"Grocery","e":"🛒","s":"Offer","cp":"ZOP30","n":"Apply Coupon: ZOP30","dt":"Dec 25","l":"https://bitli.in/2MH8gwR","items":[{"t":"GetmyMettle Energy Bar (Quinoa Almond) @₹17","p":"₹17","u":"https://bitli.in/2MH8gwR"},{"t":"GetmyMettle Energy Bar (Mocha Hazelnut) @₹17","p":"₹17","u":"https://bitli.in/4ksz2q6"},{"t":"GetmyMettle Energy Bar (Red Berry) @₹17","p":"₹17","u":"https://bitli.in/4c1IItE"},{"t":"GetmyMettle Energy Bar (Banana Walnut) @₹17","p":"₹17","u":"https://bitli.in/Z2uwvNv"},{"t":"More Deals:","u":"https://bitli.in/umm9gUa"}],"img":"img/DG134871.jpg"},
 {"id":"DG134870","t":"Upto 85% Off - Red Tape Shoes","c":"Deals","e":"🔥","s":"Ajio","d":"Up to 85% OFF","dt":"Dec 25","l":"https://ajiio.in/vZw0pT1","img":"img/DG134870.jpg"},
 {"id":"DG134869","t":"1325","c":"Deals","e":"🔥","s":"Amazon","p":"₹605","n":"Apply ₹605 Off Coupon","dt":"Dec 25","l":"https://bitli.in/Z5b30bt","img":"img/DG134869.jpg"},
