@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134944","t":"Special Year End Deal","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹300","dt":"Dec 25","l":"https://fktr.in/JTYd2t6","img":"img/DG134944.jpg"},
 {"id":"DG134943","t":"Offer Deal #134943","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/VophhC3","img":"img/DG134943.jpg"},
 {"id":"DG134941","t":"73% Off Raw Flax Seeds @₹260","c":"Deals","e":"🔥","s":"Flipkart","p":"₹260","d":"Up to 73% OFF","dt":"Dec 25","l":"https://fktr.in/oXLwEl0","img":"img/DG134941.jpg"},
 {"id":"DG134940","t":"Ketch, Locomotive, Highlander Men's Clothing Starts @94.","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/80FR4q2","items":[{"t":"T-Shirt :","u":"https://myntr.it/80FR4q2"},{"t":"Trouser :","u":"https://myntr.it/wVhpere"},{"t":"Jacket :","u":"https://myntr.it/w01B9y7"}]},
