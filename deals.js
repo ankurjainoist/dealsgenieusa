@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134918","t":"Puma Leadcat Slides @922","c":"Deals","e":"🔥","s":"Myntra","cp":"PREMIUM10","n":"Apply Coupon: PREMIUM10","dt":"Dec 25","l":"https://myntr.it/4FnUoey","items":[{"t":"White","u":"https://myntr.it/4FnUoey"},{"t":"Blue","u":"https://myntr.it/R73qymN"}]},
 {"id":"DG134916","t":"65% Off : Himalaya Turmeric Skin Care Combo @352","c":"Deals","e":"🔥","s":"Myntra","p":"₹352","d":"Up to 65% OFF","dt":"Dec 25","l":"https://myntr.it/h5uGLmE"},
 {"id":"DG134915","t":"Offer Deal #134915","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/z73wJKC","img":"img/DG134915.jpg"},
 {"id":"DG134914","t":"CASIO Youth Digital Watch @393","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹393","dt":"Dec 25","l":"https://fktr.in/7FevKfc","img":"img/DG134914.jpg"},
