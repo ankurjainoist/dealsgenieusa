@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134899","t":"Offer Deal #134899","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/j9WZd2o","img":"img/DG134899.jpg"},
 {"id":"DG134898","t":"Myntra : Upto 73% Off On Wildcraft Backpacks.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 73% OFF","dt":"Dec 25","l":"https://myntr.it/YPxYf3g"},
 {"id":"DG134897","t":"Offer Deal #134897","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/exBpNl3","img":"img/DG134897.jpg"},
 {"id":"DG134896","t":"75% off : Dollar Mens Cotton Rich Boxer (Pack of 3) @329","c":"Fashion","e":"👗","s":"Amazon","p":"₹329","d":"Up to 75% OFF","dt":"Dec 25","l":"https://bitli.in/ub0rIgc","img":"img/DG134896.jpg"},
