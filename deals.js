@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134893","t":"Offer Deal #134893","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/di32bM2","img":"img/DG134893.jpg"},
 {"id":"DG134892","t":"Loot 246","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/ZZ69hJa","img":"img/DG134892.jpg"},
 {"id":"DG134891","t":"Loot 246","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/6T0Pn2S","img":"img/DG134891.jpg"},
 {"id":"DG134890","t":"66% Off : BoroPlus Antiseptic Cream & Kesh King Shampoo @68","c":"Beauty","e":"💄","s":"Amazon","p":"₹68","d":"Up to 66% OFF","dt":"Dec 25","l":"https://bitli.in/1n8Slwq","img":"img/DG134890.jpg"},
