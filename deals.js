@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134914","t":"CASIO Youth Digital Watch @393","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹393","dt":"Dec 25","l":"https://fktr.in/7FevKfc","img":"img/DG134914.jpg"},
 {"id":"DG134913","t":"Upto 82% Off On Thermal Set","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 82% OFF","dt":"Dec 25","l":"https://myntr.it/Gs6Wpqw","items":[{"t":"Men's","u":"https://myntr.it/Gs6Wpqw"},{"t":"Women's","u":"https://myntr.it/3qXW9uV"},{"t":"Kid's :","u":"https://myntr.it/f9632mR"}]},
 {"id":"DG134912","t":"Upto 85% Off On Branded Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/ikeZsA9","items":[{"t":"Aeropostale :","u":"https://myntr.it/ikeZsA9"},{"t":"FCUK :","u":"https://myntr.it/4cx30ca"}]},
 {"id":"DG134910","t":"Myntra : Upto 85% Off On Branded Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/nFt8Flx","items":[{"t":"Aeropostale :","u":"https://myntr.it/nFt8Flx"},{"t":"FCUK :","u":"https://myntr.it/w3jj1Eo"}]},
