@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134879","t":"Free Loot : Buy Free Samsung Mobile & Apple Ipad With Scapia Coins","c":"Electronics","e":"🔌","s":"Offer","p":"₹1,000","dt":"Dec 25","l":"https://bitli.in/FR56T3b","img":"img/DG134879.jpg"},
 {"id":"DG7396","t":"Treo By Milton Opalware Dinner Set Of 6 @382.","c":"Travel","e":"🎁","s":"Amazon","p":"₹382","dt":"Dec 25","l":"https://bitli.in/QZO40Le","img":"img/DG7396.jpg"},
 {"id":"DG7398","t":"70% Off : KAWAD SWAD Papad (200g x 2) @95.","c":"Deals","e":"🔥","s":"Offer","d":"Up to 70% OFF","cp":"WINTER20","n":"Apply Coupon: WINTER20","dt":"Dec 25","l":"https://bitli.in/Sgq0U9h","items":[{"t":"• Chana Chotu Papad :","u":"https://bitli.in/Sgq0U9h"},{"t":"• Moong Master Papad :","u":"https://bitli.in/c24xmix"}],"img":"img/DG7398.jpg"},
 {"id":"DG7397","t":"Solimo Borosilicate Glass Lunch Boxes (400 ml x 3) @499.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹499","dt":"Dec 25","l":"https://bitli.in/XTrn6pR","img":"img/DG7397.jpg"},
