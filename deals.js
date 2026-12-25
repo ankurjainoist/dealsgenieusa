@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134996","t":"Apply 40% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 40% OFF","n":"Apply 40% Off Coupon Fast","dt":"Dec 26","l":"https://bitli.in/NQD4hq4","img":"img/DG134996.jpg"},
 {"id":"DG134995","t":"iPhone 16","c":"Electronics","e":"🔌","s":"Amazon","n":"Pay with SBI/Axis/ICICI Credit Card","dt":"Dec 26","l":"https://bitli.in/Fuhhb7d","img":"img/DG134995.jpg"},
 {"id":"DG134993","t":"Offer Deal #134993","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/xzSYLtG","img":"img/DG134993.jpg"},
 {"id":"DG134991","t":"Bajaj Downlight 5W LED (Pack Of 2) @236","c":"Home","e":"🏠","s":"Amazon","p":"₹236","dt":"Dec 26","l":"https://bitli.in/akj4LrD","img":"img/DG134991.jpg"},
