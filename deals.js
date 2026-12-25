@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG134955","t":"Asian Running Shoes @ ₹499","c":"Sports","e":"🏅","s":"Amazon","p":"₹499","dt":"Dec 25","l":"https://bitli.in/MmttVyp","img":"img/DG134955.jpg"},
 {"id":"DG134953","t":"Wall Mounted Toothbrush Holder ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 25","l":"https://bitli.in/cFgH71y","img":"img/DG134953.jpg"},
 {"id":"DG134952","t":"2-in-1 Window Screen Brush","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/mizb6O4","img":"img/DG134952.jpg"},
 {"id":"DG134951","t":"Halonix 800W Quartz Room Heater ₹1,075","c":"Home","e":"🏠","s":"Amazon","p":"₹1,075","dt":"Dec 25","l":"https://bitli.in/sXh78od","img":"img/DG134951.jpg"},
