@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135050","t":"Dabur Fem Handwash 1500ml @112.","c":"Deals","e":"🔥","s":"Amazon","p":"₹112","dt":"Dec 26","l":"https://bitli.in/cbr7IYY","img":"img/DG135050.jpg"},
 {"id":"DG135049","t":"Dabur Fem 1500 Ml @₹112","c":"Deals","e":"🔥","s":"Amazon","p":"₹112","dt":"Dec 26","l":"https://bitli.in/ZLGN3Mc","img":"img/DG135049.jpg"},
 {"id":"DG135047","t":"Solimo Water Bottle Set Of 6 @194.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹194","dt":"Dec 26","l":"https://bitli.in/H4GWeQV","img":"img/DG135047.jpg"},
 {"id":"DG135046","t":"Upto 85% off On Jeans & Trousers","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 26","l":"https://myntr.it/YSLAJ2v","items":[{"t":"Trackpants :","u":"https://myntr.it/YSLAJ2v"},{"t":"Trouser :","u":"https://myntr.it/sVkCapL"},{"t":"Jeans :","u":"https://myntr.it/i7xT10h"}]},
