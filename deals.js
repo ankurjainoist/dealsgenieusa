@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135126","t":"Offer Deal #135126","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/lFG3qfK","img":"img/DG135126.jpg"},
 {"id":"DG135125","t":"Upto 78% Off : HRX Track Suit","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 78% OFF","dt":"Dec 26","l":"https://fktr.in/5xNznat","img":"img/DG135125.jpg"},
 {"id":"DG135124","t":"BoroPlus Soft Light Moisturising Cream 50ml @35","c":"Beauty","e":"💄","s":"Amazon","p":"₹35","dt":"Dec 26","l":"https://bitli.in/F2P3wdE","img":"img/DG135124.jpg"},
 {"id":"DG135123","t":"Back @₹96","c":"Deals","e":"🔥","s":"Amazon","p":"₹96","dt":"Dec 26","l":"https://bitli.in/4ht3MyR","img":"img/DG135123.jpg"},
