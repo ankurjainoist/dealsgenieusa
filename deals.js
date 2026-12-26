@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135275","t":"Apply 30% Off Coupon","c":"Deals","e":"🔥","s":"Amazon","d":"30% OFF","n":"Apply 30% Off Coupon","dt":"Dec 27","l":"https://bitli.in/jytGv0l","img":"img/DG135275.jpg"},
 {"id":"DG135273","t":"Apply ₹500 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹500","n":"Apply ₹500 Off Coupon","dt":"Dec 27","l":"https://bitli.in/u83jdWX","img":"img/DG135273.jpg"},
 {"id":"DG135272","t":"Offer Deal #135272","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/c9nRKIO","img":"img/DG135272.jpg"},
 {"id":"DG135271","t":"Loot : Upto ₹2000 Coupon On Cello Products.","c":"Deals","e":"🔥","s":"Offer","p":"₹2,000","dt":"Dec 27","l":"https://bitli.in/2g5A2P5"},
