@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135092","t":"Upto 90% Off On Jam & Honey Kids Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 90% OFF","dt":"Dec 26","l":"https://bitli.in/hlT91C9","img":"img/DG135092.jpg"},
 {"id":"DG135090","t":"Upto 90% Off On Women Handbags Collection","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/p5ewi9C"},
 {"id":"DG135089","t":"Loot 139","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/rLSo8u1","img":"img/DG135089.jpg"},
 {"id":"DG135088","t":"Buy Max Qnty","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/mTlvDbX","img":"img/DG135088.jpg"},
