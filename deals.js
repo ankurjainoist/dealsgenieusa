@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135286","t":"Hamaramall | Honey, 250gm @ ₹96","c":"Deals","e":"🔥","s":"Offer","p":"₹96","cp":"WINTER20","n":"Apply Coupon: WINTER20","dt":"Dec 27","l":"https://bitli.in/v5vXR2O","img":"img/DG135286.jpg"},
 {"id":"DG135285","t":"Lakme Rouge Bloom Matte Lip Liquid 3.5ml @411.","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","dt":"Dec 27","l":"https://bitli.in/Lz5Rw8b","img":"img/DG135285.jpg"},
 {"id":"DG135284","t":"Upto 82% Off On HRX Tracksuits","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 82% OFF","dt":"Dec 27","l":"https://myntr.it/S5pFdNY","items":[{"t":"Men :","u":"https://myntr.it/S5pFdNY"},{"t":"Women :","u":"https://myntr.it/TBcWvUO"},{"t":"Men :","u":"https://myntr.it/jy1exBr"},{"t":"Women :","u":"https://myntr.it/5RUw0YI"},{"t":"Kids :","u":"https://myntr.it/zey3HN7"}]},
 {"id":"DG135283","t":"Puma upto 68% off + 10%","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 68% OFF","cp":"EPIC10","n":"Apply Coupon: EPIC10","dt":"Dec 27","l":"https://myntr.it/c0AckXt"},
