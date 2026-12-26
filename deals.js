@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135228","t":"Offer Deal #135228","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/nv7ZVeB","img":"img/DG135228.jpg"},
 {"id":"DG135227","t":"Stayfree Secure xl | Combo packs 120 Pads @484","c":"Deals","e":"🔥","s":"Amazon","p":"₹484","dt":"Dec 26","l":"https://bitli.in/xsqdcuo","img":"img/DG135227.jpg"},
 {"id":"DG135226","t":"Offer Deal #135226","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/QXWi9h6","img":"img/DG135226.jpg"},
 {"id":"DG135225","t":"Offer Deal #135225","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/m9rkseg","img":"img/DG135225.jpg"},
