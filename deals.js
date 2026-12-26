@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135057","t":"541 loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/wr9dsms","img":"img/DG135057.jpg"},
 {"id":"DG135056","t":"Readymade Women Blouse @ ₹98","c":"Deals","e":"🔥","s":"Amazon","p":"₹98","dt":"Dec 26","l":"https://bitli.in/lat5eV9","img":"img/DG135056.jpg"},
 {"id":"DG135055","t":"Wildplay Chocolate Spray 30ml Perfume @ ₹99","c":"Beauty","e":"💄","s":"Amazon","p":"₹99","dt":"Dec 26","l":"https://bitli.in/fj02DIS","img":"img/DG135055.jpg"},
 {"id":"DG135054","t":"PHILIPS 12W Emergency Bulb (Pack of 2) @680","c":"Home","e":"🏠","s":"Amazon","d":"Up to 70% OFF","dt":"Dec 26","l":"https://bitli.in/scx0X75","items":[{"t":"PHILIPS 12W Emergency Bulb (Pack of 2) @680","p":"₹680","u":"https://bitli.in/scx0X75"},{"t":"70% Off : wipro Next 20W Smart LED Batten (Compatible @976","p":"₹976","u":"https://bitli.in/OMBql2E"}],"img":"img/DG135054.jpg"},
