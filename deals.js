@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135173","t":"Boldfit Sneakers for Man @649","c":"Deals","e":"🔥","s":"Amazon","p":"₹649","dt":"Dec 26","l":"https://bitli.in/9kO95vu","img":"img/DG135173.jpg"},
 {"id":"DG135172","t":"Amazon Pay ₹50 Gift Card Loot Just ₹25","c":"Travel","e":"🎁","s":"Amazon","p":"₹25","m":"₹50","d":"Up to 50% OFF","dt":"Dec 26","l":"https://bitli.in/7uPcVq1","img":"img/DG135172.jpg"},
 {"id":"DG135170","t":"Loot : Upto 85% Off On T2F Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 85% OFF","dt":"Dec 26","l":"https://bitli.in/Mu7uFcr","img":"img/DG135170.jpg"},
 {"id":"DG135169","t":"Offer Deal #135169","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/6kHvJJi","img":"img/DG135169.jpg"},
