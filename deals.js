@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135130","t":"Presto! Tap Cleaner 1L 500Ml X 2 Limescale Grime Fighter Bathroom @309","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/fVRxX1W","items":[{"t":"Presto! Tap Cleaner 1L 500Ml X 2 Limescale Grime Fighter Bathroom @309","p":"₹309","u":"https://bitli.in/fVRxX1W"},{"t":"TCL 189cm 75inches 4K UHD RGB-MiniLED Google TV 144Hz Refresh Rate @1,49,990","p":"₹1,49,990","u":"https://bitli.in/qkFK3s7"},{"t":"Acer Nitro 5Pro — Intel Core i5-14450HX | 16GB RAM | RTX 4050 | 1TB SSD @1,44,990","p":"₹1,44,990","u":"https://bitli.in/kHA7mKy"}],"img":"img/DG135130.jpg"},
 {"id":"DG135129","t":"Offer Deal #135129","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/JX908wN","img":"img/DG135129.jpg"},
 {"id":"DG135128","t":"Upto 80% Off : Being Human men's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/z3J9qlj"},
 {"id":"DG135127","t":"Offer Deal #135127","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/PDJIrOr","img":"img/DG135127.jpg"},
