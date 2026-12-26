@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135157","t":"Orient Electric Orbis Rechargeable Personal Fan @863","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/OwZ0IOf","items":[{"t":"Orient Electric Orbis Rechargeable Personal Fan @863","p":"₹863","u":"https://bitli.in/OwZ0IOf"},{"t":"Kellogg's Millet Muesli 1kg @325","p":"₹325","u":"https://bitli.in/5Hf2raD"}],"img":"img/DG135157.jpg"},
 {"id":"DG135155","t":"1112","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/tQfzGnn","img":"img/DG135155.jpg"},
 {"id":"DG135154","t":"Loot 280","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/lrAuX1G","img":"img/DG135154.jpg"},
 {"id":"DG135153","t":"Offer Deal #135153","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/Ga4oDVb","img":"img/DG135153.jpg"},
