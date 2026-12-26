@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135015","t":"Milton cooker 73% off @ 900","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹900","m":"₹3,333","d":"Up to 73% OFF","dt":"Dec 26","l":"https://bitli.in/t9G9df7","img":"img/DG135015.jpg"},
 {"id":"DG135013","t":"Ear Warmer Cover Headband at Rs.188.","c":"Deals","e":"🔥","s":"Amazon","p":"₹188","dt":"Dec 26","l":"https://bitli.in/gTqH5lq","img":"img/DG135013.jpg"},
 {"id":"DG135012","t":"Apple iPhone 16 128 GB","c":"Electronics","e":"🔌","s":"Amazon","n":"Pay Using 6M No Cost EMI With SBI CC.","dt":"Dec 26","l":"https://bitli.in/lp5MjIg","img":"img/DG135012.jpg"},
 {"id":"DG135011","t":"67% off : Larah by Borosil Opalware Dinner Set 36 Pcs @₹1,559","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,559","m":"₹4,724","d":"Up to 67% OFF","dt":"Dec 26","l":"https://bitli.in/6NQ4cbw","img":"img/DG135011.jpg"},
