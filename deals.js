@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135300","t":"Upto 85% Off On Milton Products.","c":"Grocery","e":"🛒","s":"Amazon","d":"Up to 85% OFF","dt":"Dec 27","l":"https://bitli.in/fqfFsu7","img":"img/DG135300.jpg"},
 {"id":"DG135298","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/x3zS3P5"},
 {"id":"DG135297","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/pprbBbn"},
 {"id":"DG135296","t":"62% Off : Bajaj Almond Drops, 100ml @136.","c":"Deals","e":"🔥","s":"Amazon","p":"₹136","m":"₹358","d":"Up to 62% OFF","dt":"Dec 27","l":"https://bitli.in/WU8wNrz","img":"img/DG135296.jpg"},
