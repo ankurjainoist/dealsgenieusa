@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135256","t":"Offer Deal #135256","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/knP1Ybd","img":"img/DG135256.jpg"},
 {"id":"DG135255","t":"Kotty Women's Blazer From @274","c":"Fashion","e":"👗","s":"Flipkart","p":"₹274","dt":"Dec 26","l":"https://fktr.in/PcvY0ZM","img":"img/DG135255.jpg"},
 {"id":"DG135254","t":"Offer Deal #135254","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/999Rcoc","img":"img/DG135254.jpg"},
 {"id":"DG135253","t":"Pilgrim 30ml Salicylic Acid Face Serum @322","c":"Beauty","e":"💄","s":"Myntra","p":"₹322","dt":"Dec 26","l":"https://myntr.it/Ube70VA"},
