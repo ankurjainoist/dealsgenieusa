@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135043","t":"Offer Deal #135043","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/Oya7sb6","img":"img/DG135043.jpg"},
 {"id":"DG135042","t":"Offer Deal #135042","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/xJV6Q1Y","img":"img/DG135042.jpg"},
 {"id":"DG135040","t":"Myntra : Flat 70-75% Off On Skechers Tshirts","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 26","l":"https://myntr.it/zNOEf4A"},
 {"id":"DG135037","t":"Loot @ 380","c":"Baby","e":"👶","s":"Amazon","p":"₹380","dt":"Dec 26","l":"https://bitli.in/AkNG6W7","img":"img/DG135037.jpg"},
