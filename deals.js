@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135310","t":"Nike Men Air Jordan 1 Low Sneakers .","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/CS4wkeZ","items":[{"t":"Nike Men Air Jordan 1 Low Sneakers .","u":"https://myntr.it/CS4wkeZ"},{"t":"View Offer","u":"https://myntr.it/oiphZok"}]},
 {"id":"DG135309","t":"Offer Deal #135309","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4mh275O","img":"img/DG135309.jpg"},
 {"id":"DG135308","t":"Offer Deal #135308","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/mCURb97","img":"img/DG135308.jpg"},
 {"id":"DG135307","t":"Free ka Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/r63KVMu","img":"img/DG135307.jpg"},
