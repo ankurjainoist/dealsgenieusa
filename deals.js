@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135272","t":"Offer Deal #135272","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/c9nRKIO","img":"img/DG135272.jpg"},
 {"id":"DG135271","t":"Loot : Upto ₹2000 Coupon On Cello Products.","c":"Deals","e":"🔥","s":"Offer","p":"₹2,000","dt":"Dec 27","l":"https://bitli.in/2g5A2P5"},
 {"id":"DG135270","t":"Offer Deal #135270","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/E1sc6Ow","img":"img/DG135270.jpg"},
 {"id":"DG135269","t":"Women's Dress from @155","c":"Fashion","e":"👗","s":"Ajio","p":"₹155","dt":"Dec 27","l":"https://ajiio.in/k1ZEj2W","img":"img/DG135269.jpg"},
