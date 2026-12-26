@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135251","t":"Hooded Sweatshirt @356","c":"Deals","e":"🔥","s":"Myntra","p":"₹356","dt":"Dec 26","l":"https://myntr.it/aRjbpdu"},
 {"id":"DG135248","t":"Sonata Watches Starts @587.","c":"Deals","e":"🔥","s":"Myntra","p":"₹587","dt":"Dec 26","l":"https://myntr.it/E69o5Tx"},
 {"id":"DG135247","t":"Myntra : Upto 80% Off On Nautica Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/hEevl6u","items":[{"t":"Men :","u":"https://myntr.it/hEevl6u"},{"t":"Women :","u":"https://myntr.it/KfwdY0a"},{"t":"Kids :","u":"https://myntr.it/D9iO8ek"},{"t":"Upto 65% Off On Arrow Clothing.","u":"https://myntr.it/K8rSP6x"}]},
 {"id":"DG135246","t":"Free ₹1,000 Movie Benefit Every Year With Lifetime Free IndusInd Tiger Credit Card","c":"Deals","e":"🔥","s":"Offer","p":"₹500","m":"₹8,000","d":"Up to 94% OFF","dt":"Dec 26","l":"https://bitli.in/elq6z88","img":"img/DG135246.jpg"},
