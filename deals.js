@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135149","t":"Myntra Loot : Men’s Casual Shirt Starts Rs.236","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/E12b220","items":[{"t":"Here & Now :","u":"https://myntr.it/pmmn9V3"},{"t":"Mast & Harbour :","u":"https://myntr.it/OXuTgol"},{"t":"Roadster :","u":"https://myntr.it/Sk8pefA"},{"t":"The Indian Garage :","u":"https://myntr.it/f41rVgK"},{"t":"Snitch :","u":"https://myntr.it/MQP7prM"},{"t":"Campus Sutra :","u":"https://myntr.it/ryjjfPq"}]},
 {"id":"DG135147","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹140","dt":"Dec 26","l":"https://myntr.it/GCaNe63"},
 {"id":"DG135146","t":"Offer Deal #135146","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/voaailk","img":"img/DG135146.jpg"},
 {"id":"DG135145","t":"Offer Deal #135145","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/s7fnkHe","img":"img/DG135145.jpg"},
