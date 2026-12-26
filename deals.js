@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135183","t":"70% Off : Washing Machine Cleaning Powder @299 + Coupon.","c":"Deals","e":"🔥","s":"Amazon","p":"₹299","d":"Up to 70% OFF","dt":"Dec 26","l":"https://bitli.in/lnY6tDp","img":"img/DG135183.jpg"},
 {"id":"DG135182","t":"MILTON Insulated Inner Steel Casserole, 1.25 Ltr @278.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/xXxI6eZ","items":[{"t":"MILTON Insulated Inner Steel Casserole, 1.25 Ltr @278.","p":"₹278","u":"https://bitli.in/xXxI6eZ"},{"t":"View Offer","u":"https://bitli.in/xDE30t9"}],"img":"img/DG135182.jpg"},
 {"id":"DG135181","t":"HAVELLS Ambrose Neo 1200mm High Speed Anti-Dust Ceiling Fan (Cocoa Brown) at ₹2,...","c":"Home","e":"🏠","s":"Flipkart","p":"₹2,199","d":"Up to 45% OFF","dt":"Dec 26","l":"https://fktr.in/1RVawy1","img":"img/DG135181.jpg"},
 {"id":"DG135180","t":"Ambrane 2.4A Fast Charging Output USB Cable with Micro to USB","c":"Electronics","e":"🔌","s":"Amazon","p":"₹99","dt":"Dec 26","l":"https://bitli.in/8Q4s22A","img":"img/DG135180.jpg"},
