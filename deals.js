@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135208","t":"Offer Deal #135208","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/jy7fuVT","img":"img/DG135208.jpg"},
 {"id":"DG135207","t":"Offer Deal #135207","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/YDZae2M","img":"img/DG135207.jpg"},
 {"id":"DG135205","t":"*Loot Fast* : Original iPhone Cover + 360° Privacy Tempered Glass @499.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹499","m":"₹2,000","d":"Up to 50% OFF","n":"*Apply 50% Off Coupon | Regular Price ₹2000+.*","dt":"Dec 26","l":"https://bitli.in/x3dCGFW","img":"img/DG135205.jpg"},
 {"id":"DG135204","t":"Loot Fast : Original iPhone Cover + 360° Privacy Tempered Glass at 499.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹2,000","d":"Up to 50% OFF","n":"Apply 50% Off Coupon | Regular Price ₹2000+.","dt":"Dec 26","l":"https://bitli.in/INjbK0B","img":"img/DG135204.jpg"},
