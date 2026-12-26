@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135246","t":"Free ₹1,000 Movie Benefit Every Year With Lifetime Free IndusInd Tiger Credit Card","c":"Deals","e":"🔥","s":"Offer","p":"₹500","m":"₹8,000","d":"Up to 94% OFF","dt":"Dec 26","l":"https://bitli.in/elq6z88","img":"img/DG135246.jpg"},
 {"id":"DG135244","t":"₹29 ( 5 Pcs )","c":"Deals","e":"🔥","s":"Amazon","p":"₹29","dt":"Dec 26","l":"https://bitli.in/hdblfcx","img":"img/DG135244.jpg"},
 {"id":"DG135243","t":"Myntra : Upto 87% Off On The Indian Garage Co. Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/9ik0n4o"},
 {"id":"DG135242","t":"HIGHLANDER Men’s Clothing Up to 90% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/oxQnxoL"},
