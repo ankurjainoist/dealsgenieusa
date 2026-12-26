@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135288","t":"Upto 89% Off - HF Double Mink Blankets","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 89% OFF","dt":"Dec 27","l":"https://fktr.in/PnljYIt","img":"img/DG135288.jpg"},
 {"id":"DG135287","t":"Nike Jordan 1 Low Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/XI2H1BF","items":[{"t":"White 6297","u":"https://myntr.it/XI2H1BF"},{"t":"Black 6297","u":"https://myntr.it/TmzdIVi"}]},
 {"id":"DG135286","t":"Hamaramall | Honey, 250gm @ ₹96","c":"Deals","e":"🔥","s":"Offer","p":"₹96","cp":"WINTER20","n":"Apply Coupon: WINTER20","dt":"Dec 27","l":"https://bitli.in/v5vXR2O","img":"img/DG135286.jpg"},
 {"id":"DG135285","t":"Lakme Rouge Bloom Matte Lip Liquid 3.5ml @411.","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","dt":"Dec 27","l":"https://bitli.in/Lz5Rw8b","img":"img/DG135285.jpg"},
