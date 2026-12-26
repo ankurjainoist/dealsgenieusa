@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135013","t":"Ear Warmer Cover Headband at Rs.188.","c":"Deals","e":"🔥","s":"Amazon","p":"₹188","dt":"Dec 26","l":"https://bitli.in/gTqH5lq","img":"img/DG135013.jpg"},
 {"id":"DG135012","t":"Apple iPhone 16 128 GB","c":"Electronics","e":"🔌","s":"Amazon","n":"Pay Using 6M No Cost EMI With SBI CC.","dt":"Dec 26","l":"https://bitli.in/lp5MjIg","img":"img/DG135012.jpg"},
 {"id":"DG135011","t":"67% off : Larah by Borosil Opalware Dinner Set 36 Pcs @₹1,559","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,559","m":"₹4,724","d":"Up to 67% OFF","dt":"Dec 26","l":"https://bitli.in/6NQ4cbw","img":"img/DG135011.jpg"},
 {"id":"DG135010","t":"Upto 80% Off on UZARUS Thermal Set","c":"Deals","e":"🔥","s":"Myntra","p":"₹715","m":"₹3,575","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/hcqRhZx"},
