@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135178","t":"1112","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/v5f2VM1","img":"img/DG135178.jpg"},
 {"id":"DG135177","t":"Offer Deal #135177","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/M58gSFT","img":"img/DG135177.jpg"},
 {"id":"DG135176","t":"Loot 280","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/RhQ7x2c","img":"img/DG135176.jpg"},
 {"id":"DG135175","t":"Best Smart TV Deals Starts","c":"Electronics","e":"🔌","s":"Flipkart","d":"10% OFF","n":"Get Upto 10% Off Using Bank Offers.","dt":"Dec 26","l":"https://fktr.in/4H2lVz6","items":[{"t":"Samsung 43\" Full HD LED Smart Tizen TV @21,375","p":"₹21,375","u":"https://fktr.in/4H2lVz6"},{"t":"TCL T6D (43\") QLED 4K Smart Google TV @22,140","p":"₹22,140","u":"https://fktr.in/95RQjKQ"},{"t":"Samsung Crystal 4K Vision AI (43\") Smart TV @26,300","p":"₹26,300","u":"https://fktr.in/8jM0eah"},{"t":"TCL T6D (55\") QLED 4K Smart Google TV @30,049","p":"₹30,049","u":"https://fktr.in/a7S5ePM"},{"t":"TCL T6D (65\") QLED 4K Smart Google TV @41,140","p":"₹41,140","u":"https://fktr.in/CxoZsMU"}],"img":"img/DG135175.jpg"},
