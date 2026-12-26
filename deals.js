@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135204","t":"Loot Fast : Original iPhone Cover + 360° Privacy Tempered Glass at 499.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹2,000","d":"Up to 50% OFF","n":"Apply 50% Off Coupon | Regular Price ₹2000+.","dt":"Dec 26","l":"https://bitli.in/INjbK0B","img":"img/DG135204.jpg"},
 {"id":"DG135201","t":"HRX Winter Jackets From @489","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/emhS0K0","items":[{"t":"Men :","u":"https://myntr.it/emhS0K0"},{"t":"Women :","u":"https://myntr.it/rtclZR4"}]},
 {"id":"DG135200","t":"Loot : Healthy Mix Dry Fruits","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/g69Tg7p","img":"img/DG135200.jpg"},
 {"id":"DG135199","t":"AGARO Beard Trimmer @715","c":"Electronics","e":"🔌","s":"Amazon","p":"₹715","dt":"Dec 26","l":"https://bitli.in/M2Wv8d9","img":"img/DG135199.jpg"},
