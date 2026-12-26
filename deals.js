@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135225","t":"Offer Deal #135225","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/m9rkseg","img":"img/DG135225.jpg"},
 {"id":"DG135223","t":"Beco Moisturising Liquid Handwash @ ₹89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","dt":"Dec 26","l":"https://bitli.in/0KD4WmW","img":"img/DG135223.jpg"},
 {"id":"DG135222","t":"Offer Deal #135222","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/fZ40sYi","img":"img/DG135222.jpg"},
 {"id":"DG135219","t":"Offer Deal #135219","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/BwPNrR3","img":"img/DG135219.jpg"},
