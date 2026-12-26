@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135259","t":"Offer Deal #135259","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/1Wa2v8q","img":"img/DG135259.jpg"},
 {"id":"DG135258","t":"Offer Deal #135258","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/mgz2JX8","img":"img/DG135258.jpg"},
 {"id":"DG135257","t":"Noise Buds Play ANC Ear Buds Wireless @1,499","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,499","dt":"Dec 26","l":"https://bitli.in/3f1fffx","img":"img/DG135257.jpg"},
 {"id":"DG135256","t":"Offer Deal #135256","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/knP1Ybd","img":"img/DG135256.jpg"},
