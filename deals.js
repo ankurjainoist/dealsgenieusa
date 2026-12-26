@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135137","t":"DOVE Peptide Bond Strength Shampoo, 1000 ml (1000ml) @762","c":"Electronics","e":"🔌","s":"Amazon","d":"Up to 83% OFF","dt":"Dec 26","l":"https://bitli.in/VvgxZ7u","items":[{"t":"DOVE Peptide Bond Strength Shampoo, 1000 ml (1000ml) @762","p":"₹762","u":"https://bitli.in/VvgxZ7u"},{"t":"83% Off : Wired USB Optical Mouse, 1200 DPI High-precision Tracking, @86","p":"₹86","u":"https://bitli.in/G1XaOr3"},{"t":"70% Off : Batawomen’s Stylish Ballerina Flats – Trendy, Comfortable @329","p":"₹329","u":"https://bitli.in/x8S4ndT"}],"img":"img/DG135137.jpg"},
 {"id":"DG135136","t":"Pack of 2","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/8fy9aA9","img":"img/DG135136.jpg"},
 {"id":"DG135135","t":"1112","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/TUCnova","img":"img/DG135135.jpg"},
 {"id":"DG135134","t":"Offer Deal #135134","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/s9DGe5x","img":"img/DG135134.jpg"},
