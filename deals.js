@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135308","t":"Offer Deal #135308","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/mCURb97","img":"img/DG135308.jpg"},
 {"id":"DG135307","t":"Free ka Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/r63KVMu","img":"img/DG135307.jpg"},
 {"id":"DG135305","t":"57% Off : Head & Shoulders , Anti Dandruff Shampoo 340ml @205.","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 57% OFF","dt":"Dec 27","l":"https://bitli.in/bLQ8lBo","img":"img/DG135305.jpg"},
 {"id":"DG135304","t":"82% Off : Humsafaar Wireless Neckband, 100H Playtime, Bluetooth 5.3, Type-c @442","c":"Electronics","e":"🔌","s":"Amazon","p":"₹442","m":"₹2,456","d":"Up to 82% OFF","dt":"Dec 27","l":"https://bitli.in/Og2iNyp","img":"img/DG135304.jpg"},
