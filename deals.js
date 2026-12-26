@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135169","t":"Offer Deal #135169","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/6kHvJJi","img":"img/DG135169.jpg"},
 {"id":"DG135168","t":"Safari Cabin Astra Neo 8 Wheels 56cm Size Carry-on Trolley Bag @2,002","c":"Fashion","e":"👗","s":"Amazon","p":"₹2,002","dt":"Dec 26","l":"https://bitli.in/06BxzPh","img":"img/DG135168.jpg"},
 {"id":"DG135167","t":"Upto 87% Off On Kid’s Clothing Combo.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/shzMRin"},
 {"id":"DG135165","t":"Myntra Loot : Upto 87% Off On Kid’s Clothing Combo.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/8jBJ2w1","items":[{"t":"Boy’s :","u":"https://myntr.it/8jBJ2w1"},{"t":"Girl’s :","u":"https://myntr.it/W6o2nS9"}]},
