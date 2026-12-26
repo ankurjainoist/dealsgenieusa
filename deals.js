@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135109","t":"66% Off : Lakme Rouge Bloom Matte Lip Liquid 3.5ml @411.","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","m":"₹1,209","d":"Up to 66% OFF","dt":"Dec 26","l":"https://bitli.in/00vxzy3","img":"img/DG135109.jpg"},
 {"id":"DG135108","t":"STEAL DEAL: Vivo T5 Lite 5G @ ₹15,499!","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹15,499","n":"₹2,000 OFF on HDFC, SBI & Axis (Credit & Debit Cards)","dt":"Dec 26","l":"https://fktr.in/tkyTq8m","img":"img/DG135108.jpg"},
 {"id":"DG135105","t":"Apple 20 W Charger","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 26","l":"https://fktr.in/0UbCZRE","img":"img/DG135105.jpg"},
 {"id":"DG135104","t":"Beardo Acne Pimple Patch for Face with Salicylic Acid (72 dots) @191.","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 73% OFF","dt":"Dec 26","l":"https://bitli.in/P6R4ry6","items":[{"t":"Beardo Acne Pimple Patch for Face with Salicylic Acid (72 dots) @191.","p":"₹191","u":"https://bitli.in/P6R4ry6"},{"t":"73% Off : Nike Gold Edition (100ml) @265.","p":"₹265","u":"https://bitli.in/HeTkEnS"},{"t":"Tosaa Stainless Steel Sleek Design Water Bottle (1000ml) @179.","p":"₹179","u":"https://bitli.in/3ajeyUQ"}],"img":"img/DG135104.jpg"},
