@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135062","t":"Portronics Konnect View 100W Type C to Type @550","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 71% OFF","dt":"Dec 26","l":"https://bitli.in/297Xm9o","items":[{"t":"Portronics Konnect View 100W Type C to Type @550","p":"₹550","u":"https://bitli.in/297Xm9o"},{"t":"71% Off : BEARDO Blue Curse Perfume for Men, (20ml) @117.","p":"₹117","u":"https://bitli.in/86GU6N1"},{"t":"64% Off : Philips 4-watt Filament Candle LED Bulb (Pack of 4) @258.","p":"₹258","u":"https://bitli.in/4m0soOo"}],"img":"img/DG135062.jpg"},
 {"id":"DG135060","t":"MILTON Water Jug Plastic, 1.9 Ltr @119.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/60JcR7R","items":[{"t":"MILTON Water Jug Plastic, 1.9 Ltr @119.","p":"₹119","u":"https://bitli.in/60JcR7R"},{"t":"Wonderchef Water Tumbler 275 Ml (Set Of 6) @299.","p":"₹299","u":"https://bitli.in/na5Wb7u"}],"img":"img/DG135060.jpg"},
 {"id":"DG135059","t":"541 loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/Sn7v4x4","img":"img/DG135059.jpg"},
 {"id":"DG135058","t":"Lowest : Afghani Anjeer 500gm at 226.","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 26","l":"https://fktr.in/SD1SNiy","img":"img/DG135058.jpg"},
