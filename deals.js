@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135047","t":"Solimo Water Bottle Set Of 6 @194.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹194","dt":"Dec 26","l":"https://bitli.in/H4GWeQV","img":"img/DG135047.jpg"},
 {"id":"DG135046","t":"Upto 85% off On Jeans & Trousers","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 26","l":"https://myntr.it/YSLAJ2v","items":[{"t":"Trackpants :","u":"https://myntr.it/YSLAJ2v"},{"t":"Trouser :","u":"https://myntr.it/sVkCapL"},{"t":"Jeans :","u":"https://myntr.it/i7xT10h"}]},
 {"id":"DG135044","t":"70% off : ZEBRONICS Heat Buster 600 Portable Handheld Fan, 20000 RPM","c":"Electronics","e":"🔌","s":"Amazon","d":"Up to 70% OFF","dt":"Dec 26","l":"https://bitli.in/rcGrko7","items":[{"t":"70% off : ZEBRONICS Heat Buster 600 Portable Handheld Fan, 20000 RPM","u":"https://bitli.in/rcGrko7"},{"t":"74% off : pTron Tangent Buzz w/ 50Hrs Playtime, Pristine Sound, Dual-Device Pairing, Bluet","p":"₹599","u":"https://bitli.in/EDDp9zu"},{"t":"76% off : Orient Electric 40 Watt Waterproof LED Street Light Pack of 1 @949","p":"₹949","u":"https://bitli.in/ExK2wv2"}],"img":"img/DG135044.jpg"},
 {"id":"DG135043","t":"Offer Deal #135043","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/Oya7sb6","img":"img/DG135043.jpg"},
