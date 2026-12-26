@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135242","t":"HIGHLANDER Men’s Clothing Up to 90% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/oxQnxoL"},
 {"id":"DG135241","t":"Myntra : Upto 72% Off On GUESS Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 26","l":"https://myntr.it/IkYk5M3"},
 {"id":"DG135240","t":"Offer Deal #135240","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/AkrhD3H","img":"img/DG135240.jpg"},
 {"id":"DG135239","t":"Tiaraa New Arrival Offer","c":"Deals","e":"🔥","s":"Offer","p":"₹299","cp":"LOOT4","n":"Apply Coupon: LOOT4","dt":"Dec 26","l":"https://bitli.in/ey86ja7","img":"img/DG135239.jpg"},
