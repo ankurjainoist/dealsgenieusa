@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135232","t":"Offer Deal #135232","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/AjYraZy","img":"img/DG135232.jpg"},
 {"id":"DG135231","t":"Loot : Anjeer 1KG at 439.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/A3Kr9xR","img":"img/DG135231.jpg"},
 {"id":"DG135230","t":"Brown Zinc Sunscreen for Cricketers | SPF 50","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/IDT2pce","img":"img/DG135230.jpg"},
 {"id":"DG135229","t":"Double Bed winter blanket at 599","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/sdlvpXR","img":"img/DG135229.jpg"},
