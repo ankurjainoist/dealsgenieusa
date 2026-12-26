@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135152","t":"Offer Deal #135152","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 26","l":"https://bitli.in/oQHM8f8","img":"img/DG135152.jpg"},
 {"id":"DG135151","t":"Wild Stone Edge Face Wash (100 ml) @ ₹98","c":"Beauty","e":"💄","s":"Amazon","p":"₹98","dt":"Dec 26","l":"https://bitli.in/LZb2T7E","img":"img/DG135151.jpg"},
 {"id":"DG135149","t":"Myntra Loot : Men’s Casual Shirt Starts Rs.236","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/E12b220","items":[{"t":"Here & Now :","u":"https://myntr.it/pmmn9V3"},{"t":"Mast & Harbour :","u":"https://myntr.it/OXuTgol"},{"t":"Roadster :","u":"https://myntr.it/Sk8pefA"},{"t":"The Indian Garage :","u":"https://myntr.it/f41rVgK"},{"t":"Snitch :","u":"https://myntr.it/MQP7prM"},{"t":"Campus Sutra :","u":"https://myntr.it/ryjjfPq"}]},
 {"id":"DG135147","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹140","dt":"Dec 26","l":"https://myntr.it/GCaNe63"},
