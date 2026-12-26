@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135120","t":"Offer Deal #135120","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/xvpGdM3","img":"img/DG135120.jpg"},
 {"id":"DG135119","t":"1112","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/t5glwnq","img":"img/DG135119.jpg"},
 {"id":"DG135118","t":"Offer Deal #135118","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/HxeyMnW","img":"img/DG135118.jpg"},
 {"id":"DG135116","t":"Roadster Men Polo Collar T-shirt @155","c":"Fashion","e":"👗","s":"Myntra","p":"₹155","dt":"Dec 26","l":"https://myntr.it/o7Dt5pt"},
