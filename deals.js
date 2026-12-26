@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135191","t":"Upto 80% Off On The Souled Store Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/2N4exT3","items":[{"t":"Men’s :","u":"https://myntr.it/2N4exT3"},{"t":"Women’s :","u":"https://myntr.it/dkj4lp6"}]},
 {"id":"DG135190","t":"Nafed Black Masoor Dal 500gm @30","c":"Grocery","e":"🛒","s":"Offer","p":"₹30","dt":"Dec 26","l":"https://bitli.in/1k8AyVh","img":"img/DG135190.jpg"},
 {"id":"DG135189","t":"Lowest: Caresmith Charge Boost Massage Gun","c":"Deals","e":"🔥","s":"Amazon","p":"₹200","n":"Apply ₹200 Coupon","dt":"Dec 26","l":"https://bitli.in/X3bBW7N","img":"img/DG135189.jpg"},
 {"id":"DG135188","t":"Myntra : Upto 80% Off On Banana Club Men Shirts Starts @539","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/8U0Bx3v","items":[{"t":"Myntra : Upto 80% Off On Banana Club Men Shirts Starts @539","p":"₹539","u":"https://myntr.it/8U0Bx3v"},{"t":"More :","u":"https://myntr.it/8nhF2J2"}]},
