@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135262","t":"Upto 84% Off - Women Thermal Sets","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 84% OFF","dt":"Dec 26","l":"https://myntr.it/kZ24pcW"},
 {"id":"DG135261","t":"La Opala Opalware Dinner Set 35 Pieces","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/cG9qoDQ","img":"img/DG135261.jpg"},
 {"id":"DG135260","t":"Mast & Harbour Sweatshirt From @382","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/Wu3yH2l","items":[{"t":"Men :","u":"https://myntr.it/Wu3yH2l"},{"t":"Women :","u":"https://myntr.it/paSTR0h"}]},
 {"id":"DG135259","t":"Offer Deal #135259","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/1Wa2v8q","img":"img/DG135259.jpg"},
