@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135030","t":"Solimo Glass Set Of 6 @342","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹342","dt":"Dec 26","l":"https://bitli.in/WE7GQ6d","img":"img/DG135030.jpg"},
 {"id":"DG135029","t":"Pack Of 12 Scrunchies @ ₹89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","dt":"Dec 26","l":"https://bitli.in/Oz3sxG1","img":"img/DG135029.jpg"},
 {"id":"DG135028","t":"Solimo Hard Anodised Pressure Cooker With Stainless Steel Lid, 3 Liter @₹1,109","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹1,109","dt":"Dec 26","l":"https://bitli.in/OpRMIZO","img":"img/DG135028.jpg"},
 {"id":"DG135027","t":"Offer Deal #135027","c":"Deals","e":"🔥","s":"Amazon","p":"₹83","dt":"Dec 26","l":"https://bitli.in/lvDqrkf","img":"img/DG135027.jpg"},
