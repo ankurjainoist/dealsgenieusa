@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135247","t":"Myntra : Upto 80% Off On Nautica Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/hEevl6u","items":[{"t":"Men :","u":"https://myntr.it/hEevl6u"},{"t":"Women :","u":"https://myntr.it/KfwdY0a"},{"t":"Kids :","u":"https://myntr.it/D9iO8ek"},{"t":"Upto 65% Off On Arrow Clothing.","u":"https://myntr.it/K8rSP6x"}]},
 {"id":"DG135246","t":"Free ₹1,000 Movie Benefit Every Year With Lifetime Free IndusInd Tiger Credit Card","c":"Deals","e":"🔥","s":"Offer","p":"₹500","m":"₹8,000","d":"Up to 94% OFF","dt":"Dec 26","l":"https://bitli.in/elq6z88","img":"img/DG135246.jpg"},
 {"id":"DG135244","t":"₹29 ( 5 Pcs )","c":"Deals","e":"🔥","s":"Amazon","p":"₹29","dt":"Dec 26","l":"https://bitli.in/hdblfcx","img":"img/DG135244.jpg"},
 {"id":"DG135243","t":"Myntra : Upto 87% Off On The Indian Garage Co. Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/9ik0n4o"},
