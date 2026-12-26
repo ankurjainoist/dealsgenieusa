@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135128","t":"Upto 80% Off : Being Human men's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/z3J9qlj"},
 {"id":"DG135127","t":"Offer Deal #135127","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/PDJIrOr","img":"img/DG135127.jpg"},
 {"id":"DG135126","t":"Offer Deal #135126","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/lFG3qfK","img":"img/DG135126.jpg"},
 {"id":"DG135125","t":"Upto 78% Off : HRX Track Suit","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 78% OFF","dt":"Dec 26","l":"https://fktr.in/5xNznat","img":"img/DG135125.jpg"},
