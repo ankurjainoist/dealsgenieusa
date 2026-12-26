@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135145","t":"Offer Deal #135145","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/s7fnkHe","img":"img/DG135145.jpg"},
 {"id":"DG135144","t":"Dollar Pack of 2 Printed Cotton Gym Vest @140","c":"Sports","e":"🏅","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/K6sNPNx","items":[{"t":"Dollar Pack of 2 Printed Cotton Gym Vest @140","p":"₹140","u":"https://myntr.it/K6sNPNx"},{"t":"Dollar Pack of 6 Boxers @482","p":"₹482","u":"https://myntr.it/3vGg5d3"}]},
 {"id":"DG135143","t":"MUFTI men's clothing Up to 75% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 26","l":"https://myntr.it/bz6HMic"},
 {"id":"DG135142","t":"Lifelong Rechargeable Toothbrush @419","c":"Deals","e":"🔥","s":"Amazon","p":"₹419","dt":"Dec 26","l":"https://bitli.in/e4K8VVY","img":"img/DG135142.jpg"},
