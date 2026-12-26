@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135134","t":"Offer Deal #135134","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/s9DGe5x","img":"img/DG135134.jpg"},
 {"id":"DG135133","t":"TIMEX Classics Analog Watch for Men at ₹519","c":"Electronics","e":"🔌","s":"Amazon","p":"₹519","dt":"Dec 26","l":"https://bitli.in/pCmke9w","img":"img/DG135133.jpg"},
 {"id":"DG135132","t":"Samsung 45W Type-C Super-Fast Charger with Cable @599.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹599","dt":"Dec 26","l":"https://bitli.in/X2XOzx1","img":"img/DG135132.jpg"},
 {"id":"DG135131","t":"Acer TravelLite TL05 Laptop, AMD Ryzen 7 7730U at ₹64,499","c":"Electronics","e":"🔌","s":"Amazon","p":"₹64,499","dt":"Dec 26","l":"https://bitli.in/7KAeA1H","img":"img/DG135131.jpg"},
