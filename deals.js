@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135216","t":"Offer Deal #135216","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/nMngLCC","img":"img/DG135216.jpg"},
 {"id":"DG135215","t":"Saregama Carvaan","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/qE7CI1l","img":"img/DG135215.jpg"},
 {"id":"DG135214","t":"Offer Deal #135214","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/PE5UYcg","img":"img/DG135214.jpg"},
 {"id":"DG135213","t":"Apply 3% Coupon","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 3% Coupon","dt":"Dec 26","l":"https://bitli.in/iSVjBiw","img":"img/DG135213.jpg"},
