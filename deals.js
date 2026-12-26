@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135080","t":"Pigeon Radiance Rechargeable LED Torch @587","c":"Home","e":"🏠","s":"Flipkart","p":"₹587","dt":"Dec 26","l":"https://fktr.in/2Or8iyk","img":"img/DG135080.jpg"},
 {"id":"DG135079","t":"Offer Deal #135079","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/P8JDzuM","img":"img/DG135079.jpg"},
 {"id":"DG135077","t":"French Connection Men's Analog Watch @1,449","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,449","dt":"Dec 26","l":"https://bitli.in/GSumGme","img":"img/DG135077.jpg"},
 {"id":"DG135076","t":"Offer Deal #135076","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/or33KJf","items":[{"t":"₹98 :","p":"₹98","u":"https://bitli.in/or33KJf"},{"t":"₹99 :","p":"₹99","u":"https://bitli.in/p75M6TI"}],"img":"img/DG135076.jpg"},
