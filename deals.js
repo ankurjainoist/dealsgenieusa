@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135073","t":"Decathlon Jacket at ₹949","c":"Fashion","e":"👗","s":"Myntra","p":"₹949","dt":"Dec 26","l":"https://myntr.it/MVpPRW8"},
 {"id":"DG135072","t":"Oil Dispenser 1 Litre Cooking Oil Dispenser Bottle Oil Container Kitchen Accesso...","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹54","m":"₹200","d":"Up to 73% OFF","dt":"Dec 26","l":"https://bitli.in/sI3F8IM","img":"img/DG135072.jpg"},
 {"id":"DG135071","t":"Noise Buds VS104 In Ear TWS Earbuds @ ₹899","c":"Electronics","e":"🔌","s":"Amazon","p":"₹899","dt":"Dec 26","l":"https://bitli.in/78xcgUW","img":"img/DG135071.jpg"},
 {"id":"DG135070","t":"Spykar Men Blended Slim Fit Full Sleeve Round Neck Printed Sweatshirt @799","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/8l06jN4","items":[{"t":"Spykar Men Blended Slim Fit Full Sleeve Round Neck Printed Sweatshirt @799","p":"₹799","u":"https://bitli.in/8l06jN4"},{"t":"Spykar Men T-Shirts @528","p":"₹528","u":"https://bitli.in/fWx0LFA"},{"t":"Lakmé Be-jewel Satin Eye Tint One-Step Liquid Eyeshadow Air light Mousse @450","p":"₹450","u":"https://bitli.in/ANUGffk"}],"img":"img/DG135070.jpg"},
