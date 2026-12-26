@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135081","t":"63% off : Solimo 3 Pcs Non Stick Cookware Set @ 672","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 63% OFF","dt":"Dec 26","l":"https://bitli.in/emtLrLb","items":[{"t":"63% off : Solimo 3 Pcs Non Stick Cookware Set @ 672","p":"₹672","u":"https://bitli.in/emtLrLb"},{"t":"Solimo Nonstick Fry Pan 28 cm @ 605","p":"₹605","u":"https://bitli.in/T6yA7Ui"}],"img":"img/DG135081.jpg"},
 {"id":"DG135080","t":"Pigeon Radiance Rechargeable LED Torch @587","c":"Home","e":"🏠","s":"Flipkart","p":"₹587","dt":"Dec 26","l":"https://fktr.in/2Or8iyk","img":"img/DG135080.jpg"},
 {"id":"DG135079","t":"Offer Deal #135079","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/P8JDzuM","img":"img/DG135079.jpg"},
 {"id":"DG135077","t":"French Connection Men's Analog Watch @1,449","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,449","dt":"Dec 26","l":"https://bitli.in/GSumGme","img":"img/DG135077.jpg"},
