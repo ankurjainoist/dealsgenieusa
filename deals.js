@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135116","t":"Roadster Men Polo Collar T-shirt @155","c":"Fashion","e":"👗","s":"Myntra","p":"₹155","dt":"Dec 26","l":"https://myntr.it/o7Dt5pt"},
 {"id":"DG135115","t":"Myntra : Upto 64% Off On Adidas Originals Sneakers.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 64% OFF","dt":"Dec 26","l":"https://myntr.it/p48o4wj"},
 {"id":"DG135113","t":"Upto 77% Off : Fabindia men's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 26","l":"https://myntr.it/ou7xlXd"},
 {"id":"DG135111","t":"Offer Deal #135111","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/v7jfXke","img":"img/DG135111.jpg"},
