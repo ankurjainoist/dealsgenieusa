@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135239","t":"Tiaraa New Arrival Offer","c":"Deals","e":"🔥","s":"Offer","p":"₹299","cp":"LOOT4","n":"Apply Coupon: LOOT4","dt":"Dec 26","l":"https://bitli.in/ey86ja7","img":"img/DG135239.jpg"},
 {"id":"DG135238","t":"Upto 78% Off HRX Men’s Tracksuits","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 78% OFF","dt":"Dec 26","l":"https://fktr.in/Hb18xM7","img":"img/DG135238.jpg"},
 {"id":"DG135237","t":"Titanium Derma Roller (540) @89.","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","dt":"Dec 26","l":"https://bitli.in/AcZB2mB","img":"img/DG135237.jpg"},
 {"id":"DG135235","t":"Upto 90% Off : Roadster women's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/u2oxvH8"},
