@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135113","t":"Upto 77% Off : Fabindia men's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 26","l":"https://myntr.it/ou7xlXd"},
 {"id":"DG135111","t":"Offer Deal #135111","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/v7jfXke","img":"img/DG135111.jpg"},
 {"id":"DG135110","t":"Cipla Pack Of 3 C0ndom @17","c":"Deals","e":"🔥","s":"Amazon","p":"₹17","dt":"Dec 26","l":"https://bitli.in/1Dhtj4A","img":"img/DG135110.jpg"},
 {"id":"DG135109","t":"66% Off : Lakme Rouge Bloom Matte Lip Liquid 3.5ml @411.","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","m":"₹1,209","d":"Up to 66% OFF","dt":"Dec 26","l":"https://bitli.in/00vxzy3","img":"img/DG135109.jpg"},
