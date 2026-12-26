@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135058","t":"Lowest : Afghani Anjeer 500gm at 226.","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 26","l":"https://fktr.in/SD1SNiy","img":"img/DG135058.jpg"},
 {"id":"DG135057","t":"541 loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/wr9dsms","img":"img/DG135057.jpg"},
 {"id":"DG135056","t":"Readymade Women Blouse @ ₹98","c":"Deals","e":"🔥","s":"Amazon","p":"₹98","dt":"Dec 26","l":"https://bitli.in/lat5eV9","img":"img/DG135056.jpg"},
 {"id":"DG135055","t":"Wildplay Chocolate Spray 30ml Perfume @ ₹99","c":"Beauty","e":"💄","s":"Amazon","p":"₹99","dt":"Dec 26","l":"https://bitli.in/fj02DIS","img":"img/DG135055.jpg"},
