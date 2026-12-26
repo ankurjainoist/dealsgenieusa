@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135162","t":"73% off: MOTOROLA 220 W Bluetooth Soundbar","c":"Electronics","e":"🔌","s":"Flipkart","d":"Up to 73% OFF","dt":"Dec 26","l":"https://fktr.in/3qGg3le","img":"img/DG135162.jpg"},
 {"id":"DG135161","t":"ATTRO Lunch Box 2 Layer Plastic Lunch Box @143","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹143","dt":"Dec 26","l":"https://bitli.in/G1XY5jh","img":"img/DG135161.jpg"},
 {"id":"DG135160","t":"Offer Deal #135160","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/0ZZO99D","img":"img/DG135160.jpg"},
 {"id":"DG135159","t":"Apply Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/a8qegqc","img":"img/DG135159.jpg"},
