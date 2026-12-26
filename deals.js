@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135090","t":"Upto 90% Off On Women Handbags Collection","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/p5ewi9C"},
 {"id":"DG135089","t":"Loot 139","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/rLSo8u1","img":"img/DG135089.jpg"},
 {"id":"DG135088","t":"Buy Max Qnty","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/mTlvDbX","img":"img/DG135088.jpg"},
 {"id":"DG135087","t":"Tp-link Archer Ac1200 Archer C6 Wi-fi Speed Up","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 72% OFF","dt":"Dec 26","l":"https://bitli.in/hNv7h3A","items":[{"t":"Tp-link Archer Ac1200 Archer C6 Wi-fi Speed Up","u":"https://bitli.in/hNv7h3A"},{"t":"72% Off : boAt Airdopes Plus 311, Glass Design, ENx Tech,","u":"https://bitli.in/iDnrQnO"},{"t":"Fiama Body Wash Shower Gel Golden Sandalwood Oil (250ml) @107","p":"₹107","u":"https://bitli.in/QanuS4t"}],"img":"img/DG135087.jpg"},
