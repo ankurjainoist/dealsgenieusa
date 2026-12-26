@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135268","t":"Upto ₹2000 Coupon On Cello Products.","c":"Deals","e":"🔥","s":"Offer","p":"₹2,000","dt":"Dec 27","l":"https://bitli.in/96tGnsQ"},
 {"id":"DG135265","t":"Upto 80% Off On Attro Lunch Box.","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 80% OFF","dt":"Dec 27","l":"https://bitli.in/L9R7xyT","img":"img/DG135265.jpg"},
 {"id":"DG135263","t":"Skechers Go Run Consistent Men Textile Running Lace-Ups","c":"Sports","e":"🏅","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/k8S4qqs"},
 {"id":"DG135262","t":"Upto 84% Off - Women Thermal Sets","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 84% OFF","dt":"Dec 26","l":"https://myntr.it/kZ24pcW"},
