@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135083","t":"Vegetable Chopper 500ml @160","c":"Deals","e":"🔥","s":"Flipkart","p":"₹160","dt":"Dec 26","l":"https://fktr.in/GCzUuCX","img":"img/DG135083.jpg"},
 {"id":"DG135082","t":"Whirlpool 7 kg Magic Clean 5 Star Fully Automatic Top Load Grey (...more","c":"Fashion","e":"👗","s":"Flipkart","p":"₹13,750","m":"₹21,825","d":"37% OFF","dt":"Dec 26","l":"https://fktr.in/mrKQziO","img":"img/DG135082.jpg"},
 {"id":"DG135081","t":"63% off : Solimo 3 Pcs Non Stick Cookware Set @ 672","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 63% OFF","dt":"Dec 26","l":"https://bitli.in/emtLrLb","items":[{"t":"63% off : Solimo 3 Pcs Non Stick Cookware Set @ 672","p":"₹672","u":"https://bitli.in/emtLrLb"},{"t":"Solimo Nonstick Fry Pan 28 cm @ 605","p":"₹605","u":"https://bitli.in/T6yA7Ui"}],"img":"img/DG135081.jpg"},
 {"id":"DG135080","t":"Pigeon Radiance Rechargeable LED Torch @587","c":"Home","e":"🏠","s":"Flipkart","p":"₹587","dt":"Dec 26","l":"https://fktr.in/2Or8iyk","img":"img/DG135080.jpg"},
