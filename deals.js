@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135188","t":"Myntra : Upto 80% Off On Banana Club Men Shirts Starts @539","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/8U0Bx3v","items":[{"t":"Myntra : Upto 80% Off On Banana Club Men Shirts Starts @539","p":"₹539","u":"https://myntr.it/8U0Bx3v"},{"t":"More :","u":"https://myntr.it/8nhF2J2"}]},
 {"id":"DG135187","t":"Samsung Galaxy Tab A11+ 6","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 26","l":"https://fktr.in/97x8gLo","img":"img/DG135187.jpg"},
 {"id":"DG135186","t":"Offer Deal #135186","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/hHh7r1l","img":"img/DG135186.jpg"},
 {"id":"DG135185","t":"₹380 ( Pack Of 3 )","c":"Deals","e":"🔥","s":"Amazon","p":"₹380","m":"₹404","d":"6% OFF","dt":"Dec 26","l":"https://bitli.in/AkfKZw8","img":"img/DG135185.jpg"},
