@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135035","t":"Loot @199","c":"Deals","e":"🔥","s":"Amazon","p":"₹199","dt":"Dec 26","l":"https://bitli.in/9EZEvkF","img":"img/DG135035.jpg"},
 {"id":"DG135033","t":"Larah by Borosil Opalware Dinner Set 36Pcs","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/4Mn1va4","img":"img/DG135033.jpg"},
 {"id":"DG135032","t":"Orient Electric Aura Rapid Pro Geyser 5.9 Litre","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/k4awsOw","img":"img/DG135032.jpg"},
 {"id":"DG135031","t":"Upto 87% Off On Hrx Sandals & Floaters For Men","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 87% OFF","dt":"Dec 26","l":"https://fktr.in/AgvL8Tm","img":"img/DG135031.jpg"},
