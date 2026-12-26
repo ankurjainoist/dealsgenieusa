@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135136","t":"Pack of 2","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/8fy9aA9","img":"img/DG135136.jpg"},
 {"id":"DG135135","t":"1112","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/TUCnova","img":"img/DG135135.jpg"},
 {"id":"DG135134","t":"Offer Deal #135134","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/s9DGe5x","img":"img/DG135134.jpg"},
 {"id":"DG135133","t":"TIMEX Classics Analog Watch for Men at ₹519","c":"Electronics","e":"🔌","s":"Amazon","p":"₹519","dt":"Dec 26","l":"https://bitli.in/pCmke9w","img":"img/DG135133.jpg"},
