@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135011","t":"67% off : Larah by Borosil Opalware Dinner Set 36 Pcs @₹1,559","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,559","m":"₹4,724","d":"Up to 67% OFF","dt":"Dec 26","l":"https://bitli.in/6NQ4cbw","img":"img/DG135011.jpg"},
 {"id":"DG135010","t":"Upto 80% Off on UZARUS Thermal Set","c":"Deals","e":"🔥","s":"Myntra","p":"₹715","m":"₹3,575","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/hcqRhZx"},
 {"id":"DG135009","t":"@₹18","c":"Deals","e":"🔥","s":"Amazon","p":"₹18","dt":"Dec 26","l":"https://bitli.in/M1nUvn2","img":"img/DG135009.jpg"},
 {"id":"DG135008","t":"Myntra Loot : Roadster Winter Jacket Starts @367","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/Oevj3qO","items":[{"t":"Men’s :","u":"https://myntr.it/Oevj3qO"},{"t":"Women’s :","u":"https://myntr.it/ViLsosF"}]},
