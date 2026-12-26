@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135168","t":"Safari Cabin Astra Neo 8 Wheels 56cm Size Carry-on Trolley Bag @2,002","c":"Fashion","e":"👗","s":"Amazon","p":"₹2,002","dt":"Dec 26","l":"https://bitli.in/06BxzPh","img":"img/DG135168.jpg"},
 {"id":"DG135167","t":"Upto 87% Off On Kid’s Clothing Combo.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/shzMRin"},
 {"id":"DG135165","t":"Myntra Loot : Upto 87% Off On Kid’s Clothing Combo.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/8jBJ2w1","items":[{"t":"Boy’s :","u":"https://myntr.it/8jBJ2w1"},{"t":"Girl’s :","u":"https://myntr.it/W6o2nS9"}]},
 {"id":"DG135164","t":"Solimo Hard Anodised Pressure Cooker, 3 Ltr @899.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹899","m":"₹1,110","d":"19% OFF","n":"Apply 19% Off Coupon : https://bitli.in/hCtoKy8","dt":"Dec 26","l":"https://bitli.in/hCtoKy8","img":"img/DG135164.jpg"},
