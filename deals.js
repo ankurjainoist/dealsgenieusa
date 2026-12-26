@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135296","t":"62% Off : Bajaj Almond Drops, 100ml @136.","c":"Deals","e":"🔥","s":"Amazon","p":"₹136","m":"₹358","d":"Up to 62% OFF","dt":"Dec 27","l":"https://bitli.in/WU8wNrz","img":"img/DG135296.jpg"},
 {"id":"DG135295","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/A75iHgo"},
 {"id":"DG135293","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/omwgIjr"},
 {"id":"DG135292","t":"Activa 15L Water Heater Geyser","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/6jeivVr","img":"img/DG135292.jpg"},
