@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135235","t":"Upto 90% Off : Roadster women's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/u2oxvH8"},
 {"id":"DG135234","t":"Stainless steel Bottle ₹129","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹129","dt":"Dec 26","l":"https://bitli.in/sHU6ECB","img":"img/DG135234.jpg"},
 {"id":"DG135233","t":"Loot 20","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/yu34l8A","img":"img/DG135233.jpg"},
 {"id":"DG135232","t":"Offer Deal #135232","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/AjYraZy","img":"img/DG135232.jpg"},
