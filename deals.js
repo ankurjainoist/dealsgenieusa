@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135234","t":"Stainless steel Bottle ₹129","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹129","dt":"Dec 26","l":"https://bitli.in/sHU6ECB","img":"img/DG135234.jpg"},
 {"id":"DG135233","t":"Loot 20","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/yu34l8A","img":"img/DG135233.jpg"},
 {"id":"DG135232","t":"Offer Deal #135232","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/AjYraZy","img":"img/DG135232.jpg"},
 {"id":"DG135231","t":"Loot : Anjeer 1KG at 439.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/A3Kr9xR","img":"img/DG135231.jpg"},
