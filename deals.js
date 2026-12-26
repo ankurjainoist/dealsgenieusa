@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135099","t":"Bajaj 400ml Body Lotion @170","c":"Beauty","e":"💄","s":"Amazon","p":"₹170","dt":"Dec 26","l":"https://bitli.in/mF0fVj2","img":"img/DG135099.jpg"},
 {"id":"DG135098","t":"Offer Deal #135098","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/ySCkD6r","img":"img/DG135098.jpg"},
 {"id":"DG135096","t":"Myntra Loot : Men's Casual Shirts Starts @119.","c":"Fashion","e":"👗","s":"Myntra","p":"₹119","dt":"Dec 26","l":"https://myntr.it/O6PKy8a"},
 {"id":"DG135094","t":"Upto 87% Off On Solimo Storage Containers.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 87% OFF","dt":"Dec 26","l":"https://bitli.in/0lSxraR","items":[{"t":"Upto 87% Off On Solimo Storage Containers.","u":"https://bitli.in/0lSxraR"},{"t":"View Offer","u":"https://bitli.in/TWY97oZ"}],"img":"img/DG135094.jpg"},
