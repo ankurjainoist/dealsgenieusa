@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135027","t":"Offer Deal #135027","c":"Deals","e":"🔥","s":"Amazon","p":"₹83","dt":"Dec 26","l":"https://bitli.in/lvDqrkf","img":"img/DG135027.jpg"},
 {"id":"DG135026","t":"Lotto Hoopstar OG Leather Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/l2iKZVb","items":[{"t":"Lotto Hoopstar OG Leather Sneaker","u":"https://myntr.it/l2iKZVb"},{"t":"View Offer","u":"https://myntr.it/7H7D3v4"},{"t":"View Offer","u":"https://myntr.it/0yrgaKH"}]},
 {"id":"DG135025","t":"Smartwatches from @719","c":"Deals","e":"🔥","s":"Flipkart","p":"₹719","dt":"Dec 26","l":"https://fktr.in/B737vUU","img":"img/DG135025.jpg"},
 {"id":"DG135023","t":"51% off : Kellogg's Millet Muesli with 84% Fruit, Seed & Multigrain| Power 1000g @₹325","c":"Deals","e":"🔥","s":"Amazon","p":"₹325","m":"₹663","d":"Up to 51% OFF","dt":"Dec 26","l":"https://bitli.in/3SOrhsE","img":"img/DG135023.jpg"},
