@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135037","t":"Loot @ 380","c":"Baby","e":"👶","s":"Amazon","p":"₹380","dt":"Dec 26","l":"https://bitli.in/AkNG6W7","img":"img/DG135037.jpg"},
 {"id":"DG135036","t":"₹202","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/F3P4S6H","items":[{"t":"₹202 :","p":"₹202","u":"https://bitli.in/F3P4S6H"},{"t":"₹92 :","p":"₹92","u":"https://bitli.in/nH70IGe"},{"t":"₹170 :","p":"₹170","u":"https://bitli.in/PUuaGLV"}],"img":"img/DG135036.jpg"},
 {"id":"DG135035","t":"Loot @199","c":"Deals","e":"🔥","s":"Amazon","p":"₹199","dt":"Dec 26","l":"https://bitli.in/9EZEvkF","img":"img/DG135035.jpg"},
 {"id":"DG135033","t":"Larah by Borosil Opalware Dinner Set 36Pcs","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/4Mn1va4","img":"img/DG135033.jpg"},
