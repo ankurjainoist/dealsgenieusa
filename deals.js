@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135017","t":"iPhone 16 128 GB @66,712 Using SBI No Cost 3 Months","c":"Electronics","e":"🔌","s":"Amazon","n":"iPhone 16 128 GB @66,712 Using SBI No Cost 3 Months","dt":"Dec 26","l":"https://bitli.in/u2b16Q9","items":[{"t":"Pink-","u":"https://bitli.in/u2b16Q9"},{"t":"Black-","u":"https://bitli.in/hi48hfL"},{"t":"White-","u":"https://bitli.in/pcdG0BF"},{"t":"Green-","u":"https://bitli.in/8nPRns9"},{"t":"Blue-","u":"https://bitli.in/ggI78OK"}],"img":"img/DG135017.jpg"},
 {"id":"DG135016","t":"Kellogg's Millet Muesli 1kg @325","c":"Deals","e":"🔥","s":"Amazon","p":"₹325","dt":"Dec 26","l":"https://bitli.in/WWsfdj0","img":"img/DG135016.jpg"},
 {"id":"DG135015","t":"Milton cooker 73% off @ 900","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹900","m":"₹3,333","d":"Up to 73% OFF","dt":"Dec 26","l":"https://bitli.in/t9G9df7","img":"img/DG135015.jpg"},
 {"id":"DG135013","t":"Ear Warmer Cover Headband at Rs.188.","c":"Deals","e":"🔥","s":"Amazon","p":"₹188","dt":"Dec 26","l":"https://bitli.in/gTqH5lq","img":"img/DG135013.jpg"},
