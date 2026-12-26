@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135185","t":"₹380 ( Pack Of 3 )","c":"Deals","e":"🔥","s":"Amazon","p":"₹380","m":"₹404","d":"6% OFF","dt":"Dec 26","l":"https://bitli.in/AkfKZw8","img":"img/DG135185.jpg"},
 {"id":"DG135184","t":"Upto 75% Off : MUFTI Men's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 26","l":"https://myntr.it/ue14QPb"},
 {"id":"DG135183","t":"70% Off : Washing Machine Cleaning Powder @299 + Coupon.","c":"Deals","e":"🔥","s":"Amazon","p":"₹299","d":"Up to 70% OFF","dt":"Dec 26","l":"https://bitli.in/lnY6tDp","img":"img/DG135183.jpg"},
 {"id":"DG135182","t":"MILTON Insulated Inner Steel Casserole, 1.25 Ltr @278.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/xXxI6eZ","items":[{"t":"MILTON Insulated Inner Steel Casserole, 1.25 Ltr @278.","p":"₹278","u":"https://bitli.in/xXxI6eZ"},{"t":"View Offer","u":"https://bitli.in/xDE30t9"}],"img":"img/DG135182.jpg"},
