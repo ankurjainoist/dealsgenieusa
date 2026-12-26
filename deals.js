@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135193","t":"Dollar Polyester Striped Men Round Neck Tshirts (Pack Of 3) @449","c":"Deals","e":"🔥","s":"Myntra","p":"₹449","dt":"Dec 26","l":"https://myntr.it/2lBMxKC"},
 {"id":"DG135191","t":"Upto 80% Off On The Souled Store Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/2N4exT3","items":[{"t":"Men’s :","u":"https://myntr.it/2N4exT3"},{"t":"Women’s :","u":"https://myntr.it/dkj4lp6"}]},
 {"id":"DG135190","t":"Nafed Black Masoor Dal 500gm @30","c":"Grocery","e":"🛒","s":"Offer","p":"₹30","dt":"Dec 26","l":"https://bitli.in/1k8AyVh","img":"img/DG135190.jpg"},
 {"id":"DG135189","t":"Lowest: Caresmith Charge Boost Massage Gun","c":"Deals","e":"🔥","s":"Amazon","p":"₹200","n":"Apply ₹200 Coupon","dt":"Dec 26","l":"https://bitli.in/X3bBW7N","img":"img/DG135189.jpg"},
