@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135079","t":"Offer Deal #135079","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/P8JDzuM","img":"img/DG135079.jpg"},
 {"id":"DG135077","t":"French Connection Men's Analog Watch @1,449","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,449","dt":"Dec 26","l":"https://bitli.in/GSumGme","img":"img/DG135077.jpg"},
 {"id":"DG135076","t":"Offer Deal #135076","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/or33KJf","items":[{"t":"₹98 :","p":"₹98","u":"https://bitli.in/or33KJf"},{"t":"₹99 :","p":"₹99","u":"https://bitli.in/p75M6TI"}],"img":"img/DG135076.jpg"},
 {"id":"DG135075","t":"70% off : Reebok Men Shorts @₹629","c":"Electronics","e":"🔌","s":"Amazon","d":"Up to 70% OFF","dt":"Dec 26","l":"https://bitli.in/TYpcEo7","items":[{"t":"70% off : Reebok Men Shorts @₹629","p":"₹629","u":"https://bitli.in/TYpcEo7"},{"t":"60% off : DELL Intel Core i5 11th Gen - (8 GB/256 GB SSD laptop Laptop","u":"https://fktr.in/mQ4cY3C"},{"t":"80% off : Pigeon Radiance Rechargeable LED Torch @587","p":"₹587","u":"https://fktr.in/7oB0cxM"}],"img":"img/DG135075.jpg"},
