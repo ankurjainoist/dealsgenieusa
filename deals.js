@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135230","t":"Brown Zinc Sunscreen for Cricketers | SPF 50","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/IDT2pce","img":"img/DG135230.jpg"},
 {"id":"DG135229","t":"Double Bed winter blanket at 599","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/sdlvpXR","img":"img/DG135229.jpg"},
 {"id":"DG135228","t":"Offer Deal #135228","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/nv7ZVeB","img":"img/DG135228.jpg"},
 {"id":"DG135227","t":"Stayfree Secure xl | Combo packs 120 Pads @484","c":"Deals","e":"🔥","s":"Amazon","p":"₹484","dt":"Dec 26","l":"https://bitli.in/xsqdcuo","img":"img/DG135227.jpg"},
