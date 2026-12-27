@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135401","t":"Unibic Cookies Pack Of 2, 900gm @ ₹175","c":"Deals","e":"🔥","s":"Amazon","p":"₹175","dt":"Dec 27","l":"https://bitli.in/a0uOJWf","img":"img/DG135401.jpg"},
 {"id":"DG135400","t":"Offer Deal #135400","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/Dniw03l","items":[{"t":"187","u":"https://bitli.in/Dniw03l"},{"t":"314","u":"https://bitli.in/T5WQ9jf"}],"img":"img/DG135400.jpg"},
 {"id":"DG135399","t":"GRAB : Premium Chia Seeds, 1KG at 299","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/D9lsjmr","img":"img/DG135399.jpg"},
 {"id":"DG135398","t":"Myntra : Upto 83% Off On HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/A0evQQ7","items":[{"t":"Men's :","u":"https://myntr.it/A0evQQ7"},{"t":"Low To High :","u":"https://myntr.it/rkyMLp4"},{"t":"Trackpants :","u":"https://myntr.it/lMrR48K"},{"t":"Tracksuits :","u":"https://myntr.it/w0f4vCP"},{"t":"Women's :","u":"https://myntr.it/fMZKydb"},{"t":"Low To High :","u":"https://myntr.it/9J8i8iz"},{"t":"Trackpants :","u":"https://myntr.it/fie1s5a"},{"t":"Tracksuits :","u":"https://myntr.it/1zf0Zms"}]},
