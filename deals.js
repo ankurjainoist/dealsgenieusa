@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135428","t":"Ai+ Pulse 2 (Blue, 128 GB) (6 GB RAM) @11,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹11,999","dt":"Dec 27","l":"https://fktr.in/oRmhlMk","img":"img/DG135428.jpg"},
 {"id":"DG135427","t":"Lowest: Ai+ Pulse 2 (Blue, 128 GB) (6 GB RAM) @11,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹11,999","m":"₹13,332","d":"10% OFF","n":"• Get Upto 10% Off Using Bank Offers","dt":"Dec 27","l":"https://fktr.in/Rse76hJ","img":"img/DG135427.jpg"},
 {"id":"DG135426","t":"Myntra New","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/vr6BJu9","items":[{"t":"650","u":"https://myntr.it/vr6BJu9"},{"t":"1037","u":"https://myntr.it/c631kpv"}]},
 {"id":"DG135423","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/R3r4te4"},
