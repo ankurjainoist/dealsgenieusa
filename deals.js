@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135349","t":"Head & Shoulders Anti Dandruff Shampoo 1ltr @381","c":"Beauty","e":"💄","s":"Amazon","p":"₹381","dt":"Dec 27","l":"https://bitli.in/m1wsDgc","img":"img/DG135349.jpg"},
 {"id":"DG135348","t":"₹88 ( Size - xs )","c":"Deals","e":"🔥","s":"Amazon","p":"₹88","dt":"Dec 27","l":"https://bitli.in/uK3M12e","img":"img/DG135348.jpg"},
 {"id":"DG135347","t":"Amazon Fire TV Stick HD @ ₹3499","c":"Electronics","e":"🔌","s":"Amazon","p":"₹3,499","dt":"Dec 27","l":"https://bitli.in/xWt72hJ","img":"img/DG135347.jpg"},
 {"id":"DG135346","t":"ACTIVA 25L Storage Water Heater Geyser @ ₹3999","c":"Home","e":"🏠","s":"Amazon","p":"₹3,999","dt":"Dec 27","l":"https://bitli.in/jpVZ2Az","img":"img/DG135346.jpg"},
