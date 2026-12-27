@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135402","t":"FLIPKART SANITARY PAD MEGA DEALS!","c":"Kitchen","e":"🍳","s":"Flipkart","d":"Up to 85% OFF","dt":"Dec 27","l":"https://fktr.in/yhtonFq","items":[{"t":"Sanitary Pad - UPTO 85% OFF","u":"https://fktr.in/yhtonFq"},{"t":"Whisper","u":"https://fktr.in/0nHeg7g"},{"t":"STAYFREE","u":"https://fktr.in/ZUsZgzF"},{"t":"Nua","u":"https://fktr.in/6Lg85UT"},{"t":"Paree","u":"https://fktr.in/d8YsCc1"},{"t":"everteen","u":"https://fktr.in/fTc9Gsg"},{"t":"niine","u":"https://fktr.in/N19LDy0"},{"t":"Menstrual Cup - UPTO 80% OFF","u":"https://fktr.in/GDCVlku"}],"img":"img/DG135402.jpg"},
 {"id":"DG135401","t":"Unibic Cookies Pack Of 2, 900gm @ ₹175","c":"Deals","e":"🔥","s":"Amazon","p":"₹175","dt":"Dec 27","l":"https://bitli.in/a0uOJWf","img":"img/DG135401.jpg"},
 {"id":"DG135400","t":"Offer Deal #135400","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/Dniw03l","items":[{"t":"187","u":"https://bitli.in/Dniw03l"},{"t":"314","u":"https://bitli.in/T5WQ9jf"}],"img":"img/DG135400.jpg"},
 {"id":"DG135399","t":"GRAB : Premium Chia Seeds, 1KG at 299","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/D9lsjmr","img":"img/DG135399.jpg"},
