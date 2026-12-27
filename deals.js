@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135499","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹450","dt":"Dec 27","l":"https://myntr.it/fRqA72W"},
 {"id":"DG135498","t":"78% Off : Samsung Original 25W USB Type-C Travel Adaptor @375","c":"Electronics","e":"🔌","s":"Amazon","p":"₹375","m":"₹1,705","d":"Up to 78% OFF","dt":"Dec 27","l":"https://bitli.in/VKry9qi","img":"img/DG135498.jpg"},
 {"id":"DG135497","t":"Offer Deal #135497","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/w8EdYfk","img":"img/DG135497.jpg"},
 {"id":"DG135496","t":"Olay Regenerist Micosculpting Night Cream Hydrated Plump Bouncy Hyaluronic @849","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/E9PXO5s","items":[{"t":"Olay Regenerist Micosculpting Night Cream Hydrated Plump Bouncy Hyaluronic @849","p":"₹849","u":"https://bitli.in/E9PXO5s"},{"t":"Jack & Jones Men Cotton Regular Fit T-Shirt @560","p":"₹560","u":"https://bitli.in/5F9HwuF"},{"t":"Red Tape Men Collared T-Shirt @464","p":"₹464","u":"https://bitli.in/RDryidb"}],"img":"img/DG135496.jpg"},
