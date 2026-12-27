@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135322","t":"Amazon Basics Bluetooth-Enabled Extendable Selfie Stick/Tripod with Wireless Rem...","c":"Electronics","e":"🔌","s":"Amazon","p":"₹202","m":"₹1,010","d":"Up to 80% OFF","dt":"Dec 27","l":"https://bitli.in/h5JoMEa","img":"img/DG135322.jpg"},
 {"id":"DG135321","t":"Offer Deal #135321","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/c6tssm7","img":"img/DG135321.jpg"},
 {"id":"DG135320","t":"Offer Deal #135320","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/WC6Xldn","img":"img/DG135320.jpg"},
 {"id":"DG135316","t":"Uv protect Jacket","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/I5cjjay","img":"img/DG135316.jpg"},
