@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135413","t":"Myntra : Upto 70% Off On Puma Shoes & Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 27","l":"https://myntr.it/o4I0r3I","items":[{"t":"Men :","u":"https://myntr.it/o4I0r3I"},{"t":"Women :","u":"https://myntr.it/wuG4k7K"},{"t":"Men :","u":"https://myntr.it/j3isia9"},{"t":"Women :","u":"https://myntr.it/Rsl28uf"}]},
 {"id":"DG135412","t":"Upto 70% Off On Puma Shoes & Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 27","l":"https://myntr.it/TClVaUw","items":[{"t":"Men’s :","u":"https://myntr.it/TClVaUw"},{"t":"Women :","u":"https://myntr.it/cBZlcrc"},{"t":"Men’s :","u":"https://myntr.it/z6ctuHJ"},{"t":"Women :","u":"https://myntr.it/OxevIOg"}]},
 {"id":"DG135411","t":"Timex Men Bracelet Style Straps Analogue Watch @958","c":"Electronics","e":"🔌","s":"Myntra","p":"₹958","dt":"Dec 27","l":"https://myntr.it/p6MtGiR"},
 {"id":"DG135410","t":"HAVELLS 25 L Storage Water Geyser (Effective)","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/ekaqbvR","img":"img/DG135410.jpg"},
