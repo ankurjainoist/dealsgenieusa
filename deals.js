@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135329","t":"SWAAD ROOTS Dry Fruits Mix 1KG, Premium Trail Mix | Healthy Mixed Nuts with Dry...","c":"Deals","e":"🔥","s":"Amazon","p":"₹378","m":"₹900","d":"Up to 58% OFF","dt":"Dec 27","l":"https://bitli.in/ys9gWlb","img":"img/DG135329.jpg"},
 {"id":"DG135328","t":"66% off : Tata Coffee Gold Original, 50g Jar Instant & Pure Coffee at ₹145","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹145","m":"₹426","d":"Up to 66% OFF","dt":"Dec 27","l":"https://bitli.in/JWlK3ZQ","img":"img/DG135328.jpg"},
 {"id":"DG135327","t":"BoroPlus Soft Light Moisturising Cream 300ml @128","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","dt":"Dec 27","l":"https://bitli.in/2Fugpmt","img":"img/DG135327.jpg"},
 {"id":"DG135326","t":"59% Off : Head & Shoulders Anti Dandruff Shampoo 1 Ltr @381","c":"Beauty","e":"💄","s":"Amazon","p":"₹381","m":"₹929","d":"Up to 59% OFF","dt":"Dec 27","l":"https://bitli.in/2CIOadg","img":"img/DG135326.jpg"},
