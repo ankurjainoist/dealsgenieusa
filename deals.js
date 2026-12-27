@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135504","t":"Lenovo V15 Intel Core i5 13th Gen (8GB RAM/512GB — 8GB RAM | 512GB SSD Laptop at ₹71,299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹71,299","dt":"Dec 27","l":"https://bitli.in/8glBHTx","img":"img/DG135504.jpg"},
 {"id":"DG135503","t":"Earphone @₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 27","l":"https://bitli.in/lupaicm","img":"img/DG135503.jpg"},
 {"id":"DG135502","t":"Luminous Solar NXG 2350/24V Pure Sine Wave Inverter","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/lccD7Iu","img":"img/DG135502.jpg"},
 {"id":"DG135500","t":"UPTO 75% OFF on Being Human Men's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 27","l":"https://myntr.it/JoybBHJ"},
