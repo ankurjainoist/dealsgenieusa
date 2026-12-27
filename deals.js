@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135452","t":"Offer Deal #135452","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/dCdjNl6","img":"img/DG135452.jpg"},
 {"id":"DG135451","t":"Loot 190","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/s4BelEp","img":"img/DG135451.jpg"},
 {"id":"DG135450","t":"Fiama Shower Gel Body Wash, 750ml @180.","c":"Beauty","e":"💄","s":"Amazon","p":"₹180","dt":"Dec 27","l":"https://bitli.in/EkrsZXL","img":"img/DG135450.jpg"},
 {"id":"DG135449","t":"Offer Deal #135449","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/sOppQ0k","img":"img/DG135449.jpg"},
