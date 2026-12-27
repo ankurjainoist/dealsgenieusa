@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135379","t":"mCaffeine Merry Glow Sale : Buy 1 & Get 3 Free","c":"Beauty","e":"💄","s":"Offer","d":"5% OFF","dt":"Dec 27","l":"https://bitli.in/KrDQAu1","items":[{"t":"Add Any 2:","u":"https://bitli.in/KrDQAu1"},{"t":"Body Wash:","u":"https://bitli.in/2rlcagx"},{"t":"Body Lotion:","u":"https://bitli.in/rIbKA92"},{"t":"Body Scrub:","u":"https://bitli.in/aiG415o"},{"t":"Hair Care:","u":"https://bitli.in/NRHzivg"},{"t":"Face Care:","u":"https://bitli.in/Ei9ydrb"},{"t":"Perfumes Range:","u":"https://bitli.in/DLeA8fo"}]},
 {"id":"DG135378","t":"Offer Deal #135378","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/R2JME5K","img":"img/DG135378.jpg"},
 {"id":"DG135375","t":"Loot 99","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/XTxfOlv","img":"img/DG135375.jpg"},
 {"id":"DG135374","t":"60% Off : Secret Temptation Body Spray 120 ml @100.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 27","l":"https://bitli.in/0yml1oM","items":[{"t":"60% Off : Secret Temptation Body Spray 120 ml @100.","p":"₹100","u":"https://bitli.in/0yml1oM"},{"t":"157","u":"https://bitli.in/tm4YmM8"}],"img":"img/DG135374.jpg"},
