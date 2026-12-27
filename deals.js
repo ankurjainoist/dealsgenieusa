@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135332","t":"Myntra : Upto 90% Off : Tokyo Talkies Women Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/sVymWBn"},
 {"id":"DG135331","t":"Nivea Luminous Even Glow Oil Free Face Wash - 50 ml @66","c":"Beauty","e":"💄","s":"Myntra","p":"₹66","dt":"Dec 27","l":"https://myntr.it/HKunwex"},
 {"id":"DG135330","t":"Tata Coffee Gold Original, 50g Jar @145","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹145","dt":"Dec 27","l":"https://bitli.in/jHmgmE4","img":"img/DG135330.jpg"},
 {"id":"DG135329","t":"SWAAD ROOTS Dry Fruits Mix 1KG, Premium Trail Mix | Healthy Mixed Nuts with Dry...","c":"Deals","e":"🔥","s":"Amazon","p":"₹378","m":"₹900","d":"Up to 58% OFF","dt":"Dec 27","l":"https://bitli.in/ys9gWlb","img":"img/DG135329.jpg"},
