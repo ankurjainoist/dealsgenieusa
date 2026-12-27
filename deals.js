@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135476","t":"Myntra : Upto 80% Off On Reebok Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 27","l":"https://myntr.it/1ofc0cT"},
 {"id":"DG135475","t":"Solimo Stainless Steel Insulated Flask, 1 Ltr @459","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹459","dt":"Dec 27","l":"https://bitli.in/l2IiyT3","img":"img/DG135475.jpg"},
 {"id":"DG135473","t":"Bombay Dyeing Heritage Essential 100% Cotton Double Bed Flat Bedsheet with 2 Pillow Covers .","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/7rFXdt9","img":"img/DG135473.jpg"},
 {"id":"DG135472","t":"Orient Electric 12W LED Bulb (Pack Of 10) @790.","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/n1rI7RM","items":[{"t":"Orient Electric 12W LED Bulb (Pack Of 10) @790.","p":"₹790","u":"https://fktr.in/n1rI7RM"},{"t":"Orient Electric 40W LED Bulb @483.","p":"₹483","u":"https://fktr.in/VcJ4ecD"},{"t":"1680 (50W, Pack Of 4) :","u":"https://fktr.in/1Zu23M4"}],"img":"img/DG135472.jpg"},
