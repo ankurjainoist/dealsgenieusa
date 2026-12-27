@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135362","t":"63% Off : Livon Hyaluron Shampoo 1 Ltr @449","c":"Beauty","e":"💄","s":"Amazon","p":"₹449","m":"₹1,214","d":"Up to 63% OFF","dt":"Dec 27","l":"https://bitli.in/9V5i0VX","img":"img/DG135362.jpg"},
 {"id":"DG135361","t":"Offer Deal #135361","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/Qne6H6B","items":[{"t":"357","u":"https://bitli.in/Qne6H6B"},{"t":"204","u":"https://bitli.in/mEheomE"}],"img":"img/DG135361.jpg"},
 {"id":"DG135360","t":"Upto 82% off : LAVIE Bags","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 82% OFF","dt":"Dec 27","l":"https://fktr.in/G60ZQVn","img":"img/DG135360.jpg"},
 {"id":"DG135359","t":"Min 80% off : Highlander Shirts","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 27","l":"https://myntr.it/8LUDec0"},
