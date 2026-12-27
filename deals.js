@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135435","t":"8440","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/FLJy1pL","img":"img/DG135435.jpg"},
 {"id":"DG135434","t":"Offer Deal #135434","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/e3203pV","img":"img/DG135434.jpg"},
 {"id":"DG135433","t":"Offer Deal #135433","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/ZNXg0kn","img":"img/DG135433.jpg"},
 {"id":"DG135432","t":"DigiHaat Loot: By Naked Fact Oud Unisex Body Wash @ ₹229","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 27","l":"https://bitli.in/F4o6Che","items":[{"t":"DigiHaat Loot: By Naked Fact Oud Unisex Body Wash @ ₹229","p":"₹229","u":"https://bitli.in/F4o6Che"},{"t":"Bhoj Masale Turmeric, Dhania Jeera & Kashmiri Laal Mirch Combo 600g @ ₹299","p":"₹299","u":"https://bitli.in/jFxQEvW"},{"t":"Portronics Printlink 5 - USB A to USB B Printer Cable 5M @ ₹162","p":"₹162","u":"https://bitli.in/e5M261x"},{"t":"Globus Naturals Saffron & Sandalwood Soap 100g (Pack of 3) @ ₹215","p":"₹215","u":"https://bitli.in/4kuepJZ"}],"img":"img/DG135432.jpg"},
