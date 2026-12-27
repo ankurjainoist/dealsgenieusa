@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135334","t":"Safari Genius Alley Cabin Trolley Bag","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/EGd2Pap","img":"img/DG135334.jpg"},
 {"id":"DG135332","t":"Myntra : Upto 90% Off : Tokyo Talkies Women Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/sVymWBn"},
 {"id":"DG135331","t":"Nivea Luminous Even Glow Oil Free Face Wash - 50 ml @66","c":"Beauty","e":"💄","s":"Myntra","p":"₹66","dt":"Dec 27","l":"https://myntr.it/HKunwex"},
 {"id":"DG135330","t":"Tata Coffee Gold Original, 50g Jar @145","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹145","dt":"Dec 27","l":"https://bitli.in/jHmgmE4","img":"img/DG135330.jpg"},
