@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135354","t":"Pureit 25 Litre Vertical Storage Water Geyser 5 Star","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/7Y3ynZ2","img":"img/DG135354.jpg"},
 {"id":"DG135353","t":"Puma Men Reeping XT Sneaker","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/JPpjNaY","img":"img/DG135353.jpg"},
 {"id":"DG135352","t":"Myntra : Upto 83% Off On Wildcraft Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/d8sg7cW","items":[{"t":"Men :","u":"https://myntr.it/d8sg7cW"},{"t":"Women :","u":"https://myntr.it/wy7dlwZ"}]},
 {"id":"DG135351","t":"One More ₹114","c":"Deals","e":"🔥","s":"Amazon","p":"₹114","dt":"Dec 27","l":"https://bitli.in/JYIkj2b","img":"img/DG135351.jpg"},
