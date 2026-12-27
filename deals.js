@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135410","t":"HAVELLS 25 L Storage Water Geyser (Effective)","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/ekaqbvR","img":"img/DG135410.jpg"},
 {"id":"DG135409","t":"Pack Of 15 @₹55","c":"Deals","e":"🔥","s":"Amazon","p":"₹55","dt":"Dec 27","l":"https://bitli.in/oT6O8qS","img":"img/DG135409.jpg"},
 {"id":"DG135408","t":"Roadster Men Shorts From @327","c":"Deals","e":"🔥","s":"Myntra","p":"₹327","dt":"Dec 27","l":"https://myntr.it/mcEh1BA"},
 {"id":"DG135407","t":"Highlander Trackpants @601","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/A73V0cQ","items":[{"t":"Highlander Trackpants @601","p":"₹601","u":"https://myntr.it/A73V0cQ"},{"t":"580 :","u":"https://myntr.it/3WrEwrd"}]},
