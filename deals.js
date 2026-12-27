@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135407","t":"Highlander Trackpants @601","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/A73V0cQ","items":[{"t":"Highlander Trackpants @601","p":"₹601","u":"https://myntr.it/A73V0cQ"},{"t":"580 :","u":"https://myntr.it/3WrEwrd"}]},
 {"id":"DG135405","t":"70% Off On GUESS Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 27","l":"https://myntr.it/94m6Qfz"},
 {"id":"DG135404","t":"Garnier Vitamin C + Face Serum (30ml) @340.","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/uE2N8iN","items":[{"t":"Garnier Vitamin C + Face Serum (30ml) @340.","p":"₹340","u":"https://bitli.in/uE2N8iN"},{"t":"₹799 :","p":"₹799","u":"https://bitli.in/mTdu7oo"}],"img":"img/DG135404.jpg"},
 {"id":"DG135403","t":"₹260","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/JXkbmVY","items":[{"t":"₹260 :","p":"₹260","u":"https://bitli.in/JXkbmVY"},{"t":"Karthika Hairfall Shield Shampoo (650ml) @453","p":"₹453","u":"https://bitli.in/dILC3I8"},{"t":"BoroPlus Aloe Neem Body Lotion (400ml) @236","p":"₹236","u":"https://bitli.in/QZk75qP"}],"img":"img/DG135403.jpg"},
