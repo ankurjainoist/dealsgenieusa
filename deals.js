@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135461","t":"Offer Deal #135461","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/peC30sn","img":"img/DG135461.jpg"},
 {"id":"DG135460","t":"Amazon Now Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/1VO5dvR","items":[{"t":"₹32 :","p":"₹32","u":"https://bitli.in/1VO5dvR"},{"t":"₹42 :","p":"₹42","u":"https://bitli.in/1D45f1W"},{"t":"₹58 :","p":"₹58","u":"https://bitli.in/tE2o3GS"}],"img":"img/DG135460.jpg"},
 {"id":"DG135458","t":"Digital Kitchen Weight Scale ₹125","c":"Deals","e":"🔥","s":"Amazon","p":"₹125","dt":"Dec 27","l":"https://bitli.in/YKtTPu8","img":"img/DG135458.jpg"},
 {"id":"DG135457","t":"Nautica Sneakers @859","c":"Deals","e":"🔥","s":"Myntra","p":"₹859","dt":"Dec 27","l":"https://myntr.it/Mq3MSrL"},
