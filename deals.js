@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135517","t":"Upto 84% Off : Beardo Perfume","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 84% OFF","dt":"Dec 28","l":"https://myntr.it/9C6P9Hu"},
 {"id":"DG135516","t":"Apply ₹2500 Off Coupon","c":"Deals","e":"🔥","s":"Flipkart","p":"₹2,500","n":"Apply ₹2500 Off Coupon","dt":"Dec 27","l":"https://fktr.in/3VkiEOV","img":"img/DG135516.jpg"},
 {"id":"DG135515","t":"Rangriti Red Straight Kurta for Women @173.","c":"Fashion","e":"👗","s":"Amazon","p":"₹173","dt":"Dec 27","l":"https://bitli.in/ObAO445","img":"img/DG135515.jpg"},
 {"id":"DG135514","t":"Myntra : Men Polo Tshirts Starts @146","c":"Deals","e":"🔥","s":"Myntra","p":"₹146","dt":"Dec 27","l":"https://myntr.it/w9NhgVv"},
