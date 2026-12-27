@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135534","t":"Women Co Ord Set @363","c":"Deals","e":"🔥","s":"Amazon","p":"₹363","dt":"Dec 28","l":"https://bitli.in/WJEXVOX","img":"img/DG135534.jpg"},
 {"id":"DG135530","t":"53% Off : L’Oréal Paris Hyaluronic Acid Oil Control Serum 15ml @187.","c":"Beauty","e":"💄","s":"Amazon","p":"₹187","m":"₹398","d":"Up to 53% OFF","dt":"Dec 28","l":"https://bitli.in/cHGAgeP","img":"img/DG135530.jpg"},
 {"id":"DG135528","t":"Calvin Klein EDT for Men, 100 ml","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/zx8gdVE"},
 {"id":"DG135527","t":"Highlander Black Shirt @314","c":"Fashion","e":"👗","s":"Myntra","p":"₹314","dt":"Dec 28","l":"https://myntr.it/3b5nZv3"},
