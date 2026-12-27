@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135399","t":"GRAB : Premium Chia Seeds, 1KG at 299","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/D9lsjmr","img":"img/DG135399.jpg"},
 {"id":"DG135398","t":"Myntra : Upto 83% Off On HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/A0evQQ7","items":[{"t":"Men's :","u":"https://myntr.it/A0evQQ7"},{"t":"Low To High :","u":"https://myntr.it/rkyMLp4"},{"t":"Trackpants :","u":"https://myntr.it/lMrR48K"},{"t":"Tracksuits :","u":"https://myntr.it/w0f4vCP"},{"t":"Women's :","u":"https://myntr.it/fMZKydb"},{"t":"Low To High :","u":"https://myntr.it/9J8i8iz"},{"t":"Trackpants :","u":"https://myntr.it/fie1s5a"},{"t":"Tracksuits :","u":"https://myntr.it/1zf0Zms"}]},
 {"id":"DG135397","t":"Offer Deal #135397","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/v4u9rnP","items":[{"t":"187","u":"https://bitli.in/v4u9rnP"},{"t":"314","u":"https://bitli.in/7lmCIeM"}],"img":"img/DG135397.jpg"},
 {"id":"DG135396","t":"Men's Thermal Set ₹301","c":"Fashion","e":"👗","s":"Flipkart","p":"₹301","dt":"Dec 27","l":"https://fktr.in/GK5gRhl","img":"img/DG135396.jpg"},
