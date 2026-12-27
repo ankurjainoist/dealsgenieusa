@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealsGenie – Bulk Udemy Link Extractor</title>
+<style>
+  :root{--bg:#f1f3f6;--surface:#fff;--ink:#172337;--muted:#64748b;--blue:#2874f0;--orange:#fb641b;--green:#16a34a;--line:#e2e8f0}
+  *{box-sizing:border-box}
+  body{margin:0;padding:20px;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif}
+  .wrap{max-width:860px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+  h1{margin:0 0 6px;font-size:1.35rem;color:var(--blue)}
+  p{margin:0 0 14px;color:var(--muted);font-size:.88rem;line-height:1.45}
+  textarea{width:100%;min-height:170px;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-family:ui-monospace,monospace;font-size:.82rem;outline:none;resize:vertical}
+  textarea:focus{border-color:var(--blue)}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+  button{height:40px;padding:0 18px;border:0;border-radius:8px;font-weight:800;font-size:.85rem;cursor:pointer;color:#fff}
+  .btn-go{background:var(--blue)}
+  .btn-copy{background:var(--green)}
+  .btn-clear{background:#64748b}
+  .status{font-size:.82rem;font-weight:700;color:var(--orange);margin:8px 0}
+  .list{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+  .item{padding:12px;border:1px solid var(--line);border-radius:10px;background:#f8fafc}
+  .item b{display:block;font-size:.88rem;margin-bottom:4px}
+  .item a{color:var(--blue);font-size:.8rem;word-break:break-all}
+  .item .err{color:#dc2626;font-size:.78rem}
+  .out-box{margin-top:16px;display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🎓 DealsGenie – Udemy Link Extractor</h1>
+  <p>WhatsApp se poora message neeche paste karein. Ye tool ek-ek karke saare intermediate links ko background mein open karega, unse <b>direct Udemy course + coupon link</b> nikalega, aur Telegram channel (<code>@DealsGenieChannel</code>) ke liye ready message bana dega.</p>
+
+  <textarea id="input" placeholder="Paste your WhatsApp message with links here..."></textarea>
+
+  <div class="row">
+    <button class="btn-go" id="goBtn">⚡ Extract Udemy Links</button>
+    <button class="btn-copy" id="copyBtn" style="display:none">📋 Copy All for Telegram</button>
+    <button class="btn-clear" id="clearBtn">Clear</button>
+  </div>
+
+  <div class="status" id="status"></div>
+  <div class="list" id="results"></div>
+
+  <div class="out-box" id="outBox">
+    <p><b>Telegram Ready Output (Copy karke @DealsGenieChannel par paste/forward karein):</b></p>
+    <textarea id="tgOutput" readonly style="min-height:190px;background:#f0fdf4;border-color:#86efac"></textarea>
+  </div>
+</div>
+
+<script>
+const URL_RE = /https?:\/\/[^\s"'<>)\]]+/gi;
+const UDEMY_RE = /https?:\/\/(?:www\.)?udemy\.com\/course\/[a-zA-Z0-9\-_]+(?:\/?\?[^\s"'<>)\]]*)?/gi;
+
+const PROXIES = [
+  (u) => 'https://api.allorigins.win/raw?url=' + encodeURIComponent(u),
+  (u) => 'https://corsproxy.io/?' + encodeURIComponent(u)
+];
+
+function cleanUrl(u) {
+  return u.replace(/[.,;!?]+$/, '');
+}
+
+async function fetchHtml(url) {
+  for (const p of PROXIES) {
+    try {
+      const res = await fetch(p(url), { cache: 'no-store' });
+      if (res.ok) return await res.text();
+    } catch (e) {}
+  }
+  throw new Error('Blocked by website / CORS');
+}
+
+function extractTitle(html, fallbackUrl) {
+  const m = html.match(/<title[^>]*>([^<]+)<\/title>/i);
+  if (m && m[1]) {
+    return m[1].replace(/\s*[-|–—]\s*(Udemy|Free|Coupon).*$/i, '').replace(/\s+/g, ' ').trim();
+  }
+  const slug = (fallbackUrl.match(/\/course\/([^/?#]+)/i) || [])[1] || 'Free Udemy Course';
+  return slug.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+}
+
+document.getElementById('goBtn').onclick = async () => {
+  const raw = document.getElementById('input').value;
+  const allUrls = [...new Set((raw.match(URL_RE) || []).map(cleanUrl))];
+  const resDiv = document.getElementById('results');
+  const status = document.getElementById('status');
+  const outBox = document.getElementById('outBox');
+  const tgOut = document.getElementById('tgOutput');
+  const copyBtn = document.getElementById('copyBtn');
+
+  resDiv.innerHTML = '';
+  outBox.style.display = 'none';
+  copyBtn.style.display = 'none';
+
+  if (!allUrls.length) {
+    status.textContent = 'Koi link nahi mila. Pehle WhatsApp message paste karein.';
+    return;
+  }
+
+  const found = [];
+  const seenUdemy = new Set();
+
+  for (let i = 0; i < allUrls.length; i++) {
+    const u = allUrls[i];
+    status.textContent = `Processing ${i + 1} of ${allUrls.length}: ${u}`;
+
+    // If already a direct Udemy link
+    if (/udemy\.com\/course\//i.test(u)) {
+      const key = u.split('?')[0].toLowerCase();
+      if (!seenUdemy.has(key)) {
+        seenUdemy.add(key);
+        const title = extractTitle('', u);
+        found.push({ title, url: u });
+        resDiv.innerHTML += `<div class="item"><b>${title}</b><a href="${u}" target="_blank">${u}</a></div>`;
+      }
+      continue;
+    }
+
+    try {
+      const html = await fetchHtml(u);
+      const decoded = html.replace(/&amp;/g, '&').replace(/\\\//g, '/');
+      const matches = decoded.match(UDEMY_RE) || [];
+      const best = matches.find(x => /couponCode=/i.test(x)) || matches[0];
+
+      if (best) {
+        const cleanBest = cleanUrl(best);
+        const key = cleanBest.split('?')[0].toLowerCase();
+        if (!seenUdemy.has(key)) {
+          seenUdemy.add(key);
+          const title = extractTitle(decoded, cleanBest);
+          found.push({ title, url: cleanBest });
+          resDiv.innerHTML += `<div class="item"><b>${title}</b><a href="${cleanBest}" target="_blank">${cleanBest}</a></div>`;
+        }
+      } else {
+        resDiv.innerHTML += `<div class="item"><span class="err">⚠️ No Udemy link found inside: ${u}</span></div>`;
+      }
+    } catch (err) {
+      resDiv.innerHTML += `<div class="item"><span class="err">❌ Could not open: ${u} (${err.message})</span></div>`;
+    }
+  }
+
+  status.textContent = `Done! Found ${found.length} unique Udemy course(s).`;
+  if (found.length) {
+    tgOut.value = found.map(f => `🎓 FREE Udemy Course: ${f.title}\n${f.url}`).join('\n\n');
+    outBox.style.display = 'block';
+    copyBtn.style.display = 'inline-block';
+  }
+};
+
+document.getElementById('copyBtn').onclick = () => {
+  const tgOut = document.getElementById('tgOutput');
+  tgOut.select();
+  navigator.clipboard.writeText(tgOut.value);
+  document.getElementById('copyBtn').textContent = '✓ Copied!';
+  setTimeout(() => document.getElementById('copyBtn').textContent = '📋 Copy All for Telegram', 1600);
+};
+
+document.getElementById('clearBtn').onclick = () => {
+  document.getElementById('input').value = '';
+  document.getElementById('results').innerHTML = '';
+  document.getElementById('status').textContent = '';
+  document.getElementById('outBox').style.display = 'none';
+  document.getElementById('copyBtn').style.display = 'none';
+};
+</script>
+</body>
+</html>
