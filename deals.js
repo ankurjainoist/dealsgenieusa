@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135541","t":"oadster Winter Jacket Starts @383","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/rHJDj7k","items":[{"t":"Men’s :","u":"https://myntr.it/rHJDj7k"},{"t":"Women’s :","u":"https://myntr.it/TV2MjXn"}]},
 {"id":"DG135539","t":"Myntra Loot : Sweatshirts Starts @ 188","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/dds5duY","items":[{"t":"Women :","u":"https://myntr.it/dds5duY"},{"t":"Men :","u":"https://myntr.it/dEg5k8b"},{"t":"Women :","u":"https://myntr.it/VUrhdwt"},{"t":"Men :","u":"https://myntr.it/WspfDUQ"}]},
 {"id":"DG135538","t":"Upto 90% off : Kook N Keech Clothings","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/t55gKds"},
 {"id":"DG135537","t":"Offer Deal #135537","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/IPWv3YH","img":"img/DG135537.jpg"},
