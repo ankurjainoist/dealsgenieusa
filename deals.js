@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135358","t":"Offer Deal #135358","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/3qpT29A","items":[{"t":"357","u":"https://bitli.in/3qpT29A"},{"t":"204","u":"https://bitli.in/ptYq893"}],"img":"img/DG135358.jpg"},
 {"id":"DG135357","t":"Myntra : 80% Off on Paragon Footwears.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 27","l":"https://myntr.it/JfMmdp2"},
 {"id":"DG135356","t":"Offer Deal #135356","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/rw1gT53","img":"img/DG135356.jpg"},
 {"id":"DG135355","t":"Myntra : Upto 83% Off : Wildcraft Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/N6rPSDe","items":[{"t":"Men :","u":"https://myntr.it/N6rPSDe"},{"t":"Women :","u":"https://myntr.it/MuXfSiY"}]},
