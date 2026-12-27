@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135441","t":"99 Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4duNQKy","img":"img/DG135441.jpg"},
 {"id":"DG135438","t":"Upto 83% Off On Wildcraft Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/tCDg9W8","items":[{"t":"Men :","u":"https://myntr.it/tCDg9W8"},{"t":"Women :","u":"https://myntr.it/y5tvAYZ"}]},
 {"id":"DG135437","t":"8440","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4Neutpy","img":"img/DG135437.jpg"},
 {"id":"DG135436","t":"Loot 9","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/WxxI5jc","img":"img/DG135436.jpg"},
