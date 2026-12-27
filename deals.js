@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135346","t":"ACTIVA 25L Storage Water Heater Geyser @ ₹3999","c":"Home","e":"🏠","s":"Amazon","p":"₹3,999","dt":"Dec 27","l":"https://bitli.in/jpVZ2Az","img":"img/DG135346.jpg"},
 {"id":"DG135345","t":"120g (Pack of 2","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/uGFv4P5","img":"img/DG135345.jpg"},
 {"id":"DG135343","t":"Offer Deal #135343","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/tIKOmFg","img":"img/DG135343.jpg"},
 {"id":"DG135342","t":"Offer Deal #135342","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/6fN35MR","img":"img/DG135342.jpg"},
