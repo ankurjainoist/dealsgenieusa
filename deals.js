@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135456","t":"Milton Kids Lunch Box @88","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹88","dt":"Dec 27","l":"https://bitli.in/f0GXkZr","img":"img/DG135456.jpg"},
 {"id":"DG135455","t":"GRAB : Eucos 62\" Tripod With Selfie Stick & Remote @2,199.","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/bFblDxv","items":[{"t":"Phone :","u":"https://bitli.in/bFblDxv"},{"t":"Sturdy :","u":"https://bitli.in/czioNky"}],"img":"img/DG135455.jpg"},
 {"id":"DG135454","t":"Offer Deal #135454","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/6x8c2Ll","img":"img/DG135454.jpg"},
 {"id":"DG135453","t":"Sandwich Maker @749","c":"Deals","e":"🔥","s":"Flipkart","p":"₹749","dt":"Dec 27","l":"https://fktr.in/lksn5a3","img":"img/DG135453.jpg"},
