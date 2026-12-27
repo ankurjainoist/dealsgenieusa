@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135350","t":"DigiHaat Loot: By Naked Fact 20% Vitamin C Serum 30ml + Free SPF 50 Sunscreen @ ₹449","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 27","l":"https://bitli.in/WH4axp5","items":[{"t":"DigiHaat Loot: By Naked Fact 20% Vitamin C Serum 30ml + Free SPF 50 Sunscreen @ ₹449","p":"₹449","u":"https://bitli.in/WH4axp5"},{"t":"NAFED Amchur Powder - 100 g @ ₹33","p":"₹33","u":"https://bitli.in/VEdT9R9"},{"t":"Pebble Hive Smart Watch 1.39\" BT Calling @ ₹1,599","p":"₹1,599","u":"https://bitli.in/LvGhWb9"},{"t":"Denver Perfume Pack of 5 (Hamilton, Black Code, Imperial, Honour, Goal) 70ml @ ₹839","p":"₹839","u":"https://bitli.in/ZQJMnA4"}],"img":"img/DG135350.jpg"},
 {"id":"DG135349","t":"Head & Shoulders Anti Dandruff Shampoo 1ltr @381","c":"Beauty","e":"💄","s":"Amazon","p":"₹381","dt":"Dec 27","l":"https://bitli.in/m1wsDgc","img":"img/DG135349.jpg"},
 {"id":"DG135348","t":"₹88 ( Size - xs )","c":"Deals","e":"🔥","s":"Amazon","p":"₹88","dt":"Dec 27","l":"https://bitli.in/uK3M12e","img":"img/DG135348.jpg"},
 {"id":"DG135347","t":"Amazon Fire TV Stick HD @ ₹3499","c":"Electronics","e":"🔌","s":"Amazon","p":"₹3,499","dt":"Dec 27","l":"https://bitli.in/xWt72hJ","img":"img/DG135347.jpg"},
