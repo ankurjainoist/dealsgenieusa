@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135426","t":"Myntra New","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/vr6BJu9","items":[{"t":"650","u":"https://myntr.it/vr6BJu9"},{"t":"1037","u":"https://myntr.it/c631kpv"}]},
 {"id":"DG135423","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/R3r4te4"},
 {"id":"DG135422","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/rxqxm62"},
 {"id":"DG135421","t":"LOOT 50/- Apply 50% Off Coupon","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"LOOT 50/- Apply 50% Off Coupon","dt":"Dec 27","l":"https://bitli.in/yx3dCO9","items":[{"t":"LOOT 50/- Apply 50% Off Coupon","u":"https://bitli.in/yx3dCO9"},{"t":"More :","u":"https://bitli.in/2EVX5qm"}],"img":"img/DG135421.jpg"},
