@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135423","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/R3r4te4"},
 {"id":"DG135422","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/rxqxm62"},
 {"id":"DG135421","t":"LOOT 50/- Apply 50% Off Coupon","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"LOOT 50/- Apply 50% Off Coupon","dt":"Dec 27","l":"https://bitli.in/yx3dCO9","items":[{"t":"LOOT 50/- Apply 50% Off Coupon","u":"https://bitli.in/yx3dCO9"},{"t":"More :","u":"https://bitli.in/2EVX5qm"}],"img":"img/DG135421.jpg"},
 {"id":"DG135418","t":"CELLO All in One Glass Lunch Box @634*","c":"Kitchen","e":"🍳","s":"Amazon","d":"25% OFF","cp":"MILTON","n":"Apply Coupon: MILTON","dt":"Dec 27","l":"https://bitli.in/27H0Jqi","items":[{"t":"Apply 25% Off Coupon :","u":"https://bitli.in/27H0Jqi"},{"t":"MILTON Air Tight Modular Plastic Container, Set Of 4 @406.","p":"₹406","u":"https://bitli.in/44pIBFJ"}],"img":"img/DG135418.jpg"},
