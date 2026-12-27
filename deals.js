@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135490","t":"Get ₹1,000 Worth of FREE Movie Tickets Every Year with IndusInd Tiger Credit Card","c":"Deals","e":"🔥","s":"Offer","p":"₹500","m":"₹1,000","d":"Up to 50% OFF","dt":"Dec 27","l":"https://bitli.in/Q5o0IJL","img":"img/DG135490.jpg"},
 {"id":"DG135489","t":"Fast 346","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/MDvH403","img":"img/DG135489.jpg"},
 {"id":"DG135488","t":"Offer Deal #135488","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/d4iR4ZK","img":"img/DG135488.jpg"},
 {"id":"DG135485","t":"*Loot* : Premium Car Scratch Removal Wax & Carnauba Wax Ceramic Polish, 400ml @499.","c":"Auto","e":"🚗","s":"Amazon","p":"₹499","n":"*Apply 50% Coupon | Regular Price 1500+*","dt":"Dec 27","l":"https://bitli.in/GUmXVIX","img":"img/DG135485.jpg"},
