@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135447","t":"South Area Available","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/gOSG20g","img":"img/DG135447.jpg"},
 {"id":"DG135443","t":"Pack Of 10 : Orient Electric 12W Surface LED Panel Light","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/94iFsJx","items":[{"t":"Pack Of 10 : Orient Electric 12W Surface LED Panel Light","u":"https://fktr.in/94iFsJx"},{"t":"Pack Of 30 : Orient Electric 9W LED Downlighter","u":"https://fktr.in/GB3xIpy"}],"img":"img/DG135443.jpg"},
 {"id":"DG135442","t":"KAMILIANT by American Tourister Selva|Trolley Bag Set of 2 (56+69 cms)","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/fQ50DrN","img":"img/DG135442.jpg"},
 {"id":"DG135441","t":"99 Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4duNQKy","img":"img/DG135441.jpg"},
