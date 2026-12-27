@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135365","t":"Aristocrat Pro 8-Wheel Cabin Trolley Bag @ 1599","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 62% OFF","dt":"Dec 27","l":"https://bitli.in/2g8B53m","items":[{"t":"Aristocrat Pro 8-Wheel Cabin Trolley Bag @ 1599","p":"₹1,599","u":"https://bitli.in/2g8B53m"},{"t":"62% Off : Maybelline New York Sunkisser Highlighter + Blush at 265.","u":"https://bitli.in/ORK4vOF"}],"img":"img/DG135365.jpg"},
 {"id":"DG135364","t":"62% Off : Maybelline New York Sunkisser Highlighter + Blush @265.","c":"Deals","e":"🔥","s":"Amazon","p":"₹265","m":"₹697","d":"Up to 62% OFF","dt":"Dec 27","l":"https://bitli.in/rrxcvz6","img":"img/DG135364.jpg"},
 {"id":"DG135363","t":"MOTOROLA 220 W Bluetooth Soundbar","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/M2OQ1zi","img":"img/DG135363.jpg"},
 {"id":"DG135362","t":"63% Off : Livon Hyaluron Shampoo 1 Ltr @449","c":"Beauty","e":"💄","s":"Amazon","p":"₹449","m":"₹1,214","d":"Up to 63% OFF","dt":"Dec 27","l":"https://bitli.in/9V5i0VX","img":"img/DG135362.jpg"},
