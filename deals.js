@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135450","t":"Fiama Shower Gel Body Wash, 750ml @180.","c":"Beauty","e":"💄","s":"Amazon","p":"₹180","dt":"Dec 27","l":"https://bitli.in/EkrsZXL","img":"img/DG135450.jpg"},
 {"id":"DG135449","t":"Offer Deal #135449","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/sOppQ0k","img":"img/DG135449.jpg"},
 {"id":"DG135447","t":"South Area Available","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/gOSG20g","img":"img/DG135447.jpg"},
 {"id":"DG135443","t":"Pack Of 10 : Orient Electric 12W Surface LED Panel Light","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/94iFsJx","items":[{"t":"Pack Of 10 : Orient Electric 12W Surface LED Panel Light","u":"https://fktr.in/94iFsJx"},{"t":"Pack Of 30 : Orient Electric 9W LED Downlighter","u":"https://fktr.in/GB3xIpy"}],"img":"img/DG135443.jpg"},
