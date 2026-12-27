@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135430","t":"Loot Amazon NowDesk Calendar @9","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/EcMjTFT","img":"img/DG135430.jpg"},
 {"id":"DG135429","t":"New Year Party Shopping? Don't Miss This!","c":"Deals","e":"🔥","s":"Flipkart","p":"₹5","dt":"Dec 27","l":"https://fktr.in/9pjc1AJ","img":"img/DG135429.jpg"},
 {"id":"DG135428","t":"Ai+ Pulse 2 (Blue, 128 GB) (6 GB RAM) @11,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹11,999","dt":"Dec 27","l":"https://fktr.in/oRmhlMk","img":"img/DG135428.jpg"},
 {"id":"DG135427","t":"Lowest: Ai+ Pulse 2 (Blue, 128 GB) (6 GB RAM) @11,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹11,999","m":"₹13,332","d":"10% OFF","n":"• Get Upto 10% Off Using Bank Offers","dt":"Dec 27","l":"https://fktr.in/Rse76hJ","img":"img/DG135427.jpg"},
