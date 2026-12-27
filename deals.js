@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135357","t":"Myntra : 80% Off on Paragon Footwears.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 27","l":"https://myntr.it/JfMmdp2"},
 {"id":"DG135356","t":"Offer Deal #135356","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/rw1gT53","img":"img/DG135356.jpg"},
 {"id":"DG135355","t":"Myntra : Upto 83% Off : Wildcraft Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/N6rPSDe","items":[{"t":"Men :","u":"https://myntr.it/N6rPSDe"},{"t":"Women :","u":"https://myntr.it/MuXfSiY"}]},
 {"id":"DG135354","t":"Pureit 25 Litre Vertical Storage Water Geyser 5 Star","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/7Y3ynZ2","img":"img/DG135354.jpg"},
