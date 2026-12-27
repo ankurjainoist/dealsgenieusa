@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135368","t":"Livon Hyaluron Shampoo 1L @297","c":"Beauty","e":"💄","s":"Amazon","p":"₹297","cp":"JOIN","n":"Apply Coupon: JOIN","dt":"Dec 27","l":"https://bitli.in/X1jd1X1","img":"img/DG135368.jpg"},
 {"id":"DG135366","t":"Dabur Fem Handwash 1500ml @ ₹118.","c":"Deals","e":"🔥","s":"Amazon","p":"₹118","dt":"Dec 27","l":"https://bitli.in/OraxtIj","img":"img/DG135366.jpg"},
 {"id":"DG135365","t":"Aristocrat Pro 8-Wheel Cabin Trolley Bag @ 1599","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 62% OFF","dt":"Dec 27","l":"https://bitli.in/2g8B53m","items":[{"t":"Aristocrat Pro 8-Wheel Cabin Trolley Bag @ 1599","p":"₹1,599","u":"https://bitli.in/2g8B53m"},{"t":"62% Off : Maybelline New York Sunkisser Highlighter + Blush at 265.","u":"https://bitli.in/ORK4vOF"}],"img":"img/DG135365.jpg"},
 {"id":"DG135364","t":"62% Off : Maybelline New York Sunkisser Highlighter + Blush @265.","c":"Deals","e":"🔥","s":"Amazon","p":"₹265","m":"₹697","d":"Up to 62% OFF","dt":"Dec 27","l":"https://bitli.in/rrxcvz6","img":"img/DG135364.jpg"},
