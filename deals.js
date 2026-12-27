@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135386","t":"Offer Deal #135386","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/VDiSulu","img":"img/DG135386.jpg"},
 {"id":"DG135385","t":"BAJAJ DX 7 Light Weight 1000W Dry Iron @799","c":"Home","e":"🏠","s":"Flipkart","p":"₹799","dt":"Dec 27","l":"https://fktr.in/O0EBokI","img":"img/DG135385.jpg"},
 {"id":"DG135384","t":"Barbie Nurse Blonde Petite Doll @199","c":"Toys","e":"🧸","s":"Amazon","p":"₹199","dt":"Dec 27","l":"https://bitli.in/Vk704rq","img":"img/DG135384.jpg"},
 {"id":"DG135382","t":"Myntra : Upto 89% Off : HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 89% OFF","dt":"Dec 27","l":"https://myntr.it/T6KwbLi","items":[{"t":"Men’s :","u":"https://myntr.it/T6KwbLi"},{"t":"Low To High :","u":"https://myntr.it/glYw1at"},{"t":"Trackpants :","u":"https://myntr.it/Uq0783y"},{"t":"Tracksuits :","u":"https://myntr.it/kbuJcTU"},{"t":"Women’s :","u":"https://myntr.it/u459Fr8"},{"t":"Low To High :","u":"https://myntr.it/EMh4zaH"},{"t":"Trackpants :","u":"https://myntr.it/gg7zlJo"},{"t":"Tracksuits :","u":"https://myntr.it/o3BKCEO"}]},
