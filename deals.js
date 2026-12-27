@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135477","t":"Santoor PureGlo Glycerine Soap (125g) @252","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 63% OFF","dt":"Dec 27","l":"https://bitli.in/XWMuXkE","items":[{"t":"Santoor PureGlo Glycerine Soap (125g) @252","p":"₹252","u":"https://bitli.in/XWMuXkE"},{"t":"63% Off : Wonderchef Hush BLDC Mixer Grinder","u":"https://bitli.in/rkmkI3a"},{"t":"70% Off : SET WET Deodorant Spray Perfume Cool, Charm & (150ml) @249","p":"₹249","u":"https://bitli.in/vStaOdH"}],"img":"img/DG135477.jpg"},
 {"id":"DG135476","t":"Myntra : Upto 80% Off On Reebok Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 27","l":"https://myntr.it/1ofc0cT"},
 {"id":"DG135475","t":"Solimo Stainless Steel Insulated Flask, 1 Ltr @459","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹459","dt":"Dec 27","l":"https://bitli.in/l2IiyT3","img":"img/DG135475.jpg"},
 {"id":"DG135473","t":"Bombay Dyeing Heritage Essential 100% Cotton Double Bed Flat Bedsheet with 2 Pillow Covers .","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/7rFXdt9","img":"img/DG135473.jpg"},
