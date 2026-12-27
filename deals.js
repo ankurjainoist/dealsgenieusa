@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135537","t":"Offer Deal #135537","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/IPWv3YH","img":"img/DG135537.jpg"},
 {"id":"DG135536","t":"Myntra Loot : Sweatshirts Starts at 188.","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/gs2S7Rl","items":[{"t":"Women :","u":"https://myntr.it/gs2S7Rl"},{"t":"Men :","u":"https://myntr.it/vr8w60Z"},{"t":"Women :","u":"https://myntr.it/5r61KaC"},{"t":"Men :","u":"https://myntr.it/mAzlVTg"}]},
 {"id":"DG135534","t":"Women Co Ord Set @363","c":"Deals","e":"🔥","s":"Amazon","p":"₹363","dt":"Dec 28","l":"https://bitli.in/WJEXVOX","img":"img/DG135534.jpg"},
 {"id":"DG135530","t":"53% Off : L’Oréal Paris Hyaluronic Acid Oil Control Serum 15ml @187.","c":"Beauty","e":"💄","s":"Amazon","p":"₹187","m":"₹398","d":"Up to 53% OFF","dt":"Dec 28","l":"https://bitli.in/cHGAgeP","img":"img/DG135530.jpg"},
