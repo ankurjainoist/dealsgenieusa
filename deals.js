@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135378","t":"Offer Deal #135378","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/R2JME5K","img":"img/DG135378.jpg"},
 {"id":"DG135375","t":"Loot 99","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/XTxfOlv","img":"img/DG135375.jpg"},
 {"id":"DG135374","t":"60% Off : Secret Temptation Body Spray 120 ml @100.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 27","l":"https://bitli.in/0yml1oM","items":[{"t":"60% Off : Secret Temptation Body Spray 120 ml @100.","p":"₹100","u":"https://bitli.in/0yml1oM"},{"t":"157","u":"https://bitli.in/tm4YmM8"}],"img":"img/DG135374.jpg"},
 {"id":"DG135373","t":"Vaseline Total Moisture Body Wash Pump Bottle @382","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 73% OFF","dt":"Dec 27","l":"https://bitli.in/y35jHtz","items":[{"t":"Vaseline Total Moisture Body Wash Pump Bottle @382","p":"₹382","u":"https://bitli.in/y35jHtz"},{"t":"Aeropostale Men's Jeans upto 73% off","u":"https://fktr.in/ZH38PSy"}],"img":"img/DG135373.jpg"},
