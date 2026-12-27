@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135341","t":"Upto 63% off : Paragon Footwear","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 63% OFF","dt":"Dec 27","l":"https://myntr.it/TEVcupy"},
 {"id":"DG135340","t":"Hindware Smart Appliances Peppi Fan Room Heater","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/cqdmYsE","img":"img/DG135340.jpg"},
 {"id":"DG135339","t":"Sonata Watches from @510","c":"Deals","e":"🔥","s":"Myntra","p":"₹510","dt":"Dec 27","l":"https://myntr.it/mj7ltVr"},
 {"id":"DG135338","t":"Aristocrat Pro 8-Wheel Cabin Trolley Bag","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/nmcFIJt","img":"img/DG135338.jpg"},
