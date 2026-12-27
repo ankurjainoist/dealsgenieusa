@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135526","t":"Upto 85% off : Klotthe King Bedsheet","c":"Home","e":"🏠","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/FQI0xs8"},
 {"id":"DG135524","t":"Nasher Miles Large Trolley Bag","c":"Fashion","e":"👗","s":"Myntra","cp":"SAVE2TRAVEL","n":"Apply Coupon: SAVE2TRAVEL","dt":"Dec 28","l":"https://myntr.it/Okq92c1","items":[{"t":"Blue","u":"https://myntr.it/Okq92c1"},{"t":"Red","u":"https://myntr.it/enk1EyN"},{"t":"Yellow","u":"https://myntr.it/0fGdwp4"},{"t":"Pink","u":"https://myntr.it/5L0q49g"}]},
 {"id":"DG135523","t":"Dabur Handwash 1500ml @106.","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Dec 28","l":"https://bitli.in/5s5ubFc","img":"img/DG135523.jpg"},
 {"id":"DG135518","t":"Flat 75% Off On Skechers Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 28","l":"https://myntr.it/fcy0AKX"},
