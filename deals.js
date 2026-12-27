@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135343","t":"Offer Deal #135343","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/tIKOmFg","img":"img/DG135343.jpg"},
 {"id":"DG135342","t":"Offer Deal #135342","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/6fN35MR","img":"img/DG135342.jpg"},
 {"id":"DG135341","t":"Upto 63% off : Paragon Footwear","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 63% OFF","dt":"Dec 27","l":"https://myntr.it/TEVcupy"},
 {"id":"DG135340","t":"Hindware Smart Appliances Peppi Fan Room Heater","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/cqdmYsE","img":"img/DG135340.jpg"},
