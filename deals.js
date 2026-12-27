@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135397","t":"Offer Deal #135397","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/v4u9rnP","items":[{"t":"187","u":"https://bitli.in/v4u9rnP"},{"t":"314","u":"https://bitli.in/7lmCIeM"}],"img":"img/DG135397.jpg"},
 {"id":"DG135396","t":"Men's Thermal Set ₹301","c":"Fashion","e":"👗","s":"Flipkart","p":"₹301","dt":"Dec 27","l":"https://fktr.in/GK5gRhl","img":"img/DG135396.jpg"},
 {"id":"DG135394","t":"Offer Deal #135394","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/rPpAk2T","img":"img/DG135394.jpg"},
 {"id":"DG135391","t":"Sansui Inferno Electric Kettle (1.5 L, Turquoise) @749","c":"Kitchen","e":"🍳","s":"Flipkart","p":"₹749","dt":"Dec 27","l":"https://fktr.in/623KonD","img":"img/DG135391.jpg"},
