@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135488","t":"Offer Deal #135488","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/d4iR4ZK","img":"img/DG135488.jpg"},
 {"id":"DG135485","t":"*Loot* : Premium Car Scratch Removal Wax & Carnauba Wax Ceramic Polish, 400ml @499.","c":"Auto","e":"🚗","s":"Amazon","p":"₹499","n":"*Apply 50% Coupon | Regular Price 1500+*","dt":"Dec 27","l":"https://bitli.in/GUmXVIX","img":"img/DG135485.jpg"},
 {"id":"DG135481","t":"Myntra : Upto 75% Off On MANGO Clothing (Premium Brand).","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 27","l":"https://myntr.it/MXwORDt","items":[{"t":"Women's :","u":"https://myntr.it/MXwORDt"},{"t":"Men's :","u":"https://myntr.it/Yhj2YoK"},{"t":"Boys :","u":"https://myntr.it/v0x840V"},{"t":"Girls :","u":"https://myntr.it/zfwAYVl"}]},
 {"id":"DG135480","t":"Loot : Healthy Mix Dry Fruits 1Kg at 369.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/1t156dX","img":"img/DG135480.jpg"},
