@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135335","t":"Men Shirt @₹169","c":"Fashion","e":"👗","s":"Amazon","p":"₹169","dt":"Dec 27","l":"https://bitli.in/Ns1wQ94","img":"img/DG135335.jpg"},
 {"id":"DG135334","t":"Safari Genius Alley Cabin Trolley Bag","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/EGd2Pap","img":"img/DG135334.jpg"},
 {"id":"DG135332","t":"Myntra : Upto 90% Off : Tokyo Talkies Women Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/sVymWBn"},
 {"id":"DG135331","t":"Nivea Luminous Even Glow Oil Free Face Wash - 50 ml @66","c":"Beauty","e":"💄","s":"Myntra","p":"₹66","dt":"Dec 27","l":"https://myntr.it/HKunwex"},
