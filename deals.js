@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135672","t":"Myntra | Sweatshirts under 599-","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/Sl1bA3k","items":[{"t":"Myntra | Sweatshirts under 599-","u":"https://myntr.it/Sl1bA3k"},{"t":"Winter wear under 799-","u":"https://myntr.it/SF9l9zo"},{"t":"Kurta sets under 799-","u":"https://myntr.it/Q37z74B"},{"t":"Dresses under 449-","u":"https://myntr.it/x8mwYvu"},{"t":"Shirts under 349-","u":"https://myntr.it/mVbxM3N"}]},
 {"id":"DG135671","t":"AJIO : Topwear Clothing Under @199","c":"Fashion","e":"👗","s":"Ajio","dt":"Dec 28","l":"https://ajiio.in/9P5qgJC","items":[{"t":"Men's :","u":"https://ajiio.in/9P5qgJC"},{"t":"Women's :","u":"https://ajiio.in/zgrbMpb"},{"t":"Boy’s :","u":"https://ajiio.in/V5jVy6O"},{"t":"Girl’s :","u":"https://ajiio.in/ofnITBq"}],"img":"img/DG135671.jpg"},
 {"id":"DG135670","t":"ADIDAS clothing Up to 66% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 66% OFF","dt":"Dec 28","l":"https://myntr.it/Ewqe6bz","items":[{"t":"Men :","u":"https://myntr.it/Ewqe6bz"},{"t":"Women :","u":"https://myntr.it/8pN5wxH"}]},
 {"id":"DG135669","t":"Kook N Keech Polo Collar Pure Cotton T-shirt @152","c":"Fashion","e":"👗","s":"Myntra","p":"₹152","dt":"Dec 28","l":"https://myntr.it/8Z5bmn1"},
