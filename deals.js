@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135560","t":"53% Off : Head & Shoulders 7 in1 Benefits Anti-dandruff Shampoo - 72ml @37.","c":"Beauty","e":"💄","s":"Myntra","p":"₹7","m":"₹15","d":"Up to 53% OFF","dt":"Dec 28","l":"https://myntr.it/1qIlzK5"},
 {"id":"DG135558","t":"United Colors of Benetton Set Of 3 Bottles @395","c":"Deals","e":"🔥","s":"Myntra","p":"₹395","dt":"Dec 28","l":"https://myntr.it/2H1SoA1"},
 {"id":"DG135556","t":"Larah by Borosil 28 Pcs Opalware Dinner Set @1,393","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Xv6Hl0W","items":[{"t":"Larah by Borosil 28 Pcs Opalware Dinner Set @1,393","p":"₹1,393","u":"https://bitli.in/Xv6Hl0W"},{"t":"Vaseline Colour+Care Mellow Rose Tinted Lip Balm Stick (Pack of 2) @299","p":"₹299","u":"https://bitli.in/pQcnRLX"}],"img":"img/DG135556.jpg"},
 {"id":"DG135555","t":"Big Loot 3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/j3BRh4b","img":"img/DG135555.jpg"},
