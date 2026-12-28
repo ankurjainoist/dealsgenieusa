@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135578","t":"Offer Deal #135578","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/fO753Is","img":"img/DG135578.jpg"},
 {"id":"DG135577","t":"CCTV CAMERA @₹499/-","c":"Electronics","e":"🔌","s":"Amazon","p":"₹499","dt":"Dec 28","l":"https://bitli.in/jP7YogT","img":"img/DG135577.jpg"},
 {"id":"DG135575","t":"Loot : Apply ₹500 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹500","n":"Loot : Apply ₹500 Off Coupon","dt":"Dec 28","l":"https://bitli.in/dhH4WUJ","img":"img/DG135575.jpg"},
 {"id":"DG135574","t":"Get Rs.20000 Amazon Pay Gift Card At Rs.19500.","c":"Travel","e":"🎁","s":"Amazon","p":"₹20,000","dt":"Dec 28","l":"https://bitli.in/XrTWhYX","img":"img/DG135574.jpg"},
