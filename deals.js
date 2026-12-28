@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135765","t":"SignoraWare Plastic Square Dinner Set of 23 Pcs @712.","c":"Travel","e":"🎁","s":"Amazon","p":"₹712","dt":"Dec 28","l":"https://bitli.in/0HyyZe7","img":"img/DG135765.jpg"},
 {"id":"DG135763","t":"Bombay Dyeing King Size Bedsheet Set (pack of 5) at 4199","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/e8ceEnf","img":"img/DG135763.jpg"},
 {"id":"DG135762","t":"Samsung Q80BAKL 138 cm (55 inch) QLED Ultra HD (4K) Smart Tizen TV","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 28","l":"https://fktr.in/pIxNe5n","img":"img/DG135762.jpg"},
 {"id":"DG135761","t":"TCL T6D 138.71 cm (55 inch) QLED Ultra HD (4K) Smart Google TV 2026 Edition @29,549","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹29,549","dt":"Dec 28","l":"https://fktr.in/H0Gb3gM","img":"img/DG135761.jpg"},
