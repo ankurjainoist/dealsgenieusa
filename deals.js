@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135713","t":"Myntra Adidas Loot – Extra 60% OFF!","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","cp":"CODES","n":"Apply Coupon: CODES","dt":"Dec 28","l":"https://myntr.it/a1fM8He"},
 {"id":"DG135711","t":"Myntra Loot : Extra 60% Off On Adidas Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/c8hJ73z"},
 {"id":"DG135710","t":"Offer Deal #135710","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/njTIl6x","img":"img/DG135710.jpg"},
 {"id":"DG135709","t":"Killer Men Brass Dial & Straps Analogue Watch @496","c":"Electronics","e":"🔌","s":"Myntra","p":"₹496","dt":"Dec 28","l":"https://myntr.it/P20wTlt"},
