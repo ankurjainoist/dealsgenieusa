@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135679","t":"DigiHaat Loot: Pilgrim Squalane Bubblegum Lip Serum, 6ml @ ₹240","c":"Beauty","e":"💄","s":"Snapdeal","dt":"Dec 28","l":"https://bitli.in/7AoQCtX","items":[{"t":"DigiHaat Loot: Pilgrim Squalane Bubblegum Lip Serum, 6ml @ ₹240","p":"₹240","u":"https://bitli.in/7AoQCtX"},{"t":"Bhoj Masale Turmeric, Coriander & Kashmiri Laal Mirch Combo 600g @ ₹295","p":"₹295","u":"https://bitli.in/D2cmG09"},{"t":"Bare Anatomy Rosemary Hair Conditioner, 150 ml @ ₹239","p":"₹239","u":"https://bitli.in/mCnQK2b"},{"t":"Organic Tattva Tulsi Lemon Tea - 40g x Pack of 2 @ ₹199","p":"₹199","u":"https://bitli.in/YjmupHw"}],"img":"img/DG135679.jpg"},
 {"id":"DG135677","t":"1090 loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/sLx5pTi","img":"img/DG135677.jpg"},
 {"id":"DG135675","t":"Himalaya Dark Spot Clearing Turmeric Skin Care Combo @322.","c":"Deals","e":"🔥","s":"Myntra","p":"₹322","dt":"Dec 28","l":"https://myntr.it/3aCpT63"},
 {"id":"DG135674","t":"Upto 77% Off On Smart & Handsome Beauty Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 28","l":"https://myntr.it/eNi563f"},
