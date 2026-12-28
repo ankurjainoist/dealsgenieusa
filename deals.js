@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135596","t":"DigiHaat Loot: Lal Sweets Dryfruits Halwa Bites - 400g @ ₹279","c":"Grocery","e":"🛒","s":"Offer","dt":"Dec 28","l":"https://bitli.in/GKkmpDG","items":[{"t":"DigiHaat Loot: Lal Sweets Dryfruits Halwa Bites - 400g @ ₹279","p":"₹279","u":"https://bitli.in/GKkmpDG"},{"t":"Himalaya Tulsi Tablets 60 @ ₹150","p":"₹150","u":"https://bitli.in/O8SJbJp"},{"t":"NAFED Urad Washed Pulses - 500 g @ ₹83","p":"₹83","u":"https://bitli.in/9nboSmp"},{"t":"Rajdhani Chana Dal 500g @ ₹82","p":"₹82","u":"https://bitli.in/5667bvO"}],"img":"img/DG135596.jpg"},
 {"id":"DG135593","t":"Upto 90% Off Caprese Women Handbags","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/l9H6oCE"},
 {"id":"DG135592","t":"Offer Deal #135592","c":"Deals","e":"🔥","s":"Amazon","p":"₹5","dt":"Dec 28","l":"https://bitli.in/Lzgzr1B","img":"img/DG135592.jpg"},
 {"id":"DG135591","t":"PHILIPS StellarBright 12W LED Bulb (Pack Of 2) @131.","c":"Home","e":"🏠","s":"Amazon","p":"₹131","dt":"Dec 28","l":"https://bitli.in/8V9a7E4","img":"img/DG135591.jpg"},
