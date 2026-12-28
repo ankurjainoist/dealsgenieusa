@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135700","t":"Lavie Women's Footwear Upto 85% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/QqwyT2I"},
 {"id":"DG135698","t":"RR Signature FLAREX Halogen Room Heater 1200 Watt @1,949","c":"Home","e":"🏠","s":"Amazon","p":"₹1,949","dt":"Dec 28","l":"https://bitli.in/Lbagszm","img":"img/DG135698.jpg"},
 {"id":"DG135697","t":"Offer Deal #135697","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/AeLaGRP","img":"img/DG135697.jpg"},
 {"id":"DG135696","t":"Offer Deal #135696","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/qnYnBDl","img":"img/DG135696.jpg"},
