@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135780","t":"Mast & Harbour Sweaters Starts @407","c":"Deals","e":"🔥","s":"Myntra","n":"Women : https://myntr.it/VSbiHNx","dt":"Dec 29","l":"https://myntr.it/0yp83lE","items":[{"t":"Men :","u":"https://myntr.it/0yp83lE"},{"t":"Women :","u":"https://myntr.it/VSbiHNx"}]},
 {"id":"DG135778","t":"Mast & Harbour Sweaters Starts @413","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/zTETnqb","items":[{"t":"Men :","u":"https://myntr.it/zTETnqb"},{"t":"Women :","u":"https://myntr.it/Nwh0kdV"}]},
 {"id":"DG135776","t":"Upto 56% Off On Himalaya Beauty Products.","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 56% OFF","dt":"Dec 29","l":"https://bitli.in/u0kOeZ8","items":[{"t":"Upto 56% Off On Himalaya Beauty Products.","u":"https://bitli.in/u0kOeZ8"},{"t":"Upto 67% Off On Dove & Axe Body Wash","u":"https://bitli.in/M77Xbdn"},{"t":"Upto 67% Off On Lakme Beauty Products.","u":"https://bitli.in/W1973G1"}],"img":"img/DG135776.jpg"},
 {"id":"DG135773","t":"Upto 87% Off On Woodland Shoes & Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 29","l":"https://myntr.it/HzglTt0"},
