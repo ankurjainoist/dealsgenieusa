@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135793","t":"Highlander Shirts min 80% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/EPlp2U6","items":[{"t":"Highlander Shirts min 80% off","u":"https://myntr.it/EPlp2U6"},{"t":"Zouk Handbags upto 80% off","u":"https://myntr.it/Q9xqde7"}]},
 {"id":"DG135792","t":"Kitchen Towels - 12 Pcs at ₹145","c":"Deals","e":"🔥","s":"Flipkart","p":"₹145","dt":"Dec 29","l":"https://fktr.in/jPobUFX","img":"img/DG135792.jpg"},
 {"id":"DG135791","t":"Upto 77% off : Paragon Footwear","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 29","l":"https://myntr.it/2T4StkS"},
 {"id":"DG135790","t":"orosil 1.8 L Stainless Steel Flat Kadhai with Lid @ ₹574.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹574","dt":"Dec 29","l":"https://bitli.in/YGHtBI9","img":"img/DG135790.jpg"},
