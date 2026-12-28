@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135556","t":"Larah by Borosil 28 Pcs Opalware Dinner Set @1,393","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Xv6Hl0W","items":[{"t":"Larah by Borosil 28 Pcs Opalware Dinner Set @1,393","p":"₹1,393","u":"https://bitli.in/Xv6Hl0W"},{"t":"Vaseline Colour+Care Mellow Rose Tinted Lip Balm Stick (Pack of 2) @299","p":"₹299","u":"https://bitli.in/pQcnRLX"}],"img":"img/DG135556.jpg"},
 {"id":"DG135555","t":"Big Loot 3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/j3BRh4b","img":"img/DG135555.jpg"},
 {"id":"DG135554","t":"3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/NsGupcX","img":"img/DG135554.jpg"},
 {"id":"DG135553","t":"Borosil KLIP-N-STORE Square Containers @467.","c":"Deals","e":"🔥","s":"Amazon","p":"₹467","dt":"Dec 28","l":"https://bitli.in/m8n7Y8q","img":"img/DG135553.jpg"},
