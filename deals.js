@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135756","t":"Myntra : Upto 76% Off : Branded Shampoo's.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 76% OFF","dt":"Dec 28","l":"https://myntr.it/RbxN1Yh"},
 {"id":"DG135753","t":"Myntra Loot : Upto 76% Off On Branded Shampoo's.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 76% OFF","dt":"Dec 28","l":"https://myntr.it/paFQr2k"},
 {"id":"DG135752","t":"1167","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gA82DZp","img":"img/DG135752.jpg"},
 {"id":"DG135748","t":"Myntra : Cargo Pants From @287","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/1TBNF39","items":[{"t":"Men :","u":"https://myntr.it/1TBNF39"},{"t":"Women :","u":"https://myntr.it/xmTL0Mx"}]},
