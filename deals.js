@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135588","t":"Upto 75% Off On MANGO Clothing (Premium Brand)","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 28","l":"https://myntr.it/uGz7miI","items":[{"t":"Women's :","u":"https://myntr.it/uGz7miI"},{"t":"Men's :","u":"https://myntr.it/2InkJrt"},{"t":"Boys :","u":"https://myntr.it/Iv9zSMY"},{"t":"Girls :","u":"https://myntr.it/yKhqx9m"}]},
 {"id":"DG135587","t":"Havells Carlo Instant Water Heater(Geyser) (3 Litre)","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/nlVXM4e","img":"img/DG135587.jpg"},
 {"id":"DG135585","t":"Kwality Choco Flakes 1.2 Kg @255","c":"Deals","e":"🔥","s":"Amazon","p":"₹255","dt":"Dec 28","l":"https://bitli.in/C29sYZ9","img":"img/DG135585.jpg"},
 {"id":"DG135583","t":"Myntra : Upto 90% Off On House Of Pataudi Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/GdWuztx","items":[{"t":"Women :","u":"https://myntr.it/GdWuztx"},{"t":"Men :","u":"https://myntr.it/PmG8b7K"},{"t":"Women :","u":"https://myntr.it/cWvTyP8"},{"t":"Men :","u":"https://myntr.it/NIJbgrD"}]},
