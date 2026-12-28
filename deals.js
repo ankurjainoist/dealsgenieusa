@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135687","t":"Offer Deal #135687","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/I0pMs2m","img":"img/DG135687.jpg"},
 {"id":"DG135685","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Oz4gys3","img":"img/DG135685.jpg"},
 {"id":"DG135684","t":"Offer Deal #135684","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4PmgP4J","img":"img/DG135684.jpg"},
 {"id":"DG135683","t":"Myntra : Upto 70% Off On BIBA Women’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 28","l":"https://myntr.it/iMCURsw"},
