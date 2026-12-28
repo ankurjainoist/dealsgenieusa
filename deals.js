@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135589","t":"Timex Men's Watches at minimum 65% off","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 65% OFF","dt":"Dec 28","l":"https://fktr.in/SVibvWz","img":"img/DG135589.jpg"},
 {"id":"DG135588","t":"Upto 75% Off On MANGO Clothing (Premium Brand)","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 28","l":"https://myntr.it/uGz7miI","items":[{"t":"Women's :","u":"https://myntr.it/uGz7miI"},{"t":"Men's :","u":"https://myntr.it/2InkJrt"},{"t":"Boys :","u":"https://myntr.it/Iv9zSMY"},{"t":"Girls :","u":"https://myntr.it/yKhqx9m"}]},
 {"id":"DG135587","t":"Havells Carlo Instant Water Heater(Geyser) (3 Litre)","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/nlVXM4e","img":"img/DG135587.jpg"},
 {"id":"DG135585","t":"Kwality Choco Flakes 1.2 Kg @255","c":"Deals","e":"🔥","s":"Amazon","p":"₹255","dt":"Dec 28","l":"https://bitli.in/C29sYZ9","img":"img/DG135585.jpg"},
