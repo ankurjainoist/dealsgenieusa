@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135684","t":"Offer Deal #135684","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4PmgP4J","img":"img/DG135684.jpg"},
 {"id":"DG135683","t":"Myntra : Upto 70% Off On BIBA Women’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 28","l":"https://myntr.it/iMCURsw"},
 {"id":"DG135682","t":"Reebok Men's Shoes upto 77% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 28","l":"https://myntr.it/R3xeKtg"},
 {"id":"DG135681","t":"60% off : Himalaya Dark Spot Clearing Turmeric Kit (Pack of 3) | @₹403","c":"Home","e":"🏠","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 28","l":"https://bitli.in/50V4tfn","items":[{"t":"60% off : Himalaya Dark Spot Clearing Turmeric Kit (Pack of 3) | @₹403","p":"₹403","u":"https://bitli.in/50V4tfn"},{"t":"45% off : Brahmins Millets 1 Kg Whole Grains Pack of 500g x 2 @₹175","p":"₹175","u":"https://bitli.in/fv8VWqL"},{"t":"60% off : RR Signature FLAREX Halogen Room Heater 1200 Watt @₹1,949","p":"₹1,949","u":"https://bitli.in/qIq5URQ"}],"img":"img/DG135681.jpg"},
