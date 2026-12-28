@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135618","t":"Loot : Beastlife Protein, 500g @699.","c":"Grocery","e":"🛒","s":"Amazon","p":"₹699","dt":"Dec 28","l":"https://bitli.in/nNyLxOV","img":"img/DG135618.jpg"},
 {"id":"DG135616","t":"Lifelong 750W Sandwich Maker @ ₹899","c":"Deals","e":"🔥","s":"Amazon","p":"₹899","dt":"Dec 28","l":"https://bitli.in/TieYafP","img":"img/DG135616.jpg"},
 {"id":"DG135615","t":"Kratos Pop Ear Buds Wireless @ ₹499","c":"Deals","e":"🔥","s":"Amazon","p":"₹499","dt":"Dec 28","l":"https://bitli.in/Zin0MEi","img":"img/DG135615.jpg"},
 {"id":"DG135614","t":"Set of 3 Milton Casserole @ ₹697","c":"Deals","e":"🔥","s":"Amazon","p":"₹697","dt":"Dec 28","l":"https://bitli.in/8s6Dn8D","img":"img/DG135614.jpg"},
