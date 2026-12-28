@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135677","t":"1090 loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/sLx5pTi","img":"img/DG135677.jpg"},
 {"id":"DG135675","t":"Himalaya Dark Spot Clearing Turmeric Skin Care Combo @322.","c":"Deals","e":"🔥","s":"Myntra","p":"₹322","dt":"Dec 28","l":"https://myntr.it/3aCpT63"},
 {"id":"DG135674","t":"Upto 77% Off On Smart & Handsome Beauty Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 28","l":"https://myntr.it/eNi563f"},
 {"id":"DG135673","t":"Loot 1926","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/JqbOsyd","img":"img/DG135673.jpg"},
