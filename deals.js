@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135670","t":"ADIDAS clothing Up to 66% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 66% OFF","dt":"Dec 28","l":"https://myntr.it/Ewqe6bz","items":[{"t":"Men :","u":"https://myntr.it/Ewqe6bz"},{"t":"Women :","u":"https://myntr.it/8pN5wxH"}]},
 {"id":"DG135669","t":"Kook N Keech Polo Collar Pure Cotton T-shirt @152","c":"Fashion","e":"👗","s":"Myntra","p":"₹152","dt":"Dec 28","l":"https://myntr.it/8Z5bmn1"},
 {"id":"DG135668","t":"PUMA Men Melanite Sneaker","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/33ocIAv","img":"img/DG135668.jpg"},
 {"id":"DG135667","t":"Snitch men's clothing Up to 78% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 28","l":"https://myntr.it/B68dzxs"},
