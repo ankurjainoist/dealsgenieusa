@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135634","t":"Hamara mall loot @ ₹59 + free delivery","c":"Deals","e":"🔥","s":"Offer","p":"₹59","dt":"Dec 28","l":"https://bitli.in/m6hFqLo","img":"img/DG135634.jpg"},
 {"id":"DG135633","t":"Crompton Arno Neo Instant Water Heater (5.9 Litre) at ₹4032","c":"Home","e":"🏠","s":"Amazon","p":"₹4,032","dt":"Dec 28","l":"https://bitli.in/u651pt7","img":"img/DG135633.jpg"},
 {"id":"DG135632","t":"Thickened Pet Hair Removal Glove @ ₹89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","n":"Apply 5% coupon","dt":"Dec 28","l":"https://bitli.in/zKu5YOx","img":"img/DG135632.jpg"},
 {"id":"DG135630","t":"Himalaya Sun Protect+ Ultra Light Sunscreen (30g) @122","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/C4BRuJM","items":[{"t":"Himalaya Sun Protect+ Ultra Light Sunscreen (30g) @122","p":"₹122","u":"https://bitli.in/C4BRuJM"},{"t":"Amazon Brand - Solimo Plastic Storage Jar & Container Set","u":"https://bitli.in/w7sYy2d"},{"t":"Philips 15W Motion Sensor LED Bulb (Pack of 10)","u":"https://bitli.in/A6yLdqQ"}],"img":"img/DG135630.jpg"},
