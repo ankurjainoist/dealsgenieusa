@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135566","t":"GRAB ₹104","c":"Deals","e":"🔥","s":"Amazon","p":"₹104","dt":"Dec 28","l":"https://bitli.in/1kVJJoa","img":"img/DG135566.jpg"},
 {"id":"DG135565","t":"3,281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Q5rNtY7","img":"img/DG135565.jpg"},
 {"id":"DG135563","t":"Myntra : Upto 85% Off : Van Heusen Women's Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/L29ft3i"},
 {"id":"DG135561","t":"Myntra Loot : Upto 85% Off On Van Heusen Womens Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/Khmu4d7"},
