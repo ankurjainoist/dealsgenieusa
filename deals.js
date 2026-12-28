@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135590","t":"Upto 90% Off On House Of Pataudi Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/J1JM32G","items":[{"t":"Women :","u":"https://myntr.it/J1JM32G"},{"t":"Men :","u":"https://myntr.it/TrEnqE2"},{"t":"Men :","u":"https://myntr.it/FWspoqG"}]},
 {"id":"DG135589","t":"Timex Men's Watches at minimum 65% off","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 65% OFF","dt":"Dec 28","l":"https://fktr.in/SVibvWz","img":"img/DG135589.jpg"},
 {"id":"DG135588","t":"Upto 75% Off On MANGO Clothing (Premium Brand)","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 28","l":"https://myntr.it/uGz7miI","items":[{"t":"Women's :","u":"https://myntr.it/uGz7miI"},{"t":"Men's :","u":"https://myntr.it/2InkJrt"},{"t":"Boys :","u":"https://myntr.it/Iv9zSMY"},{"t":"Girls :","u":"https://myntr.it/yKhqx9m"}]},
 {"id":"DG135587","t":"Havells Carlo Instant Water Heater(Geyser) (3 Litre)","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/nlVXM4e","img":"img/DG135587.jpg"},
