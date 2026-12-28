@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135795","t":"Casio Solar Watch at 3401","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/lEMnhki"},
 {"id":"DG135794","t":"Myntra : 90% Off On Women Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 29","l":"https://myntr.it/XQR6JI7"},
 {"id":"DG135793","t":"Highlander Shirts min 80% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/EPlp2U6","items":[{"t":"Highlander Shirts min 80% off","u":"https://myntr.it/EPlp2U6"},{"t":"Zouk Handbags upto 80% off","u":"https://myntr.it/Q9xqde7"}]},
 {"id":"DG135792","t":"Kitchen Towels - 12 Pcs at ₹145","c":"Deals","e":"🔥","s":"Flipkart","p":"₹145","dt":"Dec 29","l":"https://fktr.in/jPobUFX","img":"img/DG135792.jpg"},
