@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135635","t":"Treo By Milton Opalware Dinner Set Of 6 @343","c":"Travel","e":"🎁","s":"Amazon","p":"₹343","dt":"Dec 28","l":"https://bitli.in/AyYQ1HF","img":"img/DG135635.jpg"},
 {"id":"DG135634","t":"Hamara mall loot @ ₹59 + free delivery","c":"Deals","e":"🔥","s":"Offer","p":"₹59","dt":"Dec 28","l":"https://bitli.in/m6hFqLo","img":"img/DG135634.jpg"},
 {"id":"DG135633","t":"Crompton Arno Neo Instant Water Heater (5.9 Litre) at ₹4032","c":"Home","e":"🏠","s":"Amazon","p":"₹4,032","dt":"Dec 28","l":"https://bitli.in/u651pt7","img":"img/DG135633.jpg"},
 {"id":"DG135632","t":"Thickened Pet Hair Removal Glove @ ₹89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","n":"Apply 5% coupon","dt":"Dec 28","l":"https://bitli.in/zKu5YOx","img":"img/DG135632.jpg"},
