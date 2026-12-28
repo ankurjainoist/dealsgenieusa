@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135746","t":"59% Off : Lakme 9to5 Matte Lipstick, 5.3ml @329.","c":"Beauty","e":"💄","s":"Amazon","p":"₹329","m":"₹802","d":"Up to 59% OFF","dt":"Dec 28","l":"https://bitli.in/RFqO98k","img":"img/DG135746.jpg"},
 {"id":"DG135745","t":"Loot @61","c":"Deals","e":"🔥","s":"Amazon","p":"₹61","dt":"Dec 28","l":"https://bitli.in/9r9LAr7","img":"img/DG135745.jpg"},
 {"id":"DG135744","t":"Offer Deal #135744","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/nzcWnDA","items":[{"t":"225 :","u":"https://bitli.in/nzcWnDA"},{"t":"275 :","u":"https://bitli.in/Yd5aqpY"}],"img":"img/DG135744.jpg"},
 {"id":"DG135743","t":"Casio Baby G Watch","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/6r28yy7"},
