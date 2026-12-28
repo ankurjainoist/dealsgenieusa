@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135543","t":"Smartwatch From Rs.936","c":"Electronics","e":"🔌","s":"Amazon","p":"₹936","dt":"Dec 28","l":"https://bitli.in/Ejxt7W7","img":"img/DG135543.jpg"},
 {"id":"DG135542","t":"Upto 90% Off On Men’s Kurta & Sets","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 90% OFF","dt":"Dec 28","l":"https://bitli.in/ceQInfo","items":[{"t":"Upto 90% Off On Men’s Kurta & Sets","u":"https://bitli.in/ceQInfo"},{"t":"Kurta Sets :","u":"https://bitli.in/Jjq69e4"},{"t":"Kurta :","u":"https://bitli.in/ZIyQQYS"}],"img":"img/DG135542.jpg"},
 {"id":"DG135541","t":"oadster Winter Jacket Starts @383","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/rHJDj7k","items":[{"t":"Men’s :","u":"https://myntr.it/rHJDj7k"},{"t":"Women’s :","u":"https://myntr.it/TV2MjXn"}]},
 {"id":"DG135539","t":"Myntra Loot : Sweatshirts Starts @ 188","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/dds5duY","items":[{"t":"Women :","u":"https://myntr.it/dds5duY"},{"t":"Men :","u":"https://myntr.it/dEg5k8b"},{"t":"Women :","u":"https://myntr.it/VUrhdwt"},{"t":"Men :","u":"https://myntr.it/WspfDUQ"}]},
