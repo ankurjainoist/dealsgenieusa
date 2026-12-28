@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135668","t":"PUMA Men Melanite Sneaker","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/33ocIAv","img":"img/DG135668.jpg"},
 {"id":"DG135667","t":"Snitch men's clothing Up to 78% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 28","l":"https://myntr.it/B68dzxs"},
 {"id":"DG135666","t":"Global Desi Women’s Clothing Upto 72% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 28","l":"https://myntr.it/5T4Qx3l"},
 {"id":"DG135665","t":"Nayasa Lunchbox @73.","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/uxYbZSY","items":[{"t":"Nayasa Lunchbox @73.","p":"₹73","u":"https://bitli.in/uxYbZSY"},{"t":"View Offer","u":"https://bitli.in/lm6iO1M"}],"img":"img/DG135665.jpg"},
