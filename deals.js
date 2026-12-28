@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135767","t":"Adidas Originals Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/vn1zcFu"},
 {"id":"DG135766","t":"SignoraWare Dinner Set, 23Pcs @712","c":"Travel","e":"🎁","s":"Amazon","p":"₹712","dt":"Dec 28","l":"https://bitli.in/VDEn9GQ","img":"img/DG135766.jpg"},
 {"id":"DG135765","t":"SignoraWare Plastic Square Dinner Set of 23 Pcs @712.","c":"Travel","e":"🎁","s":"Amazon","p":"₹712","dt":"Dec 28","l":"https://bitli.in/0HyyZe7","img":"img/DG135765.jpg"},
 {"id":"DG135763","t":"Bombay Dyeing King Size Bedsheet Set (pack of 5) at 4199","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/e8ceEnf","img":"img/DG135763.jpg"},
