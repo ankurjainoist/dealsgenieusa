@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135612","t":"Story@home Carpets Upto 65% Off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 65% OFF","dt":"Dec 28","l":"https://myntr.it/Ju6yKFN"},
 {"id":"DG135611","t":"Offer Deal #135611","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/jTC1z3h","img":"img/DG135611.jpg"},
 {"id":"DG135610","t":"Offer Deal #135610","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gmyK4qX","img":"img/DG135610.jpg"},
 {"id":"DG135609","t":"Apply ₹1283 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,283","n":"Apply ₹1283 Off Coupon","dt":"Dec 28","l":"https://bitli.in/o1G6pa1","img":"img/DG135609.jpg"},
