@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135639","t":"Banana Club Black Shirt @599","c":"Fashion","e":"👗","s":"Myntra","p":"₹599","dt":"Dec 28","l":"https://myntr.it/68MBryr"},
 {"id":"DG135635","t":"Treo By Milton Opalware Dinner Set Of 6 @343","c":"Travel","e":"🎁","s":"Amazon","p":"₹343","dt":"Dec 28","l":"https://bitli.in/AyYQ1HF","img":"img/DG135635.jpg"},
 {"id":"DG135634","t":"Hamara mall loot @ ₹59 + free delivery","c":"Deals","e":"🔥","s":"Offer","p":"₹59","dt":"Dec 28","l":"https://bitli.in/m6hFqLo","img":"img/DG135634.jpg"},
 {"id":"DG135633","t":"Crompton Arno Neo Instant Water Heater (5.9 Litre) at ₹4032","c":"Home","e":"🏠","s":"Amazon","p":"₹4,032","dt":"Dec 28","l":"https://bitli.in/u651pt7","img":"img/DG135633.jpg"},
