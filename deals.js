@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135555","t":"Big Loot 3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/j3BRh4b","img":"img/DG135555.jpg"},
 {"id":"DG135554","t":"3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/NsGupcX","img":"img/DG135554.jpg"},
 {"id":"DG135553","t":"Borosil KLIP-N-STORE Square Containers @467.","c":"Deals","e":"🔥","s":"Amazon","p":"₹467","dt":"Dec 28","l":"https://bitli.in/m8n7Y8q","img":"img/DG135553.jpg"},
 {"id":"DG135552","t":"3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/fRhp9jP","img":"img/DG135552.jpg"},
