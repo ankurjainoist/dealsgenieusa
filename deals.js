@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135563","t":"Myntra : Upto 85% Off : Van Heusen Women's Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/L29ft3i"},
 {"id":"DG135561","t":"Myntra Loot : Upto 85% Off On Van Heusen Womens Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/Khmu4d7"},
 {"id":"DG135560","t":"53% Off : Head & Shoulders 7 in1 Benefits Anti-dandruff Shampoo - 72ml @37.","c":"Beauty","e":"💄","s":"Myntra","p":"₹7","m":"₹15","d":"Up to 53% OFF","dt":"Dec 28","l":"https://myntr.it/1qIlzK5"},
 {"id":"DG135558","t":"United Colors of Benetton Set Of 3 Bottles @395","c":"Deals","e":"🔥","s":"Myntra","p":"₹395","dt":"Dec 28","l":"https://myntr.it/2H1SoA1"},
