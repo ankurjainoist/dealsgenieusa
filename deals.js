@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135728","t":"Eye Washer Cups @ ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 28","l":"https://bitli.in/J2tV4GQ","img":"img/DG135728.jpg"},
 {"id":"DG135727","t":"900g Jaggery Peanut Butter @₹199","c":"Grocery","e":"🛒","s":"Amazon","p":"₹199","dt":"Dec 28","l":"https://bitli.in/DE8yzNs","img":"img/DG135727.jpg"},
 {"id":"DG135726","t":"Myntra New","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/pvkHK34"},
 {"id":"DG135725","t":"Safari Genius Alley Set of 3","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/c2M8DIB","img":"img/DG135725.jpg"},
