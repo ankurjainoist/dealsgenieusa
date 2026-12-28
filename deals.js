@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135705","t":"Stainless Steel Bottle","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/mdln2ql","items":[{"t":"₹146 :","p":"₹146","u":"https://bitli.in/mdln2ql"},{"t":"₹186 :","p":"₹186","u":"https://bitli.in/3u38vbw"}],"img":"img/DG135705.jpg"},
 {"id":"DG135704","t":"Myntra : Upto 85% on Moda Rapido Women's Kurtas","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/tkczo05"},
 {"id":"DG135703","t":"Upto 66% Off : ADIDAS clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 66% OFF","dt":"Dec 28","l":"https://myntr.it/z0iCzru","items":[{"t":"Men :","u":"https://myntr.it/z0iCzru"},{"t":"Women :","u":"https://myntr.it/rEIPgsp"}]},
 {"id":"DG135702","t":"Offer Deal #135702","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4s5bsqN","img":"img/DG135702.jpg"},
