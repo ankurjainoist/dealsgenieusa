@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135601","t":"Flipkart Loot : Upto 85% Off On Branded Shoe (Limited Stock).","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 85% OFF","dt":"Dec 28","l":"https://fktr.in/eQHmfi9","items":[{"t":"Puma :","u":"https://fktr.in/beodqdk"},{"t":"Adidas :","u":"https://fktr.in/dZb3g9J"},{"t":"Reebok :","u":"https://fktr.in/1F41oz5"},{"t":"Campus :","u":"https://fktr.in/R2j49Mf"},{"t":"Redtape :","u":"https://fktr.in/0Or1Gdx"},{"t":"Ducati :","u":"https://fktr.in/S9PH8Sq"},{"t":"Crocs :","u":"https://fktr.in/0Vlot1S"}],"img":"img/DG135601.jpg"},
 {"id":"DG135599","t":"Myntra Loot On Trolleys","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/S5fS1d0","items":[{"t":"Wrogn -","u":"https://myntr.it/S5fS1d0"},{"t":"Roadster -","u":"https://myntr.it/89gq8rj"}]},
 {"id":"DG135598","t":"Upto 80% Off On Gas Clothing For Men's","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 80% OFF","dt":"Dec 28","l":"https://ajiio.in/iV1ndZp","img":"img/DG135598.jpg"},
 {"id":"DG135597","t":"Mouse ₹89","c":"Electronics","e":"🔌","s":"Amazon","p":"₹89","dt":"Dec 28","l":"https://bitli.in/QJL4arC","img":"img/DG135597.jpg"},
