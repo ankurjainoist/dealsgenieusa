@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135609","t":"Apply ₹1283 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,283","n":"Apply ₹1283 Off Coupon","dt":"Dec 28","l":"https://bitli.in/o1G6pa1","img":"img/DG135609.jpg"},
 {"id":"DG135607","t":"Upto 75% Off On Puma Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 75% OFF","dt":"Dec 28","l":"https://ajiio.in/hofWmg9","items":[{"t":"Men's :","u":"https://ajiio.in/hofWmg9"},{"t":"Women's :","u":"https://ajiio.in/HxY8F3X"}],"img":"img/DG135607.jpg"},
 {"id":"DG135606","t":"67% Off : Layer'r Shot Body Spray 120ml Pack Of 2 @164.","c":"Deals","e":"🔥","s":"Amazon","p":"₹164","m":"₹497","d":"Up to 67% OFF","dt":"Dec 28","l":"https://bitli.in/gfms1pB","img":"img/DG135606.jpg"},
 {"id":"DG135605","t":"Upto 85% Off On Branded Shoe (Limited Stock).","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 85% OFF","dt":"Dec 28","l":"https://fktr.in/pH6N7gr","items":[{"t":"Puma :","u":"https://fktr.in/73Gqa6O"},{"t":"Adidas :","u":"https://fktr.in/AzqdTpr"},{"t":"Reebok :","u":"https://fktr.in/X4S1M0D"},{"t":"Campus :","u":"https://fktr.in/T2QiPH3"},{"t":"Redtape :","u":"https://fktr.in/XwQHe5j"},{"t":"Ducati :","u":"https://fktr.in/YfoeWXB"},{"t":"Crocs :","u":"https://fktr.in/DtvcD3b"}],"img":"img/DG135605.jpg"},
