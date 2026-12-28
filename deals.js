@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135711","t":"Myntra Loot : Extra 60% Off On Adidas Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/c8hJ73z"},
 {"id":"DG135710","t":"Offer Deal #135710","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/njTIl6x","img":"img/DG135710.jpg"},
 {"id":"DG135709","t":"Killer Men Brass Dial & Straps Analogue Watch @496","c":"Electronics","e":"🔌","s":"Myntra","p":"₹496","dt":"Dec 28","l":"https://myntr.it/P20wTlt"},
 {"id":"DG135707","t":"Highlander Puffer Jacket @637","c":"Fashion","e":"👗","s":"Myntra","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 28","l":"https://myntr.it/iHQETg9","items":[{"t":"Highlander Puffer Jacket @637","p":"₹637","u":"https://myntr.it/iHQETg9"},{"t":"More :","u":"https://myntr.it/A1p1kBL"}]},
