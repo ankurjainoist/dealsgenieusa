@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135614","t":"Set of 3 Milton Casserole @ ₹697","c":"Deals","e":"🔥","s":"Amazon","p":"₹697","dt":"Dec 28","l":"https://bitli.in/8s6Dn8D","img":"img/DG135614.jpg"},
 {"id":"DG135613","t":"Myntra : Paragon Footwears Starts @112.","c":"Deals","e":"🔥","s":"Myntra","p":"₹112","dt":"Dec 28","l":"https://myntr.it/ZS5dzsj"},
 {"id":"DG135612","t":"Story@home Carpets Upto 65% Off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 65% OFF","dt":"Dec 28","l":"https://myntr.it/Ju6yKFN"},
 {"id":"DG135611","t":"Offer Deal #135611","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/jTC1z3h","img":"img/DG135611.jpg"},
