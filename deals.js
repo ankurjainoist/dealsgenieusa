@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135650","t":"fREE Loot","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 250 Coupon","dt":"Dec 28","l":"https://bitli.in/494nW7Z","img":"img/DG135650.jpg"},
 {"id":"DG135649","t":"100% SuperCoin Back on Sonata Watches","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 28","l":"https://fktr.in/xeZK9YN","items":[{"t":"100% SuperCoin Back on Sonata Watches","u":"https://fktr.in/xeZK9YN"},{"t":"View Offer","u":"https://fktr.in/m9k6syz"},{"t":"View Offer","u":"https://fktr.in/u4dcPxp"}],"img":"img/DG135649.jpg"},
 {"id":"DG135647","t":"Upto 90% Off : HERE&NOW women's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/33IRgkT"},
 {"id":"DG135645","t":"MILTON Marine Stainless Steel Bottle, 880ml @193.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹193","dt":"Dec 28","l":"https://bitli.in/HyMIUd5","img":"img/DG135645.jpg"},
