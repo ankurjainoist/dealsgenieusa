@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135736","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/ERqUxou","img":"img/DG135736.jpg"},
 {"id":"DG135734","t":"Offer Deal #135734","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/I0s07Je","img":"img/DG135734.jpg"},
 {"id":"DG135733","t":"Offer Deal #135733","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/J7AiszP","img":"img/DG135733.jpg"},
 {"id":"DG135732","t":"Portronics 22.5W Dual Port Charger at ₹279","c":"Electronics","e":"🔌","s":"Amazon","p":"₹279","dt":"Dec 28","l":"https://bitli.in/6T3f0bV","img":"img/DG135732.jpg"},
