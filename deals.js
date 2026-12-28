@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135730","t":"Streax Hair Colour Highlight Kit (Pack of 1) @209","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/mbHIbhy","items":[{"t":"Streax Hair Colour Highlight Kit (Pack of 1) @209","p":"₹209","u":"https://bitli.in/mbHIbhy"},{"t":"Streax Gel Hair Colour for Women & Men, Dark Brown 3, (150ml) @151","p":"₹151","u":"https://bitli.in/O8VS9Fl"},{"t":"Parachute Advansed Protein Conditioner (170ml) @169","p":"₹169","u":"https://bitli.in/Re1kENt"}],"img":"img/DG135730.jpg"},
 {"id":"DG135729","t":"Loot 249","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/qqN97kN","img":"img/DG135729.jpg"},
 {"id":"DG135728","t":"Eye Washer Cups @ ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 28","l":"https://bitli.in/J2tV4GQ","img":"img/DG135728.jpg"},
 {"id":"DG135727","t":"900g Jaggery Peanut Butter @₹199","c":"Grocery","e":"🛒","s":"Amazon","p":"₹199","dt":"Dec 28","l":"https://bitli.in/DE8yzNs","img":"img/DG135727.jpg"},
