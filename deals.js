@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135551","t":"1500 ml","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/dHFt4BF","img":"img/DG135551.jpg"},
 {"id":"DG135550","t":"Dabur Fem Handwash 1.5Ltr @106","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Dec 28","l":"https://bitli.in/4JejpTo","img":"img/DG135550.jpg"},
 {"id":"DG135548","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4gaf3dz","img":"img/DG135548.jpg"},
 {"id":"DG135547","t":"Offer Deal #135547","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/rr6icHC","img":"img/DG135547.jpg"},
