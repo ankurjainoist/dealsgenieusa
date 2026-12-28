@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135797","t":"Min.70% Off - Liberty Men's Footwear","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 70% OFF","dt":"Dec 29","l":"https://fktr.in/NPr8G3J","img":"img/DG135797.jpg"},
 {"id":"DG135796","t":"Myntra Loot : Upto 90% Off On Highlander Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 29","l":"https://myntr.it/r2tEYox","items":[{"t":"Myntra Loot : Upto 90% Off On Highlander Clothing.","u":"https://myntr.it/r2tEYox"},{"t":"Sweatshirts :","u":"https://myntr.it/zha7gd1"},{"t":"Sweaters :","u":"https://myntr.it/8UXgolC"},{"t":"Jackets :","u":"https://myntr.it/vn2QjdS"},{"t":"Shackets :","u":"https://myntr.it/N6PAi3A"},{"t":"Shirts","u":"https://myntr.it/YhfcxzR"},{"t":"Tshirts","u":"https://myntr.it/9I3FOjB"}]},
 {"id":"DG135795","t":"Casio Solar Watch at 3401","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/lEMnhki"},
 {"id":"DG135794","t":"Myntra : 90% Off On Women Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 29","l":"https://myntr.it/XQR6JI7"},
