@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135745","t":"Loot @61","c":"Deals","e":"🔥","s":"Amazon","p":"₹61","dt":"Dec 28","l":"https://bitli.in/9r9LAr7","img":"img/DG135745.jpg"},
 {"id":"DG135744","t":"Offer Deal #135744","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/nzcWnDA","items":[{"t":"225 :","u":"https://bitli.in/nzcWnDA"},{"t":"275 :","u":"https://bitli.in/Yd5aqpY"}],"img":"img/DG135744.jpg"},
 {"id":"DG135743","t":"Casio Baby G Watch","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/6r28yy7"},
 {"id":"DG135742","t":"Offer Deal #135742","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gGT7Fbw","img":"img/DG135742.jpg"},
