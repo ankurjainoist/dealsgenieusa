@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135716","t":"Himalaya Dark Spot Clearing Turmeric Skin Care Combo @352.","c":"Deals","e":"🔥","s":"Myntra","p":"₹352","dt":"Dec 28","l":"https://myntr.it/Pan8lzd"},
 {"id":"DG135715","t":"Myntra : Extra 60% Off On Adidas Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/CTJirWi"},
 {"id":"DG135713","t":"Myntra Adidas Loot – Extra 60% OFF!","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","cp":"CODES","n":"Apply Coupon: CODES","dt":"Dec 28","l":"https://myntr.it/a1fM8He"},
 {"id":"DG135711","t":"Myntra Loot : Extra 60% Off On Adidas Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/c8hJ73z"},
