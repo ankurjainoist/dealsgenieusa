@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135762","t":"Samsung Q80BAKL 138 cm (55 inch) QLED Ultra HD (4K) Smart Tizen TV","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 28","l":"https://fktr.in/pIxNe5n","img":"img/DG135762.jpg"},
 {"id":"DG135761","t":"TCL T6D 138.71 cm (55 inch) QLED Ultra HD (4K) Smart Google TV 2026 Edition @29,549","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹29,549","dt":"Dec 28","l":"https://fktr.in/H0Gb3gM","img":"img/DG135761.jpg"},
 {"id":"DG135759","t":"Myntra : Upto 60% Branded Grooming Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/kEer44C","items":[{"t":"FILA :","u":"https://myntr.it/kEer44C"},{"t":"HE :","u":"https://myntr.it/38ku7Jw"},{"t":"Denver :","u":"https://myntr.it/jZHuNT8"},{"t":"Police :","u":"https://myntr.it/alh8xVI"},{"t":"Brut :","u":"https://myntr.it/rs5wHip"}]},
 {"id":"DG135757","t":"Upto 67% Off + Extra 20% Off On PUMA Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 67% OFF","dt":"Dec 28","l":"https://myntr.it/gzc0Ix9","items":[{"t":"Men :","u":"https://myntr.it/gzc0Ix9"},{"t":"Women :","u":"https://myntr.it/8gJskb7"}]},
