@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135724","t":"Offer Deal #135724","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/1Ve5fX4","img":"img/DG135724.jpg"},
 {"id":"DG135723","t":"Fast 169","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/0A1E6du","img":"img/DG135723.jpg"},
 {"id":"DG135722","t":"4199","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/g0bFeKi","img":"img/DG135722.jpg"},
 {"id":"DG135720","t":"Myntra New","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/3myGI6B"},
