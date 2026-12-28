@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135642","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/A0cg49r"},
 {"id":"DG135641","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/uQmX4Ec"},
 {"id":"DG135640","t":"Upto 89% Off On Clovia Women’s Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 89% OFF","dt":"Dec 28","l":"https://bitli.in/7LUBxiw","items":[{"t":"Innerwear :","u":"https://bitli.in/7LUBxiw"},{"t":"Pyjama Set :","u":"https://bitli.in/YcfTucp"},{"t":"Nightwear :","u":"https://bitli.in/TiQepIs"}],"img":"img/DG135640.jpg"},
 {"id":"DG135639","t":"Banana Club Black Shirt @599","c":"Fashion","e":"👗","s":"Myntra","p":"₹599","dt":"Dec 28","l":"https://myntr.it/68MBryr"},
