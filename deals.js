@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135691","t":"Solimo Plastic Storage Containers Set Of 12 (250ml Each) @289.","c":"Deals","e":"🔥","s":"Amazon","p":"₹289","dt":"Dec 28","l":"https://bitli.in/pwJKFgj","img":"img/DG135691.jpg"},
 {"id":"DG135690","t":"Offer Deal #135690","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/KxIjxmQ","img":"img/DG135690.jpg"},
 {"id":"DG135687","t":"Offer Deal #135687","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/I0pMs2m","img":"img/DG135687.jpg"},
 {"id":"DG135685","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Oz4gys3","img":"img/DG135685.jpg"},
