@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135685","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Oz4gys3","img":"img/DG135685.jpg"},
 {"id":"DG135684","t":"Offer Deal #135684","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4PmgP4J","img":"img/DG135684.jpg"},
 {"id":"DG135683","t":"Myntra : Upto 70% Off On BIBA Women’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 28","l":"https://myntr.it/iMCURsw"},
 {"id":"DG135682","t":"Reebok Men's Shoes upto 77% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 28","l":"https://myntr.it/R3xeKtg"},
