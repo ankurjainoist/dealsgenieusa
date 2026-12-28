@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135630","t":"Himalaya Sun Protect+ Ultra Light Sunscreen (30g) @122","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/C4BRuJM","items":[{"t":"Himalaya Sun Protect+ Ultra Light Sunscreen (30g) @122","p":"₹122","u":"https://bitli.in/C4BRuJM"},{"t":"Amazon Brand - Solimo Plastic Storage Jar & Container Set","u":"https://bitli.in/w7sYy2d"},{"t":"Philips 15W Motion Sensor LED Bulb (Pack of 10)","u":"https://bitli.in/A6yLdqQ"}],"img":"img/DG135630.jpg"},
 {"id":"DG135629","t":"Rope Hanging Shelves at ₹169","c":"Deals","e":"🔥","s":"Amazon","p":"₹169","dt":"Dec 28","l":"https://bitli.in/ezKRsAF","img":"img/DG135629.jpg"},
 {"id":"DG135624","t":"GRAB @₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 28","l":"https://bitli.in/5Yl1TlG","img":"img/DG135624.jpg"},
 {"id":"DG135621","t":"APPLIANCES BEST OF 2026","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/c2V8ubL","items":[{"t":"🏻","u":"https://bitli.in/c2V8ubL"},{"t":"🏻","u":"https://bitli.in/7hJRqBy"},{"t":"🏻","u":"https://bitli.in/2r440tm"},{"t":"🏻","u":"https://bitli.in/4XfJUwZ"},{"t":"🏻","u":"https://bitli.in/RnuAmY7"},{"t":"🏻","u":"https://bitli.in/17OXwg6"},{"t":"🏻","u":"https://bitli.in/qhoIO4x"}],"img":"img/DG135621.jpg"},
