@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135546","t":"Offer Deal #135546","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/1ZrPGPH","img":"img/DG135546.jpg"},
 {"id":"DG135545","t":"Offer Deal #135545","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/A0hWtdG","img":"img/DG135545.jpg"},
 {"id":"DG135543","t":"Smartwatch From Rs.936","c":"Electronics","e":"🔌","s":"Amazon","p":"₹936","dt":"Dec 28","l":"https://bitli.in/Ejxt7W7","img":"img/DG135543.jpg"},
 {"id":"DG135542","t":"Upto 90% Off On Men’s Kurta & Sets","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 90% OFF","dt":"Dec 28","l":"https://bitli.in/ceQInfo","items":[{"t":"Upto 90% Off On Men’s Kurta & Sets","u":"https://bitli.in/ceQInfo"},{"t":"Kurta Sets :","u":"https://bitli.in/Jjq69e4"},{"t":"Kurta :","u":"https://bitli.in/ZIyQQYS"}],"img":"img/DG135542.jpg"},
