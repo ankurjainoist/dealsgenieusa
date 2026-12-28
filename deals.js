@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135592","t":"Offer Deal #135592","c":"Deals","e":"🔥","s":"Amazon","p":"₹5","dt":"Dec 28","l":"https://bitli.in/Lzgzr1B","img":"img/DG135592.jpg"},
 {"id":"DG135591","t":"PHILIPS StellarBright 12W LED Bulb (Pack Of 2) @131.","c":"Home","e":"🏠","s":"Amazon","p":"₹131","dt":"Dec 28","l":"https://bitli.in/8V9a7E4","img":"img/DG135591.jpg"},
 {"id":"DG135590","t":"Upto 90% Off On House Of Pataudi Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/J1JM32G","items":[{"t":"Women :","u":"https://myntr.it/J1JM32G"},{"t":"Men :","u":"https://myntr.it/TrEnqE2"},{"t":"Men :","u":"https://myntr.it/FWspoqG"}]},
 {"id":"DG135589","t":"Timex Men's Watches at minimum 65% off","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 65% OFF","dt":"Dec 28","l":"https://fktr.in/SVibvWz","img":"img/DG135589.jpg"},
