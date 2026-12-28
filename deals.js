@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135805","t":"Offer Deal #135805","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fSrjGP3","img":"img/DG135805.jpg"},
 {"id":"DG135804","t":"Portronics Vader 2.0 Wired Gaming Mouse with 7 Programmable Button Control, Adju...","c":"Electronics","e":"🔌","s":"Amazon","p":"₹444","m":"₹1,480","d":"Up to 70% OFF","dt":"Dec 29","l":"https://bitli.in/nwYbAKN","img":"img/DG135804.jpg"},
 {"id":"DG135802","t":"Offer Deal #135802","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/efY6ld8","img":"img/DG135802.jpg"},
 {"id":"DG135799","t":"Loot @61","c":"Deals","e":"🔥","s":"Amazon","p":"₹61","dt":"Dec 29","l":"https://bitli.in/Jg9x4cg","img":"img/DG135799.jpg"},
