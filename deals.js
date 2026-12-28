@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135719","t":"Larah by BOROSIL 200 ml Opalware Kulhad Cup Set of 6 @315.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹315","dt":"Dec 28","l":"https://bitli.in/aJA8i1N","img":"img/DG135719.jpg"},
 {"id":"DG135718","t":"Offer Deal #135718","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/i6Re3u5","img":"img/DG135718.jpg"},
 {"id":"DG135717","t":"Myntra : Upto 90% off : Winter Jacket","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 28","l":"https://myntr.it/Xnggx8k","items":[{"t":"MEN'S :","u":"https://myntr.it/Xnggx8k"},{"t":"WOMEN'S :","u":"https://myntr.it/E6Wy0P1"}]},
 {"id":"DG135716","t":"Himalaya Dark Spot Clearing Turmeric Skin Care Combo @352.","c":"Deals","e":"🔥","s":"Myntra","p":"₹352","dt":"Dec 28","l":"https://myntr.it/Pan8lzd"},
