@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135808","t":"Offer Deal #135808","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ysYQns8","img":"img/DG135808.jpg"},
 {"id":"DG135807","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/8cRaTGO","img":"img/DG135807.jpg"},
 {"id":"DG135806","t":"Offer Deal #135806","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ij2UY1Q","img":"img/DG135806.jpg"},
 {"id":"DG135805","t":"Offer Deal #135805","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fSrjGP3","img":"img/DG135805.jpg"},
