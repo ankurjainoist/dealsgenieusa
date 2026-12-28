@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135769","t":"Puma Cliff Sneakers Quarry-White @983.","c":"Deals","e":"🔥","s":"Amazon","p":"₹983","dt":"Dec 29","l":"https://bitli.in/vS05F0X","img":"img/DG135769.jpg"},
 {"id":"DG135768","t":"Upto 60% Branded Grooming Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 29","l":"https://myntr.it/oO5dQdK","items":[{"t":"FILA :","u":"https://myntr.it/oO5dQdK"},{"t":"HE :","u":"https://myntr.it/pY60bgn"},{"t":"Denver :","u":"https://myntr.it/20r3J7h"},{"t":"Police :","u":"https://myntr.it/8SsZZ4I"},{"t":"Brut :","u":"https://myntr.it/mCZycw9"}]},
 {"id":"DG135767","t":"Adidas Originals Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/vn1zcFu"},
 {"id":"DG135766","t":"SignoraWare Dinner Set, 23Pcs @712","c":"Travel","e":"🎁","s":"Amazon","p":"₹712","dt":"Dec 28","l":"https://bitli.in/VDEn9GQ","img":"img/DG135766.jpg"},
