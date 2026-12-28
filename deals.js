@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135742","t":"Offer Deal #135742","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gGT7Fbw","img":"img/DG135742.jpg"},
 {"id":"DG135740","t":"Alarm Clock @₹235/-","c":"Home","e":"🏠","s":"Amazon","p":"₹235","dt":"Dec 28","l":"https://bitli.in/7ExzzgM","img":"img/DG135740.jpg"},
 {"id":"DG135738","t":"Apply ₹259 Off Coupon | USHA 150mm Exhaust Fan @970.","c":"Home","e":"🏠","s":"Amazon","p":"₹259","n":"Apply ₹259 Off Coupon | USHA 150mm Exhaust Fan @970.","dt":"Dec 28","l":"https://bitli.in/PDNf51X","img":"img/DG135738.jpg"},
 {"id":"DG135737","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/rbYpsM4","img":"img/DG135737.jpg"},
