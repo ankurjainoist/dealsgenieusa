@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136029","t":"boAt USB Cable Starts @129.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹129","dt":"Dec 30","l":"https://bitli.in/0I6DleZ","img":"img/DG136029.jpg"},
 {"id":"DG136028","t":"1099","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/KJr87aN","items":[{"t":"1099","u":"https://bitli.in/KJr87aN"},{"t":"2125","u":"https://bitli.in/hOlG3In"}],"img":"img/DG136028.jpg"},
 {"id":"DG136027","t":"Grab @₹229","c":"Deals","e":"🔥","s":"Amazon","p":"₹229","dt":"Dec 30","l":"https://bitli.in/xfCDpgK","img":"img/DG136027.jpg"},
 {"id":"DG136026","t":"Myntra : Boots Starts @405.","c":"Deals","e":"🔥","s":"Myntra","p":"₹405","dt":"Dec 30","l":"https://myntr.it/Kf7XeAT"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134991","t":"Bajaj Downlight 5W LED (Pack Of 2) @236","c":"Home","e":"🏠","s":"Amazon","p":"₹236","dt":"Dec 26","l":"https://bitli.in/akj4LrD","img":"img/DG134991.jpg"},
 {"id":"DG134990","t":"Offer Deal #134990","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/GSB8yt9","img":"img/DG134990.jpg"},
 {"id":"DG134989","t":"Upto 94% Off On SOJANYA Men’s Kurta & Sets.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 94% OFF","dt":"Dec 26","l":"https://bitli.in/0tClZQl","items":[{"t":"Upto 94% Off On SOJANYA Men’s Kurta & Sets.","u":"https://bitli.in/0tClZQl"},{"t":"Kurta Sets :","u":"https://bitli.in/s5z8nmg"},{"t":"Kurta :","u":"https://bitli.in/fPB7ZW1"}],"img":"img/DG134989.jpg"},
-{"id":"DG134988","t":"Offer Deal #134988","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/r6lEQOg","img":"img/DG134988.jpg"},
 ];
