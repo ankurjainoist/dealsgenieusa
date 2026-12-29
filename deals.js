@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135964","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹29","dt":"Dec 29","l":"https://myntr.it/POfU816"},
 {"id":"DG135963","t":"Stripped Trackpants @₹176 + 9 SC","c":"Deals","e":"🔥","s":"Flipkart","p":"₹176","dt":"Dec 29","l":"https://fktr.in/dr1nyi4","img":"img/DG135963.jpg"},
 {"id":"DG135962","t":"Loot : Bathroom Shelves (Pack of 2) at 248.","c":"Deals","e":"🔥","s":"Amazon","n":"*Apply 50% Coupon at Checkout.","dt":"Dec 29","l":"https://bitli.in/uy9YZt6","items":[{"t":"248 :","u":"https://bitli.in/uy9YZt6"},{"t":"248 :","u":"https://bitli.in/Ye3j7dc"}],"img":"img/DG135962.jpg"},
 {"id":"DG135961","t":"Redtape Sneakers @909","c":"Deals","e":"🔥","s":"Flipkart","p":"₹909","dt":"Dec 29","l":"https://fktr.in/U90v4c2","img":"img/DG135961.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134925","t":"Vaseline Care Kissing Tinted Lip Balm Stick 3g 3 @583","c":"Deals","e":"🔥","s":"Amazon","p":"₹583","dt":"Dec 25","l":"https://bitli.in/Wee4qee","img":"img/DG134925.jpg"},
 {"id":"DG134924","t":"76% Off : Head & Shoulders Shampoo 1 Ltr @381.","c":"Beauty","e":"💄","s":"Myntra","p":"₹381","d":"Up to 76% OFF","dt":"Dec 25","l":"https://myntr.it/7k7Mo9h"},
 {"id":"DG134923","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","cp":"FAST","n":"Apply Coupon: FAST","dt":"Dec 25","l":"https://bitli.in/bo9Uroq","img":"img/DG134923.jpg"},
-{"id":"DG134921","t":"Digihaat Loot | Grab","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 25","l":"https://bitli.in/kUWs0T0","items":[{"t":"Dual Sided Mobile Holder/Stand Desktop Universal Hard Plastic Mobile Holder- Rs 49","p":"₹49","u":"https://bitli.in/kUWs0T0"},{"t":"Cable Protector Data Cable - 2 Set Saver Charging Cord Protective Cable Cover- Rs 50","p":"₹50","u":"https://bitli.in/DjIpxp0"},{"t":"Wireless Bluetooth Neckband BT-12 up to 20H Playtime & AI Technology- Rs 125","p":"₹125","u":"https://bitli.in/3Ap7z4K"}],"img":"img/DG134921.jpg"},
 ];
