@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136044","t":"Set Wet Luxury Perfume Gift Set (4x18ml) @199.","c":"Beauty","e":"💄","s":"Amazon","p":"₹199","m":"₹337","d":"Up to 41% OFF","n":"Apply 41% Off Coupon : https://bitli.in/rFRmMkX","dt":"Dec 30","l":"https://bitli.in/rFRmMkX","img":"img/DG136044.jpg"},
 {"id":"DG136043","t":"Cello Plastic Protein Shake Bottle, 700ml @101.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹101","m":"₹144","d":"30% OFF","n":"Apply 30% Off Coupon : https://bitli.in/gLnTnQf","dt":"Dec 30","l":"https://bitli.in/gLnTnQf","img":"img/DG136043.jpg"},
 {"id":"DG136042","t":"Offer Deal #136042","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/EqZcH17","img":"img/DG136042.jpg"},
 {"id":"DG136041","t":"Offer Deal #136041","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/on71568","img":"img/DG136041.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135006","t":"Apply Coupon On Parachute Beauty Products","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/hwlisVI","img":"img/DG135006.jpg"},
 {"id":"DG135005","t":"Flat 70-80% Off On Jack & Jones Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 80% OFF","dt":"Dec 26","l":"https://bitli.in/3O10KMk","img":"img/DG135005.jpg"},
 {"id":"DG135004","t":"Lakme Buy 1 Get 1 Free Offer","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/3NoNdYh","img":"img/DG135004.jpg"},
-{"id":"DG135003","t":"Myntra Loot : Upto 80% Off On Reebok Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/si892e9"},
 ];
