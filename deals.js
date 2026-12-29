@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135951","t":"Woscher 1800 Watts Pressure Washer","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/irtGdng","img":"img/DG135951.jpg"},
 {"id":"DG135950","t":"AJIO : Upto 90% Off On Buda Jeans Co Clothing.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 90% OFF","dt":"Dec 29","l":"https://ajiio.in/G4J5n4I","items":[{"t":"Men :","u":"https://ajiio.in/G4J5n4I"},{"t":"Women :","u":"https://ajiio.in/8T4yRI4"}],"img":"img/DG135950.jpg"},
 {"id":"DG135949","t":"Saree @₹99","c":"Fashion","e":"👗","s":"Amazon","p":"₹99","dt":"Dec 29","l":"https://bitli.in/K49Tveb","img":"img/DG135949.jpg"},
 {"id":"DG135945","t":"Myntra : Flat 70-74% Off On Mufti Men's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 74% OFF","dt":"Dec 29","l":"https://myntr.it/vNRU6Zl","items":[{"t":"Sweatshirts :","u":"https://myntr.it/vNRU6Zl"},{"t":"Sweaters :","u":"https://myntr.it/VP5wUHm"},{"t":"Jackets :","u":"https://myntr.it/cuTVWBo"},{"t":"Shirts :","u":"https://myntr.it/sRnsKNS"},{"t":"Tshirts :","u":"https://myntr.it/3ZfJe9B"},{"t":"Jeans :","u":"https://myntr.it/UnpTqVl"},{"t":"Trousers :","u":"https://myntr.it/twqF1py"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134912","t":"Upto 85% Off On Branded Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/ikeZsA9","items":[{"t":"Aeropostale :","u":"https://myntr.it/ikeZsA9"},{"t":"FCUK :","u":"https://myntr.it/4cx30ca"}]},
 {"id":"DG134910","t":"Myntra : Upto 85% Off On Branded Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/nFt8Flx","items":[{"t":"Aeropostale :","u":"https://myntr.it/nFt8Flx"},{"t":"FCUK :","u":"https://myntr.it/w3jj1Eo"}]},
 {"id":"DG134909","t":"70% off: Polycab 1200 mm Ceiling","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 70% OFF","dt":"Dec 25","l":"https://fktr.in/pQb00N3","img":"img/DG134909.jpg"},
-{"id":"DG134908","t":"Offer Deal #134908","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/kqz1vVA","img":"img/DG134908.jpg"},
 ];
