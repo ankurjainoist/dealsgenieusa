@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135969","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/n7fQOkf"},
 {"id":"DG135968","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/x5btdNM"},
 {"id":"DG135966","t":"Apply 10% Off Coupon + Bank Offer","c":"Deals","e":"🔥","s":"Amazon","d":"10% OFF","n":"Apply 10% Off Coupon + Bank Offer","dt":"Dec 29","l":"https://bitli.in/jF49hN8","img":"img/DG135966.jpg"},
 {"id":"DG135965","t":"Fire-Boltt Ninja X Ring Smart Watch @1,599","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,599","dt":"Dec 29","l":"https://bitli.in/bOmku4r","img":"img/DG135965.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134929","t":"Myntra Loot : Upto 85% Off On Cahoot Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/CFZp5bc"},
 {"id":"DG134928","t":"Coupon","c":"Deals","e":"🔥","s":"Amazon","cp":"HTTPS","n":"Apply Coupon: HTTPS","dt":"Dec 25","l":"https://bitli.in/yd8WYPD","img":"img/DG134928.jpg"},
 {"id":"DG134927","t":"Coupon","c":"Deals","e":"🔥","s":"Amazon","cp":"HTTPS","n":"Apply Coupon: HTTPS","dt":"Dec 25","l":"https://bitli.in/9gHfB8p","img":"img/DG134927.jpg"},
-{"id":"DG134926","t":"Cello Nonstick 12 Cavity Appam Maker @491","c":"Deals","e":"🔥","s":"Amazon","p":"₹491","dt":"Dec 25","l":"https://bitli.in/L3HL3vo","img":"img/DG134926.jpg"},
 ];
