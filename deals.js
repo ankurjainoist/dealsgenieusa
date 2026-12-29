@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135996","t":"1144","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fzOnsMq","img":"img/DG135996.jpg"},
 {"id":"DG135994","t":"1144","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/WBf8IIy","img":"img/DG135994.jpg"},
 {"id":"DG135990","t":"Myntra : Upto 78% Off : Snitch Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/tU2z7ml"},
 {"id":"DG135989","t":"Wondergifts: Year-End Special – Hotels & Restaurants at Upto 50% Off","c":"Travel","e":"🎁","s":"Wondergifts","d":"Up to 50% OFF","cp":"XMAS26","n":"Apply Coupon: XMAS26","dt":"Dec 29","l":"https://bitli.in/cz9tttt","items":[{"t":"One-Night Stay with Breakfast & Romantic Date Night Dinner for Two @9,199","p":"₹9,199","u":"https://bitli.in/f5l3tcq"},{"t":"Charming Stays: One-Night Castle & Palace Stay for Two","u":"https://bitli.in/4rNzAia"},{"t":"Roof Top Dinner Gift Box for Two @4,899","p":"₹4,899","u":"https://bitli.in/DCswY5H"},{"t":"Honeymoon Staycation Gift Box @7,499","p":"₹7,499","u":"https://bitli.in/Waw2kz2"},{"t":"One-Night Stay with Breakfast for Two @7,849","p":"₹7,849","u":"https://bitli.in/lvlnorm"}],"img":"img/DG135989.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134953","t":"Wall Mounted Toothbrush Holder ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 25","l":"https://bitli.in/cFgH71y","img":"img/DG134953.jpg"},
 {"id":"DG134952","t":"2-in-1 Window Screen Brush","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/mizb6O4","img":"img/DG134952.jpg"},
 {"id":"DG134951","t":"Halonix 800W Quartz Room Heater ₹1,075","c":"Home","e":"🏠","s":"Amazon","p":"₹1,075","dt":"Dec 25","l":"https://bitli.in/sXh78od","img":"img/DG134951.jpg"},
-{"id":"DG134950","t":"Wooden Chopping Board 31x22 cm ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 25","l":"https://bitli.in/b2WeHcg","img":"img/DG134950.jpg"},
 ];
