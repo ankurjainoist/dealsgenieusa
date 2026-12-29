@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135921","t":"Offer Deal #135921","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/w3nidSy","items":[{"t":"58","u":"https://bitli.in/w3nidSy"},{"t":"61","u":"https://bitli.in/84f7Q0x"}],"img":"img/DG135921.jpg"},
 {"id":"DG135920","t":"Offer Deal #135920","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/LorzQWm","img":"img/DG135920.jpg"},
 {"id":"DG135919","t":"Offer Deal #135919","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/zsYGCS0","img":"img/DG135919.jpg"},
 {"id":"DG135918","t":"Secret Temptation Body Spray Women 120ml @100","c":"Deals","e":"🔥","s":"Amazon","p":"₹100","dt":"Dec 29","l":"https://bitli.in/Lh0pmW2","img":"img/DG135918.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134890","t":"66% Off : BoroPlus Antiseptic Cream & Kesh King Shampoo @68","c":"Beauty","e":"💄","s":"Amazon","p":"₹68","d":"Up to 66% OFF","dt":"Dec 25","l":"https://bitli.in/1n8Slwq","img":"img/DG134890.jpg"},
 {"id":"DG134889","t":"Flat 70-77% Off On ONLY Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 25","l":"https://myntr.it/0pK0edT","items":[{"t":"Flat 70-77% Off On ONLY Women Clothing.","u":"https://myntr.it/0pK0edT"},{"t":"Dresses :","u":"https://myntr.it/nOPf0r1"},{"t":"Shirts :","u":"https://myntr.it/DGni6t5"},{"t":"Trousers :","u":"https://myntr.it/9BnxUaJ"},{"t":"Jeans :","u":"https://myntr.it/N8VSoKA"},{"t":"Tshirts :","u":"https://myntr.it/1VXNl1Z"},{"t":"Tops :","u":"https://myntr.it/5y2YSk1"}]},
 {"id":"DG134888","t":"Upto 70% Off On Puma Men Clothing","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 70% OFF","dt":"Dec 25","l":"https://fktr.in/pROq5bu","img":"img/DG134888.jpg"},
-{"id":"DG134887","t":"73% Off :Tata Tea Gold Reserve Loose Leaf, 500g@94","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹94","d":"Up to 73% OFF","dt":"Dec 25","l":"https://bitli.in/k0Okta2","img":"img/DG134887.jpg"},
 ];
