@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136017","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/YOvucqt"},
 {"id":"DG136016","t":"Myntra : Branded T-shirt Starts @120","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/BkBTMfm","items":[{"t":"Women's :","u":"https://myntr.it/BkBTMfm"},{"t":"Men's :","u":"https://myntr.it/H8r1fLr"}]},
 {"id":"DG136015","t":"Apply Coupon : Sample at ₹199","c":"Deals","e":"🔥","s":"Amazon","cp":"SAMPLE","n":"Apply Coupon: SAMPLE","dt":"Dec 30","l":"https://bitli.in/nlto7G6","items":[{"t":"View Offer","u":"https://bitli.in/nlto7G6"},{"t":"View Offer","u":"https://bitli.in/8S2kX1z"},{"t":"View Offer","u":"https://bitli.in/YWlAk0n"}],"img":"img/DG136015.jpg"},
 {"id":"DG136014","t":"7523","c":"Deals","e":"🔥","s":"Amazon","p":"₹4,000","n":"Apply ₹4000 off coupon","dt":"Dec 30","l":"https://bitli.in/NgLh9R9","img":"img/DG136014.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134977","t":"Offer Deal #134977","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/d6yYDAe","img":"img/DG134977.jpg"},
 {"id":"DG134976","t":"Offer Deal #134976","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/SpGJA8r","img":"img/DG134976.jpg"},
 {"id":"DG134975","t":"Oversized TShirts Starts @121","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/3soXpcC","items":[{"t":"Men's :","u":"https://myntr.it/3soXpcC"},{"t":"Women's :","u":"https://myntr.it/wH5jsnj"}]},
-{"id":"DG134973","t":"Myntra : Oversized TShirts Starts Rs.121","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/7Dorw4R","items":[{"t":"Men's :","u":"https://myntr.it/7Dorw4R"},{"t":"Women's :","u":"https://myntr.it/G1o30kh"}]},
 ];
