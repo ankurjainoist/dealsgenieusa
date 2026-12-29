@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135811","t":"Puma Men Sneaker","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/U6NcfzO","img":"img/DG135811.jpg"},
 {"id":"DG135810","t":"Kwality Choco Flakes 1.2 Kg @242","c":"Deals","e":"🔥","s":"Amazon","p":"₹242","dt":"Dec 29","l":"https://bitli.in/yRcwPqG","img":"img/DG135810.jpg"},
 {"id":"DG135809","t":"Bagrry’s Choco+ Moons & Stars - 1.2 kg @216","c":"Deals","e":"🔥","s":"Amazon","p":"₹216","dt":"Dec 29","l":"https://bitli.in/FlyOvH6","img":"img/DG135809.jpg"},
 {"id":"DG135808","t":"Offer Deal #135808","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ysYQns8","img":"img/DG135808.jpg"},
