@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135839","t":"Set Wet Luxury Perfume Gift Set @198.","c":"Beauty","e":"💄","s":"Amazon","p":"₹198","n":"Apply ₹137 Off Coupon : https://bitli.in/Lw1k9Fl","dt":"Dec 29","l":"https://bitli.in/Lw1k9Fl","img":"img/DG135839.jpg"},
 {"id":"DG135838","t":"Pureit 15 Litre Water Geyser .","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,147","n":"Apply ₹1147 Off Coupon","dt":"Dec 29","l":"https://bitli.in/MvX4Er1","img":"img/DG135838.jpg"},
 {"id":"DG135837","t":"Pureit 15 Litre Storage Water Geyser 5 Star","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,147","n":"Apply ₹1147 Off Coupon","dt":"Dec 29","l":"https://bitli.in/Xgxhua3","img":"img/DG135837.jpg"},
 {"id":"DG135836","t":"59% Off : Dabur Gulabari Shower Gel, 250 ml @89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","m":"₹217","d":"Up to 59% OFF","dt":"Dec 29","l":"https://bitli.in/TcJmTqa","img":"img/DG135836.jpg"},
