@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135862","t":"WROGN Men’s Cotton T-Shirt @558","c":"Fashion","e":"👗","s":"Amazon","p":"₹558","dt":"Dec 29","l":"https://bitli.in/8EpCc2m","img":"img/DG135862.jpg"},
 {"id":"DG135861","t":"Lowest: vivo T5 Lite 44W 5G (6GB 128GB) @15,499","c":"Deals","e":"🔥","s":"Flipkart","p":"₹15,499","n":"• Grt Upto ₹2000 Off Using Bank Offers","dt":"Dec 29","l":"https://fktr.in/u43thcS","img":"img/DG135861.jpg"},
 {"id":"DG135859","t":"Livon Hyaluron Shampoo 1L @296.","c":"Beauty","e":"💄","s":"Amazon","p":"₹296","m":"₹448","d":"34% OFF","n":"Apply 34% off coupon : https://bitli.in/YfPj6Pn","dt":"Dec 29","l":"https://bitli.in/YfPj6Pn","img":"img/DG135859.jpg"},
 {"id":"DG135857","t":"Upto 90% Off On Highlander Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 29","l":"https://myntr.it/WOTzz7P","items":[{"t":"Upto 90% Off On Highlander Clothing","u":"https://myntr.it/WOTzz7P"},{"t":"Sweatshirts :","u":"https://myntr.it/NbY1bJz"},{"t":"Sweaters :","u":"https://myntr.it/p1oYwFl"},{"t":"Jackets :","u":"https://myntr.it/4flHR94"},{"t":"Shackets :","u":"https://myntr.it/Vp1qnFh"},{"t":"Shirts :","u":"https://myntr.it/mlu2U3G"},{"t":"Tshirts :","u":"https://myntr.it/zzYA1cG"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134754","t":"Store Deal #134754","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/61f8Fdu","img":"img/DG134754.jpg"},
 {"id":"DG134753","t":"Wondergifts : Year-End Special – Hotels & Restaurants at Upto 50% Off","c":"Fashion","e":"👗","s":"Store","d":"50% OFF","cp":"XMAS26","n":"Use code XMAS26","dt":"Dec 24","l":"https://bitli.in/e2V8pjq","img":"img/DG134753.jpg"},
 {"id":"DG134752","t":"76% Off: Head & Shoulders Shampoo 1L @381.","c":"Beauty","e":"💄","s":"Myntra","d":"76% OFF","dt":"Dec 24","l":"https://myntr.it/xBoZdY5"},
-{"id":"DG134751","t":"Myntra : Flat 70-78% Off On Cantabil Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"78% OFF","dt":"Dec 24","l":"https://myntr.it/jKSrqf4"},
 ];
