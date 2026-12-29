@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135853","t":"2958","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/l2NymEb","img":"img/DG135853.jpg"},
 {"id":"DG135852","t":"2958","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/0pQ0jCh","img":"img/DG135852.jpg"},
 {"id":"DG135850","t":"AJIO: Upto 75% Off On Branded Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 75% OFF","dt":"Dec 29","l":"https://ajiio.in/E9i7b4f","items":[{"t":"Men's :","u":"https://ajiio.in/hLiFS7F"},{"t":"Women's :","u":"https://ajiio.in/JllcZUw"},{"t":"Kids :","u":"https://ajiio.in/DqzwGah"}],"img":"img/DG135850.jpg"},
 {"id":"DG135849","t":"Myntra : Upto 78% Off On Snitch Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/LWMuxp2"},
