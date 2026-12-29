@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135906","t":"Revlon Beauty Products Upto 74% off","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/ncBZe6i","img":"img/DG135906.jpg"},
 {"id":"DG135905","t":"Offer Deal #135905","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/w2mNy4V","img":"img/DG135905.jpg"},
 {"id":"DG135904","t":"HP OmniBook 5, Intel Core 5 Series 3 Processor 320, 8GB LPDDR5, 512GB SSD, 2K OLED at ₹1,01,990","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,01,990","dt":"Dec 29","l":"https://bitli.in/6f9GEUN","img":"img/DG135904.jpg"},
 {"id":"DG135903","t":"Women kurti @₹99","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ygDRveh","items":[{"t":"Women kurti @₹99","p":"₹99","u":"https://bitli.in/ygDRveh"},{"t":"View Offer","u":"https://bitli.in/pTdG7J9"}],"img":"img/DG135903.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG7397","t":"Solimo Borosilicate Glass Lunch Boxes (400 ml x 3) @499.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹499","dt":"Dec 25","l":"https://bitli.in/XTrn6pR","img":"img/DG7397.jpg"},
 {"id":"DG7395","t":"74% Off : BoroPlus Moisturising Cream, 300ml @128.","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","d":"Up to 74% OFF","dt":"Dec 25","l":"https://bitli.in/a5ucZq9","img":"img/DG7395.jpg"},
 {"id":"DG7394","t":"Upto 90% Off On Caprese Handbags.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/7NoXZsx"},
-{"id":"DG7388","t":"Havells Vitonica 500W Juicer Mixer Grinder at ₹2836","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹2,836","cp":"HTTPS","n":"Apply Coupon: HTTPS","canon":"amazon:B0H7SJM7PR","dt":"Dec 25","l":"https://amzn.to/4DhmL9u"},
 ];
