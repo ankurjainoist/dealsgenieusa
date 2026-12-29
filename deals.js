@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135832","t":"Sansui 5.9 L Instant Water Geyser","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/crGvF43","img":"img/DG135832.jpg"},
 {"id":"DG135831","t":"Offer Deal #135831","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Us3iuj4","img":"img/DG135831.jpg"},
 {"id":"DG135830","t":"Fast 103","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/cCVf3pL","img":"img/DG135830.jpg"},
 {"id":"DG135828","t":"ATTRO Lunch Box 2 Compartments @148","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹148","dt":"Dec 29","l":"https://bitli.in/ye0Nmui","img":"img/DG135828.jpg"},
