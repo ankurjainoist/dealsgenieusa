@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135918","t":"Secret Temptation Body Spray Women 120ml @100","c":"Deals","e":"🔥","s":"Amazon","p":"₹100","dt":"Dec 29","l":"https://bitli.in/Lh0pmW2","img":"img/DG135918.jpg"},
 {"id":"DG135917","t":"Samsung Vision AI 138 cm (55 inch) OLED Ultra HD (4K) Smart Tizen TV","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹14,250","n":"Flat ₹14,250 off with ICICI Cc","dt":"Dec 29","l":"https://fktr.in/eaYrmVD","img":"img/DG135917.jpg"},
 {"id":"DG135916","t":"Zandu Care","c":"Deals","e":"🔥","s":"Offer","dt":"Dec 29","l":"https://bitli.in/uNUj0EY","items":[{"t":"Chandraprash 900gm","u":"https://bitli.in/uNUj0EY"},{"t":"Chandraprash 400gm","u":"https://bitli.in/8davxyO"}],"img":"img/DG135916.jpg"},
 {"id":"DG135915","t":"daWg Newly launched 100W Portable Party Speaker .","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ImsnTfC","items":[{"t":"daWg Newly launched 100W Portable Party Speaker .","u":"https://bitli.in/ImsnTfC"},{"t":"View Offer","u":"https://fktr.in/p6AidvI"}],"img":"img/DG135915.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134887","t":"73% Off :Tata Tea Gold Reserve Loose Leaf, 500g@94","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹94","d":"Up to 73% OFF","dt":"Dec 25","l":"https://bitli.in/k0Okta2","img":"img/DG134887.jpg"},
 {"id":"DG134886","t":"Upto 90% Off On Highlander Men Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/YB3poZv","items":[{"t":"Shirts","u":"https://myntr.it/YB3poZv"},{"t":"Tshirts","u":"https://myntr.it/YYOkc4M"},{"t":"Trousers","u":"https://myntr.it/mVf1EwO"},{"t":"Jeans","u":"https://myntr.it/kzE5Q4d"},{"t":"Shorts :","u":"https://myntr.it/xs6Wy1n"},{"t":"Winterwear :","u":"https://myntr.it/44KjaNf"},{"t":"Co-Ords :","u":"https://myntr.it/dq53199"}]},
 {"id":"DG134885","t":"Banana Club Shacket @874","c":"Deals","e":"🔥","s":"Myntra","p":"₹874","dt":"Dec 25","l":"https://myntr.it/V5aIaU2"},
-{"id":"DG134884","t":"Upto 90% Off on Womens Jeans","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/7tiEkj2","items":[{"t":"Tokyo Talkies :","u":"https://myntr.it/7tiEkj2"},{"t":"Kotty :","u":"https://myntr.it/LEw5x30"},{"t":"Dressberry :","u":"https://myntr.it/Fz7AXIt"},{"t":"Roadster :","u":"https://myntr.it/vwa5RB9"},{"t":"Mast Harbour :","u":"https://myntr.it/HW0X6cD"}]},
 ];
