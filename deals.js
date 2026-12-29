@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135868","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/Cu3KtBd"},
 {"id":"DG135867","t":"Upto 78% Off - Jackets For Men & Women","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/wWgjmud","items":[{"t":"Men :","u":"https://myntr.it/wWgjmud"},{"t":"Women :","u":"https://myntr.it/fUyMQmV"}]},
 {"id":"DG135865","t":"Back ₹104","c":"Deals","e":"🔥","s":"Amazon","p":"₹95","m":"₹104","d":"9% OFF","n":"Apply ₹95 Coupon","dt":"Dec 29","l":"https://bitli.in/Pmu8M2a","img":"img/DG135865.jpg"},
 {"id":"DG135864","t":"Longway Creta P1 600mm 24inch Ultra Speed 4 Blade Anti-Dust Decorative @1,149","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,149","dt":"Dec 29","l":"https://bitli.in/fqGEr67","img":"img/DG135864.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134758","t":"Flat 50-60% Off On U.S Polo Assn Men Innerwear.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 24","l":"https://myntr.it/t9OpEUQ","items":[{"t":"Briefs :","u":"https://myntr.it/t9OpEUQ"},{"t":"Trunks :","u":"https://myntr.it/hA6iuM0"}]},
 {"id":"DG134757","t":"Khadi Pure Herbal Lavender Youth Hand Wash Soothing & Moisturizing at ₹134","c":"Deals","e":"🔥","s":"Amazon","p":"₹134","dt":"Dec 24","l":"https://bitli.in/rKZU36o","img":"img/DG134757.jpg"},
 {"id":"DG134756","t":"Store Deal #134756","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/AdjstyQ","img":"img/DG134756.jpg"},
-{"id":"DG134755","t":"Cello Opalware Glossy Dinner Set 27 Pieces","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 24","l":"https://myntr.it/cYGG337","img":"img/DG134755.jpg"},
 ];
