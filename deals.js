@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135814","t":"66% Off : POND'S Youthful Miracle Hexyl Retinol Cream 50g @330","c":"Beauty","e":"💄","s":"Amazon","p":"₹330","m":"₹971","d":"Up to 66% OFF","dt":"Dec 29","l":"https://bitli.in/9r01mz6","img":"img/DG135814.jpg"},
 {"id":"DG135813","t":"Myntra : Upto 90% Off On Highlander Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 29","l":"https://myntr.it/xHxX2Wp","items":[{"t":"Myntra : Upto 90% Off On Highlander Clothing.","u":"https://myntr.it/xHxX2Wp"},{"t":"Sweatshirts :","u":"https://myntr.it/2d3yhaX"},{"t":"Sweaters :","u":"https://myntr.it/7qwvqhI"},{"t":"Shirts","u":"https://myntr.it/WiD1HQe"},{"t":"Tshirts","u":"https://myntr.it/xd3O4q1"}]},
 {"id":"DG135811","t":"Puma Men Sneaker","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/U6NcfzO","img":"img/DG135811.jpg"},
 {"id":"DG135810","t":"Kwality Choco Flakes 1.2 Kg @242","c":"Deals","e":"🔥","s":"Amazon","p":"₹242","dt":"Dec 29","l":"https://bitli.in/yRcwPqG","img":"img/DG135810.jpg"},
