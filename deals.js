@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136048","t":"Offer Deal #136048","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/njp1xy2","img":"img/DG136048.jpg"},
 {"id":"DG136046","t":"Upto 91% Off On Men’s Kurta & Sets","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 91% OFF","dt":"Dec 30","l":"https://bitli.in/7BYrfN0","items":[{"t":"Upto 91% Off On Men’s Kurta & Sets","u":"https://bitli.in/7BYrfN0"},{"t":"Kurta Sets :","u":"https://bitli.in/74ZEDUP"},{"t":"Kurta :","u":"https://bitli.in/2o1bz2V"}],"img":"img/DG136046.jpg"},
 {"id":"DG136045","t":"Offer Deal #136045","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3owYkL0","img":"img/DG136045.jpg"},
 {"id":"DG136044","t":"Set Wet Luxury Perfume Gift Set (4x18ml) @199.","c":"Beauty","e":"💄","s":"Amazon","p":"₹199","m":"₹337","d":"Up to 41% OFF","n":"Apply 41% Off Coupon : https://bitli.in/rFRmMkX","dt":"Dec 30","l":"https://bitli.in/rFRmMkX","img":"img/DG136044.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135009","t":"@₹18","c":"Deals","e":"🔥","s":"Amazon","p":"₹18","dt":"Dec 26","l":"https://bitli.in/M1nUvn2","img":"img/DG135009.jpg"},
 {"id":"DG135008","t":"Myntra Loot : Roadster Winter Jacket Starts @367","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/Oevj3qO","items":[{"t":"Men’s :","u":"https://myntr.it/Oevj3qO"},{"t":"Women’s :","u":"https://myntr.it/ViLsosF"}]},
 {"id":"DG135007","t":"Upto 87% Off On The Indian Garage Co. Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/FVVYuyQ"},
-{"id":"DG135006","t":"Apply Coupon On Parachute Beauty Products","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/hwlisVI","img":"img/DG135006.jpg"},
 ];
