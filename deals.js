@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135849","t":"Myntra : Upto 78% Off On Snitch Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/LWMuxp2"},
 {"id":"DG135848","t":"Upto 74% Off On Dabur Toothpaste.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/tUEgojo","img":"img/DG135848.jpg"},
 {"id":"DG135844","t":"Upto 85% Off On Van Heusen Women's Nightgown.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 29","l":"https://myntr.it/iysP2Ki"},
 {"id":"DG135843","t":"Set Wet Luxury Perfume Gift Set at &lrm;198.","c":"Beauty","e":"💄","s":"Amazon","p":"₹137","n":"Apply ₹137 Off Coupon : https://bitli.in/5vriw81","dt":"Dec 29","l":"https://bitli.in/5vriw81","img":"img/DG135843.jpg"},
