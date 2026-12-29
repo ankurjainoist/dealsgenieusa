@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135887","t":"Lowest: realme P4 Lite 5G (Mosaic Blue, 64GB, 4GB RAM) @ ₹14,621","c":"Electronics","e":"🔌","s":"Flipkart","d":"10% OFF","n":"• Get Upto 10% Off Using Bank Offers","dt":"Dec 29","l":"https://fktr.in/M2u9I1x","items":[{"t":"Lowest: realme P4 Lite 5G (Mosaic Blue, 64GB, 4GB RAM) @ ₹14,621","p":"₹14,621","u":"https://fktr.in/M2u9I1x"},{"t":"6GB:","u":"https://fktr.in/2sp7rI9"}],"img":"img/DG135887.jpg"},
 {"id":"DG135884","t":"Crompton Arno Neo 5.9 Litre Instant Water Heater","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/V2zwUHQ","img":"img/DG135884.jpg"},
 {"id":"DG135883","t":"Havells Beard & Hair 7 in 1 Trimmer @699.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹699","dt":"Dec 29","l":"https://bitli.in/QG2OW0z","img":"img/DG135883.jpg"},
 {"id":"DG135881","t":"WOW Life Science Omega-3 Fish Oil 1300 mg High Strength","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/uk2SprP","img":"img/DG135881.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134773","t":"Offer Deal #134773","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/nuf75nn","img":"img/DG134773.jpg"},
 {"id":"DG134772","t":"Offer Deal #134772","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/s821X9e","img":"img/DG134772.jpg"},
 {"id":"DG134771","t":"Offer Deal #134771","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/L1cUgzm","img":"img/DG134771.jpg"},
-{"id":"DG134770","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 24","l":"https://fktr.in/UfqGw2A","img":"img/DG134770.jpg"},
 ];
