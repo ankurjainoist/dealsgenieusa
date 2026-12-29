@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135837","t":"Pureit 15 Litre Storage Water Geyser 5 Star","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,147","n":"Apply ₹1147 Off Coupon","dt":"Dec 29","l":"https://bitli.in/Xgxhua3","img":"img/DG135837.jpg"},
 {"id":"DG135836","t":"59% Off : Dabur Gulabari Shower Gel, 250 ml @89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","m":"₹217","d":"Up to 59% OFF","dt":"Dec 29","l":"https://bitli.in/TcJmTqa","img":"img/DG135836.jpg"},
 {"id":"DG135835","t":"Myntra : Upto 76% Off On Hair Care.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 76% OFF","dt":"Dec 29","l":"https://myntr.it/jLmwelb","items":[{"t":"Loréal Paris :","u":"https://myntr.it/jLmwelb"},{"t":"Dove :","u":"https://myntr.it/UutFaJe"},{"t":"Head & Shoulders :","u":"https://myntr.it/OTdNO7t"},{"t":"Clinic Plus :","u":"https://myntr.it/CSZ294G"},{"t":"Pantene :","u":"https://myntr.it/aXr7gUb"}]},
 {"id":"DG135833","t":"Offer Deal #135833","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/yiIkvYl","img":"img/DG135833.jpg"},
