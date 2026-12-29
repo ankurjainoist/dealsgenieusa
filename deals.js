@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135907","t":"Offer Deal #135907","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Y2Tz9Q0","img":"img/DG135907.jpg"},
 {"id":"DG135906","t":"Revlon Beauty Products Upto 74% off","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/ncBZe6i","img":"img/DG135906.jpg"},
 {"id":"DG135905","t":"Offer Deal #135905","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/w2mNy4V","img":"img/DG135905.jpg"},
 {"id":"DG135904","t":"HP OmniBook 5, Intel Core 5 Series 3 Processor 320, 8GB LPDDR5, 512GB SSD, 2K OLED at ₹1,01,990","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,01,990","dt":"Dec 29","l":"https://bitli.in/6f9GEUN","img":"img/DG135904.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG7398","t":"70% Off : KAWAD SWAD Papad (200g x 2) @95.","c":"Deals","e":"🔥","s":"Offer","d":"Up to 70% OFF","cp":"WINTER20","n":"Apply Coupon: WINTER20","dt":"Dec 25","l":"https://bitli.in/Sgq0U9h","items":[{"t":"• Chana Chotu Papad :","u":"https://bitli.in/Sgq0U9h"},{"t":"• Moong Master Papad :","u":"https://bitli.in/c24xmix"}],"img":"img/DG7398.jpg"},
 {"id":"DG7397","t":"Solimo Borosilicate Glass Lunch Boxes (400 ml x 3) @499.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹499","dt":"Dec 25","l":"https://bitli.in/XTrn6pR","img":"img/DG7397.jpg"},
 {"id":"DG7395","t":"74% Off : BoroPlus Moisturising Cream, 300ml @128.","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","d":"Up to 74% OFF","dt":"Dec 25","l":"https://bitli.in/a5ucZq9","img":"img/DG7395.jpg"},
-{"id":"DG7394","t":"Upto 90% Off On Caprese Handbags.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/7NoXZsx"},
 ];
