@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135875","t":"Milton Opalware Dinner Set of 27 at ₹1574","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,574","dt":"Dec 29","l":"https://bitli.in/RK81iDd","img":"img/DG135875.jpg"},
 {"id":"DG135874","t":"Havells 1000W Dry Iron at ₹798","c":"Home","e":"🏠","s":"Amazon","p":"₹798","n":"Apply ₹88 Off Coupon","dt":"Dec 29","l":"https://bitli.in/prKdD5m","img":"img/DG135874.jpg"},
 {"id":"DG135873","t":"300ml at ₹104 [Apply Cpn]","c":"Deals","e":"🔥","s":"Amazon","p":"₹104","dt":"Dec 29","l":"https://bitli.in/fj7jKSj","img":"img/DG135873.jpg"},
 {"id":"DG135871","t":"Parachute Advansed Protein Conditioner 170ml @99","c":"Beauty","e":"💄","s":"Amazon","p":"₹99","dt":"Dec 29","l":"https://bitli.in/jwhlEgw","img":"img/DG135871.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134764","t":"Myntra : Upto 84% Off On Dollar Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 84% OFF","dt":"Dec 24","l":"https://myntr.it/pmsBUvp"},
 {"id":"DG134763","t":"Upto 90% Off On Tokyo Talkies + Extra 10% Off","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 90% OFF","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 24","l":"https://myntr.it/Tcqtdwb","items":[{"t":"Dresses :","u":"https://myntr.it/Tcqtdwb"},{"t":"Tops :","u":"https://myntr.it/l0cq16t"},{"t":"Skirts :","u":"https://myntr.it/un7TIPG"},{"t":"Co-Ords :","u":"https://myntr.it/agJLe7r"}]},
 {"id":"DG134762","t":"Offer Deal #134762","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/pVBWSjN","img":"img/DG134762.jpg"},
-{"id":"DG134761","t":"Flat 50-60% Off On U.S Polo Assn Men Innerwear.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 24","l":"https://myntr.it/Jbp86gH","items":[{"t":"Briefs :","u":"https://myntr.it/Jbp86gH"},{"t":"Trunks : Join and Share to your Near and Dear Ones","u":"https://myntr.it/md0KUti"}]},
 ];
