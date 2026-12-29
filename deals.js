@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136055","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/F1g8TXw","img":"img/DG136055.jpg"},
 {"id":"DG136054","t":"Premium Baby Diaper Pants | 162 Baby Diapers","c":"Baby","e":"👶","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/f7Y8uEk","img":"img/DG136054.jpg"},
 {"id":"DG136053","t":"Offer Deal #136053","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/oVVobKq","img":"img/DG136053.jpg"},
 {"id":"DG136052","t":"Offer Deal #136052","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/cI7inl3","img":"img/DG136052.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135015","t":"Milton cooker 73% off @ 900","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹900","m":"₹3,333","d":"Up to 73% OFF","dt":"Dec 26","l":"https://bitli.in/t9G9df7","img":"img/DG135015.jpg"},
 {"id":"DG135013","t":"Ear Warmer Cover Headband at Rs.188.","c":"Deals","e":"🔥","s":"Amazon","p":"₹188","dt":"Dec 26","l":"https://bitli.in/gTqH5lq","img":"img/DG135013.jpg"},
 {"id":"DG135012","t":"Apple iPhone 16 128 GB","c":"Electronics","e":"🔌","s":"Amazon","n":"Pay Using 6M No Cost EMI With SBI CC.","dt":"Dec 26","l":"https://bitli.in/lp5MjIg","img":"img/DG135012.jpg"},
-{"id":"DG135011","t":"67% off : Larah by Borosil Opalware Dinner Set 36 Pcs @₹1,559","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,559","m":"₹4,724","d":"Up to 67% OFF","dt":"Dec 26","l":"https://bitli.in/6NQ4cbw","img":"img/DG135011.jpg"},
 ];
