@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135850","t":"AJIO: Upto 75% Off On Branded Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 75% OFF","dt":"Dec 29","l":"https://ajiio.in/E9i7b4f","items":[{"t":"Men's :","u":"https://ajiio.in/hLiFS7F"},{"t":"Women's :","u":"https://ajiio.in/JllcZUw"},{"t":"Kids :","u":"https://ajiio.in/DqzwGah"}],"img":"img/DG135850.jpg"},
 {"id":"DG135849","t":"Myntra : Upto 78% Off On Snitch Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/LWMuxp2"},
 {"id":"DG135848","t":"Upto 74% Off On Dabur Toothpaste.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/tUEgojo","img":"img/DG135848.jpg"},
 {"id":"DG135844","t":"Upto 85% Off On Van Heusen Women's Nightgown.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 29","l":"https://myntr.it/iysP2Ki"},
