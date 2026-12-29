@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135971","t":"Digihaat Loot | Grab","c":"Grocery","e":"🛒","s":"Offer","d":"Up to 70% OFF","dt":"Dec 29","l":"https://bitli.in/RyCn2Pc","items":[{"t":"Ranjit Rice (Pack of 2) Two packs of 450g each - Rs40 + free delivery","p":"₹40","u":"https://bitli.in/RyCn2Pc"},{"t":"Fryums (Combo Pack of 2 450gm*2) - Rs77 + free delivery","p":"₹77","u":"https://bitli.in/2z4T6E2"},{"t":"Sugar (Pack of 2) 450gm*2 - Rs51 + free delivery","p":"₹51","u":"https://bitli.in/XJnagvl"},{"t":"Bedsheet Adda Pure Cotton Jaipuri Printed Double Bedsheet With 2 Pillow Covers upto 70% OF","p":"₹275","u":"https://bitli.in/GEa6roL"}],"img":"img/DG135971.jpg"},
 {"id":"DG135970","t":"Trackpant from @349","c":"Deals","e":"🔥","s":"Flipkart","p":"₹349","dt":"Dec 29","l":"https://fktr.in/aBWx0P6","img":"img/DG135970.jpg"},
 {"id":"DG135969","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/n7fQOkf"},
 {"id":"DG135968","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/x5btdNM"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134932","t":"Loot ₹499","c":"Deals","e":"🔥","s":"Amazon","p":"₹499","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 25","l":"https://bitli.in/Mzndgwt","img":"img/DG134932.jpg"},
 {"id":"DG134931","t":"Upto 85% Off On Cahoot Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/3mhb9fU"},
 {"id":"DG134929","t":"Myntra Loot : Upto 85% Off On Cahoot Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/CFZp5bc"},
-{"id":"DG134928","t":"Coupon","c":"Deals","e":"🔥","s":"Amazon","cp":"HTTPS","n":"Apply Coupon: HTTPS","dt":"Dec 25","l":"https://bitli.in/yd8WYPD","img":"img/DG134928.jpg"},
 ];
