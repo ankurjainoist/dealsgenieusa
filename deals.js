@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136012","t":"Apply ₹4000 coupon + Bank","c":"Deals","e":"🔥","s":"Amazon","p":"₹4,000","n":"Apply ₹4000 coupon + Bank","dt":"Dec 30","l":"https://bitli.in/0pcD2pY","img":"img/DG136012.jpg"},
 {"id":"DG136011","t":"Myntra : Upto 87% Off : HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 30","l":"https://myntr.it/zGj7oKJ","items":[{"t":"Men's :","u":"https://myntr.it/zGj7oKJ"},{"t":"Low To High :","u":"https://myntr.it/yjTEPbb"},{"t":"Trackpants","u":"https://myntr.it/tIrj4HG"},{"t":"Tracksuits :","u":"https://myntr.it/3503E54"},{"t":"Women's :","u":"https://myntr.it/XMDdOLy"},{"t":"Low To High :","u":"https://myntr.it/4CeWCTx"},{"t":"Trackpants","u":"https://myntr.it/zEeqDSm"},{"t":"Tracksuits :","u":"https://myntr.it/qsJeZ8Y"}]},
 {"id":"DG136009","t":"GUESS Monte Round 42mm Black Dial Analog Men Watch @4,157.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹4,157","dt":"Dec 30","l":"https://bitli.in/w386nyh","img":"img/DG136009.jpg"},
 {"id":"DG136008","t":"Myntra Loot : Upto 87% Off On HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 30","l":"https://myntr.it/lfpCscR","items":[{"t":"Men's :","u":"https://myntr.it/lfpCscR"},{"t":"Low To High :","u":"https://myntr.it/2O8qSij"},{"t":"Trackpants","u":"https://myntr.it/jj1shi9"},{"t":"Tracksuits :","u":"https://myntr.it/7Pp66yI"},{"t":"Women's :","u":"https://myntr.it/q8fk1IW"},{"t":"Low To High :","u":"https://myntr.it/3fiPjsx"},{"t":"Trackpants","u":"https://myntr.it/yj1aD8y"},{"t":"Tracksuits :","u":"https://myntr.it/XS3jYB2"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134971","t":"AJIO Direct","c":"Deals","e":"🔥","s":"Ajio","d":"Up to 70% OFF","dt":"Dec 25","l":"https://ajiio.in/yzMH2lo","img":"img/DG134971.jpg"},
 {"id":"DG134970","t":"Lakmé Eyeconic Sparkling 0.35G Cream Shimmering @149","c":"Beauty","e":"💄","s":"Amazon","p":"₹149","dt":"Dec 25","l":"https://bitli.in/4xrzwY2","img":"img/DG134970.jpg"},
 {"id":"DG134969","t":"580+ VMware vSphere Technical Interview Questions","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 25","l":"https://www.udemy.com/course/vmware-vsphere-technical-interview-questions/?couponCode=2B06B1157302E7F6C81B"},
-{"id":"DG7406","t":"jQuery Practice Tests: Interview Questions & Scenarios","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 25","l":"https://www.udemy.com/course/jquery-practice-tests-interview-questions-scenarios/?couponCode=117B6AFAA3E7F89C8AC3"},
 ];
