@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135889","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/LgQg3Ml","img":"img/DG135889.jpg"},
 {"id":"DG135888","t":"Upto 73% Off : Here & Now Mens Track Pants","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 73% OFF","dt":"Dec 29","l":"https://fktr.in/IhW1uT1","img":"img/DG135888.jpg"},
 {"id":"DG135887","t":"Lowest: realme P4 Lite 5G (Mosaic Blue, 64GB, 4GB RAM) @ ₹14,621","c":"Electronics","e":"🔌","s":"Flipkart","d":"10% OFF","n":"• Get Upto 10% Off Using Bank Offers","dt":"Dec 29","l":"https://fktr.in/M2u9I1x","items":[{"t":"Lowest: realme P4 Lite 5G (Mosaic Blue, 64GB, 4GB RAM) @ ₹14,621","p":"₹14,621","u":"https://fktr.in/M2u9I1x"},{"t":"6GB:","u":"https://fktr.in/2sp7rI9"}],"img":"img/DG135887.jpg"},
 {"id":"DG135884","t":"Crompton Arno Neo 5.9 Litre Instant Water Heater","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/V2zwUHQ","img":"img/DG135884.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134775","t":"Cello Plastic Pedal Bin, 6 litres @234.","c":"Deals","e":"🔥","s":"Amazon","p":"₹234","dt":"Dec 24","l":"https://bitli.in/x4htiuw","img":"img/DG134775.jpg"},
 {"id":"DG134774","t":"Crompton DX 750W Mixer Grinder 4 Jars 3 Stainless Steel 1L @3,099","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹3","dt":"Dec 24","l":"https://bitli.in/31eUeRD","img":"img/DG134774.jpg"},
 {"id":"DG134773","t":"Offer Deal #134773","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/nuf75nn","img":"img/DG134773.jpg"},
-{"id":"DG134772","t":"Offer Deal #134772","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/s821X9e","img":"img/DG134772.jpg"},
 ];
