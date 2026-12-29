@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136008","t":"Myntra Loot : Upto 87% Off On HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 30","l":"https://myntr.it/lfpCscR","items":[{"t":"Men's :","u":"https://myntr.it/lfpCscR"},{"t":"Low To High :","u":"https://myntr.it/2O8qSij"},{"t":"Trackpants","u":"https://myntr.it/jj1shi9"},{"t":"Tracksuits :","u":"https://myntr.it/7Pp66yI"},{"t":"Women's :","u":"https://myntr.it/q8fk1IW"},{"t":"Low To High :","u":"https://myntr.it/3fiPjsx"},{"t":"Trackpants","u":"https://myntr.it/yj1aD8y"},{"t":"Tracksuits :","u":"https://myntr.it/XS3jYB2"}]},
 {"id":"DG136007","t":"Peter England Polo Tshirt from @449","c":"Fashion","e":"👗","s":"Myntra","p":"₹449","dt":"Dec 30","l":"https://myntr.it/rA6iO1E"},
 {"id":"DG136006","t":"Upto 85% off : Bewakoof","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 30","l":"https://myntr.it/6kjxR8j"},
 {"id":"DG136005","t":"Greenchef Cooker 5L, 3L, 2L Special Combo","c":"Kitchen","e":"🍳","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/r6K8yl0","img":"img/DG136005.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG7406","t":"jQuery Practice Tests: Interview Questions & Scenarios","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 25","l":"https://www.udemy.com/course/jquery-practice-tests-interview-questions-scenarios/?couponCode=117B6AFAA3E7F89C8AC3"},
 {"id":"DG7404","t":"Gradle Build Tool Interview Prep: Beginner to Advanced","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 25","l":"https://www.udemy.com/course/gradle-build-tool-interview-prep-beginner-to-advanced/?couponCode=DB499A5FD405401F2F29"},
 {"id":"DG134965","t":"Kanjivaram Saree ₹199","c":"Fashion","e":"👗","s":"Amazon","p":"₹199","m":"₹799","d":"Up to 75% OFF","dt":"Dec 25","l":"https://bitli.in/yJeDDmS","img":"img/DG134965.jpg"},
-{"id":"DG134963","t":"Puma at 65% off + 10%/20% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 65% OFF","cp":"EPIC10","n":"Apply Coupon: EPIC10","dt":"Dec 25","l":"https://myntr.it/mkDfn1k"},
 ];
