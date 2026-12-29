@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135881","t":"WOW Life Science Omega-3 Fish Oil 1300 mg High Strength","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/uk2SprP","img":"img/DG135881.jpg"},
 {"id":"DG135880","t":"Fastrack Watches at 50% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 50% OFF","dt":"Dec 29","l":"https://myntr.it/vq9i95u"},
 {"id":"DG135879","t":"Plant Protein","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/PKroxsb","img":"img/DG135879.jpg"},
 {"id":"DG135878","t":"Offer Deal #135878","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fvt1rtH","img":"img/DG135878.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134770","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 24","l":"https://fktr.in/UfqGw2A","img":"img/DG134770.jpg"},
 {"id":"DG134769","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 24","l":"https://fktr.in/xe5gllU","img":"img/DG134769.jpg"},
 {"id":"DG134768","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 24","l":"https://fktr.in/FWxIFxo","img":"img/DG134768.jpg"},
-{"id":"DG134767","t":"Wondergifts: Year-End Special – Hotels & Restaurants at Up to 50% Off","c":"Travel","e":"🎁","s":"Wondergifts","d":"Up to 50% OFF","cp":"XMAS26","n":"Apply Coupon: XMAS26","dt":"Dec 24","l":"https://bitli.in/WgX3tck","items":[{"t":"One-Night Stay with Dinner & Breakfast for Two @8,749","p":"₹8,749","u":"https://bitli.in/J12nzZN"},{"t":"Romantic Poolside 5-Course Candlelight Dinner for Two @10,500","p":"₹10,500","u":"https://bitli.in/tvcezQE"},{"t":"One-Night Spa Wellness Stay with Pool Access @10,599","p":"₹10,599","u":"https://bitli.in/8zkvf9v"},{"t":"Romantic 3 Days, 2 Nights for Two @14,999","p":"₹14,999","u":"https://bitli.in/0Lnc3kS"}],"img":"img/DG134767.jpg"},
 ];
