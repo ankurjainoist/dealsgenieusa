@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136027","t":"Grab @₹229","c":"Deals","e":"🔥","s":"Amazon","p":"₹229","dt":"Dec 30","l":"https://bitli.in/xfCDpgK","img":"img/DG136027.jpg"},
 {"id":"DG136026","t":"Myntra : Boots Starts @405.","c":"Deals","e":"🔥","s":"Myntra","p":"₹405","dt":"Dec 30","l":"https://myntr.it/Kf7XeAT"},
 {"id":"DG136025","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon Fast","dt":"Dec 30","l":"https://bitli.in/I4HImTB","img":"img/DG136025.jpg"},
 {"id":"DG136024","t":"Glitchez Hooded Sweatshirt @490","c":"Deals","e":"🔥","s":"Myntra","p":"₹490","dt":"Dec 30","l":"https://myntr.it/nO4g9HO"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134989","t":"Upto 94% Off On SOJANYA Men’s Kurta & Sets.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 94% OFF","dt":"Dec 26","l":"https://bitli.in/0tClZQl","items":[{"t":"Upto 94% Off On SOJANYA Men’s Kurta & Sets.","u":"https://bitli.in/0tClZQl"},{"t":"Kurta Sets :","u":"https://bitli.in/s5z8nmg"},{"t":"Kurta :","u":"https://bitli.in/fPB7ZW1"}],"img":"img/DG134989.jpg"},
 {"id":"DG134988","t":"Offer Deal #134988","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/r6lEQOg","img":"img/DG134988.jpg"},
 {"id":"DG134987","t":"Offer Deal #134987","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/j2aAAIf","img":"img/DG134987.jpg"},
-{"id":"DG134984","t":"Loot @₹234","c":"Deals","e":"🔥","s":"Amazon","p":"₹234","dt":"Dec 25","l":"https://bitli.in/3KdAYSJ","img":"img/DG134984.jpg"},
 ];
