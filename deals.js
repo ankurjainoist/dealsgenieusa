@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135894","t":"Myntra : Oversized TShirts Starts @162","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/K38160j","items":[{"t":"Men's :","u":"https://myntr.it/K38160j"},{"t":"Women's :","u":"https://myntr.it/4d1eday"}]},
 {"id":"DG135893","t":"Offer Deal #135893","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/MgzV3Ej","img":"img/DG135893.jpg"},
 {"id":"DG135892","t":"Offer Deal #135892","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Qraf4am","img":"img/DG135892.jpg"},
 {"id":"DG135891","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/I2Kdypd","img":"img/DG135891.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134843","t":"Hamara Mall","c":"Beauty","e":"💄","s":"Offer","d":"Up to 80% OFF","cp":"WINTER20","n":"Apply Coupon: WINTER20","canon":"https://trackingv3.linkredirect.in/visitretailer/2054","dt":"Dec 25","l":"https://bitli.in/9NcXxA0","items":[{"t":"• Black Code Vibe Deo (150ml) at ₹79:","p":"₹79","u":"https://bitli.in/9NcXxA0"},{"t":"• Black Code Cologne Body Talc 100g (Pack of 2) at ₹99 :","p":"₹99","u":"https://bitli.in/ldpgVRm"},{"t":"• Hamilton + Blue Code 100g each (2 Items) at ₹105:","p":"₹105","u":"https://bitli.in/78xi8Pm"},{"t":"• Phyton Deodorant (165ml) at ₹109:","p":"₹109","u":"https://bitli.in/1w63MnO"}],"img":"img/DG134843.jpg"},
 {"id":"DG134784","t":"Upto 90% Off On Buda Jeans.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 90% OFF","canon":"https://trackingv3.linkredirect.in/visitretailer/3178","dt":"Dec 25","l":"https://ajiio.in/3cByxBe","items":[{"t":"Men :","u":"https://ajiio.in/3cByxBe"},{"t":"Women :","u":"https://ajiio.in/1qqwNK8"},{"t":"Men :","u":"https://ajiio.in/nTw0spL"},{"t":"Women :","u":"https://ajiio.in/Wrst4Rn"}],"img":"img/DG134784.jpg"},
 {"id":"DG134782","t":"Amazonbasics 16-Inch Table Fan @953.","c":"Home","e":"🏠","s":"Amazon","p":"₹953","cp":"HTTPS","n":"Apply Coupon: HTTPS","canon":"https://trackingv3.linkredirect.in/visitretailer/1100","dt":"Dec 25","l":"https://bitli.in/lOMuq50","img":"img/DG134782.jpg"},
-{"id":"DG134778","t":"Upto 73% Off On Guess Men's Jeans.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 73% OFF","cp":"GUESSDEAL","n":"Apply Coupon: GUESSDEAL","canon":"https://trackingv3.linkredirect.in/visitretailer/2468","dt":"Dec 24","l":"https://myntr.it/drb8poi"},
 ];
