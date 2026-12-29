@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135902","t":"Greenchef 2 Burners Gas Stove","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/VjgySmI","img":"img/DG135902.jpg"},
 {"id":"DG135901","t":"Offer Deal #135901","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/7YOpqj5","img":"img/DG135901.jpg"},
 {"id":"DG135900","t":"Offer Deal #135900","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/dGj2lxy","img":"img/DG135900.jpg"},
 {"id":"DG135899","t":"Offer Deal #135899","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/0IPu0eK","img":"img/DG135899.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG7389","t":"KAMILIANT by American Tourister Selva Trolley Bag Set of 3 at ₹5699","c":"Fashion","e":"👗","s":"Amazon","p":"₹5,699","canon":"amazon:B0GSW1K1P5","dt":"Dec 25","l":"https://amzn.to/4unYeM4"},
 {"id":"DG7390","t":"Myntra Loot : Upto 86% Off On HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 86% OFF","dt":"Dec 25","l":"https://myntr.it/2bajmJO","items":[{"t":"Men's :","u":"https://myntr.it/2bajmJO"},{"t":"Low To High :","u":"https://myntr.it/JU7OYj8"},{"t":"Trackpants","u":"https://myntr.it/1ke1t3Z"},{"t":"Tracksuits :","u":"https://myntr.it/H2dqv32"},{"t":"Women's :","u":"https://myntr.it/OjALmtY"},{"t":"Low To High :","u":"https://myntr.it/T3rI5wp"},{"t":"Trackpants from 203 :","u":"https://myntr.it/td98AcI"},{"t":"Tracksuits :","u":"https://myntr.it/b8mjQnW"}]},
 {"id":"DG134873","t":"Oxford Street Men Jeans @378","c":"Fashion","e":"👗","s":"Flipkart","p":"₹378","dt":"Dec 25","l":"https://fktr.in/MeVZ9iZ","img":"img/DG134873.jpg"},
-{"id":"DG134872","t":"Upto 90% Off Readiprint Lehenga Choli For Girl's","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/s2cx0cx"},
 ];
