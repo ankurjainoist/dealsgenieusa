@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135960","t":"Offer Deal #135960","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ifmTj2Z","img":"img/DG135960.jpg"},
 {"id":"DG135959","t":"Offer Deal #135959","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/91yH4wy","img":"img/DG135959.jpg"},
 {"id":"DG135958","t":"FAST : Salt. Oral Care Blanco Whitening Toothpaste at ₹179.","c":"Deals","e":"🔥","s":"Amazon","p":"₹179","dt":"Dec 29","l":"https://bitli.in/SC0ZPNB","img":"img/DG135958.jpg"},
 {"id":"DG135957","t":"Casio Youth Digital Black Watch .","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/6VuVA2Z","img":"img/DG135957.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134920","t":"Sonata Watch @₹322","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹322","dt":"Dec 25","l":"https://fktr.in/XshiqTK","img":"img/DG134920.jpg"},
 {"id":"DG134919","t":"Fire-Boltt SmartWatch @941.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹941","dt":"Dec 25","l":"https://bitli.in/OhYMu64","img":"img/DG134919.jpg"},
 {"id":"DG134918","t":"Puma Leadcat Slides @922","c":"Deals","e":"🔥","s":"Myntra","cp":"PREMIUM10","n":"Apply Coupon: PREMIUM10","dt":"Dec 25","l":"https://myntr.it/4FnUoey","items":[{"t":"White","u":"https://myntr.it/4FnUoey"},{"t":"Blue","u":"https://myntr.it/R73qymN"}]},
-{"id":"DG134916","t":"65% Off : Himalaya Turmeric Skin Care Combo @352","c":"Deals","e":"🔥","s":"Myntra","p":"₹352","d":"Up to 65% OFF","dt":"Dec 25","l":"https://myntr.it/h5uGLmE"},
 ];
