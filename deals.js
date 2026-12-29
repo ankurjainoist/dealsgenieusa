@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135830","t":"Fast 103","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/cCVf3pL","img":"img/DG135830.jpg"},
 {"id":"DG135828","t":"ATTRO Lunch Box 2 Compartments @148","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹148","dt":"Dec 29","l":"https://bitli.in/ye0Nmui","img":"img/DG135828.jpg"},
 {"id":"DG135827","t":"Tide 10kg Detergent ₹896","c":"Grocery","e":"🛒","s":"Amazon","p":"₹89","m":"₹896","d":"Up to 90% OFF","dt":"Dec 29","l":"https://bitli.in/8Kph8fL","img":"img/DG135827.jpg"},
 {"id":"DG135826","t":"25 Ltr Vertical Storage Water Geyser *","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 1320₹ Off Coupon : https://bitli.in/bFTbkgU","dt":"Dec 29","l":"https://bitli.in/bFTbkgU","img":"img/DG135826.jpg"},
