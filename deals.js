@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136039","t":"Loot @440","c":"Deals","e":"🔥","s":"Amazon","p":"₹440","dt":"Dec 30","l":"https://bitli.in/VajjjNd","img":"img/DG136039.jpg"},
 {"id":"DG136037","t":"Solimo 12-Inch Wall Clock @224.","c":"Home","e":"🏠","s":"Amazon","p":"₹224","dt":"Dec 30","l":"https://bitli.in/7iVokL0","img":"img/DG136037.jpg"},
 {"id":"DG136034","t":"2125","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/U8gmt5S","img":"img/DG136034.jpg"},
 {"id":"DG136032","t":"Upto 86% Off - Ptron Earbuds","c":"Electronics","e":"🔌","s":"Flipkart","d":"Up to 86% OFF","dt":"Dec 30","l":"https://fktr.in/4026Swo","img":"img/DG136032.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134999","t":"Treo Ceramic Mugs Pack Of 6 @399","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/gFaw6gw","items":[{"t":"Treo Ceramic Mugs Pack Of 6 @399","p":"₹399","u":"https://bitli.in/gFaw6gw"},{"t":"Treo Opalware Dinner Set of 20 @917.","p":"₹917","u":"https://bitli.in/BxvIAmr"}],"img":"img/DG134999.jpg"},
 {"id":"DG134997","t":"Upto 80% Off On Reebok Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/9567qtw"},
 {"id":"DG134996","t":"Apply 40% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 40% OFF","n":"Apply 40% Off Coupon Fast","dt":"Dec 26","l":"https://bitli.in/NQD4hq4","img":"img/DG134996.jpg"},
-{"id":"DG134995","t":"iPhone 16","c":"Electronics","e":"🔌","s":"Amazon","n":"Pay with SBI/Axis/ICICI Credit Card","dt":"Dec 26","l":"https://bitli.in/Fuhhb7d","img":"img/DG134995.jpg"},
 ];
