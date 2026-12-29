@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136041","t":"Offer Deal #136041","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/on71568","img":"img/DG136041.jpg"},
 {"id":"DG136040","t":"Offer Deal #136040","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/2dOG9WK","img":"img/DG136040.jpg"},
 {"id":"DG136039","t":"Loot @440","c":"Deals","e":"🔥","s":"Amazon","p":"₹440","dt":"Dec 30","l":"https://bitli.in/VajjjNd","img":"img/DG136039.jpg"},
 {"id":"DG136037","t":"Solimo 12-Inch Wall Clock @224.","c":"Home","e":"🏠","s":"Amazon","p":"₹224","dt":"Dec 30","l":"https://bitli.in/7iVokL0","img":"img/DG136037.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135003","t":"Myntra Loot : Upto 80% Off On Reebok Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/si892e9"},
 {"id":"DG135000","t":"Sony Wired Headphones @649","c":"Deals","e":"🔥","s":"Myntra","p":"₹649","dt":"Dec 26","l":"https://myntr.it/TaaJZ2l"},
 {"id":"DG134999","t":"Treo Ceramic Mugs Pack Of 6 @399","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/gFaw6gw","items":[{"t":"Treo Ceramic Mugs Pack Of 6 @399","p":"₹399","u":"https://bitli.in/gFaw6gw"},{"t":"Treo Opalware Dinner Set of 20 @917.","p":"₹917","u":"https://bitli.in/BxvIAmr"}],"img":"img/DG134999.jpg"},
-{"id":"DG134997","t":"Upto 80% Off On Reebok Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/9567qtw"},
 ];
