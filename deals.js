@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135953","t":"Flipkart Minutes Loot : Upto 98% Off.","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 98% OFF","dt":"Dec 29","l":"https://fktr.in/ffWypWu","img":"img/DG135953.jpg"},
 {"id":"DG135951","t":"Woscher 1800 Watts Pressure Washer","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/irtGdng","img":"img/DG135951.jpg"},
 {"id":"DG135950","t":"AJIO : Upto 90% Off On Buda Jeans Co Clothing.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 90% OFF","dt":"Dec 29","l":"https://ajiio.in/G4J5n4I","items":[{"t":"Men :","u":"https://ajiio.in/G4J5n4I"},{"t":"Women :","u":"https://ajiio.in/8T4yRI4"}],"img":"img/DG135950.jpg"},
 {"id":"DG135949","t":"Saree @₹99","c":"Fashion","e":"👗","s":"Amazon","p":"₹99","dt":"Dec 29","l":"https://bitli.in/K49Tveb","img":"img/DG135949.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134913","t":"Upto 82% Off On Thermal Set","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 82% OFF","dt":"Dec 25","l":"https://myntr.it/Gs6Wpqw","items":[{"t":"Men's","u":"https://myntr.it/Gs6Wpqw"},{"t":"Women's","u":"https://myntr.it/3qXW9uV"},{"t":"Kid's :","u":"https://myntr.it/f9632mR"}]},
 {"id":"DG134912","t":"Upto 85% Off On Branded Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/ikeZsA9","items":[{"t":"Aeropostale :","u":"https://myntr.it/ikeZsA9"},{"t":"FCUK :","u":"https://myntr.it/4cx30ca"}]},
 {"id":"DG134910","t":"Myntra : Upto 85% Off On Branded Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/nFt8Flx","items":[{"t":"Aeropostale :","u":"https://myntr.it/nFt8Flx"},{"t":"FCUK :","u":"https://myntr.it/w3jj1Eo"}]},
-{"id":"DG134909","t":"70% off: Polycab 1200 mm Ceiling","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 70% OFF","dt":"Dec 25","l":"https://fktr.in/pQb00N3","img":"img/DG134909.jpg"},
 ];
