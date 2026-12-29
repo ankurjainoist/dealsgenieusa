@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG7408","t":"Jenkins - The Perfect match for CI CD Pipeline","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 29","l":"https://www.udemy.com/course/jenkins-the-perfect-match-for-ci-cd-pipeline/?couponCode=B7799343B346E0417F75"},
 {"id":"DG135996","t":"1144","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fzOnsMq","img":"img/DG135996.jpg"},
 {"id":"DG135994","t":"1144","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/WBf8IIy","img":"img/DG135994.jpg"},
 {"id":"DG135990","t":"Myntra : Upto 78% Off : Snitch Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/tU2z7ml"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134955","t":"Asian Running Shoes @ ₹499","c":"Sports","e":"🏅","s":"Amazon","p":"₹499","dt":"Dec 25","l":"https://bitli.in/MmttVyp","img":"img/DG134955.jpg"},
 {"id":"DG134953","t":"Wall Mounted Toothbrush Holder ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 25","l":"https://bitli.in/cFgH71y","img":"img/DG134953.jpg"},
 {"id":"DG134952","t":"2-in-1 Window Screen Brush","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/mizb6O4","img":"img/DG134952.jpg"},
-{"id":"DG134951","t":"Halonix 800W Quartz Room Heater ₹1,075","c":"Home","e":"🏠","s":"Amazon","p":"₹1,075","dt":"Dec 25","l":"https://bitli.in/sXh78od","img":"img/DG134951.jpg"},
 ];
