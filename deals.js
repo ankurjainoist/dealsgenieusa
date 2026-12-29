@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135891","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/I2Kdypd","img":"img/DG135891.jpg"},
 {"id":"DG135890","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/rzyt0i5","img":"img/DG135890.jpg"},
 {"id":"DG135889","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/LgQg3Ml","img":"img/DG135889.jpg"},
 {"id":"DG135888","t":"Upto 73% Off : Here & Now Mens Track Pants","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 73% OFF","dt":"Dec 29","l":"https://fktr.in/IhW1uT1","img":"img/DG135888.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134778","t":"Upto 73% Off On Guess Men's Jeans.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 73% OFF","cp":"GUESSDEAL","n":"Apply Coupon: GUESSDEAL","canon":"https://trackingv3.linkredirect.in/visitretailer/2468","dt":"Dec 24","l":"https://myntr.it/drb8poi"},
 {"id":"DG134777","t":"Lowest: vivo T5x 5G @24,499 ( Effectively )","c":"Deals","e":"🔥","s":"Flipkart","n":"• Get Upto 2,500 Off Using Bank Offers.","canon":"https://trackingv3.linkredirect.in/visitretailer/2276","dt":"Dec 24","l":"https://fktr.in/8dBX118","items":[{"t":"Lowest: vivo T5x 5G @24,499 ( Effectively )","p":"₹24,499","u":"https://fktr.in/8dBX118"},{"t":"8GB | 128GB:","u":"https://fktr.in/73D12nb"}],"img":"img/DG134777.jpg"},
 {"id":"DG134775","t":"Cello Plastic Pedal Bin, 6 litres @234.","c":"Deals","e":"🔥","s":"Amazon","p":"₹234","dt":"Dec 24","l":"https://bitli.in/x4htiuw","img":"img/DG134775.jpg"},
-{"id":"DG134774","t":"Crompton DX 750W Mixer Grinder 4 Jars 3 Stainless Steel 1L @3,099","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹3","dt":"Dec 24","l":"https://bitli.in/31eUeRD","img":"img/DG134774.jpg"},
 ];
