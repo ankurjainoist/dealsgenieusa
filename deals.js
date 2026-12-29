@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135978","t":"Offer Deal #135978","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/bmAk0Fj","img":"img/DG135978.jpg"},
 {"id":"DG135975","t":"Havells ESO 750 Watt Mixer Grinder at ₹3,290","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹3,290","dt":"Dec 29","l":"https://bitli.in/JpOsTFX","img":"img/DG135975.jpg"},
 {"id":"DG135974","t":"Larah by Borosil 27 Pcs Opalware Dinner Set at ₹1,679","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,679","dt":"Dec 29","l":"https://bitli.in/EElhy2c","img":"img/DG135974.jpg"},
 {"id":"DG135973","t":"2in1 Straightener & Curler at ₹284","c":"Deals","e":"🔥","s":"Amazon","p":"₹284","dt":"Dec 29","l":"https://bitli.in/BP6ky0p","img":"img/DG135973.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134936","t":"Timex Marlin Automatic Watch","c":"Electronics","e":"🔌","s":"Myntra","cp":"EXTRA4YOU","n":"Apply Coupon: EXTRA4YOU","dt":"Dec 25","l":"https://myntr.it/8h7K6JE"},
 {"id":"DG134935","t":"Fast 33","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/wMq6YRQ","img":"img/DG134935.jpg"},
 {"id":"DG134934","t":"Polycab Mega Dhamaka Sale : Premium BLDC Fans.","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 25","l":"https://fktr.in/CyskCg8","items":[{"t":"2920 :","u":"https://fktr.in/CyskCg8"},{"t":"2674 : |","u":"https://fktr.in/8Q45G1L"},{"t":"2674 : |","u":"https://fktr.in/bZ88lpw"},{"t":"3154 :","u":"https://fktr.in/r58K796"},{"t":"2846 :","u":"https://fktr.in/E0DvfGv"}],"img":"img/DG134934.jpg"},
-{"id":"DG134933","t":"Offer Deal #134933","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/j7jiYCr","img":"img/DG134933.jpg"},
 ];
