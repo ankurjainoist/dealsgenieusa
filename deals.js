@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135931","t":"Sonata Watch @₹331","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹331","dt":"Dec 29","l":"https://fktr.in/f1yCnrw","img":"img/DG135931.jpg"},
 {"id":"DG135930","t":"₹147 ( Apply Coupon )","c":"Deals","e":"🔥","s":"Amazon","p":"₹147","dt":"Dec 29","l":"https://bitli.in/dKkL10t","img":"img/DG135930.jpg"},
 {"id":"DG135929","t":"74% Off : BoroPlus Moisturising Cream, 300ml @128.","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","m":"₹492","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/pa01x3x","img":"img/DG135929.jpg"},
 {"id":"DG135928","t":"Kelloggs crunchy granola chocolate cookie crumble 400gm @213","c":"Grocery","e":"🛒","s":"Amazon","p":"₹213","dt":"Dec 29","l":"https://bitli.in/FtJfeRA","img":"img/DG135928.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134897","t":"Offer Deal #134897","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/exBpNl3","img":"img/DG134897.jpg"},
 {"id":"DG134896","t":"75% off : Dollar Mens Cotton Rich Boxer (Pack of 3) @329","c":"Fashion","e":"👗","s":"Amazon","p":"₹329","d":"Up to 75% OFF","dt":"Dec 25","l":"https://bitli.in/ub0rIgc","img":"img/DG134896.jpg"},
 {"id":"DG134895","t":"Apply ₹120 off Coupon","c":"Electronics","e":"🔌","s":"Amazon","p":"₹120","cp":"BOAT","n":"Apply Coupon: BOAT","dt":"Dec 25","l":"https://bitli.in/XSHwKk5","img":"img/DG134895.jpg"},
-{"id":"DG134894","t":"Offer Deal #134894","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/bJhFU4n","img":"img/DG134894.jpg"},
 ];
