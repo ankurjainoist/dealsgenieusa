@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135825","t":"Flipkart Minutes S25FE At ₹40849","c":"Deals","e":"🔥","s":"Flipkart","p":"₹40,849","dt":"Dec 29","l":"https://fktr.in/c1R3cTK","img":"img/DG135825.jpg"},
 {"id":"DG135824","t":"RR Signature Room Heater 800 Watt @990","c":"Home","e":"🏠","s":"Amazon","p":"₹990","dt":"Dec 29","l":"https://bitli.in/sni8mEx","img":"img/DG135824.jpg"},
 {"id":"DG135823","t":"Upto 72% Off : Ajile By Pantaloons Casual Shoes","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 29","l":"https://myntr.it/92Qo4rM"},
 {"id":"DG135822","t":"Upto 67% Off On Dove & Axe Beauty Products","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 67% OFF","dt":"Dec 29","l":"https://bitli.in/z7JywGb","img":"img/DG135822.jpg"},
