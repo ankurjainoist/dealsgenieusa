@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135903","t":"Women kurti @₹99","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ygDRveh","items":[{"t":"Women kurti @₹99","p":"₹99","u":"https://bitli.in/ygDRveh"},{"t":"View Offer","u":"https://bitli.in/pTdG7J9"}],"img":"img/DG135903.jpg"},
 {"id":"DG135902","t":"Greenchef 2 Burners Gas Stove","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/VjgySmI","img":"img/DG135902.jpg"},
 {"id":"DG135901","t":"Offer Deal #135901","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/7YOpqj5","img":"img/DG135901.jpg"},
 {"id":"DG135900","t":"Offer Deal #135900","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/dGj2lxy","img":"img/DG135900.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG7388","t":"Havells Vitonica 500W Juicer Mixer Grinder at ₹2836","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹2,836","cp":"HTTPS","n":"Apply Coupon: HTTPS","canon":"amazon:B0H7SJM7PR","dt":"Dec 25","l":"https://amzn.to/4DhmL9u"},
 {"id":"DG7389","t":"KAMILIANT by American Tourister Selva Trolley Bag Set of 3 at ₹5699","c":"Fashion","e":"👗","s":"Amazon","p":"₹5,699","canon":"amazon:B0GSW1K1P5","dt":"Dec 25","l":"https://amzn.to/4unYeM4"},
 {"id":"DG7390","t":"Myntra Loot : Upto 86% Off On HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 86% OFF","dt":"Dec 25","l":"https://myntr.it/2bajmJO","items":[{"t":"Men's :","u":"https://myntr.it/2bajmJO"},{"t":"Low To High :","u":"https://myntr.it/JU7OYj8"},{"t":"Trackpants","u":"https://myntr.it/1ke1t3Z"},{"t":"Tracksuits :","u":"https://myntr.it/H2dqv32"},{"t":"Women's :","u":"https://myntr.it/OjALmtY"},{"t":"Low To High :","u":"https://myntr.it/T3rI5wp"},{"t":"Trackpants from 203 :","u":"https://myntr.it/td98AcI"},{"t":"Tracksuits :","u":"https://myntr.it/b8mjQnW"}]},
-{"id":"DG134873","t":"Oxford Street Men Jeans @378","c":"Fashion","e":"👗","s":"Flipkart","p":"₹378","dt":"Dec 25","l":"https://fktr.in/MeVZ9iZ","img":"img/DG134873.jpg"},
 ];
