@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135883","t":"Havells Beard & Hair 7 in 1 Trimmer @699.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹699","dt":"Dec 29","l":"https://bitli.in/QG2OW0z","img":"img/DG135883.jpg"},
 {"id":"DG135881","t":"WOW Life Science Omega-3 Fish Oil 1300 mg High Strength","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/uk2SprP","img":"img/DG135881.jpg"},
 {"id":"DG135880","t":"Fastrack Watches at 50% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 50% OFF","dt":"Dec 29","l":"https://myntr.it/vq9i95u"},
 {"id":"DG135879","t":"Plant Protein","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/PKroxsb","img":"img/DG135879.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134771","t":"Offer Deal #134771","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/L1cUgzm","img":"img/DG134771.jpg"},
 {"id":"DG134770","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 24","l":"https://fktr.in/UfqGw2A","img":"img/DG134770.jpg"},
 {"id":"DG134769","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 24","l":"https://fktr.in/xe5gllU","img":"img/DG134769.jpg"},
-{"id":"DG134768","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 24","l":"https://fktr.in/FWxIFxo","img":"img/DG134768.jpg"},
 ];
