@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135822","t":"Upto 67% Off On Dove & Axe Beauty Products","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 67% OFF","dt":"Dec 29","l":"https://bitli.in/z7JywGb","img":"img/DG135822.jpg"},
 {"id":"DG135818","t":"Upto 80% off : Duke Men's Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/ma01h0I"},
 {"id":"DG135817","t":"Glitchez Trackpants @479","c":"Deals","e":"🔥","s":"Myntra","p":"₹479","dt":"Dec 29","l":"https://myntr.it/bVH3v9B"},
 {"id":"DG135816","t":"Upto 80% off : Mast & Harbour Men's Pullovers","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/enl8IVr"},
