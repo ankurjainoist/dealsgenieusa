@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135818","t":"Upto 80% off : Duke Men's Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/ma01h0I"},
 {"id":"DG135817","t":"Glitchez Trackpants @479","c":"Deals","e":"🔥","s":"Myntra","p":"₹479","dt":"Dec 29","l":"https://myntr.it/bVH3v9B"},
 {"id":"DG135816","t":"Upto 80% off : Mast & Harbour Men's Pullovers","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/enl8IVr"},
 {"id":"DG135814","t":"66% Off : POND'S Youthful Miracle Hexyl Retinol Cream 50g @330","c":"Beauty","e":"💄","s":"Amazon","p":"₹330","m":"₹971","d":"Up to 66% OFF","dt":"Dec 29","l":"https://bitli.in/9r01mz6","img":"img/DG135814.jpg"},
