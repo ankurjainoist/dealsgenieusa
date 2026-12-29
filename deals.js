@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135871","t":"Parachute Advansed Protein Conditioner 170ml @99","c":"Beauty","e":"💄","s":"Amazon","p":"₹99","dt":"Dec 29","l":"https://bitli.in/jwhlEgw","img":"img/DG135871.jpg"},
 {"id":"DG135870","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/1nUGasB"},
 {"id":"DG135869","t":"Triple Code Working.","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/juY6twQ"},
 {"id":"DG135868","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/Cu3KtBd"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134761","t":"Flat 50-60% Off On U.S Polo Assn Men Innerwear.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 24","l":"https://myntr.it/Jbp86gH","items":[{"t":"Briefs :","u":"https://myntr.it/Jbp86gH"},{"t":"Trunks : Join and Share to your Near and Dear Ones","u":"https://myntr.it/md0KUti"}]},
 {"id":"DG134760","t":"Offer Deal #134760","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 24","l":"https://bitli.in/WwcTP1w","img":"img/DG134760.jpg"},
 {"id":"DG134759","t":"Flat 50-60% Off On U.S Polo Assn Men Innerwear.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 24","l":"https://myntr.it/xsG3b04","items":[{"t":"Briefs :","u":"https://myntr.it/xsG3b04"},{"t":"Trunks :","u":"https://myntr.it/lxapMNS"}]},
-{"id":"DG134758","t":"Flat 50-60% Off On U.S Polo Assn Men Innerwear.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 24","l":"https://myntr.it/t9OpEUQ","items":[{"t":"Briefs :","u":"https://myntr.it/t9OpEUQ"},{"t":"Trunks :","u":"https://myntr.it/hA6iuM0"}]},
 ];
