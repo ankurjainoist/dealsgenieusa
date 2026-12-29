@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136026","t":"Myntra : Boots Starts @405.","c":"Deals","e":"🔥","s":"Myntra","p":"₹405","dt":"Dec 30","l":"https://myntr.it/Kf7XeAT"},
 {"id":"DG136025","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon Fast","dt":"Dec 30","l":"https://bitli.in/I4HImTB","img":"img/DG136025.jpg"},
 {"id":"DG136024","t":"Glitchez Hooded Sweatshirt @490","c":"Deals","e":"🔥","s":"Myntra","p":"₹490","dt":"Dec 30","l":"https://myntr.it/nO4g9HO"},
 {"id":"DG136023","t":"LG 43 inch 4K TV","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/dSjHrx3","img":"img/DG136023.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134988","t":"Offer Deal #134988","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/r6lEQOg","img":"img/DG134988.jpg"},
 {"id":"DG134987","t":"Offer Deal #134987","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/j2aAAIf","img":"img/DG134987.jpg"},
 {"id":"DG134984","t":"Loot @₹234","c":"Deals","e":"🔥","s":"Amazon","p":"₹234","dt":"Dec 25","l":"https://bitli.in/3KdAYSJ","img":"img/DG134984.jpg"},
-{"id":"DG134983","t":"Upto 92% Off On Women's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 92% OFF","dt":"Dec 25","l":"https://bitli.in/OjR6cFI","items":[{"t":"Tokyo Talkies :","u":"https://bitli.in/OjR6cFI"},{"t":"Sassafras :","u":"https://bitli.in/gKHwihd"},{"t":"Kotty","u":"https://bitli.in/pPezfWM"}],"img":"img/DG134983.jpg"},
 ];
