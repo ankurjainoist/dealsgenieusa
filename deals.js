@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135982","t":"1199","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/5qNwsW1","img":"img/DG135982.jpg"},
 {"id":"DG135981","t":"Loot 258","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fMgfouv","img":"img/DG135981.jpg"},
 {"id":"DG135980","t":"Ajio : Upto 70% Off On Puma Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 70% OFF","dt":"Dec 29","l":"https://ajiio.in/XfmlWne","items":[{"t":"Men's :","u":"https://ajiio.in/XfmlWne"},{"t":"Women's :","u":"https://ajiio.in/uuKvaw5"}],"img":"img/DG135980.jpg"},
 {"id":"DG135979","t":"Myntra : Upto 85% Off On Van Heusen Women’s Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 29","l":"https://myntr.it/ayNpCTr"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134941","t":"73% Off Raw Flax Seeds @₹260","c":"Deals","e":"🔥","s":"Flipkart","p":"₹260","d":"Up to 73% OFF","dt":"Dec 25","l":"https://fktr.in/oXLwEl0","img":"img/DG134941.jpg"},
 {"id":"DG134940","t":"Ketch, Locomotive, Highlander Men's Clothing Starts @94.","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/80FR4q2","items":[{"t":"T-Shirt :","u":"https://myntr.it/80FR4q2"},{"t":"Trouser :","u":"https://myntr.it/wVhpere"},{"t":"Jacket :","u":"https://myntr.it/w01B9y7"}]},
 {"id":"DG134938","t":"iPhone 18 Pro Burgundy 256GB","c":"Electronics","e":"🔌","s":"Amazon","n":"4000 off with AXIS/SBI/ICICI Credit Card","dt":"Dec 25","l":"https://bitli.in/YzrpS9v","img":"img/DG134938.jpg"},
-{"id":"DG134937","t":"Myntra Loot : Ketch, Locomotive, Highlander Men's Clothing Starts @94.","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/4OMn1i8","items":[{"t":"T-Shirt :","u":"https://myntr.it/4OMn1i8"},{"t":"Shirt :","u":"https://myntr.it/XN2IEpw"},{"t":"Trouser :","u":"https://myntr.it/I6A5Zzw"},{"t":"Jeans :","u":"https://myntr.it/s94PlzU"},{"t":"Jacket :","u":"https://myntr.it/5wBAfcH"},{"t":"Sweatshirt :","u":"https://myntr.it/95fGuVf"},{"t":"Trackpant :","u":"https://myntr.it/i3h8D4n"},{"t":"Shorts :","u":"https://myntr.it/KLVx8Np"}]},
 ];
