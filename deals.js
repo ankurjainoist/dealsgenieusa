@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135974","t":"Larah by Borosil 27 Pcs Opalware Dinner Set at ₹1,679","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,679","dt":"Dec 29","l":"https://bitli.in/EElhy2c","img":"img/DG135974.jpg"},
 {"id":"DG135973","t":"2in1 Straightener & Curler at ₹284","c":"Deals","e":"🔥","s":"Amazon","p":"₹284","dt":"Dec 29","l":"https://bitli.in/BP6ky0p","img":"img/DG135973.jpg"},
 {"id":"DG135971","t":"Digihaat Loot | Grab","c":"Grocery","e":"🛒","s":"Offer","d":"Up to 70% OFF","dt":"Dec 29","l":"https://bitli.in/RyCn2Pc","items":[{"t":"Ranjit Rice (Pack of 2) Two packs of 450g each - Rs40 + free delivery","p":"₹40","u":"https://bitli.in/RyCn2Pc"},{"t":"Fryums (Combo Pack of 2 450gm*2) - Rs77 + free delivery","p":"₹77","u":"https://bitli.in/2z4T6E2"},{"t":"Sugar (Pack of 2) 450gm*2 - Rs51 + free delivery","p":"₹51","u":"https://bitli.in/XJnagvl"},{"t":"Bedsheet Adda Pure Cotton Jaipuri Printed Double Bedsheet With 2 Pillow Covers upto 70% OF","p":"₹275","u":"https://bitli.in/GEa6roL"}],"img":"img/DG135971.jpg"},
 {"id":"DG135970","t":"Trackpant from @349","c":"Deals","e":"🔥","s":"Flipkart","p":"₹349","dt":"Dec 29","l":"https://fktr.in/aBWx0P6","img":"img/DG135970.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134934","t":"Polycab Mega Dhamaka Sale : Premium BLDC Fans.","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 25","l":"https://fktr.in/CyskCg8","items":[{"t":"2920 :","u":"https://fktr.in/CyskCg8"},{"t":"2674 : |","u":"https://fktr.in/8Q45G1L"},{"t":"2674 : |","u":"https://fktr.in/bZ88lpw"},{"t":"3154 :","u":"https://fktr.in/r58K796"},{"t":"2846 :","u":"https://fktr.in/E0DvfGv"}],"img":"img/DG134934.jpg"},
 {"id":"DG134933","t":"Offer Deal #134933","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 25","l":"https://bitli.in/j7jiYCr","img":"img/DG134933.jpg"},
 {"id":"DG134932","t":"Loot ₹499","c":"Deals","e":"🔥","s":"Amazon","p":"₹499","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 25","l":"https://bitli.in/Mzndgwt","img":"img/DG134932.jpg"},
-{"id":"DG134931","t":"Upto 85% Off On Cahoot Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 25","l":"https://myntr.it/3mhb9fU"},
 ];
