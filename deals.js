@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136034","t":"2125","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/U8gmt5S","img":"img/DG136034.jpg"},
 {"id":"DG136032","t":"Upto 86% Off - Ptron Earbuds","c":"Electronics","e":"🔌","s":"Flipkart","d":"Up to 86% OFF","dt":"Dec 30","l":"https://fktr.in/4026Swo","img":"img/DG136032.jpg"},
 {"id":"DG136030","t":"Puma Leadcat Slides 2.0","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/0ev6ENq","items":[{"t":"White 799","u":"https://bitli.in/0ev6ENq"},{"t":"Blue 799","u":"https://bitli.in/rgYKruE"}],"img":"img/DG136030.jpg"},
 {"id":"DG136029","t":"boAt USB Cable Starts @129.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹129","dt":"Dec 30","l":"https://bitli.in/0I6DleZ","img":"img/DG136029.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134996","t":"Apply 40% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 40% OFF","n":"Apply 40% Off Coupon Fast","dt":"Dec 26","l":"https://bitli.in/NQD4hq4","img":"img/DG134996.jpg"},
 {"id":"DG134995","t":"iPhone 16","c":"Electronics","e":"🔌","s":"Amazon","n":"Pay with SBI/Axis/ICICI Credit Card","dt":"Dec 26","l":"https://bitli.in/Fuhhb7d","img":"img/DG134995.jpg"},
 {"id":"DG134993","t":"Offer Deal #134993","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/xzSYLtG","img":"img/DG134993.jpg"},
-{"id":"DG134991","t":"Bajaj Downlight 5W LED (Pack Of 2) @236","c":"Home","e":"🏠","s":"Amazon","p":"₹236","dt":"Dec 26","l":"https://bitli.in/akj4LrD","img":"img/DG134991.jpg"},
 ];
