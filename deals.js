@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135809","t":"Bagrry’s Choco+ Moons & Stars - 1.2 kg @216","c":"Deals","e":"🔥","s":"Amazon","p":"₹216","dt":"Dec 29","l":"https://bitli.in/FlyOvH6","img":"img/DG135809.jpg"},
 {"id":"DG135808","t":"Offer Deal #135808","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ysYQns8","img":"img/DG135808.jpg"},
 {"id":"DG135807","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/8cRaTGO","img":"img/DG135807.jpg"},
 {"id":"DG135806","t":"Offer Deal #135806","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ij2UY1Q","img":"img/DG135806.jpg"},
