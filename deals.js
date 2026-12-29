@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135914","t":"Upto 86% Off - Red Tape Mens Slippers & Flip Flops","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 86% OFF","dt":"Dec 29","l":"https://fktr.in/HNix71L","img":"img/DG135914.jpg"},
 {"id":"DG135912","t":"Havells Aquas Lite Water Purifier .","c":"Deals","e":"🔥","s":"Amazon","d":"15% OFF","n":"Apply 15% Off Coupon: https://bitli.in/4yQ3jsQ","dt":"Dec 29","l":"https://bitli.in/4yQ3jsQ","img":"img/DG135912.jpg"},
 {"id":"DG135911","t":"Safari Genius Alley Set of 3 @5,399","c":"Deals","e":"🔥","s":"Amazon","p":"₹5,399","dt":"Dec 29","l":"https://bitli.in/4j0EGjp","img":"img/DG135911.jpg"},
 {"id":"DG135910","t":"Hamara Mall Loot: NAFED Haldi Powder 100g @37","c":"Deals","e":"🔥","s":"Offer","dt":"Dec 29","l":"https://bitli.in/Vp7Ed5v","items":[{"t":"Hamara Mall Loot: NAFED Haldi Powder 100g @37","p":"₹37","u":"https://bitli.in/Vp7Ed5v"},{"t":"NAFED Dhania Powder @₹34 :","p":"₹34","u":"https://bitli.in/ojj6Qdq"}],"img":"img/DG135910.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134883","t":"Upto 80% Off On CULT Sports Clothing & Accessories.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 25","l":"https://myntr.it/35667lQ","items":[{"t":"Men :","u":"https://myntr.it/35667lQ"},{"t":"Women :","u":"https://myntr.it/pyYJFqN"},{"t":"Men :","u":"https://myntr.it/e0Rxn90"},{"t":"Women :","u":"https://myntr.it/xFyzjHL"}]},
 {"id":"DG134882","t":"Upto 90% Off On Caprese Handbags + Apply Coupons","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 25","l":"https://myntr.it/7YoMEpV"},
 {"id":"DG134881","t":"Upto 80% Off On Duke Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 25","l":"https://myntr.it/Qlz7q2t","items":[{"t":"Men :","u":"https://myntr.it/Qlz7q2t"},{"t":"Women :","u":"https://myntr.it/p744lG0"},{"t":"Men :","u":"https://myntr.it/iZL5wUW"},{"t":"Women :","u":"https://myntr.it/UfOV7Yz"},{"t":"Mens :","u":"https://myntr.it/V2962b5"},{"t":"Womens :","u":"https://myntr.it/ms5WAMX"}]},
-{"id":"DG134880","t":"Lux Nitro Men’s Modal Brief (Pack of 2) @221","c":"Deals","e":"🔥","s":"Amazon","p":"₹221","dt":"Dec 25","l":"https://bitli.in/7u92anY","img":"img/DG134880.jpg"},
 ];
