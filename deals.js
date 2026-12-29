@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135965","t":"Fire-Boltt Ninja X Ring Smart Watch @1,599","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,599","dt":"Dec 29","l":"https://bitli.in/bOmku4r","img":"img/DG135965.jpg"},
 {"id":"DG135964","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹29","dt":"Dec 29","l":"https://myntr.it/POfU816"},
 {"id":"DG135963","t":"Stripped Trackpants @₹176 + 9 SC","c":"Deals","e":"🔥","s":"Flipkart","p":"₹176","dt":"Dec 29","l":"https://fktr.in/dr1nyi4","img":"img/DG135963.jpg"},
 {"id":"DG135962","t":"Loot : Bathroom Shelves (Pack of 2) at 248.","c":"Deals","e":"🔥","s":"Amazon","n":"*Apply 50% Coupon at Checkout.","dt":"Dec 29","l":"https://bitli.in/uy9YZt6","items":[{"t":"248 :","u":"https://bitli.in/uy9YZt6"},{"t":"248 :","u":"https://bitli.in/Ye3j7dc"}],"img":"img/DG135962.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134926","t":"Cello Nonstick 12 Cavity Appam Maker @491","c":"Deals","e":"🔥","s":"Amazon","p":"₹491","dt":"Dec 25","l":"https://bitli.in/L3HL3vo","img":"img/DG134926.jpg"},
 {"id":"DG134925","t":"Vaseline Care Kissing Tinted Lip Balm Stick 3g 3 @583","c":"Deals","e":"🔥","s":"Amazon","p":"₹583","dt":"Dec 25","l":"https://bitli.in/Wee4qee","img":"img/DG134925.jpg"},
 {"id":"DG134924","t":"76% Off : Head & Shoulders Shampoo 1 Ltr @381.","c":"Beauty","e":"💄","s":"Myntra","p":"₹381","d":"Up to 76% OFF","dt":"Dec 25","l":"https://myntr.it/7k7Mo9h"},
-{"id":"DG134923","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","cp":"FAST","n":"Apply Coupon: FAST","dt":"Dec 25","l":"https://bitli.in/bo9Uroq","img":"img/DG134923.jpg"},
 ];
