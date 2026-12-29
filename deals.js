@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136001","t":"Woostro Hoodies at ₹442","c":"Fashion","e":"👗","s":"Myntra","p":"₹442","dt":"Dec 29","l":"https://myntr.it/BX24Iom"},
 {"id":"DG135997","t":"1706","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/gPTvzIp","img":"img/DG135997.jpg"},
 {"id":"DG7410","t":"PMP Certification Interview Questions: 6 Practice Tests","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 29","l":"https://www.udemy.com/course/pmp-certification-600-practice-questions/?couponCode=PMP100"},
 {"id":"DG7409","t":"Splunk Interview Questions: 6 Practice Tests","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 29","l":"https://www.udemy.com/course/splunk-600-interview-questions/?couponCode=SPLUNK100"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134959","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 25","l":"https://myntr.it/uUAHuWf","items":[{"t":"1108","u":"https://myntr.it/uUAHuWf"},{"t":"1108","u":"https://myntr.it/IqAojcE"},{"t":"1576","u":"https://myntr.it/vO9AhIh"}]},
 {"id":"DG134958","t":"Vw 8.5 kg Semi Automatic Top Load Black, Grey","c":"Fashion","e":"👗","s":"Flipkart","dt":"Dec 25","l":"https://fktr.in/0EoosCq","img":"img/DG134958.jpg"},
 {"id":"DG134957","t":"CELLO Chill-Up 740ml Stainless Steel Hot and Cold Water Bottle, @666","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹666","dt":"Dec 25","l":"https://bitli.in/CU8i6MF","img":"img/DG134957.jpg"},
-{"id":"DG134956","t":"Solimo Stainless Steel Insulated Flask 1000 ml @459.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹459","dt":"Dec 25","l":"https://bitli.in/bAQZe1Y","img":"img/DG134956.jpg"},
 ];
