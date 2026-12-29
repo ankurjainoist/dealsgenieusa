@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135988","t":"Myntra : Upto 72% Off : BIBA Women's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 29","l":"https://myntr.it/45ozaka"},
 {"id":"DG135987","t":"Tp-link USB WiFi Dongle 300Mbps High Gain Wireless @739","c":"Deals","e":"🔥","s":"Amazon","p":"₹739","dt":"Dec 29","l":"https://bitli.in/f36LeDj","img":"img/DG135987.jpg"},
 {"id":"DG135986","t":"Tonino Lamborghini Women Ginevra Black Eau De Parfum 100ml","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/MbVVvR0"},
 {"id":"DG135984","t":"Loot 399","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/dv15olt","img":"img/DG135984.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134949","t":"Halonix 2-In-1 Rechargeable LED Torch + Bulb ₹195","c":"Home","e":"🏠","s":"Amazon","p":"₹195","dt":"Dec 25","l":"https://bitli.in/6D6p1QF","img":"img/DG134949.jpg"},
 {"id":"DG134947","t":"Grab @470","c":"Deals","e":"🔥","s":"Amazon","p":"₹470","dt":"Dec 25","l":"https://bitli.in/zJp9rcv","img":"img/DG134947.jpg"},
 {"id":"DG134945","t":"Upto 88% Off On Lavie Womens Footwear","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 88% OFF","dt":"Dec 25","l":"https://myntr.it/IO6qERv"},
-{"id":"DG134944","t":"Special Year End Deal","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹300","dt":"Dec 25","l":"https://fktr.in/JTYd2t6","img":"img/DG134944.jpg"},
 ];
