@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135827","t":"Tide 10kg Detergent ₹896","c":"Grocery","e":"🛒","s":"Amazon","p":"₹89","m":"₹896","d":"Up to 90% OFF","dt":"Dec 29","l":"https://bitli.in/8Kph8fL","img":"img/DG135827.jpg"},
 {"id":"DG135826","t":"25 Ltr Vertical Storage Water Geyser *","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 1320₹ Off Coupon : https://bitli.in/bFTbkgU","dt":"Dec 29","l":"https://bitli.in/bFTbkgU","img":"img/DG135826.jpg"},
 {"id":"DG135825","t":"Flipkart Minutes S25FE At ₹40849","c":"Deals","e":"🔥","s":"Flipkart","p":"₹40,849","dt":"Dec 29","l":"https://fktr.in/c1R3cTK","img":"img/DG135825.jpg"},
 {"id":"DG135824","t":"RR Signature Room Heater 800 Watt @990","c":"Home","e":"🏠","s":"Amazon","p":"₹990","dt":"Dec 29","l":"https://bitli.in/sni8mEx","img":"img/DG135824.jpg"},
