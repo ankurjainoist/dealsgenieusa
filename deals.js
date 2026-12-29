@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135961","t":"Redtape Sneakers @909","c":"Deals","e":"🔥","s":"Flipkart","p":"₹909","dt":"Dec 29","l":"https://fktr.in/U90v4c2","img":"img/DG135961.jpg"},
 {"id":"DG135960","t":"Offer Deal #135960","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ifmTj2Z","img":"img/DG135960.jpg"},
 {"id":"DG135959","t":"Offer Deal #135959","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/91yH4wy","img":"img/DG135959.jpg"},
 {"id":"DG135958","t":"FAST : Salt. Oral Care Blanco Whitening Toothpaste at ₹179.","c":"Deals","e":"🔥","s":"Amazon","p":"₹179","dt":"Dec 29","l":"https://bitli.in/SC0ZPNB","img":"img/DG135958.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134921","t":"Digihaat Loot | Grab","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 25","l":"https://bitli.in/kUWs0T0","items":[{"t":"Dual Sided Mobile Holder/Stand Desktop Universal Hard Plastic Mobile Holder- Rs 49","p":"₹49","u":"https://bitli.in/kUWs0T0"},{"t":"Cable Protector Data Cable - 2 Set Saver Charging Cord Protective Cable Cover- Rs 50","p":"₹50","u":"https://bitli.in/DjIpxp0"},{"t":"Wireless Bluetooth Neckband BT-12 up to 20H Playtime & AI Technology- Rs 125","p":"₹125","u":"https://bitli.in/3Ap7z4K"}],"img":"img/DG134921.jpg"},
 {"id":"DG134920","t":"Sonata Watch @₹322","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹322","dt":"Dec 25","l":"https://fktr.in/XshiqTK","img":"img/DG134920.jpg"},
 {"id":"DG134919","t":"Fire-Boltt SmartWatch @941.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹941","dt":"Dec 25","l":"https://bitli.in/OhYMu64","img":"img/DG134919.jpg"},
-{"id":"DG134918","t":"Puma Leadcat Slides @922","c":"Deals","e":"🔥","s":"Myntra","cp":"PREMIUM10","n":"Apply Coupon: PREMIUM10","dt":"Dec 25","l":"https://myntr.it/4FnUoey","items":[{"t":"White","u":"https://myntr.it/4FnUoey"},{"t":"Blue","u":"https://myntr.it/R73qymN"}]},
 ];
