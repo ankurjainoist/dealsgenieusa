@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135962","t":"Loot : Bathroom Shelves (Pack of 2) at 248.","c":"Deals","e":"🔥","s":"Amazon","n":"*Apply 50% Coupon at Checkout.","dt":"Dec 29","l":"https://bitli.in/uy9YZt6","items":[{"t":"248 :","u":"https://bitli.in/uy9YZt6"},{"t":"248 :","u":"https://bitli.in/Ye3j7dc"}],"img":"img/DG135962.jpg"},
 {"id":"DG135961","t":"Redtape Sneakers @909","c":"Deals","e":"🔥","s":"Flipkart","p":"₹909","dt":"Dec 29","l":"https://fktr.in/U90v4c2","img":"img/DG135961.jpg"},
 {"id":"DG135960","t":"Offer Deal #135960","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ifmTj2Z","img":"img/DG135960.jpg"},
 {"id":"DG135959","t":"Offer Deal #135959","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/91yH4wy","img":"img/DG135959.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134923","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","cp":"FAST","n":"Apply Coupon: FAST","dt":"Dec 25","l":"https://bitli.in/bo9Uroq","img":"img/DG134923.jpg"},
 {"id":"DG134921","t":"Digihaat Loot | Grab","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 25","l":"https://bitli.in/kUWs0T0","items":[{"t":"Dual Sided Mobile Holder/Stand Desktop Universal Hard Plastic Mobile Holder- Rs 49","p":"₹49","u":"https://bitli.in/kUWs0T0"},{"t":"Cable Protector Data Cable - 2 Set Saver Charging Cord Protective Cable Cover- Rs 50","p":"₹50","u":"https://bitli.in/DjIpxp0"},{"t":"Wireless Bluetooth Neckband BT-12 up to 20H Playtime & AI Technology- Rs 125","p":"₹125","u":"https://bitli.in/3Ap7z4K"}],"img":"img/DG134921.jpg"},
 {"id":"DG134920","t":"Sonata Watch @₹322","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹322","dt":"Dec 25","l":"https://fktr.in/XshiqTK","img":"img/DG134920.jpg"},
-{"id":"DG134919","t":"Fire-Boltt SmartWatch @941.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹941","dt":"Dec 25","l":"https://bitli.in/OhYMu64","img":"img/DG134919.jpg"},
 ];
