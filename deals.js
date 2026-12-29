@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135910","t":"Hamara Mall Loot: NAFED Haldi Powder 100g @37","c":"Deals","e":"🔥","s":"Offer","dt":"Dec 29","l":"https://bitli.in/Vp7Ed5v","items":[{"t":"Hamara Mall Loot: NAFED Haldi Powder 100g @37","p":"₹37","u":"https://bitli.in/Vp7Ed5v"},{"t":"NAFED Dhania Powder @₹34 :","p":"₹34","u":"https://bitli.in/ojj6Qdq"}],"img":"img/DG135910.jpg"},
 {"id":"DG135909","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 350 Off Coupon","dt":"Dec 29","l":"https://bitli.in/1ROaG9m","items":[{"t":"41","u":"https://bitli.in/1ROaG9m"},{"t":"33","u":"https://bitli.in/V4BlWgR"}],"img":"img/DG135909.jpg"},
 {"id":"DG135908","t":"Offer Deal #135908","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/FzB7Kho","img":"img/DG135908.jpg"},
 {"id":"DG135907","t":"Offer Deal #135907","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Y2Tz9Q0","img":"img/DG135907.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG134880","t":"Lux Nitro Men’s Modal Brief (Pack of 2) @221","c":"Deals","e":"🔥","s":"Amazon","p":"₹221","dt":"Dec 25","l":"https://bitli.in/7u92anY","img":"img/DG134880.jpg"},
 {"id":"DG134879","t":"Free Loot : Buy Free Samsung Mobile & Apple Ipad With Scapia Coins","c":"Electronics","e":"🔌","s":"Offer","p":"₹1,000","dt":"Dec 25","l":"https://bitli.in/FR56T3b","img":"img/DG134879.jpg"},
 {"id":"DG7396","t":"Treo By Milton Opalware Dinner Set Of 6 @382.","c":"Travel","e":"🎁","s":"Amazon","p":"₹382","dt":"Dec 25","l":"https://bitli.in/QZO40Le","img":"img/DG7396.jpg"},
-{"id":"DG7398","t":"70% Off : KAWAD SWAD Papad (200g x 2) @95.","c":"Deals","e":"🔥","s":"Offer","d":"Up to 70% OFF","cp":"WINTER20","n":"Apply Coupon: WINTER20","dt":"Dec 25","l":"https://bitli.in/Sgq0U9h","items":[{"t":"• Chana Chotu Papad :","u":"https://bitli.in/Sgq0U9h"},{"t":"• Moong Master Papad :","u":"https://bitli.in/c24xmix"}],"img":"img/DG7398.jpg"},
 ];
