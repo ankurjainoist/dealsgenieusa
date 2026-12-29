@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG135842","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/pUtoRVb","img":"img/DG135842.jpg"},
 {"id":"DG135841","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/8UU5Tit","img":"img/DG135841.jpg"},
 {"id":"DG135840","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/jEK4oBs","img":"img/DG135840.jpg"},
 {"id":"DG135839","t":"Set Wet Luxury Perfume Gift Set @198.","c":"Beauty","e":"💄","s":"Amazon","p":"₹198","n":"Apply ₹137 Off Coupon : https://bitli.in/Lw1k9Fl","dt":"Dec 29","l":"https://bitli.in/Lw1k9Fl","img":"img/DG135839.jpg"},
