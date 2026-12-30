@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136257","t":"Wondergifts Loot: Best Adventure Deals Start @179","c":"Travel","e":"🎁","s":"Wondergifts","cp":"XMAS26","n":"Apply Coupon: XMAS26","dt":"Dec 30","l":"https://bitli.in/m2ewdb5","items":[{"t":"Book Now:","u":"https://bitli.in/m2ewdb5"},{"t":"Low To High:","u":"https://bitli.in/heM7oYb"},{"t":"One-Night Castle & Palace Stay for Two @7,049","p":"₹7,049","u":"https://bitli.in/1Tg3wjD"},{"t":"Three Day Charming Staycations Gift Card Box @14,999","p":"₹14,999","u":"https://bitli.in/luQfn5W"},{"t":"Roof Top Dinner Gift Box for Two @4,899","p":"₹4,899","u":"https://bitli.in/ItgaAK2"},{"t":"One-Night Stay with Breakfast for Two @7,849","p":"₹7,849","u":"https://bitli.in/4xFxdwF"}],"img":"img/DG136257.jpg"},
 {"id":"DG136256","t":"Loot 65","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/P10TMqG","img":"img/DG136256.jpg"},
 {"id":"DG136255","t":"Loot 65","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/vUHWogL","img":"img/DG136255.jpg"},
 {"id":"DG136254","t":"Upto 75% Off : BIBA Women's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 30","l":"https://myntr.it/u8AAlgV"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135210","t":"Offer Deal #135210","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/g7oyay1","img":"img/DG135210.jpg"},
 {"id":"DG135209","t":"Calvin Klein 100ml EDT","c":"Deals","e":"🔥","s":"Myntra","cp":"ELITELUXENEW","n":"Apply Coupon: ELITELUXENEW","dt":"Dec 26","l":"https://myntr.it/r30IIiy"},
 {"id":"DG135208","t":"Offer Deal #135208","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/jy7fuVT","img":"img/DG135208.jpg"},
-{"id":"DG135207","t":"Offer Deal #135207","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/YDZae2M","img":"img/DG135207.jpg"},
 ];
