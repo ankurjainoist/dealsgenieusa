@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136327","t":"Myntra : Flat 70-78% Off On Cantabil Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 31","l":"https://myntr.it/lXlspjC","items":[{"t":"Men | Shirts :","u":"https://myntr.it/lXlspjC"},{"t":"Jeans :","u":"https://myntr.it/aF9erfz"},{"t":"Trousers :","u":"https://myntr.it/X9HMz6H"},{"t":"Tshirts :","u":"https://myntr.it/gn6I5KV"},{"t":"Shorts :","u":"https://myntr.it/I4IAe09"},{"t":"Trackpants :","u":"https://myntr.it/zYBnwi9"},{"t":"More :","u":"https://myntr.it/aP1sCX3"},{"t":"Women :","u":"https://myntr.it/y28Wntx"},{"t":"Boys :","u":"https://myntr.it/dxYgxMT"},{"t":"Girls :","u":"https://myntr.it/YgJVeh5"}]},
 {"id":"DG136323","t":"Dunlop Graphite Cv 3.0 Tennis Racquet @ ₹4867","c":"Deals","e":"🔥","s":"Amazon","p":"₹4,867","dt":"Dec 31","l":"https://bitli.in/uqKbJeu","img":"img/DG136323.jpg"},
 {"id":"DG136322","t":"Treo By Milton Opalware Dinner Set Of 6 @363.","c":"Travel","e":"🎁","s":"Amazon","p":"₹363","dt":"Dec 31","l":"https://bitli.in/hSXnu4a","img":"img/DG136322.jpg"},
 {"id":"DG136321","t":"Offer Deal #136321","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/VHD6h9Q","img":"img/DG136321.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135263","t":"Skechers Go Run Consistent Men Textile Running Lace-Ups","c":"Sports","e":"🏅","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/k8S4qqs"},
 {"id":"DG135262","t":"Upto 84% Off - Women Thermal Sets","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 84% OFF","dt":"Dec 26","l":"https://myntr.it/kZ24pcW"},
 {"id":"DG135261","t":"La Opala Opalware Dinner Set 35 Pieces","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/cG9qoDQ","img":"img/DG135261.jpg"},
-{"id":"DG135260","t":"Mast & Harbour Sweatshirt From @382","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/Wu3yH2l","items":[{"t":"Men :","u":"https://myntr.it/Wu3yH2l"},{"t":"Women :","u":"https://myntr.it/paSTR0h"}]},
 ];
