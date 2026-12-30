@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136147","t":"Fk Minutes Loot ~ 45% OFF- Chill Fill Frozen Foods","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 45% OFF","dt":"Dec 30","l":"https://fktr.in/oX1XT2V","img":"img/DG136147.jpg"},
 {"id":"DG136146","t":"Axe Africa 3 in 1 Body, Face & (250ml) @107","c":"Deals","e":"🔥","s":"Amazon","p":"₹107","dt":"Dec 30","l":"https://bitli.in/jNW5vj3","img":"img/DG136146.jpg"},
 {"id":"DG136143","t":"Ajio Loot : Sweatshirts &Hoodies Starting From @125","c":"Deals","e":"🔥","s":"Ajio","p":"₹125","dt":"Dec 30","l":"https://ajiio.in/hDzgeyq","img":"img/DG136143.jpg"},
 {"id":"DG136142","t":"75% Off : Maybelline New York Lifter Gel Lip Oil @199.","c":"Grocery","e":"🛒","s":"Amazon","p":"₹199","m":"₹796","d":"Up to 75% OFF","dt":"Dec 30","l":"https://bitli.in/rIzn3cb","img":"img/DG136142.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135094","t":"Upto 87% Off On Solimo Storage Containers.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 87% OFF","dt":"Dec 26","l":"https://bitli.in/0lSxraR","items":[{"t":"Upto 87% Off On Solimo Storage Containers.","u":"https://bitli.in/0lSxraR"},{"t":"View Offer","u":"https://bitli.in/TWY97oZ"}],"img":"img/DG135094.jpg"},
 {"id":"DG135092","t":"Upto 90% Off On Jam & Honey Kids Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 90% OFF","dt":"Dec 26","l":"https://bitli.in/hlT91C9","img":"img/DG135092.jpg"},
 {"id":"DG135090","t":"Upto 90% Off On Women Handbags Collection","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/p5ewi9C"},
-{"id":"DG135089","t":"Loot 139","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/rLSo8u1","img":"img/DG135089.jpg"},
 ];
