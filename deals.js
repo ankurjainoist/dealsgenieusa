@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136100","t":"ONESIS Women Colourblocked Sneakers @448","c":"Deals","e":"🔥","s":"Myntra","p":"₹448","dt":"Dec 30","l":"https://myntr.it/o2typLf"},
 {"id":"DG136099","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/qix5QTI"},
 {"id":"DG136098","t":"69% Off : Bagrry's Choco+ Moons & Stars 1.2 kg @216.","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","m":"₹3","d":"Up to 69% OFF","dt":"Dec 30","l":"https://bitli.in/A2uSoYx","img":"img/DG136098.jpg"},
 {"id":"DG136097","t":"Offer Deal #136097","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/KaBWe5a","items":[{"t":"191","u":"https://bitli.in/KaBWe5a"},{"t":"137","u":"https://bitli.in/iT2PYSv"}],"img":"img/DG136097.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135054","t":"PHILIPS 12W Emergency Bulb (Pack of 2) @680","c":"Home","e":"🏠","s":"Amazon","d":"Up to 70% OFF","dt":"Dec 26","l":"https://bitli.in/scx0X75","items":[{"t":"PHILIPS 12W Emergency Bulb (Pack of 2) @680","p":"₹680","u":"https://bitli.in/scx0X75"},{"t":"70% Off : wipro Next 20W Smart LED Batten (Compatible @976","p":"₹976","u":"https://bitli.in/OMBql2E"}],"img":"img/DG135054.jpg"},
 {"id":"DG135053","t":"AGARO Elite Manual Coffee Grinder Ceramic Glass jar 6 Adjustable Settings @1,199","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/XNouT4i","items":[{"t":"AGARO Elite Manual Coffee Grinder Ceramic Glass jar 6 Adjustable Settings @1,199","p":"₹1,199","u":"https://bitli.in/XNouT4i"},{"t":"Preethi Zion 750W Mixer Grinder 4 Jars Food Processor Flexi Lid @6,214","p":"₹6,214","u":"https://bitli.in/5GwUAbw"},{"t":"Lenovo LOQ 2025 — Intel Core i7-13645HX | 16GB RAM | RTX 5050 | 1TB SSD @1,66,990","p":"₹1,66,990","u":"https://bitli.in/64xQoVI"}],"img":"img/DG135053.jpg"},
 {"id":"DG135052","t":"Dabur Fem Handwash 1500ml at ₹112.","c":"Deals","e":"🔥","s":"Amazon","p":"₹112","dt":"Dec 26","l":"https://bitli.in/dt87qCa","img":"img/DG135052.jpg"},
-{"id":"DG135051","t":"Offer Deal #135051","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/sizwY6g","img":"img/DG135051.jpg"},
 ];
