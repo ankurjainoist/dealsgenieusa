@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136259","t":"Loot 65","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/1zgytqu","img":"img/DG136259.jpg"},
 {"id":"DG136258","t":"Offer Deal #136258","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/igwmjDl","img":"img/DG136258.jpg"},
 {"id":"DG136257","t":"Wondergifts Loot: Best Adventure Deals Start @179","c":"Travel","e":"🎁","s":"Wondergifts","cp":"XMAS26","n":"Apply Coupon: XMAS26","dt":"Dec 30","l":"https://bitli.in/m2ewdb5","items":[{"t":"Book Now:","u":"https://bitli.in/m2ewdb5"},{"t":"Low To High:","u":"https://bitli.in/heM7oYb"},{"t":"One-Night Castle & Palace Stay for Two @7,049","p":"₹7,049","u":"https://bitli.in/1Tg3wjD"},{"t":"Three Day Charming Staycations Gift Card Box @14,999","p":"₹14,999","u":"https://bitli.in/luQfn5W"},{"t":"Roof Top Dinner Gift Box for Two @4,899","p":"₹4,899","u":"https://bitli.in/ItgaAK2"},{"t":"One-Night Stay with Breakfast for Two @7,849","p":"₹7,849","u":"https://bitli.in/4xFxdwF"}],"img":"img/DG136257.jpg"},
 {"id":"DG136256","t":"Loot 65","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/P10TMqG","img":"img/DG136256.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135213","t":"Apply 3% Coupon","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 3% Coupon","dt":"Dec 26","l":"https://bitli.in/iSVjBiw","img":"img/DG135213.jpg"},
 {"id":"DG135212","t":"Offer Deal #135212","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/R5sD4T0","img":"img/DG135212.jpg"},
 {"id":"DG135210","t":"Offer Deal #135210","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/g7oyay1","img":"img/DG135210.jpg"},
-{"id":"DG135209","t":"Calvin Klein 100ml EDT","c":"Deals","e":"🔥","s":"Myntra","cp":"ELITELUXENEW","n":"Apply Coupon: ELITELUXENEW","dt":"Dec 26","l":"https://myntr.it/r30IIiy"},
 ];
