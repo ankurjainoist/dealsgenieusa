@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136084","t":"1341","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/HJBRfab","img":"img/DG136084.jpg"},
 {"id":"DG136080","t":"Upto 70% Off : Blackberrys men's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 30","l":"https://myntr.it/hTjffsb"},
 {"id":"DG136079","t":"Puma Unisex Running Shoe","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/LSe4WIQ","img":"img/DG136079.jpg"},
 {"id":"DG136077","t":"Myntra : Upto 91% off : Onesis Women's Casual Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 91% OFF","dt":"Dec 30","l":"https://myntr.it/xdY2U0v"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135036","t":"₹202","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/F3P4S6H","items":[{"t":"₹202 :","p":"₹202","u":"https://bitli.in/F3P4S6H"},{"t":"₹92 :","p":"₹92","u":"https://bitli.in/nH70IGe"},{"t":"₹170 :","p":"₹170","u":"https://bitli.in/PUuaGLV"}],"img":"img/DG135036.jpg"},
 {"id":"DG135035","t":"Loot @199","c":"Deals","e":"🔥","s":"Amazon","p":"₹199","dt":"Dec 26","l":"https://bitli.in/9EZEvkF","img":"img/DG135035.jpg"},
 {"id":"DG135033","t":"Larah by Borosil Opalware Dinner Set 36Pcs","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/4Mn1va4","img":"img/DG135033.jpg"},
-{"id":"DG135032","t":"Orient Electric Aura Rapid Pro Geyser 5.9 Litre","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/k4awsOw","img":"img/DG135032.jpg"},
 ];
