@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136246","t":"Offer Deal #136246","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","dt":"Dec 30","l":"https://bitli.in/2z9PTek","img":"img/DG136246.jpg"},
 {"id":"DG136245","t":"Offer Deal #136245","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","dt":"Dec 30","l":"https://bitli.in/5OQLb6R","img":"img/DG136245.jpg"},
 {"id":"DG136243","t":"Min.70% Off : Pepe Women's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 30","l":"https://myntr.it/Ukxe9dE"},
 {"id":"DG136242","t":"Myntra : Ketch, Locomotive, Highlander Men’s Clothing Starts @94","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/on8EpMl","items":[{"t":"T-Shirt :","u":"https://myntr.it/on8EpMl"},{"t":"Shirt :","u":"https://myntr.it/3b5tHV2"},{"t":"Trouser :","u":"https://myntr.it/DQmZ0YS"},{"t":"Jeans :","u":"https://myntr.it/6caMY8i"},{"t":"Jacket :","u":"https://myntr.it/GZ3WeYz"},{"t":"Sweatshirt :","u":"https://myntr.it/62UlsEF"},{"t":"Trackpant :","u":"https://myntr.it/UHFr1o6"},{"t":"Shorts :","u":"https://myntr.it/ncoLdjY"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135193","t":"Dollar Polyester Striped Men Round Neck Tshirts (Pack Of 3) @449","c":"Deals","e":"🔥","s":"Myntra","p":"₹449","dt":"Dec 26","l":"https://myntr.it/2lBMxKC"},
 {"id":"DG135191","t":"Upto 80% Off On The Souled Store Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/2N4exT3","items":[{"t":"Men’s :","u":"https://myntr.it/2N4exT3"},{"t":"Women’s :","u":"https://myntr.it/dkj4lp6"}]},
 {"id":"DG135190","t":"Nafed Black Masoor Dal 500gm @30","c":"Grocery","e":"🛒","s":"Offer","p":"₹30","dt":"Dec 26","l":"https://bitli.in/1k8AyVh","img":"img/DG135190.jpg"},
-{"id":"DG135189","t":"Lowest: Caresmith Charge Boost Massage Gun","c":"Deals","e":"🔥","s":"Amazon","p":"₹200","n":"Apply ₹200 Coupon","dt":"Dec 26","l":"https://bitli.in/X3bBW7N","img":"img/DG135189.jpg"},
 ];
