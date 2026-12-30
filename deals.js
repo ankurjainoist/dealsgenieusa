@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136289","t":"Upto 80% Off : Gas Clothing For Men's","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 80% OFF","dt":"Dec 30","l":"https://ajiio.in/pdBtVnj","img":"img/DG136289.jpg"},
 {"id":"DG136288","t":"Lowest: Ai+ Nova 2 Pro 5G (8GB 128GB) @15,000","c":"Deals","e":"🔥","s":"Flipkart","p":"₹15,000","m":"₹15,789","d":"5% OFF","n":"• Get Upto 5% Off Using Bank Offers","dt":"Dec 30","l":"https://fktr.in/ppZ2wvr","img":"img/DG136288.jpg"},
 {"id":"DG136287","t":"Cello Electric Kettle 1.5ltr @499.","c":"Kitchen","e":"🍳","s":"Flipkart","p":"₹499","dt":"Dec 30","l":"https://fktr.in/R032IdP","img":"img/DG136287.jpg"},
 {"id":"DG136286","t":"FABER FAO 25L 15F BK|Air Fryer Oven","c":"Kitchen","e":"🍳","s":"Flipkart","dt":"Dec 30","l":"https://fktr.in/MqKRleU","img":"img/DG136286.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135237","t":"Titanium Derma Roller (540) @89.","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","dt":"Dec 26","l":"https://bitli.in/AcZB2mB","img":"img/DG135237.jpg"},
 {"id":"DG135235","t":"Upto 90% Off : Roadster women's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/u2oxvH8"},
 {"id":"DG135234","t":"Stainless steel Bottle ₹129","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹129","dt":"Dec 26","l":"https://bitli.in/sHU6ECB","img":"img/DG135234.jpg"},
-{"id":"DG135233","t":"Loot 20","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/yu34l8A","img":"img/DG135233.jpg"},
 ];
