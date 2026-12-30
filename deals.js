@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136293","t":"Myntra Loot : Upto 85% Off On Makeup Revolution London Products.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 30","l":"https://myntr.it/MlTBRgR"},
 {"id":"DG136292","t":"Parachute 800ml Body Lotion @246","c":"Beauty","e":"💄","s":"Flipkart","p":"₹246","dt":"Dec 30","l":"https://fktr.in/Wa7g1Au","img":"img/DG136292.jpg"},
 {"id":"DG136291","t":"Roadster Men Shorts From @318","c":"Deals","e":"🔥","s":"Myntra","p":"₹318","dt":"Dec 30","l":"https://myntr.it/vUxqGQ6"},
 {"id":"DG136289","t":"Upto 80% Off : Gas Clothing For Men's","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 80% OFF","dt":"Dec 30","l":"https://ajiio.in/pdBtVnj","img":"img/DG136289.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135240","t":"Offer Deal #135240","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/AkrhD3H","img":"img/DG135240.jpg"},
 {"id":"DG135239","t":"Tiaraa New Arrival Offer","c":"Deals","e":"🔥","s":"Offer","p":"₹299","cp":"LOOT4","n":"Apply Coupon: LOOT4","dt":"Dec 26","l":"https://bitli.in/ey86ja7","img":"img/DG135239.jpg"},
 {"id":"DG135238","t":"Upto 78% Off HRX Men’s Tracksuits","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 78% OFF","dt":"Dec 26","l":"https://fktr.in/Hb18xM7","img":"img/DG135238.jpg"},
-{"id":"DG135237","t":"Titanium Derma Roller (540) @89.","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","dt":"Dec 26","l":"https://bitli.in/AcZB2mB","img":"img/DG135237.jpg"},
 ];
