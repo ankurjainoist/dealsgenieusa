@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136105","t":"Offer Deal #136105","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/r0aoPoo","img":"img/DG136105.jpg"},
 {"id":"DG136103","t":"SignoraWare Plastic Square Dinner Set, 21 Pcs @693.","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/bBn6vnm","items":[{"t":"SignoraWare Plastic Square Dinner Set, 21 Pcs @693.","p":"₹693","u":"https://bitli.in/bBn6vnm"},{"t":"23 Pcs @712 :","p":"₹712","u":"https://bitli.in/0eEaKpM"},{"t":"32 Pcs @871 :","p":"₹871","u":"https://bitli.in/8jpGDDq"}],"img":"img/DG136103.jpg"},
 {"id":"DG136101","t":"Upto 80% Off On Van Heusen","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 30","l":"https://myntr.it/ooobdya"},
 {"id":"DG136100","t":"ONESIS Women Colourblocked Sneakers @448","c":"Deals","e":"🔥","s":"Myntra","p":"₹448","dt":"Dec 30","l":"https://myntr.it/o2typLf"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135057","t":"541 loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/wr9dsms","img":"img/DG135057.jpg"},
 {"id":"DG135056","t":"Readymade Women Blouse @ ₹98","c":"Deals","e":"🔥","s":"Amazon","p":"₹98","dt":"Dec 26","l":"https://bitli.in/lat5eV9","img":"img/DG135056.jpg"},
 {"id":"DG135055","t":"Wildplay Chocolate Spray 30ml Perfume @ ₹99","c":"Beauty","e":"💄","s":"Amazon","p":"₹99","dt":"Dec 26","l":"https://bitli.in/fj02DIS","img":"img/DG135055.jpg"},
-{"id":"DG135054","t":"PHILIPS 12W Emergency Bulb (Pack of 2) @680","c":"Home","e":"🏠","s":"Amazon","d":"Up to 70% OFF","dt":"Dec 26","l":"https://bitli.in/scx0X75","items":[{"t":"PHILIPS 12W Emergency Bulb (Pack of 2) @680","p":"₹680","u":"https://bitli.in/scx0X75"},{"t":"70% Off : wipro Next 20W Smart LED Batten (Compatible @976","p":"₹976","u":"https://bitli.in/OMBql2E"}],"img":"img/DG135054.jpg"},
 ];
