@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136150","t":"1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/CUAv4of","img":"img/DG136150.jpg"},
 {"id":"DG136149","t":"1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/ze5Z1N3","img":"img/DG136149.jpg"},
 {"id":"DG136148","t":"61% Off : Biotique Vitamin C Dark Spot Solution Serum 30ml @252.","c":"Beauty","e":"💄","s":"Amazon","p":"₹252","m":"₹646","d":"Up to 61% OFF","dt":"Dec 30","l":"https://bitli.in/BBNDUPf","img":"img/DG136148.jpg"},
 {"id":"DG136147","t":"Fk Minutes Loot ~ 45% OFF- Chill Fill Frozen Foods","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 45% OFF","dt":"Dec 30","l":"https://fktr.in/oX1XT2V","img":"img/DG136147.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135099","t":"Bajaj 400ml Body Lotion @170","c":"Beauty","e":"💄","s":"Amazon","p":"₹170","dt":"Dec 26","l":"https://bitli.in/mF0fVj2","img":"img/DG135099.jpg"},
 {"id":"DG135098","t":"Offer Deal #135098","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/ySCkD6r","img":"img/DG135098.jpg"},
 {"id":"DG135096","t":"Myntra Loot : Men's Casual Shirts Starts @119.","c":"Fashion","e":"👗","s":"Myntra","p":"₹119","dt":"Dec 26","l":"https://myntr.it/O6PKy8a"},
-{"id":"DG135094","t":"Upto 87% Off On Solimo Storage Containers.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 87% OFF","dt":"Dec 26","l":"https://bitli.in/0lSxraR","items":[{"t":"Upto 87% Off On Solimo Storage Containers.","u":"https://bitli.in/0lSxraR"},{"t":"View Offer","u":"https://bitli.in/TWY97oZ"}],"img":"img/DG135094.jpg"},
 ];
