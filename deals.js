@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136176","t":"Mochi Textured Detachable Strap Quilted Structured Sling Bag @670","c":"Fashion","e":"👗","s":"Myntra","p":"₹670","dt":"Dec 30","l":"https://myntr.it/xr0saxk"},
 {"id":"DG136175","t":"2895","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/wiLu9ph","img":"img/DG136175.jpg"},
 {"id":"DG136174","t":"2895","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/HHbAAJy","img":"img/DG136174.jpg"},
 {"id":"DG136173","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/XWyUyI8","img":"img/DG136173.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135129","t":"Offer Deal #135129","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/JX908wN","img":"img/DG135129.jpg"},
 {"id":"DG135128","t":"Upto 80% Off : Being Human men's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/z3J9qlj"},
 {"id":"DG135127","t":"Offer Deal #135127","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/PDJIrOr","img":"img/DG135127.jpg"},
-{"id":"DG135126","t":"Offer Deal #135126","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/lFG3qfK","img":"img/DG135126.jpg"},
 ];
