@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136322","t":"Treo By Milton Opalware Dinner Set Of 6 @363.","c":"Travel","e":"🎁","s":"Amazon","p":"₹363","dt":"Dec 31","l":"https://bitli.in/hSXnu4a","img":"img/DG136322.jpg"},
 {"id":"DG136321","t":"Offer Deal #136321","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/VHD6h9Q","img":"img/DG136321.jpg"},
 {"id":"DG136320","t":"Winter Cap with Muffler @ ₹149","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/mRMl2ue","items":[{"t":"Winter Cap with Muffler @ ₹149","p":"₹149","u":"https://bitli.in/mRMl2ue"},{"t":"View Offer","u":"https://bitli.in/WpOnxRe"}],"img":"img/DG136320.jpg"},
 {"id":"DG136319","t":"AJIO : Upto 83% Off On Reebok Clothing & Footwears","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 83% OFF","dt":"Dec 31","l":"https://ajiio.in/gQoYe3C","items":[{"t":"AJIO : Upto 83% Off On Reebok Clothing & Footwears","u":"https://ajiio.in/gQoYe3C"},{"t":"Puma :","u":"https://ajiio.in/LNRMwDS"}],"img":"img/DG136319.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135261","t":"La Opala Opalware Dinner Set 35 Pieces","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/cG9qoDQ","img":"img/DG135261.jpg"},
 {"id":"DG135260","t":"Mast & Harbour Sweatshirt From @382","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/Wu3yH2l","items":[{"t":"Men :","u":"https://myntr.it/Wu3yH2l"},{"t":"Women :","u":"https://myntr.it/paSTR0h"}]},
 {"id":"DG135259","t":"Offer Deal #135259","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/1Wa2v8q","img":"img/DG135259.jpg"},
-{"id":"DG135258","t":"Offer Deal #135258","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/mgz2JX8","img":"img/DG135258.jpg"},
 ];
