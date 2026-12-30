@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136313","t":"Lowest : Havells Unity 750W Food Processor | 4 Jars .","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/x741ktW","img":"img/DG136313.jpg"},
 {"id":"DG136311","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/Yey5yPP"},
 {"id":"DG136309","t":"72% Off : Fiama Shower Gel, 750ml @212.","c":"Deals","e":"🔥","s":"Amazon","p":"₹212","m":"₹757","d":"Up to 72% OFF","dt":"Dec 31","l":"https://bitli.in/6BNVr7o","img":"img/DG136309.jpg"},
 {"id":"DG136305","t":"Myntra : Upto 75% Off On HE Deo & Perfumes.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 31","l":"https://myntr.it/sRkYylH"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135254","t":"Offer Deal #135254","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/999Rcoc","img":"img/DG135254.jpg"},
 {"id":"DG135253","t":"Pilgrim 30ml Salicylic Acid Face Serum @322","c":"Beauty","e":"💄","s":"Myntra","p":"₹322","dt":"Dec 26","l":"https://myntr.it/Ube70VA"},
 {"id":"DG135252","t":"Wondergift loot : Upto 50% Off On – Hotels & Restaurants","c":"Travel","e":"🎁","s":"Wondergifts","d":"Up to 50% OFF","cp":"XMAS26","n":"Apply Coupon: XMAS26","dt":"Dec 26","l":"https://bitli.in/2SkRgZb","items":[{"t":"One-Night Stay with Dinner & Breakfast for Two @8,749","p":"₹8,749","u":"https://bitli.in/S1W4Q8f"},{"t":"Romantic Poolside 5-Course Candlelight Dinner for Two @10,500","p":"₹10,500","u":"https://bitli.in/mimw1Rp"},{"t":"One-Night Spa Wellness Stay with Pool Access @10,599","p":"₹10,599","u":"https://bitli.in/Nm5Kbc9"},{"t":"Romantic 3 Days, 2 Nights for Two @14,999","p":"₹14,999","u":"https://bitli.in/e3Sa8IP"}],"img":"img/DG135252.jpg"},
-{"id":"DG135251","t":"Hooded Sweatshirt @356","c":"Deals","e":"🔥","s":"Myntra","p":"₹356","dt":"Dec 26","l":"https://myntr.it/aRjbpdu"},
 ];
