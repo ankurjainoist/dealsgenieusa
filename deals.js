@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136233","t":"Myntra : Free Product Loot","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/euhcaHw"},
 {"id":"DG136232","t":"Offer Deal #136232","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/2nk87L0","img":"img/DG136232.jpg"},
 {"id":"DG136231","t":"Realme Buds Wireless 5 Lite Bluetooth Neckband @999.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹999","dt":"Dec 30","l":"https://bitli.in/5L1z9b5","img":"img/DG136231.jpg"},
 {"id":"DG136228","t":"Offer Deal #136228","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/AWmrn46","img":"img/DG136228.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135180","t":"Ambrane 2.4A Fast Charging Output USB Cable with Micro to USB","c":"Electronics","e":"🔌","s":"Amazon","p":"₹99","dt":"Dec 26","l":"https://bitli.in/8Q4s22A","img":"img/DG135180.jpg"},
 {"id":"DG135178","t":"1112","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/v5f2VM1","img":"img/DG135178.jpg"},
 {"id":"DG135177","t":"Offer Deal #135177","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/M58gSFT","img":"img/DG135177.jpg"},
-{"id":"DG135176","t":"Loot 280","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/RhQ7x2c","img":"img/DG135176.jpg"},
 ];
