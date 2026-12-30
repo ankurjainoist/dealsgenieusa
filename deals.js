@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136241","t":"Myntra : Oversized TShirts Starts @165","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/j24A6NC","items":[{"t":"Men's :","u":"https://myntr.it/j24A6NC"},{"t":"Women's :","u":"https://myntr.it/LE8g86C"}]},
 {"id":"DG136240","t":"Bajaj Downlight 5W LED (Pack Of 2) @265","c":"Home","e":"🏠","s":"Amazon","p":"₹265","dt":"Dec 30","l":"https://bitli.in/REE7Xng","img":"img/DG136240.jpg"},
 {"id":"DG136239","t":"Upto 90% Off - Dressberry Lingerie Set","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 30","l":"https://myntr.it/PgB1gzD"},
 {"id":"DG136238","t":"Min.80% Off Provogue Men's Belts","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 30","l":"https://myntr.it/nYqqzjK"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135188","t":"Myntra : Upto 80% Off On Banana Club Men Shirts Starts @539","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/8U0Bx3v","items":[{"t":"Myntra : Upto 80% Off On Banana Club Men Shirts Starts @539","p":"₹539","u":"https://myntr.it/8U0Bx3v"},{"t":"More :","u":"https://myntr.it/8nhF2J2"}]},
 {"id":"DG135187","t":"Samsung Galaxy Tab A11+ 6","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 26","l":"https://fktr.in/97x8gLo","img":"img/DG135187.jpg"},
 {"id":"DG135186","t":"Offer Deal #135186","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/hHh7r1l","img":"img/DG135186.jpg"},
-{"id":"DG135185","t":"₹380 ( Pack Of 3 )","c":"Deals","e":"🔥","s":"Amazon","p":"₹380","m":"₹404","d":"6% OFF","dt":"Dec 26","l":"https://bitli.in/AkfKZw8","img":"img/DG135185.jpg"},
 ];
