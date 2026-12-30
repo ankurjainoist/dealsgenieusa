@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136216","t":"Offer Deal #136216","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/aEZsrL3","img":"img/DG136216.jpg"},
 {"id":"DG136214","t":"Nasher Miles Suitcases UP TO 90% OFF","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 90% OFF","dt":"Dec 30","l":"https://fktr.in/6lqvPIv","img":"img/DG136214.jpg"},
 {"id":"DG136213","t":"Coupon Loot : Apply ₹500 Off Coupon.","c":"Deals","e":"🔥","s":"Amazon","n":"Coupon Loot : Apply ₹500 Off Coupon. https://bitli.in/xz74xei","dt":"Dec 30","l":"https://bitli.in/xz74xei","items":[{"t":"Coupon Loot : Apply ₹500 Off Coupon.","p":"₹500","u":"https://bitli.in/xz74xei"},{"t":"Apply ₹1000 Off Coupon :","p":"₹1,000","u":"https://bitli.in/6o0Mnzf"}],"img":"img/DG136213.jpg"},
 {"id":"DG136212","t":"Dried Anjeer/Figs (1 Kg) @599.","c":"Deals","e":"🔥","s":"Amazon","p":"₹599","dt":"Dec 30","l":"https://bitli.in/s60YuAF","img":"img/DG136212.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135162","t":"73% off: MOTOROLA 220 W Bluetooth Soundbar","c":"Electronics","e":"🔌","s":"Flipkart","d":"Up to 73% OFF","dt":"Dec 26","l":"https://fktr.in/3qGg3le","img":"img/DG135162.jpg"},
 {"id":"DG135161","t":"ATTRO Lunch Box 2 Layer Plastic Lunch Box @143","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹143","dt":"Dec 26","l":"https://bitli.in/G1XY5jh","img":"img/DG135161.jpg"},
 {"id":"DG135160","t":"Offer Deal #135160","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/0ZZO99D","img":"img/DG135160.jpg"},
-{"id":"DG135159","t":"Apply Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/a8qegqc","img":"img/DG135159.jpg"},
 ];
