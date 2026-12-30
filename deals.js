@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136265","t":"Offer Deal #136265","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/WlzyUej","img":"img/DG136265.jpg"},
 {"id":"DG136264","t":"Offer Deal #136264","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/fyr3jzS","img":"img/DG136264.jpg"},
 {"id":"DG136263","t":"Offer Deal #136263","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/khbDmtZ","img":"img/DG136263.jpg"},
 {"id":"DG136262","t":"Offer Deal #136262","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/MaHEOWa","img":"img/DG136262.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135219","t":"Offer Deal #135219","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/BwPNrR3","img":"img/DG135219.jpg"},
 {"id":"DG135218","t":"Kwality Corn Flakes 1kg @196","c":"Deals","e":"🔥","s":"Amazon","p":"₹196","dt":"Dec 26","l":"https://bitli.in/CJ8KXmh","img":"img/DG135218.jpg"},
 {"id":"DG135216","t":"Offer Deal #135216","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/nMngLCC","img":"img/DG135216.jpg"},
-{"id":"DG135215","t":"Saregama Carvaan","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/qE7CI1l","img":"img/DG135215.jpg"},
 ];
