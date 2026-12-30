@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136213","t":"Coupon Loot : Apply ₹500 Off Coupon.","c":"Deals","e":"🔥","s":"Amazon","n":"Coupon Loot : Apply ₹500 Off Coupon. https://bitli.in/xz74xei","dt":"Dec 30","l":"https://bitli.in/xz74xei","items":[{"t":"Coupon Loot : Apply ₹500 Off Coupon.","p":"₹500","u":"https://bitli.in/xz74xei"},{"t":"Apply ₹1000 Off Coupon :","p":"₹1,000","u":"https://bitli.in/6o0Mnzf"}],"img":"img/DG136213.jpg"},
 {"id":"DG136212","t":"Dried Anjeer/Figs (1 Kg) @599.","c":"Deals","e":"🔥","s":"Amazon","p":"₹599","dt":"Dec 30","l":"https://bitli.in/s60YuAF","img":"img/DG136212.jpg"},
 {"id":"DG136211","t":"OWNAIR Air Purifier at ₹3599","c":"Fashion","e":"👗","s":"Amazon","p":"₹3,599","n":"Apply ₹500 Off Coupon","dt":"Dec 30","l":"https://bitli.in/5Obaz4c","img":"img/DG136211.jpg"},
 {"id":"DG136210","t":"Jompers Kurta Set from ₹500","c":"Fashion","e":"👗","s":"Flipkart","p":"₹500","dt":"Dec 30","l":"https://fktr.in/vynrm1N","img":"img/DG136210.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135160","t":"Offer Deal #135160","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/0ZZO99D","img":"img/DG135160.jpg"},
 {"id":"DG135159","t":"Apply Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/a8qegqc","img":"img/DG135159.jpg"},
 {"id":"DG135158","t":"Offer Deal #135158","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/QkGX5mr","img":"img/DG135158.jpg"},
-{"id":"DG135157","t":"Orient Electric Orbis Rechargeable Personal Fan @863","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/OwZ0IOf","items":[{"t":"Orient Electric Orbis Rechargeable Personal Fan @863","p":"₹863","u":"https://bitli.in/OwZ0IOf"},{"t":"Kellogg's Millet Muesli 1kg @325","p":"₹325","u":"https://bitli.in/5Hf2raD"}],"img":"img/DG135157.jpg"},
 ];
