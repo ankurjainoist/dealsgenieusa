@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136332","t":"Myntra Loot : Upto 90% Off On Womens Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 31","l":"https://myntr.it/wQg68Lc","items":[{"t":"Tokyo Talkies :","u":"https://myntr.it/G32PIm8"},{"t":"Pluss :","u":"https://myntr.it/uc1kJmV"},{"t":"Sassafras :","u":"https://myntr.it/J3tAitd"},{"t":"Style Quotient :","u":"https://myntr.it/0xte3DC"},{"t":"DressBerry :","u":"https://myntr.it/9MUSa0l"},{"t":"HRX :","u":"https://myntr.it/6Pz85Eu"},{"t":"Roadster :","u":"https://myntr.it/Ca5ydlj"},{"t":"Vero Moda :","u":"https://myntr.it/v32OdR4"},{"t":"Here & Now :","u":"https://myntr.it/OlEzq2m"},{"t":"Mast & Harbour :","u":"https://myntr.it/ZXg8ymq"},{"t":"Berrylush :","u":"https://myntr.it/F6RzLSs"}]},
 {"id":"DG136330","t":"Upto 80% off On Jeans & Trousers","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 31","l":"https://myntr.it/BFHhQSy","items":[{"t":"Trackpants :","u":"https://myntr.it/BFHhQSy"},{"t":"Trouser :","u":"https://myntr.it/khOz5es"}]},
 {"id":"DG136329","t":"Jompers Mens Ethnic Sets Upto 88% Off","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 88% OFF","dt":"Dec 31","l":"https://fktr.in/QtgkfS7","img":"img/DG136329.jpg"},
 {"id":"DG136328","t":"Myntra : Upto 80% Off On CULT Sports Clothing & Accessories.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 31","l":"https://myntr.it/ChEyiQW","items":[{"t":"Men :","u":"https://myntr.it/ChEyiQW"},{"t":"Women :","u":"https://myntr.it/mTegQTi"},{"t":"Men :","u":"https://myntr.it/kuwlXjf"},{"t":"Women :","u":"https://myntr.it/A43ar26"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135270","t":"Offer Deal #135270","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/E1sc6Ow","img":"img/DG135270.jpg"},
 {"id":"DG135269","t":"Women's Dress from @155","c":"Fashion","e":"👗","s":"Ajio","p":"₹155","dt":"Dec 27","l":"https://ajiio.in/k1ZEj2W","img":"img/DG135269.jpg"},
 {"id":"DG135268","t":"Upto ₹2000 Coupon On Cello Products.","c":"Deals","e":"🔥","s":"Offer","p":"₹2,000","dt":"Dec 27","l":"https://bitli.in/96tGnsQ"},
-{"id":"DG135265","t":"Upto 80% Off On Attro Lunch Box.","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 80% OFF","dt":"Dec 27","l":"https://bitli.in/L9R7xyT","img":"img/DG135265.jpg"},
 ];
