@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136169","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/KB6z65o","img":"img/DG136169.jpg"},
 {"id":"DG136167","t":"HAMMER Airflow Go Earbuds @649","c":"Electronics","e":"🔌","s":"Amazon","p":"₹649","dt":"Dec 30","l":"https://bitli.in/h23zr2b","img":"img/DG136167.jpg"},
 {"id":"DG136166","t":"OFFERS DIGEST 30TH DECEMBER","c":"Home","e":"🏠","s":"Amazon","d":"Up to 65% OFF","dt":"Dec 30","l":"https://bitli.in/U184SiV","items":[{"t":"🏻","u":"https://bitli.in/U184SiV"},{"t":"🏻","u":"https://bitli.in/1VStF0h"},{"t":"🏻","u":"https://bitli.in/3B3Ar0v"},{"t":"🏻","u":"https://bitli.in/L20D30r"}],"img":"img/DG136166.jpg"},
 {"id":"DG136165","t":"Beetel Volte Series PB20 20000mAh Power Bank at ₹989","c":"Electronics","e":"🔌","s":"Amazon","p":"₹989","dt":"Dec 30","l":"https://bitli.in/3gOt34I","img":"img/DG136165.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135122","t":"Offer Deal #135122","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/Sxxvf7E","img":"img/DG135122.jpg"},
 {"id":"DG135121","t":"Apply 5% Coupon","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 5% Coupon","dt":"Dec 26","l":"https://bitli.in/e8Lg19N","img":"img/DG135121.jpg"},
 {"id":"DG135120","t":"Offer Deal #135120","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/xvpGdM3","img":"img/DG135120.jpg"},
-{"id":"DG135119","t":"1112","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/t5glwnq","img":"img/DG135119.jpg"},
 ];
