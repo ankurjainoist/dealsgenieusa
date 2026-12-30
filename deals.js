@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136075","t":"1 Kg Himalaya Honey @₹190","c":"Deals","e":"🔥","s":"Amazon","p":"₹190","dt":"Dec 30","l":"https://bitli.in/239SxWu","img":"img/DG136075.jpg"},
 {"id":"DG136073","t":"Back @₹106","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Dec 30","l":"https://bitli.in/sTGQSl8","img":"img/DG136073.jpg"},
 {"id":"DG136071","t":"66% Off : Lakme Matte Lip 3.5ml Liquid @411","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","m":"₹1,209","d":"Up to 66% OFF","dt":"Dec 30","l":"https://bitli.in/F53Nxs7","img":"img/DG136071.jpg"},
 {"id":"DG136070","t":"realme Buds Wireless 3 Bluetooth Neckband @₹999","c":"Electronics","e":"🔌","s":"Amazon","p":"₹999","dt":"Dec 30","l":"https://bitli.in/4plZxW0","img":"img/DG136070.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135031","t":"Upto 87% Off On Hrx Sandals & Floaters For Men","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 87% OFF","dt":"Dec 26","l":"https://fktr.in/AgvL8Tm","img":"img/DG135031.jpg"},
 {"id":"DG135030","t":"Solimo Glass Set Of 6 @342","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹342","dt":"Dec 26","l":"https://bitli.in/WE7GQ6d","img":"img/DG135030.jpg"},
 {"id":"DG135029","t":"Pack Of 12 Scrunchies @ ₹89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","dt":"Dec 26","l":"https://bitli.in/Oz3sxG1","img":"img/DG135029.jpg"},
-{"id":"DG135028","t":"Solimo Hard Anodised Pressure Cooker With Stainless Steel Lid, 3 Liter @₹1,109","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹1,109","dt":"Dec 26","l":"https://bitli.in/OpRMIZO","img":"img/DG135028.jpg"},
 ];
