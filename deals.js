@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136108","t":"Offer Deal #136108","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/FOV3Mdp","img":"img/DG136108.jpg"},
 {"id":"DG136107","t":"3593","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/jJgv1lZ","img":"img/DG136107.jpg"},
 {"id":"DG136106","t":"Offer Deal #136106","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/S613cmM","img":"img/DG136106.jpg"},
 {"id":"DG136105","t":"Offer Deal #136105","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/r0aoPoo","img":"img/DG136105.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135060","t":"MILTON Water Jug Plastic, 1.9 Ltr @119.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/60JcR7R","items":[{"t":"MILTON Water Jug Plastic, 1.9 Ltr @119.","p":"₹119","u":"https://bitli.in/60JcR7R"},{"t":"Wonderchef Water Tumbler 275 Ml (Set Of 6) @299.","p":"₹299","u":"https://bitli.in/na5Wb7u"}],"img":"img/DG135060.jpg"},
 {"id":"DG135059","t":"541 loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/Sn7v4x4","img":"img/DG135059.jpg"},
 {"id":"DG135058","t":"Lowest : Afghani Anjeer 500gm at 226.","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 26","l":"https://fktr.in/SD1SNiy","img":"img/DG135058.jpg"},
-{"id":"DG135057","t":"541 loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/wr9dsms","img":"img/DG135057.jpg"},
 ];
