@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136186","t":"Myntra : Upto 90% Off On Roadster Men's T Shirt","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 30","l":"https://myntr.it/aL3iNrp"},
 {"id":"DG136185","t":"Jack & Jones Men Shirt @700","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/In6ibHd","items":[{"t":"Jack & Jones Men Shirt @700","p":"₹700","u":"https://bitli.in/In6ibHd"},{"t":"Reebok Women T-Shirt @449","p":"₹449","u":"https://bitli.in/Aj5Sy6S"}],"img":"img/DG136185.jpg"},
 {"id":"DG136184","t":"Kwality 1kg Corn Flakes at ₹196","c":"Deals","e":"🔥","s":"Amazon","p":"₹196","dt":"Dec 30","l":"https://bitli.in/dJKQgkj","img":"img/DG136184.jpg"},
 {"id":"DG136182","t":"Basmati Leaf Live Plant Aromatic Pandan Plant (Pack Of 1) @ ₹93","c":"Deals","e":"🔥","s":"Amazon","p":"₹93","dt":"Dec 30","l":"https://bitli.in/go6rmRs","img":"img/DG136182.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135136","t":"Pack of 2","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/8fy9aA9","img":"img/DG135136.jpg"},
 {"id":"DG135135","t":"1112","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/TUCnova","img":"img/DG135135.jpg"},
 {"id":"DG135134","t":"Offer Deal #135134","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/s9DGe5x","img":"img/DG135134.jpg"},
-{"id":"DG135133","t":"TIMEX Classics Analog Watch for Men at ₹519","c":"Electronics","e":"🔌","s":"Amazon","p":"₹519","dt":"Dec 26","l":"https://bitli.in/pCmke9w","img":"img/DG135133.jpg"},
 ];
