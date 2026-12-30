@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136180","t":"Upto 77% Off : Reebok Shoes For Men","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 30","l":"https://myntr.it/p3y7Zf9"},
 {"id":"DG136178","t":"Myntra : Upto 70% Off On GAP Clothing + Extra 10% Off.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","cp":"MYNGAP10","n":"Apply Coupon: MYNGAP10","dt":"Dec 30","l":"https://myntr.it/4volo2V","items":[{"t":"Women :","u":"https://myntr.it/4volo2V"},{"t":"Men :","u":"https://myntr.it/rwet0da"},{"t":"Girls :","u":"https://myntr.it/amyaiQo"},{"t":"Boys :","u":"https://myntr.it/7OLa4sL"}]},
 {"id":"DG136177","t":"Offer Deal #136177","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/i9pg57V","img":"img/DG136177.jpg"},
 {"id":"DG136176","t":"Mochi Textured Detachable Strap Quilted Structured Sling Bag @670","c":"Fashion","e":"👗","s":"Myntra","p":"₹670","dt":"Dec 30","l":"https://myntr.it/xr0saxk"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135132","t":"Samsung 45W Type-C Super-Fast Charger with Cable @599.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹599","dt":"Dec 26","l":"https://bitli.in/X2XOzx1","img":"img/DG135132.jpg"},
 {"id":"DG135131","t":"Acer TravelLite TL05 Laptop, AMD Ryzen 7 7730U at ₹64,499","c":"Electronics","e":"🔌","s":"Amazon","p":"₹64,499","dt":"Dec 26","l":"https://bitli.in/7KAeA1H","img":"img/DG135131.jpg"},
 {"id":"DG135130","t":"Presto! Tap Cleaner 1L 500Ml X 2 Limescale Grime Fighter Bathroom @309","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/fVRxX1W","items":[{"t":"Presto! Tap Cleaner 1L 500Ml X 2 Limescale Grime Fighter Bathroom @309","p":"₹309","u":"https://bitli.in/fVRxX1W"},{"t":"TCL 189cm 75inches 4K UHD RGB-MiniLED Google TV 144Hz Refresh Rate @1,49,990","p":"₹1,49,990","u":"https://bitli.in/qkFK3s7"},{"t":"Acer Nitro 5Pro — Intel Core i5-14450HX | 16GB RAM | RTX 4050 | 1TB SSD @1,44,990","p":"₹1,44,990","u":"https://bitli.in/kHA7mKy"}],"img":"img/DG135130.jpg"},
-{"id":"DG135129","t":"Offer Deal #135129","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/JX908wN","img":"img/DG135129.jpg"},
 ];
