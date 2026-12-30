@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136123","t":"Offer Deal #136123","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/5ZBC0ZY","img":"img/DG136123.jpg"},
 {"id":"DG136120","t":"Myntra | Michael Kors Watches up to 60%","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 30","l":"https://myntr.it/Qqn2Ah3"},
 {"id":"DG136118","t":"60% Off : L'Oreal Paris You're Worth it Gift Box @519.","c":"Travel","e":"🎁","s":"Amazon","p":"₹519","m":"₹1,298","d":"Up to 60% OFF","dt":"Dec 30","l":"https://bitli.in/6gthoFy","img":"img/DG136118.jpg"},
 {"id":"DG136117","t":"Offer Deal #136117","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/AGU24Y2","img":"img/DG136117.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135072","t":"Oil Dispenser 1 Litre Cooking Oil Dispenser Bottle Oil Container Kitchen Accesso...","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹54","m":"₹200","d":"Up to 73% OFF","dt":"Dec 26","l":"https://bitli.in/sI3F8IM","img":"img/DG135072.jpg"},
 {"id":"DG135071","t":"Noise Buds VS104 In Ear TWS Earbuds @ ₹899","c":"Electronics","e":"🔌","s":"Amazon","p":"₹899","dt":"Dec 26","l":"https://bitli.in/78xcgUW","img":"img/DG135071.jpg"},
 {"id":"DG135070","t":"Spykar Men Blended Slim Fit Full Sleeve Round Neck Printed Sweatshirt @799","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/8l06jN4","items":[{"t":"Spykar Men Blended Slim Fit Full Sleeve Round Neck Printed Sweatshirt @799","p":"₹799","u":"https://bitli.in/8l06jN4"},{"t":"Spykar Men T-Shirts @528","p":"₹528","u":"https://bitli.in/fWx0LFA"},{"t":"Lakmé Be-jewel Satin Eye Tint One-Step Liquid Eyeshadow Air light Mousse @450","p":"₹450","u":"https://bitli.in/ANUGffk"}],"img":"img/DG135070.jpg"},
-{"id":"DG135069","t":"Women's Kurta Starts @155","c":"Fashion","e":"👗","s":"Ajio","p":"₹155","dt":"Dec 26","l":"https://ajiio.in/DxL307I","img":"img/DG135069.jpg"},
 ];
