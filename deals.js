@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136064","t":"1116","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/nqKry9N","items":[{"t":"1116 :","u":"https://bitli.in/nqKry9N"},{"t":"986 :","u":"https://bitli.in/sUG85oc"}],"img":"img/DG136064.jpg"},
 {"id":"DG136060","t":"1099","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/v8iqt4o","img":"img/DG136060.jpg"},
 {"id":"DG136058","t":"Set Of 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/wmLd3qx","img":"img/DG136058.jpg"},
 {"id":"DG136057","t":"Set Of 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/JbEBwwu","img":"img/DG136057.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135021","t":"Wrogn Backpacks upto 85% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 26","l":"https://myntr.it/z9zjDu5"},
 {"id":"DG135019","t":"Pigeon 3.3L Digital Air Fryer 1200W","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/2srIbxs","img":"img/DG135019.jpg"},
 {"id":"DG135018","t":"71% Off : Hush Puppies Mens Shoes Loafer","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 71% OFF","dt":"Dec 26","l":"https://bitli.in/5qLgoq5","img":"img/DG135018.jpg"},
-{"id":"DG135017","t":"iPhone 16 128 GB @66,712 Using SBI No Cost 3 Months","c":"Electronics","e":"🔌","s":"Amazon","n":"iPhone 16 128 GB @66,712 Using SBI No Cost 3 Months","dt":"Dec 26","l":"https://bitli.in/u2b16Q9","items":[{"t":"Pink-","u":"https://bitli.in/u2b16Q9"},{"t":"Black-","u":"https://bitli.in/hi48hfL"},{"t":"White-","u":"https://bitli.in/pcdG0BF"},{"t":"Green-","u":"https://bitli.in/8nPRns9"},{"t":"Blue-","u":"https://bitli.in/ggI78OK"}],"img":"img/DG135017.jpg"},
 ];
