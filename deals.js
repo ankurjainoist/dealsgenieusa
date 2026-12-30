@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136156","t":"Badminton racquet pair with Shuttle cock from ₹195","c":"Sports","e":"🏅","s":"Flipkart","p":"₹195","dt":"Dec 30","l":"https://fktr.in/4UQgQ63","img":"img/DG136156.jpg"},
 {"id":"DG136155","t":"Vivel Skin Soap, 600g (150g - Pack of 4) @ ₹138.","c":"Beauty","e":"💄","s":"Amazon","p":"₹138","dt":"Dec 30","l":"https://bitli.in/yfZlpFR","img":"img/DG136155.jpg"},
 {"id":"DG136154","t":"Lotus Botanicals Cocoa Butter Body Cream, 200g @200.","c":"Beauty","e":"💄","s":"Amazon","p":"₹200","dt":"Dec 30","l":"https://bitli.in/R4w69Nr","img":"img/DG136154.jpg"},
 {"id":"DG136153","t":"Suvi Official Punjab Kings Varsity Mens Jacket .","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/MJGy6b8","img":"img/DG136153.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135105","t":"Apple 20 W Charger","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 26","l":"https://fktr.in/0UbCZRE","img":"img/DG135105.jpg"},
 {"id":"DG135104","t":"Beardo Acne Pimple Patch for Face with Salicylic Acid (72 dots) @191.","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 73% OFF","dt":"Dec 26","l":"https://bitli.in/P6R4ry6","items":[{"t":"Beardo Acne Pimple Patch for Face with Salicylic Acid (72 dots) @191.","p":"₹191","u":"https://bitli.in/P6R4ry6"},{"t":"73% Off : Nike Gold Edition (100ml) @265.","p":"₹265","u":"https://bitli.in/HeTkEnS"},{"t":"Tosaa Stainless Steel Sleek Design Water Bottle (1000ml) @179.","p":"₹179","u":"https://bitli.in/3ajeyUQ"}],"img":"img/DG135104.jpg"},
 {"id":"DG135103","t":"Non Stick Cookware Set 3pcs @673","c":"Deals","e":"🔥","s":"Amazon","p":"₹673","dt":"Dec 26","l":"https://bitli.in/yw09dxP","img":"img/DG135103.jpg"},
-{"id":"DG135102","t":"Larah by Borosil Dinner Set Of 36 Pieces .","c":"Travel","e":"🎁","s":"Amazon","p":"₹591","n":"Apply ₹591 Off Coupon : https://bitli.in/ouWGtCY","dt":"Dec 26","l":"https://bitli.in/ouWGtCY","img":"img/DG135102.jpg"},
 ];
