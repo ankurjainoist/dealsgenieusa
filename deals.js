@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136200","t":"5990","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/G9Wzhd4","img":"img/DG136200.jpg"},
 {"id":"DG136199","t":"3490","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,500","cp":"MUMBAI","n":"Apply Coupon: MUMBAI","dt":"Dec 30","l":"https://bitli.in/CxSaroK","img":"img/DG136199.jpg"},
 {"id":"DG136198","t":"Loot 3490","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,500","cp":"MUMBAI","n":"Apply Coupon: MUMBAI","dt":"Dec 30","l":"https://bitli.in/uGOqb4f","img":"img/DG136198.jpg"},
 {"id":"DG136197","t":"Loot 3490","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,500","n":"Apply ₹1500 Off Coupon","dt":"Dec 30","l":"https://bitli.in/ihhFa2r","img":"img/DG136197.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135147","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹140","dt":"Dec 26","l":"https://myntr.it/GCaNe63"},
 {"id":"DG135146","t":"Offer Deal #135146","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/voaailk","img":"img/DG135146.jpg"},
 {"id":"DG135145","t":"Offer Deal #135145","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/s7fnkHe","img":"img/DG135145.jpg"},
-{"id":"DG135144","t":"Dollar Pack of 2 Printed Cotton Gym Vest @140","c":"Sports","e":"🏅","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/K6sNPNx","items":[{"t":"Dollar Pack of 2 Printed Cotton Gym Vest @140","p":"₹140","u":"https://myntr.it/K6sNPNx"},{"t":"Dollar Pack of 6 Boxers @482","p":"₹482","u":"https://myntr.it/3vGg5d3"}]},
 ];
