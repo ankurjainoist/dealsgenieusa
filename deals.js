@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136132","t":"Offer Deal #136132","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/anabWbS","img":"img/DG136132.jpg"},
 {"id":"DG136131","t":"Offer Deal #136131","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/rRnpjx4","img":"img/DG136131.jpg"},
 {"id":"DG136130","t":"Treo by Milton Glass Tea Mug Set of 6, 220 ml @298.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹298","dt":"Dec 30","l":"https://bitli.in/Qs6KrWk","img":"img/DG136130.jpg"},
 {"id":"DG136128","t":"Offer Deal #136128","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/hNpa1uG","img":"img/DG136128.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135080","t":"Pigeon Radiance Rechargeable LED Torch @587","c":"Home","e":"🏠","s":"Flipkart","p":"₹587","dt":"Dec 26","l":"https://fktr.in/2Or8iyk","img":"img/DG135080.jpg"},
 {"id":"DG135079","t":"Offer Deal #135079","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/P8JDzuM","img":"img/DG135079.jpg"},
 {"id":"DG135077","t":"French Connection Men's Analog Watch @1,449","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,449","dt":"Dec 26","l":"https://bitli.in/GSumGme","img":"img/DG135077.jpg"},
-{"id":"DG135076","t":"Offer Deal #135076","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/or33KJf","items":[{"t":"₹98 :","p":"₹98","u":"https://bitli.in/or33KJf"},{"t":"₹99 :","p":"₹99","u":"https://bitli.in/p75M6TI"}],"img":"img/DG135076.jpg"},
 ];
