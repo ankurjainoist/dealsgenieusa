@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136251","t":"Loot 925","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Or7tUoV","img":"img/DG136251.jpg"},
 {"id":"DG136250","t":"Loot 925","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/TngRLgH","img":"img/DG136250.jpg"},
 {"id":"DG136249","t":"Loot 925","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/DnIHMd7","img":"img/DG136249.jpg"},
 {"id":"DG136248","t":"Offer Deal #136248","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/ush6O8b","img":"img/DG136248.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135201","t":"HRX Winter Jackets From @489","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/emhS0K0","items":[{"t":"Men :","u":"https://myntr.it/emhS0K0"},{"t":"Women :","u":"https://myntr.it/rtclZR4"}]},
 {"id":"DG135200","t":"Loot : Healthy Mix Dry Fruits","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/g69Tg7p","img":"img/DG135200.jpg"},
 {"id":"DG135199","t":"AGARO Beard Trimmer @715","c":"Electronics","e":"🔌","s":"Amazon","p":"₹715","dt":"Dec 26","l":"https://bitli.in/M2Wv8d9","img":"img/DG135199.jpg"},
-{"id":"DG135198","t":"Red Tape Mint Graphic Print T-Shirt Men @350","c":"Fashion","e":"👗","s":"Amazon","p":"₹350","dt":"Dec 26","l":"https://bitli.in/tna0OS5","img":"img/DG135198.jpg"},
 ];
