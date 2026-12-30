@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136248","t":"Offer Deal #136248","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/ush6O8b","img":"img/DG136248.jpg"},
 {"id":"DG136247","t":"Offer Deal #136247","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/42yS12q","img":"img/DG136247.jpg"},
 {"id":"DG136246","t":"Offer Deal #136246","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","dt":"Dec 30","l":"https://bitli.in/2z9PTek","img":"img/DG136246.jpg"},
 {"id":"DG136245","t":"Offer Deal #136245","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","dt":"Dec 30","l":"https://bitli.in/5OQLb6R","img":"img/DG136245.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135198","t":"Red Tape Mint Graphic Print T-Shirt Men @350","c":"Fashion","e":"👗","s":"Amazon","p":"₹350","dt":"Dec 26","l":"https://bitli.in/tna0OS5","img":"img/DG135198.jpg"},
 {"id":"DG135196","t":"Myntra : Upto 75% Off : MANGO Clothing (Premium Brand).","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 26","l":"https://myntr.it/tUB0iV4","items":[{"t":"Women :","u":"https://myntr.it/tUB0iV4"},{"t":"Men :","u":"https://myntr.it/9u891FD"},{"t":"Boys :","u":"https://myntr.it/N54Cc9A"},{"t":"Girls :","u":"https://myntr.it/sM0qNyx"}]},
 {"id":"DG135193","t":"Dollar Polyester Striped Men Round Neck Tshirts (Pack Of 3) @449","c":"Deals","e":"🔥","s":"Myntra","p":"₹449","dt":"Dec 26","l":"https://myntr.it/2lBMxKC"},
-{"id":"DG135191","t":"Upto 80% Off On The Souled Store Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/2N4exT3","items":[{"t":"Men’s :","u":"https://myntr.it/2N4exT3"},{"t":"Women’s :","u":"https://myntr.it/dkj4lp6"}]},
 ];
