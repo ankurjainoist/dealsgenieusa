@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136317","t":"Upto 85% Off - Roadster Jeans For Men & Women","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 31","l":"https://myntr.it/9QwdAqd","items":[{"t":"Men:","u":"https://myntr.it/9QwdAqd"},{"t":"Women:","u":"https://myntr.it/EIOp4c2"}]},
 {"id":"DG136315","t":"Myntra Loot : Upto 84% Off On The Indian Garage Co. Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 84% OFF","dt":"Dec 31","l":"https://myntr.it/qHbYzxV"},
 {"id":"DG136313","t":"Lowest : Havells Unity 750W Food Processor | 4 Jars .","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/x741ktW","img":"img/DG136313.jpg"},
 {"id":"DG136311","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/Yey5yPP"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135256","t":"Offer Deal #135256","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/knP1Ybd","img":"img/DG135256.jpg"},
 {"id":"DG135255","t":"Kotty Women's Blazer From @274","c":"Fashion","e":"👗","s":"Flipkart","p":"₹274","dt":"Dec 26","l":"https://fktr.in/PcvY0ZM","img":"img/DG135255.jpg"},
 {"id":"DG135254","t":"Offer Deal #135254","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/999Rcoc","img":"img/DG135254.jpg"},
-{"id":"DG135253","t":"Pilgrim 30ml Salicylic Acid Face Serum @322","c":"Beauty","e":"💄","s":"Myntra","p":"₹322","dt":"Dec 26","l":"https://myntr.it/Ube70VA"},
 ];
