@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136141","t":"Ajio | Being human Min 65%","c":"Deals","e":"🔥","s":"Ajio","dt":"Dec 30","l":"https://ajiio.in/1uhZ263","img":"img/DG136141.jpg"},
 {"id":"DG136140","t":"Offer Deal #136140","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/vA2rQUf","img":"img/DG136140.jpg"},
 {"id":"DG136139","t":"Offer Deal #136139","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3O5wgGC","img":"img/DG136139.jpg"},
 {"id":"DG136138","t":"loot 4999","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/fcY6uK6","img":"img/DG136138.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135088","t":"Buy Max Qnty","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/mTlvDbX","img":"img/DG135088.jpg"},
 {"id":"DG135087","t":"Tp-link Archer Ac1200 Archer C6 Wi-fi Speed Up","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 72% OFF","dt":"Dec 26","l":"https://bitli.in/hNv7h3A","items":[{"t":"Tp-link Archer Ac1200 Archer C6 Wi-fi Speed Up","u":"https://bitli.in/hNv7h3A"},{"t":"72% Off : boAt Airdopes Plus 311, Glass Design, ENx Tech,","u":"https://bitli.in/iDnrQnO"},{"t":"Fiama Body Wash Shower Gel Golden Sandalwood Oil (250ml) @107","p":"₹107","u":"https://bitli.in/QanuS4t"}],"img":"img/DG135087.jpg"},
 {"id":"DG135086","t":"Offer Deal #135086","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/lm2QNd9","img":"img/DG135086.jpg"},
-{"id":"DG135085","t":"Buy Max Qnty","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/d1ijTV7","img":"img/DG135085.jpg"},
 ];
