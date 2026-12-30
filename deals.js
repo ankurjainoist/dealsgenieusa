@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136071","t":"66% Off : Lakme Matte Lip 3.5ml Liquid @411","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","m":"₹1,209","d":"Up to 66% OFF","dt":"Dec 30","l":"https://bitli.in/F53Nxs7","img":"img/DG136071.jpg"},
 {"id":"DG136070","t":"realme Buds Wireless 3 Bluetooth Neckband @₹999","c":"Electronics","e":"🔌","s":"Amazon","p":"₹999","dt":"Dec 30","l":"https://bitli.in/4plZxW0","img":"img/DG136070.jpg"},
 {"id":"DG136069","t":"Havells Glydo 1000 watt Dry Iron @625","c":"Home","e":"🏠","s":"Amazon","p":"₹625","dt":"Dec 30","l":"https://bitli.in/hGsJhGb","img":"img/DG136069.jpg"},
 {"id":"DG136068","t":"Offer Deal #136068","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/C8B2Tw6","img":"img/DG136068.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135029","t":"Pack Of 12 Scrunchies @ ₹89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","dt":"Dec 26","l":"https://bitli.in/Oz3sxG1","img":"img/DG135029.jpg"},
 {"id":"DG135028","t":"Solimo Hard Anodised Pressure Cooker With Stainless Steel Lid, 3 Liter @₹1,109","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹1,109","dt":"Dec 26","l":"https://bitli.in/OpRMIZO","img":"img/DG135028.jpg"},
 {"id":"DG135027","t":"Offer Deal #135027","c":"Deals","e":"🔥","s":"Amazon","p":"₹83","dt":"Dec 26","l":"https://bitli.in/lvDqrkf","img":"img/DG135027.jpg"},
-{"id":"DG135026","t":"Lotto Hoopstar OG Leather Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/l2iKZVb","items":[{"t":"Lotto Hoopstar OG Leather Sneaker","u":"https://myntr.it/l2iKZVb"},{"t":"View Offer","u":"https://myntr.it/7H7D3v4"},{"t":"View Offer","u":"https://myntr.it/0yrgaKH"}]},
 ];
