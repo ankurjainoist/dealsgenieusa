@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136338","t":"4990","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/MhMLdK5","img":"img/DG136338.jpg"},
 {"id":"DG136337","t":"45W C-Type Super-Fast Charger Adapter Without Cable Compatible with Samsung","c":"Electronics","e":"🔌","s":"Amazon","p":"₹499","m":"₹2,999","d":"Up to 83% OFF","dt":"Dec 31","l":"https://bitli.in/re5OOa7","img":"img/DG136337.jpg"},
 {"id":"DG136336","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹33","dt":"Dec 31","l":"https://myntr.it/wLV11rA"},
 {"id":"DG136335","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/MgcfrvH"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135280","t":"Offer Deal #135280","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/T3nExR5","img":"img/DG135280.jpg"},
 {"id":"DG135279","t":"SignoraWare Plastic Square Dinner Set (Set Of 32) @870*","c":"Travel","e":"🎁","s":"Amazon","p":"₹870","n":"Apply ₹355 Off Coupon : https://bitli.in/waIlvb0","dt":"Dec 27","l":"https://bitli.in/waIlvb0","img":"img/DG135279.jpg"},
 {"id":"DG135275","t":"Apply 30% Off Coupon","c":"Deals","e":"🔥","s":"Amazon","d":"30% OFF","n":"Apply 30% Off Coupon","dt":"Dec 27","l":"https://bitli.in/jytGv0l","img":"img/DG135275.jpg"},
-{"id":"DG135273","t":"Apply ₹500 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹500","n":"Apply ₹500 Off Coupon","dt":"Dec 27","l":"https://bitli.in/u83jdWX","img":"img/DG135273.jpg"},
 ];
