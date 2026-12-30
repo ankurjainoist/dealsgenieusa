@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136239","t":"Upto 90% Off - Dressberry Lingerie Set","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 30","l":"https://myntr.it/PgB1gzD"},
 {"id":"DG136238","t":"Min.80% Off Provogue Men's Belts","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 30","l":"https://myntr.it/nYqqzjK"},
 {"id":"DG136237","t":"Wondergifts Loot: Best Advantures Deals Start @179","c":"Travel","e":"🎁","s":"Wondergifts","cp":"XMAS26","n":"Apply Coupon: XMAS26","dt":"Dec 30","l":"https://bitli.in/0CXk5Lq","items":[{"t":"Book Now:","u":"https://bitli.in/0CXk5Lq"},{"t":"Low To High:","u":"https://bitli.in/vw1sw2V"},{"t":"One-Night Castle & Palace Stay for Two @7,049","p":"₹7,049","u":"https://bitli.in/Kzxxc8g"},{"t":"Three Day Charming Staycations Gift Card Box @14,999","p":"₹14,999","u":"https://bitli.in/th1E091"},{"t":"Roof Top Dinner Gift Box for Two @4,899","p":"₹4,899","u":"https://bitli.in/7lTxxeI"},{"t":"One-Night Stay with Breakfast for Two @7,849","p":"₹7,849","u":"https://bitli.in/hqbfs3h"}],"img":"img/DG136237.jpg"},
 {"id":"DG136236","t":"Offer Deal #136236","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/yB12k2s","img":"img/DG136236.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135186","t":"Offer Deal #135186","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/hHh7r1l","img":"img/DG135186.jpg"},
 {"id":"DG135185","t":"₹380 ( Pack Of 3 )","c":"Deals","e":"🔥","s":"Amazon","p":"₹380","m":"₹404","d":"6% OFF","dt":"Dec 26","l":"https://bitli.in/AkfKZw8","img":"img/DG135185.jpg"},
 {"id":"DG135184","t":"Upto 75% Off : MUFTI Men's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 26","l":"https://myntr.it/ue14QPb"},
-{"id":"DG135183","t":"70% Off : Washing Machine Cleaning Powder @299 + Coupon.","c":"Deals","e":"🔥","s":"Amazon","p":"₹299","d":"Up to 70% OFF","dt":"Dec 26","l":"https://bitli.in/lnY6tDp","img":"img/DG135183.jpg"},
 ];
