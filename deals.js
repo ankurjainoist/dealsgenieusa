@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136191","t":"50% Off : Wild Stone Edge Face Wash 100ml @92.","c":"Beauty","e":"💄","s":"Amazon","p":"₹92","d":"Up to 50% OFF","dt":"Dec 30","l":"https://bitli.in/INdxJV5","img":"img/DG136191.jpg"},
 {"id":"DG136190","t":"Offer Deal #136190","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/4V2JMSb","img":"img/DG136190.jpg"},
 {"id":"DG136188","t":"Offer Deal #136188","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/LBCzJ0c","img":"img/DG136188.jpg"},
 {"id":"DG136187","t":"All-in-One Air Pump at ₹290","c":"Fashion","e":"👗","s":"Amazon","p":"₹290","dt":"Dec 30","l":"https://bitli.in/41vsAm8","img":"img/DG136187.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135140","t":"Wellcore Micronised Creatine Monohydrate | Kiwi Kick (122g) @549.","c":"Health","e":"💊","s":"Flipkart","p":"₹549","dt":"Dec 26","l":"https://fktr.in/WW1r1cL","img":"img/DG135140.jpg"},
 {"id":"DG135139","t":"Anchor by Panasonic Air Wave 150mm Exhaust Fan at ₹1,157","c":"Home","e":"🏠","s":"Amazon","p":"₹1,157","dt":"Dec 26","l":"https://bitli.in/fbjD858","img":"img/DG135139.jpg"},
 {"id":"DG135138","t":"ZOUK Weekender Duffle Bag at ₹1,472","c":"Fashion","e":"👗","s":"Amazon","p":"₹1,472","dt":"Dec 26","l":"https://bitli.in/GJVclj3","img":"img/DG135138.jpg"},
-{"id":"DG135137","t":"DOVE Peptide Bond Strength Shampoo, 1000 ml (1000ml) @762","c":"Electronics","e":"🔌","s":"Amazon","d":"Up to 83% OFF","dt":"Dec 26","l":"https://bitli.in/VvgxZ7u","items":[{"t":"DOVE Peptide Bond Strength Shampoo, 1000 ml (1000ml) @762","p":"₹762","u":"https://bitli.in/VvgxZ7u"},{"t":"83% Off : Wired USB Optical Mouse, 1200 DPI High-precision Tracking, @86","p":"₹86","u":"https://bitli.in/G1XaOr3"},{"t":"70% Off : Batawomen’s Stylish Ballerina Flats – Trendy, Comfortable @329","p":"₹329","u":"https://bitli.in/x8S4ndT"}],"img":"img/DG135137.jpg"},
 ];
