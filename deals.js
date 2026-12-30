@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136135","t":"Ching's Secret Soup at ₹9","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 30","l":"https://fktr.in/HrZ79ab","items":[{"t":"Ching's Secret Soup at ₹9","u":"https://fktr.in/HrZ79ab"},{"t":"Manchow Soup 45g @9","u":"https://fktr.in/1jwmCk1"}],"img":"img/DG136135.jpg"},
 {"id":"DG136134","t":"DigiHaat Loot: Bhoj Dhaniya Jeera Powder 400gm (Pack of 2) @ ₹149","c":"Kitchen","e":"🍳","s":"Offer","dt":"Dec 30","l":"https://bitli.in/gUenXR8","items":[{"t":"DigiHaat Loot: Bhoj Dhaniya Jeera Powder 400gm (Pack of 2) @ ₹149","p":"₹149","u":"https://bitli.in/gUenXR8"},{"t":"NAFED Moong Washed - 1 kg @ ₹146","p":"₹146","u":"https://bitli.in/gj4ODEi"},{"t":"Tea Better Peach Fruit Tea @ ₹85","p":"₹85","u":"https://bitli.in/P1emhuu"},{"t":"NAFED Gram Dal Washed Pulses - 500 g @ ₹58","p":"₹58","u":"https://bitli.in/6xgwnUK"}],"img":"img/DG136134.jpg"},
 {"id":"DG136133","t":"Offer Deal #136133","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/rO0oF8i","items":[{"t":"220","u":"https://bitli.in/rO0oF8i"},{"t":"118","u":"https://bitli.in/glZkGSt"}],"img":"img/DG136133.jpg"},
 {"id":"DG136132","t":"Offer Deal #136132","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/anabWbS","img":"img/DG136132.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135083","t":"Vegetable Chopper 500ml @160","c":"Deals","e":"🔥","s":"Flipkart","p":"₹160","dt":"Dec 26","l":"https://fktr.in/GCzUuCX","img":"img/DG135083.jpg"},
 {"id":"DG135082","t":"Whirlpool 7 kg Magic Clean 5 Star Fully Automatic Top Load Grey (...more","c":"Fashion","e":"👗","s":"Flipkart","p":"₹13,750","m":"₹21,825","d":"37% OFF","dt":"Dec 26","l":"https://fktr.in/mrKQziO","img":"img/DG135082.jpg"},
 {"id":"DG135081","t":"63% off : Solimo 3 Pcs Non Stick Cookware Set @ 672","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 63% OFF","dt":"Dec 26","l":"https://bitli.in/emtLrLb","items":[{"t":"63% off : Solimo 3 Pcs Non Stick Cookware Set @ 672","p":"₹672","u":"https://bitli.in/emtLrLb"},{"t":"Solimo Nonstick Fry Pan 28 cm @ 605","p":"₹605","u":"https://bitli.in/T6yA7Ui"}],"img":"img/DG135081.jpg"},
-{"id":"DG135080","t":"Pigeon Radiance Rechargeable LED Torch @587","c":"Home","e":"🏠","s":"Flipkart","p":"₹587","dt":"Dec 26","l":"https://fktr.in/2Or8iyk","img":"img/DG135080.jpg"},
 ];
