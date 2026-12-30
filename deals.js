@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136098","t":"69% Off : Bagrry's Choco+ Moons & Stars 1.2 kg @216.","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","m":"₹3","d":"Up to 69% OFF","dt":"Dec 30","l":"https://bitli.in/A2uSoYx","img":"img/DG136098.jpg"},
 {"id":"DG136097","t":"Offer Deal #136097","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/KaBWe5a","items":[{"t":"191","u":"https://bitli.in/KaBWe5a"},{"t":"137","u":"https://bitli.in/iT2PYSv"}],"img":"img/DG136097.jpg"},
 {"id":"DG136096","t":"Offer Deal #136096","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/msvnexo","items":[{"t":"191","u":"https://bitli.in/msvnexo"},{"t":"137","u":"https://bitli.in/o2u5s0s"}],"img":"img/DG136096.jpg"},
 {"id":"DG136095","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/z0LdTFy"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135052","t":"Dabur Fem Handwash 1500ml at ₹112.","c":"Deals","e":"🔥","s":"Amazon","p":"₹112","dt":"Dec 26","l":"https://bitli.in/dt87qCa","img":"img/DG135052.jpg"},
 {"id":"DG135051","t":"Offer Deal #135051","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/sizwY6g","img":"img/DG135051.jpg"},
 {"id":"DG135050","t":"Dabur Fem Handwash 1500ml @112.","c":"Deals","e":"🔥","s":"Amazon","p":"₹112","dt":"Dec 26","l":"https://bitli.in/cbr7IYY","img":"img/DG135050.jpg"},
-{"id":"DG135049","t":"Dabur Fem 1500 Ml @₹112","c":"Deals","e":"🔥","s":"Amazon","p":"₹112","dt":"Dec 26","l":"https://bitli.in/ZLGN3Mc","img":"img/DG135049.jpg"},
 ];
