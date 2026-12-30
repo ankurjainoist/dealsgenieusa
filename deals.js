@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136335","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/MgcfrvH"},
 {"id":"DG136334","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/EUKfY2w"},
 {"id":"DG136333","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/2UU5H7A"},
 {"id":"DG136332","t":"Myntra Loot : Upto 90% Off On Womens Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 31","l":"https://myntr.it/wQg68Lc","items":[{"t":"Tokyo Talkies :","u":"https://myntr.it/G32PIm8"},{"t":"Pluss :","u":"https://myntr.it/uc1kJmV"},{"t":"Sassafras :","u":"https://myntr.it/J3tAitd"},{"t":"Style Quotient :","u":"https://myntr.it/0xte3DC"},{"t":"DressBerry :","u":"https://myntr.it/9MUSa0l"},{"t":"HRX :","u":"https://myntr.it/6Pz85Eu"},{"t":"Roadster :","u":"https://myntr.it/Ca5ydlj"},{"t":"Vero Moda :","u":"https://myntr.it/v32OdR4"},{"t":"Here & Now :","u":"https://myntr.it/OlEzq2m"},{"t":"Mast & Harbour :","u":"https://myntr.it/ZXg8ymq"},{"t":"Berrylush :","u":"https://myntr.it/F6RzLSs"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135273","t":"Apply ₹500 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹500","n":"Apply ₹500 Off Coupon","dt":"Dec 27","l":"https://bitli.in/u83jdWX","img":"img/DG135273.jpg"},
 {"id":"DG135272","t":"Offer Deal #135272","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/c9nRKIO","img":"img/DG135272.jpg"},
 {"id":"DG135271","t":"Loot : Upto ₹2000 Coupon On Cello Products.","c":"Deals","e":"🔥","s":"Offer","p":"₹2,000","dt":"Dec 27","l":"https://bitli.in/2g5A2P5"},
-{"id":"DG135270","t":"Offer Deal #135270","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/E1sc6Ow","img":"img/DG135270.jpg"},
 ];
