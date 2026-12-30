@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136288","t":"Lowest: Ai+ Nova 2 Pro 5G (8GB 128GB) @15,000","c":"Deals","e":"🔥","s":"Flipkart","p":"₹15,000","m":"₹15,789","d":"5% OFF","n":"• Get Upto 5% Off Using Bank Offers","dt":"Dec 30","l":"https://fktr.in/ppZ2wvr","img":"img/DG136288.jpg"},
 {"id":"DG136287","t":"Cello Electric Kettle 1.5ltr @499.","c":"Kitchen","e":"🍳","s":"Flipkart","p":"₹499","dt":"Dec 30","l":"https://fktr.in/R032IdP","img":"img/DG136287.jpg"},
 {"id":"DG136286","t":"FABER FAO 25L 15F BK|Air Fryer Oven","c":"Kitchen","e":"🍳","s":"Flipkart","dt":"Dec 30","l":"https://fktr.in/MqKRleU","img":"img/DG136286.jpg"},
 {"id":"DG136284","t":"Fire-Boltt SmartWatch @941.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹941","dt":"Dec 30","l":"https://bitli.in/Xv1CxKe","img":"img/DG136284.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135235","t":"Upto 90% Off : Roadster women's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/u2oxvH8"},
 {"id":"DG135234","t":"Stainless steel Bottle ₹129","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹129","dt":"Dec 26","l":"https://bitli.in/sHU6ECB","img":"img/DG135234.jpg"},
 {"id":"DG135233","t":"Loot 20","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/yu34l8A","img":"img/DG135233.jpg"},
-{"id":"DG135232","t":"Offer Deal #135232","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/AjYraZy","img":"img/DG135232.jpg"},
 ];
