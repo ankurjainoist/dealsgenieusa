@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136249","t":"Loot 925","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/DnIHMd7","img":"img/DG136249.jpg"},
 {"id":"DG136248","t":"Offer Deal #136248","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/ush6O8b","img":"img/DG136248.jpg"},
 {"id":"DG136247","t":"Offer Deal #136247","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/42yS12q","img":"img/DG136247.jpg"},
 {"id":"DG136246","t":"Offer Deal #136246","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","dt":"Dec 30","l":"https://bitli.in/2z9PTek","img":"img/DG136246.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135199","t":"AGARO Beard Trimmer @715","c":"Electronics","e":"🔌","s":"Amazon","p":"₹715","dt":"Dec 26","l":"https://bitli.in/M2Wv8d9","img":"img/DG135199.jpg"},
 {"id":"DG135198","t":"Red Tape Mint Graphic Print T-Shirt Men @350","c":"Fashion","e":"👗","s":"Amazon","p":"₹350","dt":"Dec 26","l":"https://bitli.in/tna0OS5","img":"img/DG135198.jpg"},
 {"id":"DG135196","t":"Myntra : Upto 75% Off : MANGO Clothing (Premium Brand).","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 26","l":"https://myntr.it/tUB0iV4","items":[{"t":"Women :","u":"https://myntr.it/tUB0iV4"},{"t":"Men :","u":"https://myntr.it/9u891FD"},{"t":"Boys :","u":"https://myntr.it/N54Cc9A"},{"t":"Girls :","u":"https://myntr.it/sM0qNyx"}]},
-{"id":"DG135193","t":"Dollar Polyester Striped Men Round Neck Tshirts (Pack Of 3) @449","c":"Deals","e":"🔥","s":"Myntra","p":"₹449","dt":"Dec 26","l":"https://myntr.it/2lBMxKC"},
 ];
