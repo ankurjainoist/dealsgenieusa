@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136262","t":"Offer Deal #136262","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/MaHEOWa","img":"img/DG136262.jpg"},
 {"id":"DG136260","t":"MILTON Fiesta Jr. Casserole Set of 3 @813.","c":"Deals","e":"🔥","s":"Amazon","p":"₹813","n":"Apply ₹302 Off Coupon : https://bitli.in/xXXGbNR","dt":"Dec 30","l":"https://bitli.in/xXXGbNR","img":"img/DG136260.jpg"},
 {"id":"DG136259","t":"Loot 65","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/1zgytqu","img":"img/DG136259.jpg"},
 {"id":"DG136258","t":"Offer Deal #136258","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/igwmjDl","img":"img/DG136258.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135215","t":"Saregama Carvaan","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/qE7CI1l","img":"img/DG135215.jpg"},
 {"id":"DG135214","t":"Offer Deal #135214","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/PE5UYcg","img":"img/DG135214.jpg"},
 {"id":"DG135213","t":"Apply 3% Coupon","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 3% Coupon","dt":"Dec 26","l":"https://bitli.in/iSVjBiw","img":"img/DG135213.jpg"},
-{"id":"DG135212","t":"Offer Deal #135212","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/R5sD4T0","img":"img/DG135212.jpg"},
 ];
