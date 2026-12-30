@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136162","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3Xir8Un","img":"img/DG136162.jpg"},
 {"id":"DG136161","t":"Axe Africa 3 in 1 Body, Face & (250ml) at 107","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/MnZ347u","img":"img/DG136161.jpg"},
 {"id":"DG136160","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/EVrKqaj","img":"img/DG136160.jpg"},
 {"id":"DG136159","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Tr1U7Cr","img":"img/DG136159.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135115","t":"Myntra : Upto 64% Off On Adidas Originals Sneakers.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 64% OFF","dt":"Dec 26","l":"https://myntr.it/p48o4wj"},
 {"id":"DG135113","t":"Upto 77% Off : Fabindia men's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 26","l":"https://myntr.it/ou7xlXd"},
 {"id":"DG135111","t":"Offer Deal #135111","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/v7jfXke","img":"img/DG135111.jpg"},
-{"id":"DG135110","t":"Cipla Pack Of 3 C0ndom @17","c":"Deals","e":"🔥","s":"Amazon","p":"₹17","dt":"Dec 26","l":"https://bitli.in/1Dhtj4A","img":"img/DG135110.jpg"},
 ];
