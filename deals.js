@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136152","t":"Air Pump @₹290","c":"Deals","e":"🔥","s":"Amazon","p":"₹290","dt":"Dec 30","l":"https://bitli.in/NniNVSc","img":"img/DG136152.jpg"},
 {"id":"DG136151","t":"Ajio : Sweatshirts &Hoodies Starting From @125","c":"Deals","e":"🔥","s":"Ajio","p":"₹125","dt":"Dec 30","l":"https://ajiio.in/znnNqO0","img":"img/DG136151.jpg"},
 {"id":"DG136150","t":"1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/CUAv4of","img":"img/DG136150.jpg"},
 {"id":"DG136149","t":"1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/ze5Z1N3","img":"img/DG136149.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135101","t":"50% off : Havells Enviro Pro Grid-Tied Inverter 2 kW @₹22,506","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 50% OFF","dt":"Dec 26","l":"https://bitli.in/IloyTJp","items":[{"t":"50% off : Havells Enviro Pro Grid-Tied Inverter 2 kW @₹22,506","p":"₹22,506","u":"https://bitli.in/IloyTJp"},{"t":"88% off : LITTLE NINJA Cotton Half Sleeves Beach Theme Printed Coordinating Tee & Shorts S","p":"₹117","u":"https://bitli.in/P5bluft"},{"t":"47% off : Secret Temptation Passion Deodorant for Women, 160ml @₹132","p":"₹132","u":"https://bitli.in/WLOLh5n"}],"img":"img/DG135101.jpg"},
 {"id":"DG135100","t":"Larah by Borosil Dinner Set | 36 Pieces","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/xi564xr","img":"img/DG135100.jpg"},
 {"id":"DG135099","t":"Bajaj 400ml Body Lotion @170","c":"Beauty","e":"💄","s":"Amazon","p":"₹170","dt":"Dec 26","l":"https://bitli.in/mF0fVj2","img":"img/DG135099.jpg"},
-{"id":"DG135098","t":"Offer Deal #135098","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/ySCkD6r","img":"img/DG135098.jpg"},
 ];
