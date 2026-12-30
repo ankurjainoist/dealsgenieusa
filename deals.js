@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136309","t":"72% Off : Fiama Shower Gel, 750ml @212.","c":"Deals","e":"🔥","s":"Amazon","p":"₹212","m":"₹757","d":"Up to 72% OFF","dt":"Dec 31","l":"https://bitli.in/6BNVr7o","img":"img/DG136309.jpg"},
 {"id":"DG136305","t":"Myntra : Upto 75% Off On HE Deo & Perfumes.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 31","l":"https://myntr.it/sRkYylH"},
 {"id":"DG136304","t":"Panasonic 3W LED Downlight (Pack Of 2) @183.","c":"Home","e":"🏠","s":"Amazon","p":"₹183","dt":"Dec 31","l":"https://bitli.in/vwBti7H","img":"img/DG136304.jpg"},
 {"id":"DG136299","t":"Myntra : Upto 64% Off : Adidas Originals Sneakers.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 64% OFF","dt":"Dec 30","l":"https://myntr.it/gT37lc5"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135252","t":"Wondergift loot : Upto 50% Off On – Hotels & Restaurants","c":"Travel","e":"🎁","s":"Wondergifts","d":"Up to 50% OFF","cp":"XMAS26","n":"Apply Coupon: XMAS26","dt":"Dec 26","l":"https://bitli.in/2SkRgZb","items":[{"t":"One-Night Stay with Dinner & Breakfast for Two @8,749","p":"₹8,749","u":"https://bitli.in/S1W4Q8f"},{"t":"Romantic Poolside 5-Course Candlelight Dinner for Two @10,500","p":"₹10,500","u":"https://bitli.in/mimw1Rp"},{"t":"One-Night Spa Wellness Stay with Pool Access @10,599","p":"₹10,599","u":"https://bitli.in/Nm5Kbc9"},{"t":"Romantic 3 Days, 2 Nights for Two @14,999","p":"₹14,999","u":"https://bitli.in/e3Sa8IP"}],"img":"img/DG135252.jpg"},
 {"id":"DG135251","t":"Hooded Sweatshirt @356","c":"Deals","e":"🔥","s":"Myntra","p":"₹356","dt":"Dec 26","l":"https://myntr.it/aRjbpdu"},
 {"id":"DG135248","t":"Sonata Watches Starts @587.","c":"Deals","e":"🔥","s":"Myntra","p":"₹587","dt":"Dec 26","l":"https://myntr.it/E69o5Tx"},
-{"id":"DG135247","t":"Myntra : Upto 80% Off On Nautica Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/hEevl6u","items":[{"t":"Men :","u":"https://myntr.it/hEevl6u"},{"t":"Women :","u":"https://myntr.it/KfwdY0a"},{"t":"Kids :","u":"https://myntr.it/D9iO8ek"},{"t":"Upto 65% Off On Arrow Clothing.","u":"https://myntr.it/K8rSP6x"}]},
 ];
