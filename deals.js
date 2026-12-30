@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136159","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Tr1U7Cr","img":"img/DG136159.jpg"},
 {"id":"DG136158","t":"Lakme Buy 1 Get 1 Free Offer","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/TR2cwCZ","img":"img/DG136158.jpg"},
 {"id":"DG136157","t":"Lenovo ThinkBook 14, Intel Core 3 100U, 8GB RAM, 512GB SSD, at ₹60,990","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/q0Gs9JG","items":[{"t":"Lenovo ThinkBook 14, Intel Core 3 100U, 8GB RAM, 512GB SSD, at ₹60,990","p":"₹60,990","u":"https://bitli.in/q0Gs9JG"},{"t":"iBELL 20YO Induction Cooktop 2000W at ₹2190","p":"₹2,190","u":"https://bitli.in/ygb7nPi"}],"img":"img/DG136157.jpg"},
 {"id":"DG136156","t":"Badminton racquet pair with Shuttle cock from ₹195","c":"Sports","e":"🏅","s":"Flipkart","p":"₹195","dt":"Dec 30","l":"https://fktr.in/4UQgQ63","img":"img/DG136156.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135110","t":"Cipla Pack Of 3 C0ndom @17","c":"Deals","e":"🔥","s":"Amazon","p":"₹17","dt":"Dec 26","l":"https://bitli.in/1Dhtj4A","img":"img/DG135110.jpg"},
 {"id":"DG135109","t":"66% Off : Lakme Rouge Bloom Matte Lip Liquid 3.5ml @411.","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","m":"₹1,209","d":"Up to 66% OFF","dt":"Dec 26","l":"https://bitli.in/00vxzy3","img":"img/DG135109.jpg"},
 {"id":"DG135108","t":"STEAL DEAL: Vivo T5 Lite 5G @ ₹15,499!","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹15,499","n":"₹2,000 OFF on HDFC, SBI & Axis (Credit & Debit Cards)","dt":"Dec 26","l":"https://fktr.in/tkyTq8m","img":"img/DG135108.jpg"},
-{"id":"DG135105","t":"Apple 20 W Charger","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 26","l":"https://fktr.in/0UbCZRE","img":"img/DG135105.jpg"},
 ];
