@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136099","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/qix5QTI"},
 {"id":"DG136098","t":"69% Off : Bagrry's Choco+ Moons & Stars 1.2 kg @216.","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","m":"₹3","d":"Up to 69% OFF","dt":"Dec 30","l":"https://bitli.in/A2uSoYx","img":"img/DG136098.jpg"},
 {"id":"DG136097","t":"Offer Deal #136097","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/KaBWe5a","items":[{"t":"191","u":"https://bitli.in/KaBWe5a"},{"t":"137","u":"https://bitli.in/iT2PYSv"}],"img":"img/DG136097.jpg"},
 {"id":"DG136096","t":"Offer Deal #136096","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/msvnexo","items":[{"t":"191","u":"https://bitli.in/msvnexo"},{"t":"137","u":"https://bitli.in/o2u5s0s"}],"img":"img/DG136096.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135053","t":"AGARO Elite Manual Coffee Grinder Ceramic Glass jar 6 Adjustable Settings @1,199","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/XNouT4i","items":[{"t":"AGARO Elite Manual Coffee Grinder Ceramic Glass jar 6 Adjustable Settings @1,199","p":"₹1,199","u":"https://bitli.in/XNouT4i"},{"t":"Preethi Zion 750W Mixer Grinder 4 Jars Food Processor Flexi Lid @6,214","p":"₹6,214","u":"https://bitli.in/5GwUAbw"},{"t":"Lenovo LOQ 2025 — Intel Core i7-13645HX | 16GB RAM | RTX 5050 | 1TB SSD @1,66,990","p":"₹1,66,990","u":"https://bitli.in/64xQoVI"}],"img":"img/DG135053.jpg"},
 {"id":"DG135052","t":"Dabur Fem Handwash 1500ml at ₹112.","c":"Deals","e":"🔥","s":"Amazon","p":"₹112","dt":"Dec 26","l":"https://bitli.in/dt87qCa","img":"img/DG135052.jpg"},
 {"id":"DG135051","t":"Offer Deal #135051","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/sizwY6g","img":"img/DG135051.jpg"},
-{"id":"DG135050","t":"Dabur Fem Handwash 1500ml @112.","c":"Deals","e":"🔥","s":"Amazon","p":"₹112","dt":"Dec 26","l":"https://bitli.in/cbr7IYY","img":"img/DG135050.jpg"},
 ];
