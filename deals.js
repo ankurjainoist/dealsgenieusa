@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136139","t":"Offer Deal #136139","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3O5wgGC","img":"img/DG136139.jpg"},
 {"id":"DG136138","t":"loot 4999","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/fcY6uK6","img":"img/DG136138.jpg"},
 {"id":"DG136136","t":"Offer Deal #136136","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/t1fBtyc","items":[{"t":"220","u":"https://bitli.in/t1fBtyc"},{"t":"118","u":"https://bitli.in/90V7ajc"}],"img":"img/DG136136.jpg"},
 {"id":"DG136135","t":"Ching's Secret Soup at ₹9","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 30","l":"https://fktr.in/HrZ79ab","items":[{"t":"Ching's Secret Soup at ₹9","u":"https://fktr.in/HrZ79ab"},{"t":"Manchow Soup 45g @9","u":"https://fktr.in/1jwmCk1"}],"img":"img/DG136135.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135086","t":"Offer Deal #135086","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/lm2QNd9","img":"img/DG135086.jpg"},
 {"id":"DG135085","t":"Buy Max Qnty","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/d1ijTV7","img":"img/DG135085.jpg"},
 {"id":"DG135084","t":"CROWN Hot Melt Glue Gun at Rs.220.","c":"Deals","e":"🔥","s":"Amazon","p":"₹220","dt":"Dec 26","l":"https://bitli.in/AJ0pHh5","img":"img/DG135084.jpg"},
-{"id":"DG135083","t":"Vegetable Chopper 500ml @160","c":"Deals","e":"🔥","s":"Flipkart","p":"₹160","dt":"Dec 26","l":"https://fktr.in/GCzUuCX","img":"img/DG135083.jpg"},
 ];
