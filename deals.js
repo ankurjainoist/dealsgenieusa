@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136277","t":"Loot Fast 50% Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/DSlcoop","img":"img/DG136277.jpg"},
 {"id":"DG136276","t":"Home Entrance Kirtimukha at ₹149","c":"Deals","e":"🔥","s":"Amazon","p":"₹149","dt":"Dec 30","l":"https://bitli.in/ge1xs8r","img":"img/DG136276.jpg"},
 {"id":"DG136270","t":"Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/1QK1P85","img":"img/DG136270.jpg"},
 {"id":"DG136269","t":"77% Off : Parachute Anti-Dandruff Shampoo 650ml @117.","c":"Beauty","e":"💄","s":"Amazon","p":"₹117","m":"₹509","d":"Up to 77% OFF","n":"Apply 39% Off Coupon: https://bitli.in/EjX6gv3","dt":"Dec 30","l":"https://bitli.in/EjX6gv3","img":"img/DG136269.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135229","t":"Double Bed winter blanket at 599","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/sdlvpXR","img":"img/DG135229.jpg"},
 {"id":"DG135228","t":"Offer Deal #135228","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/nv7ZVeB","img":"img/DG135228.jpg"},
 {"id":"DG135227","t":"Stayfree Secure xl | Combo packs 120 Pads @484","c":"Deals","e":"🔥","s":"Amazon","p":"₹484","dt":"Dec 26","l":"https://bitli.in/xsqdcuo","img":"img/DG135227.jpg"},
-{"id":"DG135226","t":"Offer Deal #135226","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/QXWi9h6","img":"img/DG135226.jpg"},
 ];
