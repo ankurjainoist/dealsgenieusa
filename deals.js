@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136218","t":"Offer Deal #136218","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/98G1Aso","img":"img/DG136218.jpg"},
 {"id":"DG136217","t":"Offer Deal #136217","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/uShLAmj","img":"img/DG136217.jpg"},
 {"id":"DG136216","t":"Offer Deal #136216","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/aEZsrL3","img":"img/DG136216.jpg"},
 {"id":"DG136214","t":"Nasher Miles Suitcases UP TO 90% OFF","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 90% OFF","dt":"Dec 30","l":"https://fktr.in/6lqvPIv","img":"img/DG136214.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135164","t":"Solimo Hard Anodised Pressure Cooker, 3 Ltr @899.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹899","m":"₹1,110","d":"19% OFF","n":"Apply 19% Off Coupon : https://bitli.in/hCtoKy8","dt":"Dec 26","l":"https://bitli.in/hCtoKy8","img":"img/DG135164.jpg"},
 {"id":"DG135163","t":"50% off : Maybelline New York Fit Me Matte + Poreless Liquid Foundation, 340 30 ml @₹337","c":"Electronics","e":"🔌","s":"Amazon","d":"Up to 50% OFF","dt":"Dec 26","l":"https://bitli.in/uUFBbSY","items":[{"t":"50% off : Maybelline New York Fit Me Matte + Poreless Liquid Foundation, 340 30 ml @₹337","p":"₹337","u":"https://bitli.in/uUFBbSY"},{"t":"77% off : Lee Cooper Multifunction Black Square Dial Men's Watch - LC08012.658 @₹4,593","p":"₹4,593","u":"https://bitli.in/lT4u7W3"},{"t":"85% off : Karaddi Women's Loafers | @₹483","p":"₹483","u":"https://bitli.in/XvxuvxN"}],"img":"img/DG135163.jpg"},
 {"id":"DG135162","t":"73% off: MOTOROLA 220 W Bluetooth Soundbar","c":"Electronics","e":"🔌","s":"Flipkart","d":"Up to 73% OFF","dt":"Dec 26","l":"https://fktr.in/3qGg3le","img":"img/DG135162.jpg"},
-{"id":"DG135161","t":"ATTRO Lunch Box 2 Layer Plastic Lunch Box @143","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹143","dt":"Dec 26","l":"https://bitli.in/G1XY5jh","img":"img/DG135161.jpg"},
 ];
