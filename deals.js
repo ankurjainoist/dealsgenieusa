@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136171","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3qlPnSz","img":"img/DG136171.jpg"},
 {"id":"DG136170","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/7Xepvd9","img":"img/DG136170.jpg"},
 {"id":"DG136169","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/KB6z65o","img":"img/DG136169.jpg"},
 {"id":"DG136167","t":"HAMMER Airflow Go Earbuds @649","c":"Electronics","e":"🔌","s":"Amazon","p":"₹649","dt":"Dec 30","l":"https://bitli.in/h23zr2b","img":"img/DG136167.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135124","t":"BoroPlus Soft Light Moisturising Cream 50ml @35","c":"Beauty","e":"💄","s":"Amazon","p":"₹35","dt":"Dec 26","l":"https://bitli.in/F2P3wdE","img":"img/DG135124.jpg"},
 {"id":"DG135123","t":"Back @₹96","c":"Deals","e":"🔥","s":"Amazon","p":"₹96","dt":"Dec 26","l":"https://bitli.in/4ht3MyR","img":"img/DG135123.jpg"},
 {"id":"DG135122","t":"Offer Deal #135122","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/Sxxvf7E","img":"img/DG135122.jpg"},
-{"id":"DG135121","t":"Apply 5% Coupon","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 5% Coupon","dt":"Dec 26","l":"https://bitli.in/e8Lg19N","img":"img/DG135121.jpg"},
 ];
