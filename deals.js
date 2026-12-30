@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136253","t":"Offer Deal #136253","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/br7LewG","items":[{"t":"660","u":"https://bitli.in/br7LewG"},{"t":"330","u":"https://bitli.in/VtS7F0x"}],"img":"img/DG136253.jpg"},
 {"id":"DG136252","t":"Offer Deal #136252","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/fdp5DTG","items":[{"t":"660","u":"https://bitli.in/fdp5DTG"},{"t":"330","u":"https://bitli.in/903r7Qr"}],"img":"img/DG136252.jpg"},
 {"id":"DG136251","t":"Loot 925","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Or7tUoV","img":"img/DG136251.jpg"},
 {"id":"DG136250","t":"Loot 925","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/TngRLgH","img":"img/DG136250.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135205","t":"*Loot Fast* : Original iPhone Cover + 360° Privacy Tempered Glass @499.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹499","m":"₹2,000","d":"Up to 50% OFF","n":"*Apply 50% Off Coupon | Regular Price ₹2000+.*","dt":"Dec 26","l":"https://bitli.in/x3dCGFW","img":"img/DG135205.jpg"},
 {"id":"DG135204","t":"Loot Fast : Original iPhone Cover + 360° Privacy Tempered Glass at 499.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹2,000","d":"Up to 50% OFF","n":"Apply 50% Off Coupon | Regular Price ₹2000+.","dt":"Dec 26","l":"https://bitli.in/INjbK0B","img":"img/DG135204.jpg"},
 {"id":"DG135201","t":"HRX Winter Jackets From @489","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/emhS0K0","items":[{"t":"Men :","u":"https://myntr.it/emhS0K0"},{"t":"Women :","u":"https://myntr.it/rtclZR4"}]},
-{"id":"DG135200","t":"Loot : Healthy Mix Dry Fruits","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/g69Tg7p","img":"img/DG135200.jpg"},
 ];
