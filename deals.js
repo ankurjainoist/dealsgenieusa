@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136151","t":"Ajio : Sweatshirts &Hoodies Starting From @125","c":"Deals","e":"🔥","s":"Ajio","p":"₹125","dt":"Dec 30","l":"https://ajiio.in/znnNqO0","img":"img/DG136151.jpg"},
 {"id":"DG136150","t":"1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/CUAv4of","img":"img/DG136150.jpg"},
 {"id":"DG136149","t":"1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/ze5Z1N3","img":"img/DG136149.jpg"},
 {"id":"DG136148","t":"61% Off : Biotique Vitamin C Dark Spot Solution Serum 30ml @252.","c":"Beauty","e":"💄","s":"Amazon","p":"₹252","m":"₹646","d":"Up to 61% OFF","dt":"Dec 30","l":"https://bitli.in/BBNDUPf","img":"img/DG136148.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135100","t":"Larah by Borosil Dinner Set | 36 Pieces","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/xi564xr","img":"img/DG135100.jpg"},
 {"id":"DG135099","t":"Bajaj 400ml Body Lotion @170","c":"Beauty","e":"💄","s":"Amazon","p":"₹170","dt":"Dec 26","l":"https://bitli.in/mF0fVj2","img":"img/DG135099.jpg"},
 {"id":"DG135098","t":"Offer Deal #135098","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/ySCkD6r","img":"img/DG135098.jpg"},
-{"id":"DG135096","t":"Myntra Loot : Men's Casual Shirts Starts @119.","c":"Fashion","e":"👗","s":"Myntra","p":"₹119","dt":"Dec 26","l":"https://myntr.it/O6PKy8a"},
 ];
