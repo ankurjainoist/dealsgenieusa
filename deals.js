@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136297","t":"Offer Deal #136297","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Tk3Q5jT","img":"img/DG136297.jpg"},
 {"id":"DG136296","t":"Offer Deal #136296","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/uFMFAcK","img":"img/DG136296.jpg"},
 {"id":"DG136295","t":"Offer Deal #136295","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/8eSw7Ir","img":"img/DG136295.jpg"},
 {"id":"DG136294","t":"Offer Deal #136294","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/UapRa7v","img":"img/DG136294.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135244","t":"₹29 ( 5 Pcs )","c":"Deals","e":"🔥","s":"Amazon","p":"₹29","dt":"Dec 26","l":"https://bitli.in/hdblfcx","img":"img/DG135244.jpg"},
 {"id":"DG135243","t":"Myntra : Upto 87% Off On The Indian Garage Co. Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/9ik0n4o"},
 {"id":"DG135242","t":"HIGHLANDER Men’s Clothing Up to 90% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/oxQnxoL"},
-{"id":"DG135241","t":"Myntra : Upto 72% Off On GUESS Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 26","l":"https://myntr.it/IkYk5M3"},
 ];
