@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136133","t":"Offer Deal #136133","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/rO0oF8i","items":[{"t":"220","u":"https://bitli.in/rO0oF8i"},{"t":"118","u":"https://bitli.in/glZkGSt"}],"img":"img/DG136133.jpg"},
 {"id":"DG136132","t":"Offer Deal #136132","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/anabWbS","img":"img/DG136132.jpg"},
 {"id":"DG136131","t":"Offer Deal #136131","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/rRnpjx4","img":"img/DG136131.jpg"},
 {"id":"DG136130","t":"Treo by Milton Glass Tea Mug Set of 6, 220 ml @298.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹298","dt":"Dec 30","l":"https://bitli.in/Qs6KrWk","img":"img/DG136130.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135081","t":"63% off : Solimo 3 Pcs Non Stick Cookware Set @ 672","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 63% OFF","dt":"Dec 26","l":"https://bitli.in/emtLrLb","items":[{"t":"63% off : Solimo 3 Pcs Non Stick Cookware Set @ 672","p":"₹672","u":"https://bitli.in/emtLrLb"},{"t":"Solimo Nonstick Fry Pan 28 cm @ 605","p":"₹605","u":"https://bitli.in/T6yA7Ui"}],"img":"img/DG135081.jpg"},
 {"id":"DG135080","t":"Pigeon Radiance Rechargeable LED Torch @587","c":"Home","e":"🏠","s":"Flipkart","p":"₹587","dt":"Dec 26","l":"https://fktr.in/2Or8iyk","img":"img/DG135080.jpg"},
 {"id":"DG135079","t":"Offer Deal #135079","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/P8JDzuM","img":"img/DG135079.jpg"},
-{"id":"DG135077","t":"French Connection Men's Analog Watch @1,449","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,449","dt":"Dec 26","l":"https://bitli.in/GSumGme","img":"img/DG135077.jpg"},
 ];
