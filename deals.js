@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136305","t":"Myntra : Upto 75% Off On HE Deo & Perfumes.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 31","l":"https://myntr.it/sRkYylH"},
 {"id":"DG136304","t":"Panasonic 3W LED Downlight (Pack Of 2) @183.","c":"Home","e":"🏠","s":"Amazon","p":"₹183","dt":"Dec 31","l":"https://bitli.in/vwBti7H","img":"img/DG136304.jpg"},
 {"id":"DG136299","t":"Myntra : Upto 64% Off : Adidas Originals Sneakers.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 64% OFF","dt":"Dec 30","l":"https://myntr.it/gT37lc5"},
 {"id":"DG136298","t":"Offer Deal #136298","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/09l90Wu","img":"img/DG136298.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135251","t":"Hooded Sweatshirt @356","c":"Deals","e":"🔥","s":"Myntra","p":"₹356","dt":"Dec 26","l":"https://myntr.it/aRjbpdu"},
 {"id":"DG135248","t":"Sonata Watches Starts @587.","c":"Deals","e":"🔥","s":"Myntra","p":"₹587","dt":"Dec 26","l":"https://myntr.it/E69o5Tx"},
 {"id":"DG135247","t":"Myntra : Upto 80% Off On Nautica Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/hEevl6u","items":[{"t":"Men :","u":"https://myntr.it/hEevl6u"},{"t":"Women :","u":"https://myntr.it/KfwdY0a"},{"t":"Kids :","u":"https://myntr.it/D9iO8ek"},{"t":"Upto 65% Off On Arrow Clothing.","u":"https://myntr.it/K8rSP6x"}]},
-{"id":"DG135246","t":"Free ₹1,000 Movie Benefit Every Year With Lifetime Free IndusInd Tiger Credit Card","c":"Deals","e":"🔥","s":"Offer","p":"₹500","m":"₹8,000","d":"Up to 94% OFF","dt":"Dec 26","l":"https://bitli.in/elq6z88","img":"img/DG135246.jpg"},
 ];
