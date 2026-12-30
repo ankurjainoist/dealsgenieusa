@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136067","t":"Cello Opalware Dinner Set, 57Pc","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/IxN2PLb","img":"img/DG136067.jpg"},
 {"id":"DG136066","t":"59% Off : Head & Shoulders 2-In-1 Shampoo + Conditioner @517","c":"Beauty","e":"💄","s":"Amazon","p":"₹2","m":"₹5","d":"Up to 59% OFF","dt":"Dec 30","l":"https://bitli.in/rM2pTep","img":"img/DG136066.jpg"},
 {"id":"DG136065","t":"Bajaj Ninja 1000W Juicer Mixer Grinder (3 Jars)","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹1,416","n":"Apply ₹1416 Coupon","dt":"Dec 30","l":"https://bitli.in/rkiJ3O3","img":"img/DG136065.jpg"},
 {"id":"DG136064","t":"1116","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/nqKry9N","items":[{"t":"1116 :","u":"https://bitli.in/nqKry9N"},{"t":"986 :","u":"https://bitli.in/sUG85oc"}],"img":"img/DG136064.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135025","t":"Smartwatches from @719","c":"Deals","e":"🔥","s":"Flipkart","p":"₹719","dt":"Dec 26","l":"https://fktr.in/B737vUU","img":"img/DG135025.jpg"},
 {"id":"DG135023","t":"51% off : Kellogg's Millet Muesli with 84% Fruit, Seed & Multigrain| Power 1000g @₹325","c":"Deals","e":"🔥","s":"Amazon","p":"₹325","m":"₹663","d":"Up to 51% OFF","dt":"Dec 26","l":"https://bitli.in/3SOrhsE","img":"img/DG135023.jpg"},
 {"id":"DG135022","t":"Men Jacket @₹299","c":"Fashion","e":"👗","s":"Amazon","p":"₹299","dt":"Dec 26","l":"https://bitli.in/2JPi5Ob","img":"img/DG135022.jpg"},
-{"id":"DG135021","t":"Wrogn Backpacks upto 85% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 26","l":"https://myntr.it/z9zjDu5"},
 ];
