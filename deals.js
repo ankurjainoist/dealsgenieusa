@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136295","t":"Offer Deal #136295","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/8eSw7Ir","img":"img/DG136295.jpg"},
 {"id":"DG136294","t":"Offer Deal #136294","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/UapRa7v","img":"img/DG136294.jpg"},
 {"id":"DG136293","t":"Myntra Loot : Upto 85% Off On Makeup Revolution London Products.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 30","l":"https://myntr.it/MlTBRgR"},
 {"id":"DG136292","t":"Parachute 800ml Body Lotion @246","c":"Beauty","e":"💄","s":"Flipkart","p":"₹246","dt":"Dec 30","l":"https://fktr.in/Wa7g1Au","img":"img/DG136292.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135242","t":"HIGHLANDER Men’s Clothing Up to 90% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 26","l":"https://myntr.it/oxQnxoL"},
 {"id":"DG135241","t":"Myntra : Upto 72% Off On GUESS Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 26","l":"https://myntr.it/IkYk5M3"},
 {"id":"DG135240","t":"Offer Deal #135240","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/AkrhD3H","img":"img/DG135240.jpg"},
-{"id":"DG135239","t":"Tiaraa New Arrival Offer","c":"Deals","e":"🔥","s":"Offer","p":"₹299","cp":"LOOT4","n":"Apply Coupon: LOOT4","dt":"Dec 26","l":"https://bitli.in/ey86ja7","img":"img/DG135239.jpg"},
 ];
