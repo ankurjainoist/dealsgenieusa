@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136284","t":"Fire-Boltt SmartWatch @941.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹941","dt":"Dec 30","l":"https://bitli.in/Xv1CxKe","img":"img/DG136284.jpg"},
 {"id":"DG136283","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/nHokCGm","img":"img/DG136283.jpg"},
 {"id":"DG136282","t":"Offer Deal #136282","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/I8tEehY","img":"img/DG136282.jpg"},
 {"id":"DG136277","t":"Loot Fast 50% Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/DSlcoop","img":"img/DG136277.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135232","t":"Offer Deal #135232","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/AjYraZy","img":"img/DG135232.jpg"},
 {"id":"DG135231","t":"Loot : Anjeer 1KG at 439.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/A3Kr9xR","img":"img/DG135231.jpg"},
 {"id":"DG135230","t":"Brown Zinc Sunscreen for Cricketers | SPF 50","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/IDT2pce","img":"img/DG135230.jpg"},
-{"id":"DG135229","t":"Double Bed winter blanket at 599","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/sdlvpXR","img":"img/DG135229.jpg"},
 ];
