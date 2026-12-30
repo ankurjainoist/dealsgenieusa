@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136348","t":"Dr. Vaidya's Apple Cider Vinegar (ACV) Effervescent Tablets","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/xvXM5Mi","img":"img/DG136348.jpg"},
 {"id":"DG136347","t":"Offer Deal #136347","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/N5dHPx7","img":"img/DG136347.jpg"},
 {"id":"DG136346","t":"Offer Deal #136346","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/C8Hgeva","img":"img/DG136346.jpg"},
 {"id":"DG136345","t":"Offer Deal #136345","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/9SxvvrG","img":"img/DG136345.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135288","t":"Upto 89% Off - HF Double Mink Blankets","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 89% OFF","dt":"Dec 27","l":"https://fktr.in/PnljYIt","img":"img/DG135288.jpg"},
 {"id":"DG135287","t":"Nike Jordan 1 Low Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/XI2H1BF","items":[{"t":"White 6297","u":"https://myntr.it/XI2H1BF"},{"t":"Black 6297","u":"https://myntr.it/TmzdIVi"}]},
 {"id":"DG135286","t":"Hamaramall | Honey, 250gm @ ₹96","c":"Deals","e":"🔥","s":"Offer","p":"₹96","cp":"WINTER20","n":"Apply Coupon: WINTER20","dt":"Dec 27","l":"https://bitli.in/v5vXR2O","img":"img/DG135286.jpg"},
-{"id":"DG135285","t":"Lakme Rouge Bloom Matte Lip Liquid 3.5ml @411.","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","dt":"Dec 27","l":"https://bitli.in/Lz5Rw8b","img":"img/DG135285.jpg"},
 ];
