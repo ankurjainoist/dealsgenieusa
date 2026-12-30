@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136206","t":"Offer Deal #136206","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Sa6h3R1","img":"img/DG136206.jpg"},
 {"id":"DG136205","t":"Loot 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/ZFlEsz9","img":"img/DG136205.jpg"},
 {"id":"DG136204","t":"64% off: Pigeon 2 L, 3 L Outer Lid Pressure Cooker @891","c":"Kitchen","e":"🍳","s":"Flipkart","p":"₹891","m":"₹2,475","d":"Up to 64% OFF","dt":"Dec 30","l":"https://fktr.in/xWcXln6","img":"img/DG136204.jpg"},
 {"id":"DG136203","t":"Fiama Body Wash upto 69% off","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 69% OFF","dt":"Dec 30","l":"https://bitli.in/Ng7Arv1","img":"img/DG136203.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135154","t":"Loot 280","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/lrAuX1G","img":"img/DG135154.jpg"},
 {"id":"DG135153","t":"Offer Deal #135153","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/Ga4oDVb","img":"img/DG135153.jpg"},
 {"id":"DG135152","t":"Offer Deal #135152","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 26","l":"https://bitli.in/oQHM8f8","img":"img/DG135152.jpg"},
-{"id":"DG135151","t":"Wild Stone Edge Face Wash (100 ml) @ ₹98","c":"Beauty","e":"💄","s":"Amazon","p":"₹98","dt":"Dec 26","l":"https://bitli.in/LZb2T7E","img":"img/DG135151.jpg"},
 ];
