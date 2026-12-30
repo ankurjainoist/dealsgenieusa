@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136117","t":"Offer Deal #136117","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/AGU24Y2","img":"img/DG136117.jpg"},
 {"id":"DG136114","t":"LOOT 89","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/c7lmpPF","img":"img/DG136114.jpg"},
 {"id":"DG136113","t":"Havells Instanio Prime 15L Storage Water Heater(Geyser) (15 Litre)","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/SyP32Hh","img":"img/DG136113.jpg"},
 {"id":"DG136112","t":"Fast EDYELL Motorcycle Bluetooth Headsets @1,299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,299","cp":"10OV7TIM","n":"Apply Coupon: 10OV7TIM","dt":"Dec 30","l":"https://bitli.in/07GyKoq","img":"img/DG136112.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135069","t":"Women's Kurta Starts @155","c":"Fashion","e":"👗","s":"Ajio","p":"₹155","dt":"Dec 26","l":"https://ajiio.in/DxL307I","img":"img/DG135069.jpg"},
 {"id":"DG135068","t":"Tokyo Talkies Women Tops @199","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 26","l":"https://bitli.in/Zvtr6Db","items":[{"t":"Tokyo Talkies Women Tops @199","p":"₹199","u":"https://bitli.in/Zvtr6Db"},{"t":"Lenovo IdeaPad Slim 3 Intel Core Ultra 7 355 Nex — Intel Core Ultra 7 355 | 16GB RAM | 512","p":"₹1,18,969","u":"https://bitli.in/xJ972wn"},{"t":"Reebok Women T-Shirt @389","p":"₹389","u":"https://bitli.in/wh57gRM"}],"img":"img/DG135068.jpg"},
 {"id":"DG135066","t":"AJIO : Upto 75% Off On DNMX Clothing.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 75% OFF","dt":"Dec 26","l":"https://ajiio.in/3TRlQEJ","items":[{"t":"Men :","u":"https://ajiio.in/3TRlQEJ"},{"t":"Jeans :","u":"https://ajiio.in/q73cmSe"},{"t":"Shirts :","u":"https://ajiio.in/6G82JHK"},{"t":"Sweaters :","u":"https://ajiio.in/sxRI7yd"},{"t":"Sweatshirt :","u":"https://ajiio.in/BExoS2f"},{"t":"Jackets :","u":"https://ajiio.in/ANskJbC"},{"t":"More :","u":"https://ajiio.in/ylmusvQ"},{"t":"Women :","u":"https://ajiio.in/VFl57Lu"},{"t":"Sweaters :","u":"https://ajiio.in/cx1d23o"},{"t":"Top :","u":"https://ajiio.in/7cg0fMD"},{"t":"Shirts :","u":"https://ajiio.in/MVQHyva"},{"t":"Jeans :","u":"https://ajiio.in/AJghYTq"}],"img":"img/DG135066.jpg"},
-{"id":"DG135065","t":"Offer Deal #135065","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/WAp0nst","img":"img/DG135065.jpg"},
 ];
