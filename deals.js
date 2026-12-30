@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136350","t":"AJIO Direct","c":"Deals","e":"🔥","s":"Ajio","dt":"Dec 31","l":"https://ajiio.in/uvvXQbM","img":"img/DG136350.jpg"},
 {"id":"DG136349","t":"Loot @ 310","c":"Deals","e":"🔥","s":"Amazon","p":"₹310","dt":"Dec 31","l":"https://bitli.in/WCnpf54","img":"img/DG136349.jpg"},
 {"id":"DG136348","t":"Dr. Vaidya's Apple Cider Vinegar (ACV) Effervescent Tablets","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/xvXM5Mi","img":"img/DG136348.jpg"},
 {"id":"DG136347","t":"Offer Deal #136347","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/N5dHPx7","img":"img/DG136347.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135290","t":"₹230","c":"Deals","e":"🔥","s":"Amazon","p":"₹230","dt":"Dec 27","l":"https://bitli.in/36dvh6g","img":"img/DG135290.jpg"},
 {"id":"DG135289","t":"TCL 4K Smart Google TV, 65 Inch At Rs.41,130 (Effective)","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹41,130","m":"₹61,675","d":"33% OFF","dt":"Dec 27","l":"https://fktr.in/1IWgp4r","img":"img/DG135289.jpg"},
 {"id":"DG135288","t":"Upto 89% Off - HF Double Mink Blankets","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 89% OFF","dt":"Dec 27","l":"https://fktr.in/PnljYIt","img":"img/DG135288.jpg"},
-{"id":"DG135287","t":"Nike Jordan 1 Low Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/XI2H1BF","items":[{"t":"White 6297","u":"https://myntr.it/XI2H1BF"},{"t":"Black 6297","u":"https://myntr.it/TmzdIVi"}]},
 ];
