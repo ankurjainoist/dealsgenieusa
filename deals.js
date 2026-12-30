@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136255","t":"Loot 65","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/vUHWogL","img":"img/DG136255.jpg"},
 {"id":"DG136254","t":"Upto 75% Off : BIBA Women's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 30","l":"https://myntr.it/u8AAlgV"},
 {"id":"DG136253","t":"Offer Deal #136253","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/br7LewG","items":[{"t":"660","u":"https://bitli.in/br7LewG"},{"t":"330","u":"https://bitli.in/VtS7F0x"}],"img":"img/DG136253.jpg"},
 {"id":"DG136252","t":"Offer Deal #136252","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/fdp5DTG","items":[{"t":"660","u":"https://bitli.in/fdp5DTG"},{"t":"330","u":"https://bitli.in/903r7Qr"}],"img":"img/DG136252.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135208","t":"Offer Deal #135208","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/jy7fuVT","img":"img/DG135208.jpg"},
 {"id":"DG135207","t":"Offer Deal #135207","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/YDZae2M","img":"img/DG135207.jpg"},
 {"id":"DG135205","t":"*Loot Fast* : Original iPhone Cover + 360° Privacy Tempered Glass @499.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹499","m":"₹2,000","d":"Up to 50% OFF","n":"*Apply 50% Off Coupon | Regular Price ₹2000+.*","dt":"Dec 26","l":"https://bitli.in/x3dCGFW","img":"img/DG135205.jpg"},
-{"id":"DG135204","t":"Loot Fast : Original iPhone Cover + 360° Privacy Tempered Glass at 499.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹2,000","d":"Up to 50% OFF","n":"Apply 50% Off Coupon | Regular Price ₹2000+.","dt":"Dec 26","l":"https://bitli.in/INjbK0B","img":"img/DG135204.jpg"},
 ];
