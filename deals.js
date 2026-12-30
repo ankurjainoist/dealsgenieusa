@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136222","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Z2gU7rX","img":"img/DG136222.jpg"},
 {"id":"DG136221","t":"Mrp Error - Ref Chief Shoes at Loot Price","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/7qTES34","img":"img/DG136221.jpg"},
 {"id":"DG136220","t":"Offer Deal #136220","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/nSv64J6","img":"img/DG136220.jpg"},
 {"id":"DG136219","t":"More","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/p7gmfcb","img":"img/DG136219.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135169","t":"Offer Deal #135169","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/6kHvJJi","img":"img/DG135169.jpg"},
 {"id":"DG135168","t":"Safari Cabin Astra Neo 8 Wheels 56cm Size Carry-on Trolley Bag @2,002","c":"Fashion","e":"👗","s":"Amazon","p":"₹2,002","dt":"Dec 26","l":"https://bitli.in/06BxzPh","img":"img/DG135168.jpg"},
 {"id":"DG135167","t":"Upto 87% Off On Kid’s Clothing Combo.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/shzMRin"},
-{"id":"DG135165","t":"Myntra Loot : Upto 87% Off On Kid’s Clothing Combo.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 26","l":"https://myntr.it/8jBJ2w1","items":[{"t":"Boy’s :","u":"https://myntr.it/8jBJ2w1"},{"t":"Girl’s :","u":"https://myntr.it/W6o2nS9"}]},
 ];
