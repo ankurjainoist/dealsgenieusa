@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136184","t":"Kwality 1kg Corn Flakes at ₹196","c":"Deals","e":"🔥","s":"Amazon","p":"₹196","dt":"Dec 30","l":"https://bitli.in/dJKQgkj","img":"img/DG136184.jpg"},
 {"id":"DG136182","t":"Basmati Leaf Live Plant Aromatic Pandan Plant (Pack Of 1) @ ₹93","c":"Deals","e":"🔥","s":"Amazon","p":"₹93","dt":"Dec 30","l":"https://bitli.in/go6rmRs","img":"img/DG136182.jpg"},
 {"id":"DG136180","t":"Upto 77% Off : Reebok Shoes For Men","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 30","l":"https://myntr.it/p3y7Zf9"},
 {"id":"DG136178","t":"Myntra : Upto 70% Off On GAP Clothing + Extra 10% Off.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","cp":"MYNGAP10","n":"Apply Coupon: MYNGAP10","dt":"Dec 30","l":"https://myntr.it/4volo2V","items":[{"t":"Women :","u":"https://myntr.it/4volo2V"},{"t":"Men :","u":"https://myntr.it/rwet0da"},{"t":"Girls :","u":"https://myntr.it/amyaiQo"},{"t":"Boys :","u":"https://myntr.it/7OLa4sL"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135134","t":"Offer Deal #135134","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/s9DGe5x","img":"img/DG135134.jpg"},
 {"id":"DG135133","t":"TIMEX Classics Analog Watch for Men at ₹519","c":"Electronics","e":"🔌","s":"Amazon","p":"₹519","dt":"Dec 26","l":"https://bitli.in/pCmke9w","img":"img/DG135133.jpg"},
 {"id":"DG135132","t":"Samsung 45W Type-C Super-Fast Charger with Cable @599.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹599","dt":"Dec 26","l":"https://bitli.in/X2XOzx1","img":"img/DG135132.jpg"},
-{"id":"DG135131","t":"Acer TravelLite TL05 Laptop, AMD Ryzen 7 7730U at ₹64,499","c":"Electronics","e":"🔌","s":"Amazon","p":"₹64,499","dt":"Dec 26","l":"https://bitli.in/7KAeA1H","img":"img/DG135131.jpg"},
 ];
