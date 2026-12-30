@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136197","t":"Loot 3490","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,500","n":"Apply ₹1500 Off Coupon","dt":"Dec 30","l":"https://bitli.in/ihhFa2r","img":"img/DG136197.jpg"},
 {"id":"DG136196","t":"4990","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/9yJRdan","img":"img/DG136196.jpg"},
 {"id":"DG136194","t":"BRUTON Shoes from ₹300","c":"Deals","e":"🔥","s":"Flipkart","p":"₹300","dt":"Dec 30","l":"https://fktr.in/4vuuGvy","img":"img/DG136194.jpg"},
 {"id":"DG136192","t":"Offer Deal #136192","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/yT1tfb6","img":"img/DG136192.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135144","t":"Dollar Pack of 2 Printed Cotton Gym Vest @140","c":"Sports","e":"🏅","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/K6sNPNx","items":[{"t":"Dollar Pack of 2 Printed Cotton Gym Vest @140","p":"₹140","u":"https://myntr.it/K6sNPNx"},{"t":"Dollar Pack of 6 Boxers @482","p":"₹482","u":"https://myntr.it/3vGg5d3"}]},
 {"id":"DG135143","t":"MUFTI men's clothing Up to 75% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 26","l":"https://myntr.it/bz6HMic"},
 {"id":"DG135142","t":"Lifelong Rechargeable Toothbrush @419","c":"Deals","e":"🔥","s":"Amazon","p":"₹419","dt":"Dec 26","l":"https://bitli.in/e4K8VVY","img":"img/DG135142.jpg"},
-{"id":"DG135141","t":"Wired USB Optical Mouse, 1200 DPI High-Precision Tracking, Ergonomic Design, USB Plug & Play, 5 Million Click Lifespan,…","c":"Electronics","e":"🔌","s":"Amazon","p":"₹86","m":"₹499","d":"Up to 83% OFF","dt":"Dec 26","l":"https://bitli.in/pa99hNe","img":"img/DG135141.jpg"},
 ];
