@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136165","t":"Beetel Volte Series PB20 20000mAh Power Bank at ₹989","c":"Electronics","e":"🔌","s":"Amazon","p":"₹989","dt":"Dec 30","l":"https://bitli.in/3gOt34I","img":"img/DG136165.jpg"},
 {"id":"DG136164","t":"MRP error loot 1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/4Ux16j6","img":"img/DG136164.jpg"},
 {"id":"DG136163","t":"Upto 72% Off : Pepe Jeans men’s jeans","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 30","l":"https://myntr.it/9hELolB"},
 {"id":"DG136162","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3Xir8Un","img":"img/DG136162.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135119","t":"1112","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/t5glwnq","img":"img/DG135119.jpg"},
 {"id":"DG135118","t":"Offer Deal #135118","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 26","l":"https://bitli.in/HxeyMnW","img":"img/DG135118.jpg"},
 {"id":"DG135116","t":"Roadster Men Polo Collar T-shirt @155","c":"Fashion","e":"👗","s":"Myntra","p":"₹155","dt":"Dec 26","l":"https://myntr.it/o7Dt5pt"},
-{"id":"DG135115","t":"Myntra : Upto 64% Off On Adidas Originals Sneakers.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 64% OFF","dt":"Dec 26","l":"https://myntr.it/p48o4wj"},
 ];
