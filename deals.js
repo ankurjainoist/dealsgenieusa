@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136127","t":"Myntra : Upto 90% Off On Kook N Keech Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 30","l":"https://myntr.it/7eE7Usm","items":[{"t":"Men's :","u":"https://myntr.it/7eE7Usm"},{"t":"Women's :","u":"https://myntr.it/a7D7GVF"},{"t":"Here & Now Men's Clothing Starts @183","p":"₹183","u":"https://myntr.it/l1Epgfv"}]},
 {"id":"DG136126","t":"Double Bed Mosquito Net @₹215 + 11 SC","c":"Deals","e":"🔥","s":"Flipkart","p":"₹215","dt":"Dec 30","l":"https://fktr.in/AxSHztG","img":"img/DG136126.jpg"},
 {"id":"DG136125","t":"Upto 77% Off On Reebok Shoes For Men.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 30","l":"https://myntr.it/teXL5qw"},
 {"id":"DG136123","t":"Offer Deal #136123","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/5ZBC0ZY","img":"img/DG136123.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135075","t":"70% off : Reebok Men Shorts @₹629","c":"Electronics","e":"🔌","s":"Amazon","d":"Up to 70% OFF","dt":"Dec 26","l":"https://bitli.in/TYpcEo7","items":[{"t":"70% off : Reebok Men Shorts @₹629","p":"₹629","u":"https://bitli.in/TYpcEo7"},{"t":"60% off : DELL Intel Core i5 11th Gen - (8 GB/256 GB SSD laptop Laptop","u":"https://fktr.in/mQ4cY3C"},{"t":"80% off : Pigeon Radiance Rechargeable LED Torch @587","p":"₹587","u":"https://fktr.in/7oB0cxM"}],"img":"img/DG135075.jpg"},
 {"id":"DG135074","t":"Wipro Tejas 7w LED Bulb for Home & Office (Pack of 6) @420.","c":"Home","e":"🏠","s":"Amazon","d":"Up to 62% OFF","dt":"Dec 26","l":"https://bitli.in/RKeVuec","items":[{"t":"Wipro Tejas 7w LED Bulb for Home & Office (Pack of 6) @420.","p":"₹420","u":"https://bitli.in/RKeVuec"},{"t":"62% Off : wipro 20 Watt Cone 460 Red LED Luminaire (Pack of 1)","u":"https://bitli.in/g903K8B"}],"img":"img/DG135074.jpg"},
 {"id":"DG135073","t":"Decathlon Jacket at ₹949","c":"Fashion","e":"👗","s":"Myntra","p":"₹949","dt":"Dec 26","l":"https://myntr.it/MVpPRW8"},
-{"id":"DG135072","t":"Oil Dispenser 1 Litre Cooking Oil Dispenser Bottle Oil Container Kitchen Accesso...","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹54","m":"₹200","d":"Up to 73% OFF","dt":"Dec 26","l":"https://bitli.in/sI3F8IM","img":"img/DG135072.jpg"},
 ];
