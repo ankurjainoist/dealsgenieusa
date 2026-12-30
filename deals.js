@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136226","t":"Offer Deal #136226","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/gsM9EJN","img":"img/DG136226.jpg"},
 {"id":"DG136225","t":"Offer Deal #136225","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/7Q80LVr","img":"img/DG136225.jpg"},
 {"id":"DG136224","t":"Offer Deal #136224","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/VoXjMDV","img":"img/DG136224.jpg"},
 {"id":"DG136223","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/35i3M95","img":"img/DG136223.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135174","t":"GRAB: CARESMITH Charge Go Massage Gun @765","c":"Deals","e":"🔥","s":"Amazon","p":"₹765","dt":"Dec 26","l":"https://bitli.in/ZpMW4a5","img":"img/DG135174.jpg"},
 {"id":"DG135173","t":"Boldfit Sneakers for Man @649","c":"Deals","e":"🔥","s":"Amazon","p":"₹649","dt":"Dec 26","l":"https://bitli.in/9kO95vu","img":"img/DG135173.jpg"},
 {"id":"DG135172","t":"Amazon Pay ₹50 Gift Card Loot Just ₹25","c":"Travel","e":"🎁","s":"Amazon","p":"₹25","m":"₹50","d":"Up to 50% OFF","dt":"Dec 26","l":"https://bitli.in/7uPcVq1","img":"img/DG135172.jpg"},
-{"id":"DG135170","t":"Loot : Upto 85% Off On T2F Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 85% OFF","dt":"Dec 26","l":"https://bitli.in/Mu7uFcr","img":"img/DG135170.jpg"},
 ];
