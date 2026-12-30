@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136341","t":"Myntra Loot : Upto 90% Off On Oversized T-Shirts Starts @122","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 31","l":"https://myntr.it/CLrlLae","items":[{"t":"Men's :","u":"https://myntr.it/CLrlLae"},{"t":"Women's :","u":"https://myntr.it/4OLtZbC"}]},
 {"id":"DG136339","t":"PUMA Mens Track Suit","c":"Fashion","e":"👗","s":"Amazon","p":"₹1,850","dt":"Dec 31","l":"https://bitli.in/qizrLrQ","img":"img/DG136339.jpg"},
 {"id":"DG136338","t":"4990","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/MhMLdK5","img":"img/DG136338.jpg"},
 {"id":"DG136337","t":"45W C-Type Super-Fast Charger Adapter Without Cable Compatible with Samsung","c":"Electronics","e":"🔌","s":"Amazon","p":"₹499","m":"₹2,999","d":"Up to 83% OFF","dt":"Dec 31","l":"https://bitli.in/re5OOa7","img":"img/DG136337.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135283","t":"Puma upto 68% off + 10%","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 68% OFF","cp":"EPIC10","n":"Apply Coupon: EPIC10","dt":"Dec 27","l":"https://myntr.it/c0AckXt"},
 {"id":"DG135282","t":"Upto 72% Off On GUESS Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 27","l":"https://myntr.it/Bqgca83","items":[{"t":"Upto 72% Off On GUESS Clothing.","u":"https://myntr.it/Bqgca83"},{"t":"Men :","u":"https://myntr.it/Q8QPrvb"},{"t":"Women :","u":"https://myntr.it/n6A45ek"}]},
 {"id":"DG135280","t":"Offer Deal #135280","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/T3nExR5","img":"img/DG135280.jpg"},
-{"id":"DG135279","t":"SignoraWare Plastic Square Dinner Set (Set Of 32) @870*","c":"Travel","e":"🎁","s":"Amazon","p":"₹870","n":"Apply ₹355 Off Coupon : https://bitli.in/waIlvb0","dt":"Dec 27","l":"https://bitli.in/waIlvb0","img":"img/DG135279.jpg"},
 ];
