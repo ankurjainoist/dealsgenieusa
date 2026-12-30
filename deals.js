@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136330","t":"Upto 80% off On Jeans & Trousers","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 31","l":"https://myntr.it/BFHhQSy","items":[{"t":"Trackpants :","u":"https://myntr.it/BFHhQSy"},{"t":"Trouser :","u":"https://myntr.it/khOz5es"}]},
 {"id":"DG136329","t":"Jompers Mens Ethnic Sets Upto 88% Off","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 88% OFF","dt":"Dec 31","l":"https://fktr.in/QtgkfS7","img":"img/DG136329.jpg"},
 {"id":"DG136328","t":"Myntra : Upto 80% Off On CULT Sports Clothing & Accessories.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 31","l":"https://myntr.it/ChEyiQW","items":[{"t":"Men :","u":"https://myntr.it/ChEyiQW"},{"t":"Women :","u":"https://myntr.it/mTegQTi"},{"t":"Men :","u":"https://myntr.it/kuwlXjf"},{"t":"Women :","u":"https://myntr.it/A43ar26"}]},
 {"id":"DG136327","t":"Myntra : Flat 70-78% Off On Cantabil Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 31","l":"https://myntr.it/lXlspjC","items":[{"t":"Men | Shirts :","u":"https://myntr.it/lXlspjC"},{"t":"Jeans :","u":"https://myntr.it/aF9erfz"},{"t":"Trousers :","u":"https://myntr.it/X9HMz6H"},{"t":"Tshirts :","u":"https://myntr.it/gn6I5KV"},{"t":"Shorts :","u":"https://myntr.it/I4IAe09"},{"t":"Trackpants :","u":"https://myntr.it/zYBnwi9"},{"t":"More :","u":"https://myntr.it/aP1sCX3"},{"t":"Women :","u":"https://myntr.it/y28Wntx"},{"t":"Boys :","u":"https://myntr.it/dxYgxMT"},{"t":"Girls :","u":"https://myntr.it/YgJVeh5"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135269","t":"Women's Dress from @155","c":"Fashion","e":"👗","s":"Ajio","p":"₹155","dt":"Dec 27","l":"https://ajiio.in/k1ZEj2W","img":"img/DG135269.jpg"},
 {"id":"DG135268","t":"Upto ₹2000 Coupon On Cello Products.","c":"Deals","e":"🔥","s":"Offer","p":"₹2,000","dt":"Dec 27","l":"https://bitli.in/96tGnsQ"},
 {"id":"DG135265","t":"Upto 80% Off On Attro Lunch Box.","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 80% OFF","dt":"Dec 27","l":"https://bitli.in/L9R7xyT","img":"img/DG135265.jpg"},
-{"id":"DG135263","t":"Skechers Go Run Consistent Men Textile Running Lace-Ups","c":"Sports","e":"🏅","s":"Myntra","dt":"Dec 26","l":"https://myntr.it/k8S4qqs"},
 ];
