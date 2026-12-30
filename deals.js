@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136247","t":"Offer Deal #136247","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/42yS12q","img":"img/DG136247.jpg"},
 {"id":"DG136246","t":"Offer Deal #136246","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","dt":"Dec 30","l":"https://bitli.in/2z9PTek","img":"img/DG136246.jpg"},
 {"id":"DG136245","t":"Offer Deal #136245","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","dt":"Dec 30","l":"https://bitli.in/5OQLb6R","img":"img/DG136245.jpg"},
 {"id":"DG136243","t":"Min.70% Off : Pepe Women's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 30","l":"https://myntr.it/Ukxe9dE"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135196","t":"Myntra : Upto 75% Off : MANGO Clothing (Premium Brand).","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 26","l":"https://myntr.it/tUB0iV4","items":[{"t":"Women :","u":"https://myntr.it/tUB0iV4"},{"t":"Men :","u":"https://myntr.it/9u891FD"},{"t":"Boys :","u":"https://myntr.it/N54Cc9A"},{"t":"Girls :","u":"https://myntr.it/sM0qNyx"}]},
 {"id":"DG135193","t":"Dollar Polyester Striped Men Round Neck Tshirts (Pack Of 3) @449","c":"Deals","e":"🔥","s":"Myntra","p":"₹449","dt":"Dec 26","l":"https://myntr.it/2lBMxKC"},
 {"id":"DG135191","t":"Upto 80% Off On The Souled Store Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 26","l":"https://myntr.it/2N4exT3","items":[{"t":"Men’s :","u":"https://myntr.it/2N4exT3"},{"t":"Women’s :","u":"https://myntr.it/dkj4lp6"}]},
-{"id":"DG135190","t":"Nafed Black Masoor Dal 500gm @30","c":"Grocery","e":"🛒","s":"Offer","p":"₹30","dt":"Dec 26","l":"https://bitli.in/1k8AyVh","img":"img/DG135190.jpg"},
 ];
