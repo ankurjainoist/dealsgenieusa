@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136592","t":"Offer Deal #136592","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/X0aTUD6","img":"img/DG136592.jpg"},
 {"id":"DG136591","t":"Offer Deal #136591","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/B8U693J","img":"img/DG136591.jpg"},
 {"id":"DG136589","t":"Offer Deal #136589","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/3R0aQcw","img":"img/DG136589.jpg"},
 {"id":"DG136588","t":"Offer Deal #136588","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/O11LpF5","img":"img/DG136588.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135516","t":"Apply ₹2500 Off Coupon","c":"Deals","e":"🔥","s":"Flipkart","p":"₹2,500","n":"Apply ₹2500 Off Coupon","dt":"Dec 27","l":"https://fktr.in/3VkiEOV","img":"img/DG135516.jpg"},
 {"id":"DG135515","t":"Rangriti Red Straight Kurta for Women @173.","c":"Fashion","e":"👗","s":"Amazon","p":"₹173","dt":"Dec 27","l":"https://bitli.in/ObAO445","img":"img/DG135515.jpg"},
 {"id":"DG135514","t":"Myntra : Men Polo Tshirts Starts @146","c":"Deals","e":"🔥","s":"Myntra","p":"₹146","dt":"Dec 27","l":"https://myntr.it/w9NhgVv"},
-{"id":"DG135513","t":"Upto 75% off : Being Human Men's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 27","l":"https://myntr.it/wLVloEY"},
 ];
