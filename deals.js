@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136528","t":"Back Support Belt at ₹407","c":"Fashion","e":"👗","s":"Amazon","p":"₹407","dt":"Dec 31","l":"https://bitli.in/kp8Fjqi","img":"img/DG136528.jpg"},
 {"id":"DG136527","t":"Vicks VapoRub, 50ml at ₹145","c":"Deals","e":"🔥","s":"Amazon","p":"₹145","dt":"Dec 31","l":"https://bitli.in/uvaVwu2","img":"img/DG136527.jpg"},
 {"id":"DG136526","t":"Saregama Carvaan Hindi","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/bwCXkFH","img":"img/DG136526.jpg"},
 {"id":"DG136524","t":"Offer Deal #136524","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/8NrAhXR","img":"img/DG136524.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135455","t":"GRAB : Eucos 62\" Tripod With Selfie Stick & Remote @2,199.","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/bFblDxv","items":[{"t":"Phone :","u":"https://bitli.in/bFblDxv"},{"t":"Sturdy :","u":"https://bitli.in/czioNky"}],"img":"img/DG135455.jpg"},
 {"id":"DG135454","t":"Offer Deal #135454","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/6x8c2Ll","img":"img/DG135454.jpg"},
 {"id":"DG135453","t":"Sandwich Maker @749","c":"Deals","e":"🔥","s":"Flipkart","p":"₹749","dt":"Dec 27","l":"https://fktr.in/lksn5a3","img":"img/DG135453.jpg"},
-{"id":"DG135452","t":"Offer Deal #135452","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/dCdjNl6","img":"img/DG135452.jpg"},
 ];
