@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136491","t":"Bajaj Plastic GX 8 750 DLX 750W Mixer","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/R8ily3v","img":"img/DG136491.jpg"},
 {"id":"DG136490","t":"Offer Deal #136490","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/KZER5Sz","img":"img/DG136490.jpg"},
 {"id":"DG136488","t":"Offer Deal #136488","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/i1Rsd5O","img":"img/DG136488.jpg"},
 {"id":"DG136486","t":"Loot @ 310","c":"Deals","e":"🔥","s":"Amazon","p":"₹310","dt":"Dec 31","l":"https://bitli.in/mR3541z","img":"img/DG136486.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135414","t":"Kids Clothing from @188","c":"Fashion","e":"👗","s":"Myntra","p":"₹188","dt":"Dec 27","l":"https://myntr.it/Si47a9P"},
 {"id":"DG135413","t":"Myntra : Upto 70% Off On Puma Shoes & Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 27","l":"https://myntr.it/o4I0r3I","items":[{"t":"Men :","u":"https://myntr.it/o4I0r3I"},{"t":"Women :","u":"https://myntr.it/wuG4k7K"},{"t":"Men :","u":"https://myntr.it/j3isia9"},{"t":"Women :","u":"https://myntr.it/Rsl28uf"}]},
 {"id":"DG135412","t":"Upto 70% Off On Puma Shoes & Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 27","l":"https://myntr.it/TClVaUw","items":[{"t":"Men’s :","u":"https://myntr.it/TClVaUw"},{"t":"Women :","u":"https://myntr.it/cBZlcrc"},{"t":"Men’s :","u":"https://myntr.it/z6ctuHJ"},{"t":"Women :","u":"https://myntr.it/OxevIOg"}]},
-{"id":"DG135411","t":"Timex Men Bracelet Style Straps Analogue Watch @958","c":"Electronics","e":"🔌","s":"Myntra","p":"₹958","dt":"Dec 27","l":"https://myntr.it/p6MtGiR"},
 ];
