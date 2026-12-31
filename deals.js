@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136646","t":"Loot : Upto 90% Off On Top Branded Men's Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 90% OFF","dt":"Jan 1","l":"https://bitli.in/EfN2OqJ","items":[{"t":"T-shirts & Polos :","u":"https://bitli.in/EfN2OqJ"},{"t":"Trousers :","u":"https://bitli.in/P61gzds"},{"t":"Jeans :","u":"https://bitli.in/EsLEkDw"},{"t":"Shirts :","u":"https://bitli.in/HjVy6MB"},{"t":"Shorts :","u":"https://bitli.in/bCWv2u0"},{"t":"Blazers, Waiscoat & Suits :","u":"https://bitli.in/DhThOm1"},{"t":"Winterwears :","u":"https://bitli.in/1i8iYFf"},{"t":"Tshirts :","u":"https://bitli.in/Iww6sHd"},{"t":"Dresses :","u":"https://bitli.in/ltc6qCb"},{"t":"Trousers :","u":"https://bitli.in/WlElvKy"},{"t":"Jeans :","u":"https://bitli.in/SFJZ6Al"},{"t":"Skirts & Shorts :","u":"https://bitli.in/Yd805Qu"}],"img":"img/DG136646.jpg"},
 {"id":"DG136645","t":"Offer Deal #136645","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/vgaA7y9","img":"img/DG136645.jpg"},
 {"id":"DG136632","t":"Offer Deal #136632","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/TEQimXp","img":"img/DG136632.jpg"},
 {"id":"DG136630","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/rAkjJmj","img":"img/DG136630.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135555","t":"Big Loot 3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/j3BRh4b","img":"img/DG135555.jpg"},
 {"id":"DG135554","t":"3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/NsGupcX","img":"img/DG135554.jpg"},
 {"id":"DG135553","t":"Borosil KLIP-N-STORE Square Containers @467.","c":"Deals","e":"🔥","s":"Amazon","p":"₹467","dt":"Dec 28","l":"https://bitli.in/m8n7Y8q","img":"img/DG135553.jpg"},
-{"id":"DG135552","t":"3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/fRhp9jP","img":"img/DG135552.jpg"},
 ];
