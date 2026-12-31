@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136507","t":"Offer Deal #136507","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/2idbkB7","img":"img/DG136507.jpg"},
 {"id":"DG136506","t":"Offer Deal #136506","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/xqFcfqe","img":"img/DG136506.jpg"},
 {"id":"DG136505","t":"GRAB : Vicks VapoRub Classic (50 ml) @145.","c":"Deals","e":"🔥","s":"Amazon","p":"₹145","dt":"Dec 31","l":"https://bitli.in/VhjI6Ln","img":"img/DG136505.jpg"},
 {"id":"DG136503","t":"Loot For Needy | iFFALCON (65 Inches) 4K UHD Smart LED Google TV @37,874*","c":"Electronics","e":"🔌","s":"Amazon","n":"Apply ₹5000 Coupon + ₹3125 Off With SBI/HDFC/Axis CC","dt":"Dec 31","l":"https://bitli.in/g46F3u2","items":[{"t":"Loot For Needy | iFFALCON (65 Inches) 4K UHD Smart LED Google TV @37,874*","p":"₹37,874","u":"https://bitli.in/g46F3u2"},{"t":"TCL (75 inches) 4K Ultra HD Smart QLED Google TV @65,315*","p":"₹65,315","u":"https://bitli.in/i5TdAKH"}],"img":"img/DG136503.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135429","t":"New Year Party Shopping? Don't Miss This!","c":"Deals","e":"🔥","s":"Flipkart","p":"₹5","dt":"Dec 27","l":"https://fktr.in/9pjc1AJ","img":"img/DG135429.jpg"},
 {"id":"DG135428","t":"Ai+ Pulse 2 (Blue, 128 GB) (6 GB RAM) @11,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹11,999","dt":"Dec 27","l":"https://fktr.in/oRmhlMk","img":"img/DG135428.jpg"},
 {"id":"DG135427","t":"Lowest: Ai+ Pulse 2 (Blue, 128 GB) (6 GB RAM) @11,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹11,999","m":"₹13,332","d":"10% OFF","n":"• Get Upto 10% Off Using Bank Offers","dt":"Dec 27","l":"https://fktr.in/Rse76hJ","img":"img/DG135427.jpg"},
-{"id":"DG135426","t":"Myntra New","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/vr6BJu9","items":[{"t":"650","u":"https://myntr.it/vr6BJu9"},{"t":"1037","u":"https://myntr.it/c631kpv"}]},
 ];
