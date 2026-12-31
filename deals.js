@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136722","t":"Bershka upto 70% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 70% OFF","dt":"Jan 1","l":"https://myntr.it/Ci2UWTz","items":[{"t":"Men","u":"https://myntr.it/Ci2UWTz"},{"t":"Women","u":"https://myntr.it/Oeuf4z4"}]},
 {"id":"DG136721","t":"Loot @332","c":"Deals","e":"🔥","s":"Amazon","p":"₹332","dt":"Jan 1","l":"https://bitli.in/4cR4U11","img":"img/DG136721.jpg"},
 {"id":"DG136720","t":"Offer Deal #136720","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/W2dNV9a","img":"img/DG136720.jpg"},
 {"id":"DG136719","t":"Loot @230","c":"Deals","e":"🔥","s":"Amazon","p":"₹230","dt":"Jan 1","l":"https://bitli.in/jz3vwOQ","img":"img/DG136719.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135603","t":"Ketch, Locomotive, Highlander Men’s Clothing Starts @109","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/9wVSaPl","items":[{"t":"T-Shirt :","u":"https://myntr.it/9wVSaPl"},{"t":"Shirt :","u":"https://myntr.it/3CoLwFu"},{"t":"Trouser :","u":"https://myntr.it/dwtfpSY"},{"t":"Jeans :","u":"https://myntr.it/IfphfTy"},{"t":"Jacket :","u":"https://myntr.it/elVBVA5"},{"t":"Sweatshirt :","u":"https://myntr.it/WU1jzAj"},{"t":"Trackpant :","u":"https://myntr.it/OQ6jHZd"},{"t":"Shorts :","u":"https://myntr.it/pWfimfu"}]},
 {"id":"DG135602","t":"Upto 80% Off On Kook N Keech Jacket","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 28","l":"https://myntr.it/0tiz3L0"},
 {"id":"DG135601","t":"Flipkart Loot : Upto 85% Off On Branded Shoe (Limited Stock).","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 85% OFF","dt":"Dec 28","l":"https://fktr.in/eQHmfi9","items":[{"t":"Puma :","u":"https://fktr.in/beodqdk"},{"t":"Adidas :","u":"https://fktr.in/dZb3g9J"},{"t":"Reebok :","u":"https://fktr.in/1F41oz5"},{"t":"Campus :","u":"https://fktr.in/R2j49Mf"},{"t":"Redtape :","u":"https://fktr.in/0Or1Gdx"},{"t":"Ducati :","u":"https://fktr.in/S9PH8Sq"},{"t":"Crocs :","u":"https://fktr.in/0Vlot1S"}],"img":"img/DG135601.jpg"},
-{"id":"DG135599","t":"Myntra Loot On Trolleys","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/S5fS1d0","items":[{"t":"Wrogn -","u":"https://myntr.it/S5fS1d0"},{"t":"Roadster -","u":"https://myntr.it/89gq8rj"}]},
 ];
