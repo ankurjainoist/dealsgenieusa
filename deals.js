@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136716","t":"Offer Deal #136716","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/NZi69py","img":"img/DG136716.jpg"},
 {"id":"DG136714","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/76N8Cp1","img":"img/DG136714.jpg"},
 {"id":"DG136713","t":"Presto! Lotus Liquid Handwash 5L @286.","c":"Deals","e":"🔥","s":"Amazon","p":"₹286","dt":"Jan 1","l":"https://bitli.in/tlsqLeb","img":"img/DG136713.jpg"},
 {"id":"DG136712","t":"Offer Deal #136712","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/8754TeO","img":"img/DG136712.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135597","t":"Mouse ₹89","c":"Electronics","e":"🔌","s":"Amazon","p":"₹89","dt":"Dec 28","l":"https://bitli.in/QJL4arC","img":"img/DG135597.jpg"},
 {"id":"DG135596","t":"DigiHaat Loot: Lal Sweets Dryfruits Halwa Bites - 400g @ ₹279","c":"Grocery","e":"🛒","s":"Offer","dt":"Dec 28","l":"https://bitli.in/GKkmpDG","items":[{"t":"DigiHaat Loot: Lal Sweets Dryfruits Halwa Bites - 400g @ ₹279","p":"₹279","u":"https://bitli.in/GKkmpDG"},{"t":"Himalaya Tulsi Tablets 60 @ ₹150","p":"₹150","u":"https://bitli.in/O8SJbJp"},{"t":"NAFED Urad Washed Pulses - 500 g @ ₹83","p":"₹83","u":"https://bitli.in/9nboSmp"},{"t":"Rajdhani Chana Dal 500g @ ₹82","p":"₹82","u":"https://bitli.in/5667bvO"}],"img":"img/DG135596.jpg"},
 {"id":"DG135593","t":"Upto 90% Off Caprese Women Handbags","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/l9H6oCE"},
-{"id":"DG135592","t":"Offer Deal #135592","c":"Deals","e":"🔥","s":"Amazon","p":"₹5","dt":"Dec 28","l":"https://bitli.in/Lzgzr1B","img":"img/DG135592.jpg"},
 ];
