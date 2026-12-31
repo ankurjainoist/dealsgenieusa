@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136432","t":"Parachute Advansed Shampoo 650ml @200.","c":"Beauty","e":"💄","s":"Amazon","p":"₹200","m":"₹400","d":"Up to 50% OFF","n":"Apply 50% Off Coupon : https://bitli.in/pnnc86O","dt":"Dec 31","l":"https://bitli.in/pnnc86O","img":"img/DG136432.jpg"},
 {"id":"DG136430","t":"Offer Deal #136430","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/zA8Azm2","img":"img/DG136430.jpg"},
 {"id":"DG136429","t":"Offer Deal #136429","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/Cip58H3","img":"img/DG136429.jpg"},
 {"id":"DG136428","t":"Lakmé Crush Nailart U4 6ml @142","c":"Deals","e":"🔥","s":"Amazon","p":"₹142","dt":"Dec 31","l":"https://bitli.in/kD1vzio","img":"img/DG136428.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135366","t":"Dabur Fem Handwash 1500ml @ ₹118.","c":"Deals","e":"🔥","s":"Amazon","p":"₹118","dt":"Dec 27","l":"https://bitli.in/OraxtIj","img":"img/DG135366.jpg"},
 {"id":"DG135365","t":"Aristocrat Pro 8-Wheel Cabin Trolley Bag @ 1599","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 62% OFF","dt":"Dec 27","l":"https://bitli.in/2g8B53m","items":[{"t":"Aristocrat Pro 8-Wheel Cabin Trolley Bag @ 1599","p":"₹1,599","u":"https://bitli.in/2g8B53m"},{"t":"62% Off : Maybelline New York Sunkisser Highlighter + Blush at 265.","u":"https://bitli.in/ORK4vOF"}],"img":"img/DG135365.jpg"},
 {"id":"DG135364","t":"62% Off : Maybelline New York Sunkisser Highlighter + Blush @265.","c":"Deals","e":"🔥","s":"Amazon","p":"₹265","m":"₹697","d":"Up to 62% OFF","dt":"Dec 27","l":"https://bitli.in/rrxcvz6","img":"img/DG135364.jpg"},
-{"id":"DG135363","t":"MOTOROLA 220 W Bluetooth Soundbar","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/M2OQ1zi","img":"img/DG135363.jpg"},
 ];
