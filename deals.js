@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136420","t":"1199","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/9765opv","img":"img/DG136420.jpg"},
 {"id":"DG136418","t":"Upto 73% Off On Puma Backpack","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 73% OFF","dt":"Dec 31","l":"https://ajiio.in/ck62wNj","img":"img/DG136418.jpg"},
 {"id":"DG136417","t":"1199","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/vS0dDpg","img":"img/DG136417.jpg"},
 {"id":"DG136416","t":"Flipkart Minutes : Drools Dog Food for ₹1","c":"Deals","e":"🔥","s":"Flipkart","p":"₹1","dt":"Dec 31","l":"https://fktr.in/GRho00S","img":"img/DG136416.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135359","t":"Min 80% off : Highlander Shirts","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 27","l":"https://myntr.it/8LUDec0"},
 {"id":"DG135358","t":"Offer Deal #135358","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/3qpT29A","items":[{"t":"357","u":"https://bitli.in/3qpT29A"},{"t":"204","u":"https://bitli.in/ptYq893"}],"img":"img/DG135358.jpg"},
 {"id":"DG135357","t":"Myntra : 80% Off on Paragon Footwears.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 27","l":"https://myntr.it/JfMmdp2"},
-{"id":"DG135356","t":"Offer Deal #135356","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/rw1gT53","img":"img/DG135356.jpg"},
 ];
