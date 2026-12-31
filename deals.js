@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136613","t":"Upto 70% Off On SUGAR POP Beauty Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 31","l":"https://myntr.it/B68Z9f7"},
 {"id":"DG136612","t":"Offer Deal #136612","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/4CkwwQK","img":"img/DG136612.jpg"},
 {"id":"DG136611","t":"Offer Deal #136611","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/5vCD343","img":"img/DG136611.jpg"},
 {"id":"DG136610","t":"Philips 20000mAh 22.5W Fast Charging Power Bank @ ₹1,998","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,998","dt":"Dec 31","l":"https://bitli.in/hOpWrmu","img":"img/DG136610.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135546","t":"Offer Deal #135546","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/1ZrPGPH","img":"img/DG135546.jpg"},
 {"id":"DG135545","t":"Offer Deal #135545","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/A0hWtdG","img":"img/DG135545.jpg"},
 {"id":"DG135543","t":"Smartwatch From Rs.936","c":"Electronics","e":"🔌","s":"Amazon","p":"₹936","dt":"Dec 28","l":"https://bitli.in/Ejxt7W7","img":"img/DG135543.jpg"},
-{"id":"DG135542","t":"Upto 90% Off On Men’s Kurta & Sets","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 90% OFF","dt":"Dec 28","l":"https://bitli.in/ceQInfo","items":[{"t":"Upto 90% Off On Men’s Kurta & Sets","u":"https://bitli.in/ceQInfo"},{"t":"Kurta Sets :","u":"https://bitli.in/Jjq69e4"},{"t":"Kurta :","u":"https://bitli.in/ZIyQQYS"}],"img":"img/DG135542.jpg"},
 ];
