@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136566","t":"Min 70% Off : Wrogn Rucksacks","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 70% OFF","dt":"Dec 31","l":"https://fktr.in/CC3FmXc","img":"img/DG136566.jpg"},
 {"id":"DG136565","t":"Cello 1.5L Electric Kettle @499","c":"Kitchen","e":"🍳","s":"Flipkart","p":"₹499","dt":"Dec 31","l":"https://fktr.in/pxeM2W5","img":"img/DG136565.jpg"},
 {"id":"DG136564","t":"Grab","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/977f0tM","img":"img/DG136564.jpg"},
 {"id":"DG136563","t":"Casual Pintex Trousers for Men @257","c":"Deals","e":"🔥","s":"Amazon","p":"₹257","dt":"Dec 31","l":"https://bitli.in/yWt2mZH","img":"img/DG136563.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135490","t":"Get ₹1,000 Worth of FREE Movie Tickets Every Year with IndusInd Tiger Credit Card","c":"Deals","e":"🔥","s":"Offer","p":"₹500","m":"₹1,000","d":"Up to 50% OFF","dt":"Dec 27","l":"https://bitli.in/Q5o0IJL","img":"img/DG135490.jpg"},
 {"id":"DG135489","t":"Fast 346","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/MDvH403","img":"img/DG135489.jpg"},
 {"id":"DG135488","t":"Offer Deal #135488","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/d4iR4ZK","img":"img/DG135488.jpg"},
-{"id":"DG135485","t":"*Loot* : Premium Car Scratch Removal Wax & Carnauba Wax Ceramic Polish, 400ml @499.","c":"Auto","e":"🚗","s":"Amazon","p":"₹499","n":"*Apply 50% Coupon | Regular Price 1500+*","dt":"Dec 27","l":"https://bitli.in/GUmXVIX","img":"img/DG135485.jpg"},
 ];
