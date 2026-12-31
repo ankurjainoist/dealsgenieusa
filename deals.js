@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136361","t":"1591","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/U1pQ21w","img":"img/DG136361.jpg"},
 {"id":"DG136360","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/zt0KgsT"},
 {"id":"DG136359","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/39lLkGK","img":"img/DG136359.jpg"},
 {"id":"DG136357","t":"Tata 1mg Triple Strength Omega 3 Fish Oil","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/yQSap1P","img":"img/DG136357.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135302","t":"boAt FlexiCharge 401 Cable with 4-in-1 Cable @299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹299","dt":"Dec 27","l":"https://bitli.in/9e8Nt86","img":"img/DG135302.jpg"},
 {"id":"DG135300","t":"Upto 85% Off On Milton Products.","c":"Grocery","e":"🛒","s":"Amazon","d":"Up to 85% OFF","dt":"Dec 27","l":"https://bitli.in/fqfFsu7","img":"img/DG135300.jpg"},
 {"id":"DG135298","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/x3zS3P5"},
-{"id":"DG135297","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/pprbBbn"},
 ];
