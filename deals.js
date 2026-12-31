@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136409","t":"Myntra New","c":"Beauty","e":"💄","s":"Myntra","p":"₹86","dt":"Dec 31","l":"https://myntr.it/AC17wQ1"},
 {"id":"DG136408","t":"Orthopedic Open Cell Memory Foam Mattress *","c":"Home","e":"🏠","s":"Amazon","n":"Apply 5000₹ Off Coupon : https://bitli.in/29D25tv","dt":"Dec 31","l":"https://bitli.in/29D25tv","img":"img/DG136408.jpg"},
 {"id":"DG136407","t":"500ml at ₹99","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/600LWoV","items":[{"t":"500ml at ₹99","p":"₹99","u":"https://bitli.in/600LWoV"},{"t":"View Offer","u":"https://bitli.in/92FjFt5"}],"img":"img/DG136407.jpg"},
 {"id":"DG136406","t":"Pack of 2 Lycra at ₹156","c":"Deals","e":"🔥","s":"Amazon","p":"₹156","dt":"Dec 31","l":"https://bitli.in/B1s5iVz","img":"img/DG136406.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135351","t":"One More ₹114","c":"Deals","e":"🔥","s":"Amazon","p":"₹114","dt":"Dec 27","l":"https://bitli.in/JYIkj2b","img":"img/DG135351.jpg"},
 {"id":"DG135350","t":"DigiHaat Loot: By Naked Fact 20% Vitamin C Serum 30ml + Free SPF 50 Sunscreen @ ₹449","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 27","l":"https://bitli.in/WH4axp5","items":[{"t":"DigiHaat Loot: By Naked Fact 20% Vitamin C Serum 30ml + Free SPF 50 Sunscreen @ ₹449","p":"₹449","u":"https://bitli.in/WH4axp5"},{"t":"NAFED Amchur Powder - 100 g @ ₹33","p":"₹33","u":"https://bitli.in/VEdT9R9"},{"t":"Pebble Hive Smart Watch 1.39\" BT Calling @ ₹1,599","p":"₹1,599","u":"https://bitli.in/LvGhWb9"},{"t":"Denver Perfume Pack of 5 (Hamilton, Black Code, Imperial, Honour, Goal) 70ml @ ₹839","p":"₹839","u":"https://bitli.in/ZQJMnA4"}],"img":"img/DG135350.jpg"},
 {"id":"DG135349","t":"Head & Shoulders Anti Dandruff Shampoo 1ltr @381","c":"Beauty","e":"💄","s":"Amazon","p":"₹381","dt":"Dec 27","l":"https://bitli.in/m1wsDgc","img":"img/DG135349.jpg"},
-{"id":"DG135348","t":"₹88 ( Size - xs )","c":"Deals","e":"🔥","s":"Amazon","p":"₹88","dt":"Dec 27","l":"https://bitli.in/uK3M12e","img":"img/DG135348.jpg"},
 ];
