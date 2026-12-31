@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136373","t":"Puma Womens Lightstorm Sneaker","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/U9Zh7ex","img":"img/DG136373.jpg"},
 {"id":"DG136372","t":"Free Loot : Buy Free Samsung Mobile & Apple Ipad With Scapia Coins","c":"Electronics","e":"🔌","s":"Offer","p":"₹1,000","dt":"Dec 31","l":"https://bitli.in/zNyNDw1","img":"img/DG136372.jpg"},
 {"id":"DG136371","t":"BoroPlus Body Lotion 400ml at 195.","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/7yoiFl5","img":"img/DG136371.jpg"},
 {"id":"DG136370","t":"61% Off : Maybelline New York Sunkisser Highlighter + Blush 4.7g @272","c":"Deals","e":"🔥","s":"Amazon","p":"₹272","m":"₹697","d":"Up to 61% OFF","dt":"Dec 31","l":"https://bitli.in/dpnvq9a","img":"img/DG136370.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135320","t":"Offer Deal #135320","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/WC6Xldn","img":"img/DG135320.jpg"},
 {"id":"DG135316","t":"Uv protect Jacket","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/I5cjjay","img":"img/DG135316.jpg"},
 {"id":"DG135313","t":"Offer Deal #135313","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/ltheXlz","img":"img/DG135313.jpg"},
-{"id":"DG135312","t":"Offer Deal #135312","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/mUODM7L","img":"img/DG135312.jpg"},
 ];
