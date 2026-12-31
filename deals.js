@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136551","t":"Highlander Shirts from @249","c":"Deals","e":"🔥","s":"Myntra","p":"₹249","dt":"Dec 31","l":"https://myntr.it/NSj4km9"},
 {"id":"DG136549","t":"Action Shoes From @579","c":"Deals","e":"🔥","s":"Flipkart","p":"₹579","dt":"Dec 31","l":"https://fktr.in/f17CIiU","img":"img/DG136549.jpg"},
 {"id":"DG136547","t":"Glen 4 Burner Ultra Slim Premium Gas Stove @ ₹10999","c":"Deals","e":"🔥","s":"Amazon","p":"₹10,999","dt":"Dec 31","l":"https://bitli.in/hqh55gS","img":"img/DG136547.jpg"},
 {"id":"DG136545","t":"Offer Deal #136545","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/YNna3Q5","img":"img/DG136545.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135472","t":"Orient Electric 12W LED Bulb (Pack Of 10) @790.","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/n1rI7RM","items":[{"t":"Orient Electric 12W LED Bulb (Pack Of 10) @790.","p":"₹790","u":"https://fktr.in/n1rI7RM"},{"t":"Orient Electric 40W LED Bulb @483.","p":"₹483","u":"https://fktr.in/VcJ4ecD"},{"t":"1680 (50W, Pack Of 4) :","u":"https://fktr.in/1Zu23M4"}],"img":"img/DG135472.jpg"},
 {"id":"DG135470","t":"Orient Electric Geyser (Water Heater)","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/jh8enWg","items":[{"t":"3099 (5.9 Ltr) :","u":"https://bitli.in/jh8enWg"},{"t":"5699 (15 Ltr) :","u":"https://bitli.in/OOjwh53"},{"t":"6599 (25 Ltr) :","u":"https://bitli.in/Opx7KZ7"},{"t":"12W (Pack Of 6) @489 :","p":"₹489","u":"https://bitli.in/1NVm73I"},{"t":"219 (9W, Pack Of 4) :","u":"https://bitli.in/6x6cy4j"},{"t":"12W Inverter LED Bulb @219/259 :","p":"₹219","u":"https://bitli.in/6h1TVBk"}],"img":"img/DG135470.jpg"},
 {"id":"DG135468","t":"Offer Deal #135468","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 27","l":"https://bitli.in/nVZfitT","img":"img/DG135468.jpg"},
-{"id":"DG135467","t":"Myntra - Upto 90% Off On Vishudh Women's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/J6lTLtm","items":[{"t":"Myntra - Upto 90% Off On Vishudh Women's Clothing.","u":"https://myntr.it/J6lTLtm"},{"t":"Co-Ords","u":"https://myntr.it/7JoJDk8"},{"t":"Kurtas","u":"https://myntr.it/3HhSTDj"},{"t":"Trousers","u":"https://myntr.it/xSH6lqu"},{"t":"Tops","u":"https://myntr.it/ZKlvCb0"}]},
 ];
