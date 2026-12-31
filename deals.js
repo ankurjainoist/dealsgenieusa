@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136730","t":"Dr. Vaidya's Apple Cider Vinegar","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/i5j1Ep1","img":"img/DG136730.jpg"},
 {"id":"DG136729","t":"Loot @ 310","c":"Deals","e":"🔥","s":"Amazon","p":"₹310","dt":"Jan 1","l":"https://bitli.in/CoQ1Y2J","img":"img/DG136729.jpg"},
 {"id":"DG136727","t":"77% Off - Kent Air Fryer, 4L At Rs.2,499","c":"Kitchen","e":"🍳","s":"Flipkart","p":"₹2,499","m":"₹10,865","d":"Up to 77% OFF","dt":"Jan 1","l":"https://fktr.in/RfB2Zq6","img":"img/DG136727.jpg"},
 {"id":"DG136725","t":"Upto 72% Off On GAP Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 72% OFF","dt":"Jan 1","l":"https://bitli.in/pzu5JLW","items":[{"t":"Men :","u":"https://bitli.in/pzu5JLW"},{"t":"Women :","u":"https://bitli.in/2qKAPih"},{"t":"Boys :","u":"https://bitli.in/XOonMfD"},{"t":"Girls :","u":"https://bitli.in/pa8Ydnt"},{"t":"Babies :","u":"https://bitli.in/jvsDprU"}],"img":"img/DG136725.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135610","t":"Offer Deal #135610","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gmyK4qX","img":"img/DG135610.jpg"},
 {"id":"DG135609","t":"Apply ₹1283 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,283","n":"Apply ₹1283 Off Coupon","dt":"Dec 28","l":"https://bitli.in/o1G6pa1","img":"img/DG135609.jpg"},
 {"id":"DG135607","t":"Upto 75% Off On Puma Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 75% OFF","dt":"Dec 28","l":"https://ajiio.in/hofWmg9","items":[{"t":"Men's :","u":"https://ajiio.in/hofWmg9"},{"t":"Women's :","u":"https://ajiio.in/HxY8F3X"}],"img":"img/DG135607.jpg"},
-{"id":"DG135606","t":"67% Off : Layer'r Shot Body Spray 120ml Pack Of 2 @164.","c":"Deals","e":"🔥","s":"Amazon","p":"₹164","m":"₹497","d":"Up to 67% OFF","dt":"Dec 28","l":"https://bitli.in/gfms1pB","img":"img/DG135606.jpg"},
 ];
