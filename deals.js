@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136661","t":"Upto 84% Off On GEAR Backpacks.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 84% OFF","dt":"Jan 1","l":"https://bitli.in/06Fhhnm","img":"img/DG136661.jpg"},
 {"id":"DG136659","t":"Myntra : Flat 70-80% Off On Mufti Men's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Jan 1","l":"https://myntr.it/SNs266l","items":[{"t":"Sweatshirts :","u":"https://myntr.it/SNs266l"},{"t":"Sweaters :","u":"https://myntr.it/C4f5ur4"},{"t":"Jackets :","u":"https://myntr.it/zjXlvmD"},{"t":"Shirts :","u":"https://myntr.it/shCyfbN"},{"t":"Tshirts :","u":"https://myntr.it/4G0ower"},{"t":"Jeans :","u":"https://myntr.it/dX7xPGc"},{"t":"Trousers :","u":"https://myntr.it/gB07zf5"}]},
 {"id":"DG136651","t":"Loot 105","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/xd8m0Y8","img":"img/DG136651.jpg"},
 {"id":"DG136650","t":"Loot 105","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/99A0bFT","img":"img/DG136650.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135563","t":"Myntra : Upto 85% Off : Van Heusen Women's Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/L29ft3i"},
 {"id":"DG135561","t":"Myntra Loot : Upto 85% Off On Van Heusen Womens Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/Khmu4d7"},
 {"id":"DG135560","t":"53% Off : Head & Shoulders 7 in1 Benefits Anti-dandruff Shampoo - 72ml @37.","c":"Beauty","e":"💄","s":"Myntra","p":"₹7","m":"₹15","d":"Up to 53% OFF","dt":"Dec 28","l":"https://myntr.it/1qIlzK5"},
-{"id":"DG135558","t":"United Colors of Benetton Set Of 3 Bottles @395","c":"Deals","e":"🔥","s":"Myntra","p":"₹395","dt":"Dec 28","l":"https://myntr.it/2H1SoA1"},
 ];
