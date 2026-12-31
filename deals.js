@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136456","t":"Tide Plus Detergent Washing Powder - 10kg","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/nL8mBfd","img":"img/DG136456.jpg"},
 {"id":"DG136455","t":"Upto 85% off : CAHOOT Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 31","l":"https://myntr.it/L4zdneO"},
 {"id":"DG136454","t":"Loot @1","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/ZHQRoMq","img":"img/DG136454.jpg"},
 {"id":"DG136453","t":"Myntra : Roadster Sweaters Start @349","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/KcTRqLv","items":[{"t":"Men","u":"https://myntr.it/KcTRqLv"},{"t":"Women","u":"https://myntr.it/fq6Huk0"},{"t":"Men","u":"https://myntr.it/7FncLms"},{"t":"Women","u":"https://myntr.it/aLn9vU3"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135385","t":"BAJAJ DX 7 Light Weight 1000W Dry Iron @799","c":"Home","e":"🏠","s":"Flipkart","p":"₹799","dt":"Dec 27","l":"https://fktr.in/O0EBokI","img":"img/DG135385.jpg"},
 {"id":"DG135384","t":"Barbie Nurse Blonde Petite Doll @199","c":"Toys","e":"🧸","s":"Amazon","p":"₹199","dt":"Dec 27","l":"https://bitli.in/Vk704rq","img":"img/DG135384.jpg"},
 {"id":"DG135382","t":"Myntra : Upto 89% Off : HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 89% OFF","dt":"Dec 27","l":"https://myntr.it/T6KwbLi","items":[{"t":"Men’s :","u":"https://myntr.it/T6KwbLi"},{"t":"Low To High :","u":"https://myntr.it/glYw1at"},{"t":"Trackpants :","u":"https://myntr.it/Uq0783y"},{"t":"Tracksuits :","u":"https://myntr.it/kbuJcTU"},{"t":"Women’s :","u":"https://myntr.it/u459Fr8"},{"t":"Low To High :","u":"https://myntr.it/EMh4zaH"},{"t":"Trackpants :","u":"https://myntr.it/gg7zlJo"},{"t":"Tracksuits :","u":"https://myntr.it/o3BKCEO"}]},
-{"id":"DG135381","t":"1200 mm Ceiling Fan","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/CkAtk7d","img":"img/DG135381.jpg"},
 ];
