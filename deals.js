@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136486","t":"Loot @ 310","c":"Deals","e":"🔥","s":"Amazon","p":"₹310","dt":"Dec 31","l":"https://bitli.in/mR3541z","img":"img/DG136486.jpg"},
 {"id":"DG136483","t":"Upto 89% Off On Redtape footwear","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 89% OFF","dt":"Dec 31","l":"https://fktr.in/ZIw93gf","items":[{"t":"Causal shoe :","u":"https://fktr.in/ZIw93gf"},{"t":"Sport shoe :","u":"https://fktr.in/6pnlLo6"},{"t":"Formal shoe :","u":"https://fktr.in/dW86DGf"},{"t":"Sandals & Floaters :","u":"https://fktr.in/5L1oB02"},{"t":"Slippers :","u":"https://fktr.in/LV16ai7"}],"img":"img/DG136483.jpg"},
 {"id":"DG136482","t":"Noise Buds Vector Truly Wireless Earbuds @ ₹1,299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,299","dt":"Dec 31","l":"https://bitli.in/zL06tUE","img":"img/DG136482.jpg"},
 {"id":"DG136480","t":"Lifelong 4.5HP Motorized Foldable Treadmill - ₹9,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹9,999","dt":"Dec 31","l":"https://fktr.in/o0xrCab","img":"img/DG136480.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135411","t":"Timex Men Bracelet Style Straps Analogue Watch @958","c":"Electronics","e":"🔌","s":"Myntra","p":"₹958","dt":"Dec 27","l":"https://myntr.it/p6MtGiR"},
 {"id":"DG135410","t":"HAVELLS 25 L Storage Water Geyser (Effective)","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/ekaqbvR","img":"img/DG135410.jpg"},
 {"id":"DG135409","t":"Pack Of 15 @₹55","c":"Deals","e":"🔥","s":"Amazon","p":"₹55","dt":"Dec 27","l":"https://bitli.in/oT6O8qS","img":"img/DG135409.jpg"},
-{"id":"DG135408","t":"Roadster Men Shorts From @327","c":"Deals","e":"🔥","s":"Myntra","p":"₹327","dt":"Dec 27","l":"https://myntr.it/mcEh1BA"},
 ];
