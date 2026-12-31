@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136503","t":"Loot For Needy | iFFALCON (65 Inches) 4K UHD Smart LED Google TV @37,874*","c":"Electronics","e":"🔌","s":"Amazon","n":"Apply ₹5000 Coupon + ₹3125 Off With SBI/HDFC/Axis CC","dt":"Dec 31","l":"https://bitli.in/g46F3u2","items":[{"t":"Loot For Needy | iFFALCON (65 Inches) 4K UHD Smart LED Google TV @37,874*","p":"₹37,874","u":"https://bitli.in/g46F3u2"},{"t":"TCL (75 inches) 4K Ultra HD Smart QLED Google TV @65,315*","p":"₹65,315","u":"https://bitli.in/i5TdAKH"}],"img":"img/DG136503.jpg"},
 {"id":"DG136501","t":"Upto 67% Off On GAS Sneakers & Sliders.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 67% OFF","dt":"Dec 31","l":"https://myntr.it/dDEdf3X"},
 {"id":"DG136500","t":"Offer Deal #136500","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/NfkD8nR","img":"img/DG136500.jpg"},
 {"id":"DG136498","t":"Offer Deal #136498","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/4pEqQnV","img":"img/DG136498.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135426","t":"Myntra New","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/vr6BJu9","items":[{"t":"650","u":"https://myntr.it/vr6BJu9"},{"t":"1037","u":"https://myntr.it/c631kpv"}]},
 {"id":"DG135423","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/R3r4te4"},
 {"id":"DG135422","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/rxqxm62"},
-{"id":"DG135421","t":"LOOT 50/- Apply 50% Off Coupon","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"LOOT 50/- Apply 50% Off Coupon","dt":"Dec 27","l":"https://bitli.in/yx3dCO9","items":[{"t":"LOOT 50/- Apply 50% Off Coupon","u":"https://bitli.in/yx3dCO9"},{"t":"More :","u":"https://bitli.in/2EVX5qm"}],"img":"img/DG135421.jpg"},
 ];
