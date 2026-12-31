@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136702","t":"Foldable Step Ladder - 3 Steps @ 1009","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,009","dt":"Jan 1","l":"https://bitli.in/NfKxeap","img":"img/DG136702.jpg"},
 {"id":"DG136698","t":"Dabur Anmol Gold Pure Coconut Oil, 550ml ₹255.","c":"Grocery","e":"🛒","s":"Amazon","p":"₹255","dt":"Jan 1","l":"https://bitli.in/5wwM126","img":"img/DG136698.jpg"},
 {"id":"DG136697","t":"66% off : Khadi Ayurvedic Sandalwood Hand Wash 1000ml @₹135","c":"Deals","e":"🔥","s":"Amazon","p":"₹135","d":"Up to 66% OFF","dt":"Jan 1","l":"https://bitli.in/cmubQ1j","img":"img/DG136697.jpg"},
 {"id":"DG136696","t":"More","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/eoHw7LV","items":[{"t":"81","u":"https://bitli.in/eoHw7LV"},{"t":"More :","u":"https://bitli.in/H3KC1AB"}],"img":"img/DG136696.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135582","t":"Head & Shoulders 7 in1 Benefits Anti-dandruff Shampoo - 72ml @37","c":"Beauty","e":"💄","s":"Myntra","p":"₹7","dt":"Dec 28","l":"https://myntr.it/GUd0G4o"},
 {"id":"DG135581","t":"MasterChef 1200 Watts Mixer Grinder, 3 Jars, Blue","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Ft9Wojz","items":[{"t":"MasterChef 1200 Watts Mixer Grinder, 3 Jars, Blue","u":"https://bitli.in/Ft9Wojz"},{"t":"119","u":"https://bitli.in/HIvB8Il"}],"img":"img/DG135581.jpg"},
 {"id":"DG135580","t":"Offer Deal #135580","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/cmcwxmy","img":"img/DG135580.jpg"},
-{"id":"DG135579","t":"PHILIPS 50W B22 LED Cool Day Light Bulb @449.","c":"Home","e":"🏠","s":"Amazon","p":"₹449","dt":"Dec 28","l":"https://bitli.in/91C7yx9","img":"img/DG135579.jpg"},
 ];
