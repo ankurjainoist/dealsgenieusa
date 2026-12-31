@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136605","t":"71% Off : Parachute Body Lotion 400ml @125.","c":"Beauty","e":"💄","s":"Amazon","p":"₹125","m":"₹431","d":"Up to 71% OFF","dt":"Dec 31","l":"https://bitli.in/Rhg7qu9","img":"img/DG136605.jpg"},
 {"id":"DG136604","t":"Offer Deal #136604","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/jUuMmCh","items":[{"t":"43","u":"https://bitli.in/jUuMmCh"},{"t":"77","u":"https://bitli.in/UY4vibA"},{"t":"98","u":"https://bitli.in/SwoWLWu"},{"t":"121","u":"https://bitli.in/yy8aI5t"}],"img":"img/DG136604.jpg"},
 {"id":"DG136602","t":"Offer Deal #136602","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/0KBUiEH","items":[{"t":"138","u":"https://bitli.in/0KBUiEH"},{"t":"133","u":"https://bitli.in/dtA5wz7"},{"t":"123","u":"https://bitli.in/2zgH6Rg"}],"img":"img/DG136602.jpg"},
 {"id":"DG136601","t":"1000","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/PECdceg","img":"img/DG136601.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135537","t":"Offer Deal #135537","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/IPWv3YH","img":"img/DG135537.jpg"},
 {"id":"DG135536","t":"Myntra Loot : Sweatshirts Starts at 188.","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/gs2S7Rl","items":[{"t":"Women :","u":"https://myntr.it/gs2S7Rl"},{"t":"Men :","u":"https://myntr.it/vr8w60Z"},{"t":"Women :","u":"https://myntr.it/5r61KaC"},{"t":"Men :","u":"https://myntr.it/mAzlVTg"}]},
 {"id":"DG135534","t":"Women Co Ord Set @363","c":"Deals","e":"🔥","s":"Amazon","p":"₹363","dt":"Dec 28","l":"https://bitli.in/WJEXVOX","img":"img/DG135534.jpg"},
-{"id":"DG135530","t":"53% Off : L’Oréal Paris Hyaluronic Acid Oil Control Serum 15ml @187.","c":"Beauty","e":"💄","s":"Amazon","p":"₹187","m":"₹398","d":"Up to 53% OFF","dt":"Dec 28","l":"https://bitli.in/cHGAgeP","img":"img/DG135530.jpg"},
 ];
