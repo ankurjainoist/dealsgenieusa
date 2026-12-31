@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136352","t":"Offer Deal #136352","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/6TGfZ8T","img":"img/DG136352.jpg"},
 {"id":"DG136351","t":"Apply Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/P0IxVl9","img":"img/DG136351.jpg"},
 {"id":"DG136350","t":"AJIO Direct","c":"Deals","e":"🔥","s":"Ajio","dt":"Dec 31","l":"https://ajiio.in/uvvXQbM","img":"img/DG136350.jpg"},
 {"id":"DG136349","t":"Loot @ 310","c":"Deals","e":"🔥","s":"Amazon","p":"₹310","dt":"Dec 31","l":"https://bitli.in/WCnpf54","img":"img/DG136349.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135292","t":"Activa 15L Water Heater Geyser","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/6jeivVr","img":"img/DG135292.jpg"},
 {"id":"DG135291","t":"60% Off : Cetaphil Moisturising Lotion 59 ml @161.","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 27","l":"https://bitli.in/5zduee7","items":[{"t":"60% Off : Cetaphil Moisturising Lotion 59 ml @161.","p":"₹161","u":"https://bitli.in/5zduee7"},{"t":"More :","u":"https://bitli.in/620Gpxg"}],"img":"img/DG135291.jpg"},
 {"id":"DG135290","t":"₹230","c":"Deals","e":"🔥","s":"Amazon","p":"₹230","dt":"Dec 27","l":"https://bitli.in/36dvh6g","img":"img/DG135290.jpg"},
-{"id":"DG135289","t":"TCL 4K Smart Google TV, 65 Inch At Rs.41,130 (Effective)","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹41,130","m":"₹61,675","d":"33% OFF","dt":"Dec 27","l":"https://fktr.in/1IWgp4r","img":"img/DG135289.jpg"},
 ];
