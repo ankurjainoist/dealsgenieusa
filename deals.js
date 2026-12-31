@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136719","t":"Loot @230","c":"Deals","e":"🔥","s":"Amazon","p":"₹230","dt":"Jan 1","l":"https://bitli.in/jz3vwOQ","img":"img/DG136719.jpg"},
 {"id":"DG136718","t":"Offer Deal #136718","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/lQ6xe5j","img":"img/DG136718.jpg"},
 {"id":"DG136716","t":"Offer Deal #136716","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/NZi69py","img":"img/DG136716.jpg"},
 {"id":"DG136714","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/76N8Cp1","img":"img/DG136714.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135599","t":"Myntra Loot On Trolleys","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/S5fS1d0","items":[{"t":"Wrogn -","u":"https://myntr.it/S5fS1d0"},{"t":"Roadster -","u":"https://myntr.it/89gq8rj"}]},
 {"id":"DG135598","t":"Upto 80% Off On Gas Clothing For Men's","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 80% OFF","dt":"Dec 28","l":"https://ajiio.in/iV1ndZp","img":"img/DG135598.jpg"},
 {"id":"DG135597","t":"Mouse ₹89","c":"Electronics","e":"🔌","s":"Amazon","p":"₹89","dt":"Dec 28","l":"https://bitli.in/QJL4arC","img":"img/DG135597.jpg"},
-{"id":"DG135596","t":"DigiHaat Loot: Lal Sweets Dryfruits Halwa Bites - 400g @ ₹279","c":"Grocery","e":"🛒","s":"Offer","dt":"Dec 28","l":"https://bitli.in/GKkmpDG","items":[{"t":"DigiHaat Loot: Lal Sweets Dryfruits Halwa Bites - 400g @ ₹279","p":"₹279","u":"https://bitli.in/GKkmpDG"},{"t":"Himalaya Tulsi Tablets 60 @ ₹150","p":"₹150","u":"https://bitli.in/O8SJbJp"},{"t":"NAFED Urad Washed Pulses - 500 g @ ₹83","p":"₹83","u":"https://bitli.in/9nboSmp"},{"t":"Rajdhani Chana Dal 500g @ ₹82","p":"₹82","u":"https://bitli.in/5667bvO"}],"img":"img/DG135596.jpg"},
 ];
