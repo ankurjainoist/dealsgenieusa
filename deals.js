@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136626","t":"Spotzero By Milton SZ Clean Up Pedal Bin, 12 Litres @195.","c":"Deals","e":"🔥","s":"Amazon","p":"₹195","dt":"Jan 1","l":"https://bitli.in/egJ4QbI","img":"img/DG136626.jpg"},
 {"id":"DG136625","t":"2,999","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/IUbFFi0","img":"img/DG136625.jpg"},
 {"id":"DG136616","t":"Offer Deal #136616","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/9DwXlad","img":"img/DG136616.jpg"},
 {"id":"DG136613","t":"Upto 70% Off On SUGAR POP Beauty Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 31","l":"https://myntr.it/B68Z9f7"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135550","t":"Dabur Fem Handwash 1.5Ltr @106","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Dec 28","l":"https://bitli.in/4JejpTo","img":"img/DG135550.jpg"},
 {"id":"DG135548","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4gaf3dz","img":"img/DG135548.jpg"},
 {"id":"DG135547","t":"Offer Deal #135547","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/rr6icHC","img":"img/DG135547.jpg"},
-{"id":"DG135546","t":"Offer Deal #135546","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/1ZrPGPH","img":"img/DG135546.jpg"},
 ];
