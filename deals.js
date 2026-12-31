@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136446","t":"EDYELL C6 Motorcycle Helmet Bluetooth Headset @₹1299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,299","dt":"Dec 31","l":"https://bitli.in/ztm2tch","img":"img/DG136446.jpg"},
 {"id":"DG136445","t":"Lifelong 4.5HP Motorized Foldable Treadmill @9,999 + Bank Offer.","c":"Deals","e":"🔥","s":"Flipkart","p":"₹9,999","n":"Lifelong 4.5HP Motorized Foldable Treadmill @9,999 + Bank Offer.","dt":"Dec 31","l":"https://fktr.in/cBoyOue","img":"img/DG136445.jpg"},
 {"id":"DG136442","t":"Razer Bundle Gaming Combo @2,700.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/etvhQjA","items":[{"t":"Razer Bundle Gaming Combo @2,700.","p":"₹2,700","u":"https://bitli.in/etvhQjA"},{"t":"1776","u":"https://bitli.in/73FK2AW"}],"img":"img/DG136442.jpg"},
 {"id":"DG136441","t":"Upto 79% Off On Mango T-Shirt's.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 79% OFF","dt":"Dec 31","l":"https://myntr.it/VoW3vcb"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135375","t":"Loot 99","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/XTxfOlv","img":"img/DG135375.jpg"},
 {"id":"DG135374","t":"60% Off : Secret Temptation Body Spray 120 ml @100.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 27","l":"https://bitli.in/0yml1oM","items":[{"t":"60% Off : Secret Temptation Body Spray 120 ml @100.","p":"₹100","u":"https://bitli.in/0yml1oM"},{"t":"157","u":"https://bitli.in/tm4YmM8"}],"img":"img/DG135374.jpg"},
 {"id":"DG135373","t":"Vaseline Total Moisture Body Wash Pump Bottle @382","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 73% OFF","dt":"Dec 27","l":"https://bitli.in/y35jHtz","items":[{"t":"Vaseline Total Moisture Body Wash Pump Bottle @382","p":"₹382","u":"https://bitli.in/y35jHtz"},{"t":"Aeropostale Men's Jeans upto 73% off","u":"https://fktr.in/ZH38PSy"}],"img":"img/DG135373.jpg"},
-{"id":"DG135372","t":"Iron Press 1600 W Garment Steamer","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/fhDKmsg","img":"img/DG135372.jpg"},
 ];
