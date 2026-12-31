@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136743","t":"2681","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/lmpbm3e","img":"img/DG136743.jpg"},
 {"id":"DG136742","t":"Maha Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/ooucs61","img":"img/DG136742.jpg"},
 {"id":"DG136739","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/Bx3L3d9","img":"img/DG136739.jpg"},
 {"id":"DG136738","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/x8dmu1B","img":"img/DG136738.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135621","t":"APPLIANCES BEST OF 2026","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/c2V8ubL","items":[{"t":"🏻","u":"https://bitli.in/c2V8ubL"},{"t":"🏻","u":"https://bitli.in/7hJRqBy"},{"t":"🏻","u":"https://bitli.in/2r440tm"},{"t":"🏻","u":"https://bitli.in/4XfJUwZ"},{"t":"🏻","u":"https://bitli.in/RnuAmY7"},{"t":"🏻","u":"https://bitli.in/17OXwg6"},{"t":"🏻","u":"https://bitli.in/qhoIO4x"}],"img":"img/DG135621.jpg"},
 {"id":"DG135619","t":"Myntra | Nail Polish Remover Starting From ₹47","c":"Beauty","e":"💄","s":"Myntra","p":"₹47","dt":"Dec 28","l":"https://myntr.it/ZyRbfht"},
 {"id":"DG135618","t":"Loot : Beastlife Protein, 500g @699.","c":"Grocery","e":"🛒","s":"Amazon","p":"₹699","dt":"Dec 28","l":"https://bitli.in/nNyLxOV","img":"img/DG135618.jpg"},
-{"id":"DG135616","t":"Lifelong 750W Sandwich Maker @ ₹899","c":"Deals","e":"🔥","s":"Amazon","p":"₹899","dt":"Dec 28","l":"https://bitli.in/TieYafP","img":"img/DG135616.jpg"},
 ];
