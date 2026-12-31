@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136583","t":"Offer Deal #136583","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/k9tLk4p","img":"img/DG136583.jpg"},
 {"id":"DG136582","t":"Offer Deal #136582","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/89zx48v","img":"img/DG136582.jpg"},
 {"id":"DG136581","t":"AJIO : Flat 80% Off On Jack & Jones Clothing.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 80% OFF","dt":"Dec 31","l":"https://ajiio.in/sqjJ09C","img":"img/DG136581.jpg"},
 {"id":"DG136579","t":"AJIO Loot : Flat 80% Off On Jack & Jones Clothing.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 80% OFF","dt":"Dec 31","l":"https://ajiio.in/2wsCy7Z","items":[{"t":"AJIO Loot : Flat 80% Off On Jack & Jones Clothing.","u":"https://ajiio.in/2wsCy7Z"},{"t":"View Offer","u":"https://ajiio.in/9ine8Zo"}],"img":"img/DG136579.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135506","t":"Offer Deal #135506","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/3F5rji3","img":"img/DG135506.jpg"},
 {"id":"DG135504","t":"Lenovo V15 Intel Core i5 13th Gen (8GB RAM/512GB — 8GB RAM | 512GB SSD Laptop at ₹71,299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹71,299","dt":"Dec 27","l":"https://bitli.in/8glBHTx","img":"img/DG135504.jpg"},
 {"id":"DG135503","t":"Earphone @₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 27","l":"https://bitli.in/lupaicm","img":"img/DG135503.jpg"},
-{"id":"DG135502","t":"Luminous Solar NXG 2350/24V Pure Sine Wave Inverter","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/lccD7Iu","img":"img/DG135502.jpg"},
 ];
