@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136558","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/4iLpSmk","img":"img/DG136558.jpg"},
 {"id":"DG136557","t":"Namhya Diabetes Care Tea","c":"Kitchen","e":"🍳","s":"Amazon","d":"5% OFF","n":"Apply 5% off Coupon","dt":"Dec 31","l":"https://bitli.in/bavP48J","img":"img/DG136557.jpg"},
 {"id":"DG136556","t":"Offer Deal #136556","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/UcwsDbG","img":"img/DG136556.jpg"},
 {"id":"DG136554","t":"Lowest : Salt. Oral Care Senergy Sensitivity Toothpaste, 100g @179.","c":"Deals","e":"🔥","s":"Amazon","p":"₹179","dt":"Dec 31","l":"https://bitli.in/ZMISR7v","img":"img/DG136554.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135480","t":"Loot : Healthy Mix Dry Fruits 1Kg at 369.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/1t156dX","img":"img/DG135480.jpg"},
 {"id":"DG135478","t":"Solimo Shot Glass Set Of 6, 30ml @193.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹193","dt":"Dec 27","l":"https://bitli.in/GS7Yy60","img":"img/DG135478.jpg"},
 {"id":"DG135477","t":"Santoor PureGlo Glycerine Soap (125g) @252","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 63% OFF","dt":"Dec 27","l":"https://bitli.in/XWMuXkE","items":[{"t":"Santoor PureGlo Glycerine Soap (125g) @252","p":"₹252","u":"https://bitli.in/XWMuXkE"},{"t":"63% Off : Wonderchef Hush BLDC Mixer Grinder","u":"https://bitli.in/rkmkI3a"},{"t":"70% Off : SET WET Deodorant Spray Perfume Cool, Charm & (150ml) @249","p":"₹249","u":"https://bitli.in/vStaOdH"}],"img":"img/DG135477.jpg"},
-{"id":"DG135476","t":"Myntra : Upto 80% Off On Reebok Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 27","l":"https://myntr.it/1ofc0cT"},
 ];
