@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136518","t":"Polycab Elanza Dlx 4-Star, 15 litre, 2KW Electric Storage Geyser at ₹7119","c":"Deals","e":"🔥","s":"Amazon","p":"₹7,119","dt":"Dec 31","l":"https://bitli.in/oMaJe08","img":"img/DG136518.jpg"},
 {"id":"DG136517","t":"Lotto Hoopstar OG Leather Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/PqcZLR6","items":[{"t":"Lotto Hoopstar OG Leather Sneaker","u":"https://myntr.it/PqcZLR6"},{"t":"View Offer","u":"https://myntr.it/zzbMgfK"},{"t":"View Offer","u":"https://myntr.it/FLKmPQo"}]},
 {"id":"DG136516","t":"Upto 85% Off On Thermal Set","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 31","l":"https://myntr.it/12YIhTz","items":[{"t":"Men’s :","u":"https://myntr.it/12YIhTz"},{"t":"Women’s :","u":"https://myntr.it/oqJzhfw"},{"t":"Kid’s :","u":"https://myntr.it/U21CAIi"}]},
 {"id":"DG136514","t":"Upto 80% off : Highlander Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 31","l":"https://myntr.it/SuUV8pq","items":[{"t":"Trackpant:","u":"https://myntr.it/SuUV8pq"},{"t":"Trouser:","u":"https://myntr.it/vvDC6P7"},{"t":"Jeans:","u":"https://myntr.it/N7k4V8g"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135442","t":"KAMILIANT by American Tourister Selva|Trolley Bag Set of 2 (56+69 cms)","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/fQ50DrN","img":"img/DG135442.jpg"},
 {"id":"DG135441","t":"99 Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4duNQKy","img":"img/DG135441.jpg"},
 {"id":"DG135438","t":"Upto 83% Off On Wildcraft Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/tCDg9W8","items":[{"t":"Men :","u":"https://myntr.it/tCDg9W8"},{"t":"Women :","u":"https://myntr.it/y5tvAYZ"}]},
-{"id":"DG135437","t":"8440","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4Neutpy","img":"img/DG135437.jpg"},
 ];
