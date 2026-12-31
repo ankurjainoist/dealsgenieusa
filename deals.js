@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136513","t":"Resin Rhinestones Kit @499 + 3% Off Coupon.","c":"Deals","e":"🔥","s":"Amazon","p":"₹499","m":"₹514","d":"3% OFF","dt":"Dec 31","l":"https://bitli.in/eheB2Uh","img":"img/DG136513.jpg"},
 {"id":"DG136512","t":"Loot Back : Apply ₹500 Off Coupon.","c":"Deals","e":"🔥","s":"Amazon","n":"Loot Back : Apply ₹500 Off Coupon. https://bitli.in/LoUp2Um","dt":"Dec 31","l":"https://bitli.in/LoUp2Um","items":[{"t":"Loot Back : Apply ₹500 Off Coupon.","p":"₹500","u":"https://bitli.in/LoUp2Um"},{"t":"Apply ₹1000 Off Coupon :","p":"₹1,000","u":"https://bitli.in/0FR96a5"}],"img":"img/DG136512.jpg"},
 {"id":"DG136511","t":"Studds THUNDER D6 Motorbike Helmet","c":"Auto","e":"🚗","s":"Flipkart","dt":"Dec 31","l":"https://fktr.in/OrYXPz9","img":"img/DG136511.jpg"},
 {"id":"DG136510","t":"Livon Hyaluron Shampoo 1L @297","c":"Beauty","e":"💄","s":"Amazon","p":"₹297","m":"₹450","d":"34% OFF","n":"Apply 34% off coupon : https://bitli.in/5d0oEiF","dt":"Dec 31","l":"https://bitli.in/5d0oEiF","img":"img/DG136510.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135436","t":"Loot 9","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/WxxI5jc","img":"img/DG135436.jpg"},
 {"id":"DG135435","t":"8440","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/FLJy1pL","img":"img/DG135435.jpg"},
 {"id":"DG135434","t":"Offer Deal #135434","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/e3203pV","img":"img/DG135434.jpg"},
-{"id":"DG135433","t":"Offer Deal #135433","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/ZNXg0kn","img":"img/DG135433.jpg"},
 ];
