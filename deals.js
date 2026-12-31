@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136591","t":"Offer Deal #136591","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/B8U693J","img":"img/DG136591.jpg"},
 {"id":"DG136589","t":"Offer Deal #136589","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/3R0aQcw","img":"img/DG136589.jpg"},
 {"id":"DG136588","t":"Offer Deal #136588","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/O11LpF5","img":"img/DG136588.jpg"},
 {"id":"DG136587","t":"Loot 1300","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/ro8Xs90","img":"img/DG136587.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135515","t":"Rangriti Red Straight Kurta for Women @173.","c":"Fashion","e":"👗","s":"Amazon","p":"₹173","dt":"Dec 27","l":"https://bitli.in/ObAO445","img":"img/DG135515.jpg"},
 {"id":"DG135514","t":"Myntra : Men Polo Tshirts Starts @146","c":"Deals","e":"🔥","s":"Myntra","p":"₹146","dt":"Dec 27","l":"https://myntr.it/w9NhgVv"},
 {"id":"DG135513","t":"Upto 75% off : Being Human Men's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 27","l":"https://myntr.it/wLVloEY"},
-{"id":"DG135511","t":"Upto 90% Off On Men Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/fafSFOW","items":[{"t":"Shirts","u":"https://myntr.it/fafSFOW"},{"t":"Tshirts","u":"https://myntr.it/x4gl6dr"},{"t":"Trousers","u":"https://myntr.it/n3iDWZ1"},{"t":"Jeans","u":"https://myntr.it/w13xkfW"},{"t":"Shorts :","u":"https://myntr.it/AFp28UR"},{"t":"Winterwear :","u":"https://myntr.it/wUlTGFW"},{"t":"Co-Ords :","u":"https://myntr.it/7u54de0"}]},
 ];
