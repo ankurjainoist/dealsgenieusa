@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136441","t":"Upto 79% Off On Mango T-Shirt's.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 79% OFF","dt":"Dec 31","l":"https://myntr.it/VoW3vcb"},
 {"id":"DG136440","t":"Upto 83% Off : Reebok Women Gym Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 83% OFF","dt":"Dec 31","l":"https://ajiio.in/rfgKmem","img":"img/DG136440.jpg"},
 {"id":"DG136436","t":"Offer Deal #136436","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 31","l":"https://bitli.in/etv9HmO","img":"img/DG136436.jpg"},
 {"id":"DG136432","t":"Parachute Advansed Shampoo 650ml @200.","c":"Beauty","e":"💄","s":"Amazon","p":"₹200","m":"₹400","d":"Up to 50% OFF","n":"Apply 50% Off Coupon : https://bitli.in/pnnc86O","dt":"Dec 31","l":"https://bitli.in/pnnc86O","img":"img/DG136432.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135372","t":"Iron Press 1600 W Garment Steamer","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/fhDKmsg","img":"img/DG135372.jpg"},
 {"id":"DG135369","t":"Apply 50% Off Coupon","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 27","l":"https://bitli.in/VrKI45y","items":[{"t":"Apply 50% Off Coupon","u":"https://bitli.in/VrKI45y"},{"t":"More :","u":"https://bitli.in/zf6ETca"}],"img":"img/DG135369.jpg"},
 {"id":"DG135368","t":"Livon Hyaluron Shampoo 1L @297","c":"Beauty","e":"💄","s":"Amazon","p":"₹297","cp":"JOIN","n":"Apply Coupon: JOIN","dt":"Dec 27","l":"https://bitli.in/X1jd1X1","img":"img/DG135368.jpg"},
-{"id":"DG135366","t":"Dabur Fem Handwash 1500ml @ ₹118.","c":"Deals","e":"🔥","s":"Amazon","p":"₹118","dt":"Dec 27","l":"https://bitli.in/OraxtIj","img":"img/DG135366.jpg"},
 ];
