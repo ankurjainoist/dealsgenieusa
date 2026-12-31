@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136696","t":"More","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/eoHw7LV","items":[{"t":"81","u":"https://bitli.in/eoHw7LV"},{"t":"More :","u":"https://bitli.in/H3KC1AB"}],"img":"img/DG136696.jpg"},
 {"id":"DG136695","t":"More","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/iOrfNg1","items":[{"t":"81 :","u":"https://bitli.in/iOrfNg1"},{"t":"More :","u":"https://bitli.in/4dxL9Up"}],"img":"img/DG136695.jpg"},
 {"id":"DG136694","t":"More","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/Ay6k4q8","items":[{"t":"81","u":"https://bitli.in/Ay6k4q8"},{"t":"More :","u":"https://bitli.in/ftW5T1U"}],"img":"img/DG136694.jpg"},
 {"id":"DG136679","t":"Grab Fast @₹171","c":"Deals","e":"🔥","s":"Amazon","p":"₹171","dt":"Jan 1","l":"https://bitli.in/wWQOr90","img":"img/DG136679.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135579","t":"PHILIPS 50W B22 LED Cool Day Light Bulb @449.","c":"Home","e":"🏠","s":"Amazon","p":"₹449","dt":"Dec 28","l":"https://bitli.in/91C7yx9","img":"img/DG135579.jpg"},
 {"id":"DG135578","t":"Offer Deal #135578","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/fO753Is","img":"img/DG135578.jpg"},
 {"id":"DG135577","t":"CCTV CAMERA @₹499/-","c":"Electronics","e":"🔌","s":"Amazon","p":"₹499","dt":"Dec 28","l":"https://bitli.in/jP7YogT","img":"img/DG135577.jpg"},
-{"id":"DG135575","t":"Loot : Apply ₹500 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹500","n":"Loot : Apply ₹500 Off Coupon","dt":"Dec 28","l":"https://bitli.in/dhH4WUJ","img":"img/DG135575.jpg"},
 ];
