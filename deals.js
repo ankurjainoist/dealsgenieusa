@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136480","t":"Lifelong 4.5HP Motorized Foldable Treadmill - ₹9,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹9,999","dt":"Dec 31","l":"https://fktr.in/o0xrCab","img":"img/DG136480.jpg"},
 {"id":"DG136479","t":"Upto 83% Off - Killer Mules For Men","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 83% OFF","dt":"Dec 31","l":"https://fktr.in/M68vXWX","img":"img/DG136479.jpg"},
 {"id":"DG136478","t":"pTron Earbuds at ₹599","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/D5mkxnp","items":[{"t":"pTron Earbuds at ₹599","p":"₹599","u":"https://bitli.in/D5mkxnp"},{"t":"View Offer","u":"https://bitli.in/HrrlVPv"}],"img":"img/DG136478.jpg"},
 {"id":"DG136477","t":"Loot One More @1","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/IhS3Jjs","img":"img/DG136477.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135408","t":"Roadster Men Shorts From @327","c":"Deals","e":"🔥","s":"Myntra","p":"₹327","dt":"Dec 27","l":"https://myntr.it/mcEh1BA"},
 {"id":"DG135407","t":"Highlander Trackpants @601","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/A73V0cQ","items":[{"t":"Highlander Trackpants @601","p":"₹601","u":"https://myntr.it/A73V0cQ"},{"t":"580 :","u":"https://myntr.it/3WrEwrd"}]},
 {"id":"DG135405","t":"70% Off On GUESS Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 27","l":"https://myntr.it/94m6Qfz"},
-{"id":"DG135404","t":"Garnier Vitamin C + Face Serum (30ml) @340.","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/uE2N8iN","items":[{"t":"Garnier Vitamin C + Face Serum (30ml) @340.","p":"₹340","u":"https://bitli.in/uE2N8iN"},{"t":"₹799 :","p":"₹799","u":"https://bitli.in/mTdu7oo"}],"img":"img/DG135404.jpg"},
 ];
