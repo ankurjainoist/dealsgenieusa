@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136601","t":"1000","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/PECdceg","img":"img/DG136601.jpg"},
 {"id":"DG136600","t":"Offer Deal #136600","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/gmB7qmN","items":[{"t":"138","u":"https://bitli.in/gmB7qmN"},{"t":"133","u":"https://bitli.in/9XGs0c9"},{"t":"123","u":"https://bitli.in/B81xdeM"}],"img":"img/DG136600.jpg"},
 {"id":"DG136599","t":"Offer Deal #136599","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/kTpOgO1","items":[{"t":"138","u":"https://bitli.in/kTpOgO1"},{"t":"133","u":"https://bitli.in/nZ0Y1lT"},{"t":"123","u":"https://bitli.in/Fux8oq6"}],"img":"img/DG136599.jpg"},
 {"id":"DG136598","t":"Offer Deal #136598","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/sfKt3t8","items":[{"t":"322","u":"https://bitli.in/sfKt3t8"},{"t":"262","u":"https://bitli.in/udRG4e3"},{"t":"240","u":"https://bitli.in/rynqd6q"},{"t":"175","u":"https://bitli.in/l1ycabg"}],"img":"img/DG136598.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135530","t":"53% Off : L’Oréal Paris Hyaluronic Acid Oil Control Serum 15ml @187.","c":"Beauty","e":"💄","s":"Amazon","p":"₹187","m":"₹398","d":"Up to 53% OFF","dt":"Dec 28","l":"https://bitli.in/cHGAgeP","img":"img/DG135530.jpg"},
 {"id":"DG135528","t":"Calvin Klein EDT for Men, 100 ml","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/zx8gdVE"},
 {"id":"DG135527","t":"Highlander Black Shirt @314","c":"Fashion","e":"👗","s":"Myntra","p":"₹314","dt":"Dec 28","l":"https://myntr.it/3b5nZv3"},
-{"id":"DG135526","t":"Upto 85% off : Klotthe King Bedsheet","c":"Home","e":"🏠","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/FQI0xs8"},
 ];
