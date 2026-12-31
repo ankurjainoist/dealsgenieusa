@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
-<title>DealsGenie – India Live Deals, Free Udemy Courses &amp; USA Offers</title>
+<title>DealsGenie – India Live Deals, Free Udemy Courses &amp; AI Hub</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
-<meta name="description" content="Good finds. Better prices. Live Indian shopping deals, price drops, verified coupon codes from Amazon, Flipkart, Myntra, Ajio, and free Udemy courses — plus DealsGenie USA coming soon.">
+<meta name="description" content="Good finds. Better prices. Live Indian shopping deals, price drops, verified coupon codes from Amazon, Flipkart, Myntra, Ajio, free Udemy courses, and AI deals &amp; news.">
 <meta name="theme-color" content="#2874f0">
 <script>try{var t=localStorage.getItem("th");if(t==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <style>
 :root{
   --bg:#f1f3f6;--surface:#ffffff;--surface-2:#f4f7fb;--ink:#172337;--muted:#64748b;
   --line:#e2e8f0;--blue:#2874f0;--blue-d:#1a5cd6;--yellow:#ffe11b;--orange:#fb641b;
-  --accent:#ff9f00;--wa:#16a34a;--wac:#15803d;--tg:#0284c7;
+  --accent:#ff9f00;--wa:#16a34a;--wac:#15803d;--tg:#0284c7;--ai:#7c3aed;
   --deal-bg:#fff8e6;--deal-ink:#b45309;
   --shadow:0 2px 8px rgba(40,116,240,.08);--shadow-h:0 10px 24px rgba(40,116,240,.16);
 }
@@ -65,16 +65,17 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 .wrap{max-width:1240px;margin:0 auto;padding:16px 14px calc(92px + env(safe-area-inset-bottom,0px))}
 
 /* Region & Section Switcher Tabs */
-.region-bar{display:flex;gap:8px;margin-bottom:14px}
+.region-bar{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.region-bar::-webkit-scrollbar{display:none}
 .reg-tab{
-  flex:1;height:42px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);
-  color:var(--ink);font-size:.84rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:var(--shadow);transition:.15s;white-space:nowrap;padding:0 8px;
+  flex:1 0 auto;min-width:130px;height:42px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);
+  color:var(--ink);font-size:.82rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:var(--shadow);transition:.15s;white-space:nowrap;padding:0 10px;
 }
-.reg-tab.on,.reg-tab.course-tab.on{background:var(--blue);border-color:var(--blue);color:#fff}
-.reg-badge{font-size:.62rem;font-weight:900;padding:2px 7px;border-radius:99px;text-transform:uppercase}
-.reg-tab.on .reg-badge,.reg-tab.course-tab.on .reg-badge{background:var(--yellow);color:#172337}
+.reg-tab.on,.reg-tab.course-tab.on,.reg-tab.ai-tab.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.reg-badge{font-size:.6rem;font-weight:900;padding:2px 7px;border-radius:99px;text-transform:uppercase}
+.reg-tab.on .reg-badge,.reg-tab.course-tab.on .reg-badge,.reg-tab.ai-tab.on .reg-badge{background:var(--yellow);color:#172337}
 .reg-tab:not(.on) .reg-badge{background:var(--deal-bg);color:var(--deal-ink)}
-<button id="tabAI" class="reg-tab" type="button">🤖 AI Hub <span class="reg-badge" id="aiBadge">New</span></button>
+
 /* USA Coming Soon Panel */
 .usa-box{
   display:none;background:var(--surface);border:1.5px dashed var(--blue);border-radius:14px;
@@ -85,16 +86,17 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 .usa-box p{margin:0 auto 18px;max-width:520px;color:var(--muted);font-size:.9rem;line-height:1.5}
 .usa-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 
-/* Hero Banner */
-.hero,.crs-hero{
+/* Hero Banners */
+.hero,.crs-hero,.ai-hero{
   background:linear-gradient(125deg,#2874f0 0%,#1a56db 60%,#0f3a9e 100%);
   color:#fff;border-radius:14px;padding:22px 24px;box-shadow:var(--shadow);
   display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px;
 }
 .crs-hero{background:linear-gradient(125deg,#1d4ed8 0%,#2874f0 58%,#0284c7 100%)}
+.ai-hero{background:linear-gradient(125deg,#1e3a8a 0%,#4f46e5 55%,#7c3aed 100%)}
 .eyebrow{display:inline-block;background:var(--yellow);color:#172337;font-size:.68rem;font-weight:900;letter-spacing:.6px;text-transform:uppercase;padding:3px 9px;border-radius:99px;margin-bottom:8px}
-.hero h1,.crs-hero h2{margin:0;font-size:clamp(1.4rem,3vw,2.1rem);line-height:1.15;letter-spacing:-.4px}
-.hero p,.crs-hero p{margin:6px 0 0;color:rgba(255,255,255,.88);font-size:.88rem;max-width:540px;line-height:1.45}
+.hero h1,.crs-hero h2,.ai-hero h2{margin:0;font-size:clamp(1.4rem,3vw,2.1rem);line-height:1.15;letter-spacing:-.4px}
+.hero p,.crs-hero p,.ai-hero p{margin:6px 0 0;color:rgba(255,255,255,.88);font-size:.88rem;max-width:540px;line-height:1.45}
 .hero-cta{display:flex;gap:8px;flex-wrap:wrap}
 .cta{height:38px;padding:0 15px;border-radius:8px;font-weight:800;font-size:.8rem;display:inline-flex;align-items:center;justify-content:center;gap:5px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
 .cta.primary{background:var(--yellow);color:#172337}
@@ -108,14 +110,14 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 .stores::-webkit-scrollbar,.cats::-webkit-scrollbar{display:none}
 .st-pill{padding:7px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.8rem;font-weight:800;cursor:pointer;white-space:nowrap;flex:none;box-shadow:var(--shadow)}
 .st-pill.on{border-color:var(--blue);background:var(--blue);color:#fff}
-.toolbar,.crs-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:10px 0 12px}
+.toolbar,.crs-bar,.ai-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:10px 0 12px}
 .cats{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;max-width:100%;-webkit-overflow-scrolling:touch}
 .cat{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 13px;font-size:.78rem;font-weight:700;cursor:pointer;white-space:nowrap;flex:none}
 .cat.on{background:var(--blue);color:#fff;border-color:var(--blue)}
 .sort-row{display:flex;align-items:center;gap:8px}
 .cnt{font-size:.78rem;color:var(--muted);font-weight:700;white-space:nowrap}
 .sort{height:34px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.78rem;font-weight:700;outline:none;cursor:pointer}
-.crs-bar input{
+.crs-bar input,.ai-bar input{
   flex:1 1 220px;max-width:340px;height:36px;padding:0 14px;border-radius:8px;
   border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.84rem;outline:none;
 }
@@ -125,12 +127,14 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 @media(max-width:1080px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 
-.card,.crs-card{
+.card,.crs-card,.ai-card{
   position:relative;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;
   display:flex;flex-direction:column;height:100%;min-width:0;box-shadow:var(--shadow);
   transition:transform .16s,box-shadow .16s,border-color .16s;
 }
-.card:hover,.crs-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-h);border-color:var(--blue)}
+.card:hover,.crs-card:hover,.ai-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-h);border-color:var(--blue)}
+.crs-card.is-expired{opacity:.72}
+.crs-card.is-expired .thumb{filter:grayscale(.55)}
 .thumb{
   position:relative;width:100%;aspect-ratio:1/1;border-radius:10px;overflow:hidden;margin-bottom:8px;flex:none;
   border:1px solid rgba(0,0,0,.07);
@@ -174,6 +178,7 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 .dk-price{font-size:.82rem;font-weight:900;color:#ffe11b;white-space:nowrap}
 
 .off-tag{position:absolute;top:34px;left:6px;background:#fb641b;color:#fff;font-size:.58rem;font-weight:900;padding:2px 6px;border-radius:5px;z-index:4;box-shadow:0 2px 5px rgba(0,0,0,.2)}
+.off-tag.expired{background:#dc2626}
 .wl-btn{
   position:absolute;top:3px;right:5px;width:23px;height:23px;border-radius:50%;border:1px solid #e5e7eb;
   background:rgba(255,255,255,.95);color:#374151;display:grid;place-items:center;font-size:.78rem;cursor:pointer;padding:0;z-index:4;
@@ -199,13 +204,16 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 }
 .chip:hover{border-color:var(--blue);color:var(--blue)}
 .acts{display:flex;gap:5px;margin-top:auto;padding-top:4px}
-.btn,.crs-btn{flex:1;height:36px;border-radius:8px;border:0;font-weight:800;font-size:.78rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
+.btn,.crs-btn,.ai-btn{flex:1;height:36px;border-radius:8px;border:0;font-weight:800;font-size:.78rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
 .btn.buy,.crs-btn{background:var(--orange);color:#fff}
 .btn.buy:hover,.crs-btn:hover{background:#ea580c}
+.ai-btn{background:var(--ai);color:#fff}
+.ai-btn:hover{background:#6d28d9}
+.crs-btn.expired{background:#64748b}
 .btn.sh{flex:0 0 34px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line)}
 
-.courses-wrap{display:none}
-.courses-wrap.show{display:block}
+.courses-wrap,.ai-wrap{display:none}
+.courses-wrap.show,.ai-wrap.show{display:block}
 .empty{grid-column:1/-1;text-align:center;padding:44px 16px;background:var(--surface);border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:.88rem}
 footer{text-align:center;color:var(--muted);font-size:.74rem;padding:28px 0 8px;line-height:1.6}
 footer a{color:var(--blue);font-weight:700;text-decoration:none}
@@ -228,20 +236,20 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
   .pill-btn .lbl,.pill-btn.wa,.pill-btn.wac,.pill-btn.tg{display:none}
   .lang-select{height:32px;font-size:.74rem;max-width:96px;padding:0 22px 0 8px}
   .wrap{padding:12px 10px calc(86px + env(safe-area-inset-bottom,0px))}
-  .reg-tab{height:38px;font-size:.72rem;gap:4px;padding:0 4px}
+  .reg-tab{height:38px;font-size:.72rem;gap:4px;padding:0 8px;min-width:110px}
   .reg-badge{font-size:.54rem;padding:2px 5px}
-  .hero,.crs-hero{padding:15px 16px;border-radius:12px;margin-bottom:10px;gap:10px}
-  .hero h1,.crs-hero h2{font-size:1.35rem}
-  .hero p,.crs-hero p{font-size:.8rem;margin-top:4px}
+  .hero,.crs-hero,.ai-hero{padding:15px 16px;border-radius:12px;margin-bottom:10px;gap:10px}
+  .hero h1,.crs-hero h2,.ai-hero h2{font-size:1.35rem}
+  .hero p,.crs-hero p,.ai-hero p{font-size:.8rem;margin-top:4px}
   .hero-cta{width:100%}
   .hero-cta .cta.wa,.hero-cta .cta.wac,.hero-cta .cta.tg{display:none}
   .hero-cta .cta.primary{width:100%;height:36px}
-  .toolbar,.crs-bar{margin:8px 0 10px}
+  .toolbar,.crs-bar,.ai-bar{margin:8px 0 10px}
   .sort-row{width:100%;justify-content:space-between}
-  .card,.crs-card{padding:8px;border-radius:10px}
+  .card,.crs-card,.ai-card{padding:8px;border-radius:10px}
   .title{font-size:.8rem;min-height:2.2em}
   .p{font-size:1rem}
-  .btn,.crs-btn{height:34px;font-size:.74rem}
+  .btn,.crs-btn,.ai-btn{height:34px;font-size:.74rem}
   .btn.sh{flex:0 0 32px}
   .dk-ico-box{width:52px;height:52px;border-radius:12px;padding:7px}
   .dk-tag{font-size:.5rem;padding:2px 5px}
@@ -289,6 +297,7 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
   <div class="region-bar">
     <button id="tabIN" class="reg-tab on" type="button">🇮🇳 India Deals <span class="reg-badge">Live</span></button>
     <button id="tabCRS" class="reg-tab course-tab" type="button">🎓 Free Courses <span class="reg-badge" id="crsBadge">Udemy</span></button>
+    <button id="tabAI" class="reg-tab ai-tab" type="button">🤖 AI Hub <span class="reg-badge" id="aiBadge">New</span></button>
     <button id="tabUS" class="reg-tab" type="button">🇺🇸 USA Deals <span class="reg-badge">Soon</span></button>
   </div>
 
@@ -308,7 +317,7 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
       <div>
         <span class="eyebrow">🎓 100% Off Coupons · Udemy</span>
         <h2>Level up for ₹0.</h2>
-        <p>Handpicked free Udemy courses synced automatically from @DealsGenieChannel. Enroll fast while the coupon still shows ₹0.</p>
+        <p>Handpicked free Udemy courses stored in their own feed. Courses older than 10 days are automatically marked Expired.</p>
       </div>
       <div class="hero-cta">
         <a class="cta primary" href="#crsList">Browse Courses ↓</a>
@@ -323,6 +332,27 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
       <span class="cnt" id="crsCnt">0 courses</span>
     </div>
     <div class="grid" id="crsList"></div>
+  </section>
+
+  <section id="aiSection" class="ai-wrap">
+    <div class="ai-hero">
+      <div>
+        <span class="eyebrow">🤖 AI Deals, Credits &amp; News</span>
+        <h2>Smart AI picks. Free credits.</h2>
+        <p>Daily AI tool updates, student discounts, free API credits, and major launches synced automatically from @DealsGenieChannel.</p>
+      </div>
+      <div class="hero-cta">
+        <a class="cta primary" href="#aiList">Explore AI Hub ↓</a>
+        <a class="cta wac" href="https://whatsapp.com/channel/0029VaA20BlL2ATr0FhWKD09" target="_blank" rel="noopener">📢 WA Channel</a>
+        <a class="cta tg" href="https://t.me/DealsGenieChannel" target="_blank" rel="noopener">✈️ Telegram</a>
+      </div>
+    </div>
+
+    <div class="ai-bar">
+      <input id="aiQ" type="search" placeholder="Search ChatGPT, Claude, Gemini, free credits...">
+      <span class="cnt" id="aiCnt">0 updates</span>
+    </div>
+    <div class="grid" id="aiList"></div>
   </section>
 
   <section class="hero" id="indiaHero">
@@ -401,9 +431,11 @@ window.addEventListener('load', () => {
 });
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-<script>document.write('<script src="deals.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
-<script>document.write('<script src="courses.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
-<script>document.write('<script src="ai.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
+<script>
+document.write('<script src="deals.js?v='+Math.floor(Date.now()/60000)+'"><\/script>');
+document.write('<script src="courses.js?v='+Math.floor(Date.now()/60000)+'"><\/script>');
+document.write('<script src="ai.js?v='+Math.floor(Date.now()/60000)+'"><\/script>');
+</script>
 <script>
 const RAW = window.DEALS || [];
 const D = (function(){
@@ -427,30 +459,40 @@ const $ = (id) => document.getElementById(id);
 let cat = 'All', storeFilter = 'All', sortBy = 'new', showWishlist = false;
 window._crsTopic = 'All';
 
-// Separate Udemy / Free Courses from Shopping Deals automatically
+// Separate Udemy Courses (prefers courses.js, falls back to deals.js)
 const isUdemyCourse = (d) =>
   /udemy\.com|udemy\.|course.*free|free.*course/i.test(`${d.l || ''} ${d.t || ''} ${d.s || ''}`);
 
-const SHOP_DEALS = D.filter(d => !isUdemyCourse(d));
-const COURSES = D.filter(isUdemyCourse);
+const isAiItem = (d) =>
+  !isUdemyCourse(d) && /\b(chatgpt|openai|claude|anthropic|gemini|perplexity|midjourney|copilot|deepseek|llama|huggingface|runway|sora|elevenlabs|cursor|replit|ai\s+tool|ai\s+news|ai\s+deal|ai\s+credit|api\s+credit|free\s+ai|llm|generative\s+ai)\b/i.test(`${d.t || ''} ${d.l || ''} ${d.s || ''} ${d.c || ''}`);
+
+const SHOP_DEALS = D.filter(d => !isUdemyCourse(d) && !isAiItem(d));
+const COURSES = (Array.isArray(window.COURSES) && window.COURSES.length) ? window.COURSES : D.filter(isUdemyCourse);
+const AI_ITEMS = (Array.isArray(window.AI_DEALS) && window.AI_DEALS.length) ? window.AI_DEALS : D.filter(isAiItem);
+
 $('crsBadge').textContent = COURSES.length || 'Udemy';
+$('aiBadge').textContent = AI_ITEMS.length || 'New';
 
 function switchRegion(reg) {
-  const isUS = reg === 'us', isCRS = reg === 'crs', isIN = reg === 'in';
+  const isUS = reg === 'us', isCRS = reg === 'crs', isAI = reg === 'ai', isIN = reg === 'in';
   $('tabIN').classList.toggle('on', isIN);
   $('tabCRS').classList.toggle('on', isCRS);
+  $('tabAI').classList.toggle('on', isAI);
   $('tabUS').classList.toggle('on', isUS);
   $('usaSection').classList.toggle('show', isUS);
   $('coursesSection').classList.toggle('show', isCRS);
+  $('aiSection').classList.toggle('show', isAI);
   $('indiaHero').style.display = isIN ? '' : 'none';
   $('storeLbl').style.display = isIN ? '' : 'none';
   $('stores').style.display = isIN ? '' : 'none';
   $('feed').style.display = isIN ? '' : 'none';
   $('list').style.display = isIN ? '' : 'none';
   if (isCRS) renderCourses();
+  if (isAI) renderAI();
 }
 $('tabIN').onclick = () => switchRegion('in');
 $('tabCRS').onclick = () => switchRegion('crs');
+$('tabAI').onclick = () => switchRegion('ai');
 $('tabUS').onclick = () => switchRegion('us');
 
 (function(){
@@ -484,6 +526,7 @@ const STORE_STYLE = {
   JioMart:     { mid: 'linear-gradient(145deg,#7dd3fc 0%,#0078ad 100%)', pill: '#0078ad' },
   Wondergifts: { mid: 'linear-gradient(145deg,#fde68a 0%,#d97706 100%)', pill: '#d97706' },
   Udemy:       { mid: 'linear-gradient(145deg,#c4b5fd 0%,#7c3aed 100%)', pill: '#7c3aed' },
+  AI:          { mid: 'linear-gradient(145deg,#a5b4fc 0%,#4f46e5 100%)', pill: '#4f46e5' },
   Offer:       { mid: 'linear-gradient(145deg,#fed7aa 0%,#fb641b 100%)', pill: '#fb641b' },
   Deal:        { mid: 'linear-gradient(145deg,#fde047 0%,#f59e0b 100%)', pill: '#2874f0' }
 };
@@ -529,11 +572,13 @@ const PROD_SVGS = {
   fashion: `<svg viewBox="0 0 64 64" fill="none"><path d="M22 14L10 22L16 32L22 28V52H42V28L48 32L54 22L42 14C39 19 25 19 22 14Z" fill="#ff3f6c" stroke="#1e293b" stroke-width="3" stroke-linejoin="round"/></svg>`,
   beauty: `<svg viewBox="0 0 64 64" fill="none"><rect x="22" y="26" width="20" height="28" rx="4" fill="#ec4899" stroke="#1e293b" stroke-width="3"/><rect x="26" y="14" width="12" height="12" rx="2" fill="#fbcfe8" stroke="#1e293b" stroke-width="2.5"/><path d="M28 14V9L36 12V14" fill="#be123c"/></svg>`,
   course: `<svg viewBox="0 0 64 64" fill="none"><path d="M8 26L32 14L56 26L32 38L8 26Z" fill="#7c3aed" stroke="#1e293b" stroke-width="3" stroke-linejoin="round"/><path d="M18 31V44C18 44 24 50 32 50C40 50 46 44 46 44V31" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/><path d="M52 28V44" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/></svg>`,
+  ai: `<svg viewBox="0 0 64 64" fill="none"><rect x="14" y="18" width="36" height="30" rx="8" fill="#4f46e5" stroke="#1e293b" stroke-width="3"/><circle cx="25" cy="33" r="4" fill="#ffe11b"/><circle cx="39" cy="33" r="4" fill="#ffe11b"/><path d="M32 10V18M24 41H40" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="9" r="3" fill="#fb641b"/></svg>`,
   deal: `<svg viewBox="0 0 64 64" fill="none"><path d="M12 32L32 12H52V32L32 52L12 32Z" fill="#ffe11b" stroke="#1e293b" stroke-width="3.5" stroke-linejoin="round"/><circle cx="43" cy="21" r="3.5" fill="#1e293b"/><path d="M26 36L36 26" stroke="#fb641b" stroke-width="3.5" stroke-linecap="round"/></svg>`
 };
 
 function getProductVisual(d, store) {
   if (store === 'Udemy') return { svg: PROD_SVGS.course, tag: (d.c || 'FREE COURSE').toUpperCase() };
+  if (store === 'AI') return { svg: PROD_SVGS.ai, tag: 'AI PICK' };
   const txt = `${d.t || ''} ${d.c || ''}`;
   if (/\b(watch|smartwatch|timex|casio|sonata|titan|fastrack|fire.?boltt)\b/i.test(txt)) return { svg: PROD_SVGS.watch, tag: 'WATCH DEAL' };
   if (/\b(shoe|sneaker|sandal|slipper|slide|heel|footwear|lavie|red\s*tape|puma|asian)\b/i.test(txt)) return { svg: PROD_SVGS.shoes, tag: 'FOOTWEAR' };
@@ -572,8 +617,8 @@ function makeGeniePoster(d, store) {
 
   const bot = document.createElement('div');
   bot.className = 'dk-bot';
-  const priceTxt = d.p ? d.p : (d.d ? d.d : 'LOOT DEAL');
-  bot.innerHTML = `<span class="dk-store" style="background:${st.pill}">${store}</span><span class="dk-price">${priceTxt}</span>`;
+  const priceTxt = d.p ? d.p : (d.d ? d.d : (store === 'AI' ? 'AI UPDATE' : 'LOOT DEAL'));
+  bot.innerHTML = `<span class="dk-store" style="background:${st.pill}">${d.s && store === 'AI' ? d.s : store}</span><span class="dk-price">${priceTxt}</span>`;
   poster.appendChild(bot);
 
   return poster;
@@ -582,7 +627,7 @@ function makeGeniePoster(d, store) {
 // ====== Free Udemy Courses Logic ======
 function guessCourseTopic(d) {
   const txt = `${d.t || ''} ${d.c || ''}`;
-  if (/\b(python|java|javascript|react|node|aws|azure|cloud|cyber|linux|sql|ai|ml|data|software|web|html|css|c\+\+|devops|microsoft|cisco)\b/i.test(txt)) return 'IT & Software';
+  if (/\b(python|java|javascript|react|node|aws|azure|cloud|cyber|linux|sql|ai|ml|data|software|web|html|css|c\+\+|devops|microsoft|cisco|jenkins|splunk)\b/i.test(txt)) return 'IT & Software';
   if (/\b(excel|word|powerpoint|office|teams|notion|productivity|outlook)\b/i.test(txt)) return 'Office Productivity';
   if (/\b(pmp|scrum|agile|product\s*management|project|business|marketing|seo|sales|hr|mba|interview)\b/i.test(txt)) return 'Business';
   if (/\b(finance|accounting|audit|tally|gst|stock|trading|investing|crypto)\b/i.test(txt)) return 'Finance & Accounting';
@@ -622,16 +667,17 @@ function renderCourses() {
 
   rows.forEach(d => {
     const tp = guessCourseTopic(d);
-    const fakeDeal = { ...d, p: '₹0 FREE', d: '100% OFF', c: tp };
+    const isExp = !!d.expired;
+    const fakeDeal = { ...d, p: isExp ? 'EXPIRED' : '₹0 FREE', d: isExp ? 'EXPIRED' : '100% OFF', c: tp };
     const card = document.createElement('article');
-    card.className = 'crs-card';
+    card.className = 'crs-card' + (isExp ? ' is-expired' : '');
 
     const thumb = document.createElement('div');
     thumb.className = 'thumb';
     thumb.appendChild(makeGeniePoster(fakeDeal, 'Udemy'));
     const off = document.createElement('span');
-    off.className = 'off-tag';
-    off.textContent = '100% OFF';
+    off.className = 'off-tag' + (isExp ? ' expired' : '');
+    off.textContent = isExp ? 'EXPIRED' : '100% OFF';
     thumb.appendChild(off);
     card.appendChild(thumb);
 
@@ -647,17 +693,79 @@ function renderCourses() {
 
     const pr = document.createElement('div');
     pr.className = 'prices';
-    pr.innerHTML = `<span class="p">₹0</span><span class="m">Paid</span>`;
+    pr.innerHTML = isExp
+      ? `<span class="p" style="color:#dc2626">Expired</span>`
+      : `<span class="p">₹0</span><span class="m">Paid</span>`;
     card.appendChild(pr);
 
     const acts = document.createElement('div');
     acts.className = 'acts';
     const buy = document.createElement('a');
-    buy.className = 'crs-btn'; buy.href = d.l; buy.target = '_blank'; buy.rel = 'nofollow sponsored noopener';
-    buy.textContent = 'Enroll Free ↗';
+    buy.className = 'crs-btn' + (isExp ? ' expired' : '');
+    buy.href = d.l; buy.target = '_blank'; buy.rel = 'nofollow sponsored noopener';
+    buy.textContent = isExp ? 'Check Link ↗' : 'Enroll Free ↗';
     const sh = document.createElement('button');
     sh.type = 'button'; sh.className = 'btn sh'; sh.textContent = '↗'; sh.title = 'Share on WhatsApp';
     sh.onclick = () => open('https://wa.me/?text=' + encodeURIComponent(`🎓 FREE Udemy Course: ${d.t}\n💰 ₹0 (100% Off Coupon)\n🔗 ${d.l}`), '_blank');
+    acts.appendChild(buy); acts.appendChild(sh);
+    card.appendChild(acts);
+
+    list.appendChild(card);
+  });
+}
+
+// ====== AI Hub Logic ======
+function renderAI() {
+  const q = ($('aiQ').value || '').trim().toLowerCase();
+  const rows = AI_ITEMS.filter(d => !q || `${d.t || ''} ${d.s || ''} ${d.n || ''}`.toLowerCase().includes(q));
+  $('aiCnt').textContent = rows.length + ' update' + (rows.length === 1 ? '' : 's');
+  const list = $('aiList');
+  list.innerHTML = '';
+  if (!rows.length) {
+    list.innerHTML = `<div class="empty">AI deals, free credits &amp; tool updates from <b>@DealsGenieChannel</b> will appear here automatically!</div>`;
+    return;
+  }
+
+  rows.forEach(d => {
+    const card = document.createElement('article');
+    card.className = 'ai-card';
+
+    const thumb = document.createElement('div');
+    thumb.className = 'thumb';
+    thumb.appendChild(makeGeniePoster(d, 'AI'));
+    if (d.d) {
+      const off = document.createElement('span');
+      off.className = 'off-tag';
+      off.textContent = d.d;
+      thumb.appendChild(off);
+    }
+    card.appendChild(thumb);
+
+    const meta = document.createElement('div');
+    meta.className = 'cat-tag';
+    meta.textContent = `${d.s || 'AI'} · AI Hub${d.dt ? ' · ' + d.dt : ''}`;
+    card.appendChild(meta);
+
+    const title = document.createElement('h3');
+    title.className = 'title';
+    title.textContent = d.t || 'AI Update';
+    card.appendChild(title);
+
+    if (d.n) {
+      const nt = document.createElement('div');
+      nt.className = 'note';
+      nt.textContent = '✨ ' + d.n;
+      card.appendChild(nt);
+    }
+
+    const acts = document.createElement('div');
+    acts.className = 'acts';
+    const buy = document.createElement('a');
+    buy.className = 'ai-btn'; buy.href = d.l; buy.target = '_blank'; buy.rel = 'nofollow sponsored noopener';
+    buy.textContent = 'Open Link ↗';
+    const sh = document.createElement('button');
+    sh.type = 'button'; sh.className = 'btn sh'; sh.textContent = '↗'; sh.title = 'Share on WhatsApp';
+    sh.onclick = () => open('https://wa.me/?text=' + encodeURIComponent(`🤖 AI Update: ${d.t}\n🔗 ${d.l}`), '_blank');
     acts.appendChild(buy); acts.appendChild(sh);
     card.appendChild(acts);
 
@@ -836,6 +944,7 @@ function render() {
 $('q').addEventListener('input', render);
 $('sort').addEventListener('change', (e) => { sortBy = e.target.value; render(); });
 $('crsQ').addEventListener('input', renderCourses);
+$('aiQ').addEventListener('input', renderAI);
 render();
 </script>
 </body>
