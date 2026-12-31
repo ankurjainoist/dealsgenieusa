@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136416","t":"Flipkart Minutes : Drools Dog Food for ₹1","c":"Deals","e":"🔥","s":"Flipkart","p":"₹1","dt":"Dec 31","l":"https://fktr.in/GRho00S","img":"img/DG136416.jpg"},
 {"id":"DG136415","t":"Upto 83% Off On Reebok Women Gym Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 83% OFF","dt":"Dec 31","l":"https://ajiio.in/HA29lKj","img":"img/DG136415.jpg"},
 {"id":"DG136414","t":"Loot 361","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/6K7IOnv","img":"img/DG136414.jpg"},
 {"id":"DG136411","t":"Ajio : T-Shirts Starts @ ₹105","c":"Fashion","e":"👗","s":"Ajio","dt":"Dec 31","l":"https://ajiio.in/tPw2jX9","items":[{"t":"Women's :","u":"https://ajiio.in/tPw2jX9"},{"t":"Men's :","u":"https://ajiio.in/6MHMJgI"}],"img":"img/DG136411.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135356","t":"Offer Deal #135356","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/rw1gT53","img":"img/DG135356.jpg"},
 {"id":"DG135355","t":"Myntra : Upto 83% Off : Wildcraft Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/N6rPSDe","items":[{"t":"Men :","u":"https://myntr.it/N6rPSDe"},{"t":"Women :","u":"https://myntr.it/MuXfSiY"}]},
 {"id":"DG135354","t":"Pureit 25 Litre Vertical Storage Water Geyser 5 Star","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/7Y3ynZ2","img":"img/DG135354.jpg"},
-{"id":"DG135353","t":"Puma Men Reeping XT Sneaker","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/JPpjNaY","img":"img/DG135353.jpg"},
 ];
