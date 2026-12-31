@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136607","t":"Loot : Upto 82% Off On Milton Products.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 82% OFF","dt":"Dec 31","l":"https://bitli.in/kcb4pas","items":[{"t":"Loot : Upto 82% Off On Milton Products.","u":"https://bitli.in/kcb4pas"},{"t":"View Offer","u":"https://bitli.in/BvL6GDC"}],"img":"img/DG136607.jpg"},
 {"id":"DG136605","t":"71% Off : Parachute Body Lotion 400ml @125.","c":"Beauty","e":"💄","s":"Amazon","p":"₹125","m":"₹431","d":"Up to 71% OFF","dt":"Dec 31","l":"https://bitli.in/Rhg7qu9","img":"img/DG136605.jpg"},
 {"id":"DG136604","t":"Offer Deal #136604","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/jUuMmCh","items":[{"t":"43","u":"https://bitli.in/jUuMmCh"},{"t":"77","u":"https://bitli.in/UY4vibA"},{"t":"98","u":"https://bitli.in/SwoWLWu"},{"t":"121","u":"https://bitli.in/yy8aI5t"}],"img":"img/DG136604.jpg"},
 {"id":"DG136602","t":"Offer Deal #136602","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/0KBUiEH","items":[{"t":"138","u":"https://bitli.in/0KBUiEH"},{"t":"133","u":"https://bitli.in/dtA5wz7"},{"t":"123","u":"https://bitli.in/2zgH6Rg"}],"img":"img/DG136602.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135538","t":"Upto 90% off : Kook N Keech Clothings","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/t55gKds"},
 {"id":"DG135537","t":"Offer Deal #135537","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/IPWv3YH","img":"img/DG135537.jpg"},
 {"id":"DG135536","t":"Myntra Loot : Sweatshirts Starts at 188.","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/gs2S7Rl","items":[{"t":"Women :","u":"https://myntr.it/gs2S7Rl"},{"t":"Men :","u":"https://myntr.it/vr8w60Z"},{"t":"Women :","u":"https://myntr.it/5r61KaC"},{"t":"Men :","u":"https://myntr.it/mAzlVTg"}]},
-{"id":"DG135534","t":"Women Co Ord Set @363","c":"Deals","e":"🔥","s":"Amazon","p":"₹363","dt":"Dec 28","l":"https://bitli.in/WJEXVOX","img":"img/DG135534.jpg"},
 ];
