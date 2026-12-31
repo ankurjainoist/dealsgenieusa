@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136616","t":"Offer Deal #136616","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/9DwXlad","img":"img/DG136616.jpg"},
 {"id":"DG136613","t":"Upto 70% Off On SUGAR POP Beauty Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 31","l":"https://myntr.it/B68Z9f7"},
 {"id":"DG136612","t":"Offer Deal #136612","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/4CkwwQK","img":"img/DG136612.jpg"},
 {"id":"DG136611","t":"Offer Deal #136611","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/5vCD343","img":"img/DG136611.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135547","t":"Offer Deal #135547","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/rr6icHC","img":"img/DG135547.jpg"},
 {"id":"DG135546","t":"Offer Deal #135546","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/1ZrPGPH","img":"img/DG135546.jpg"},
 {"id":"DG135545","t":"Offer Deal #135545","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/A0hWtdG","img":"img/DG135545.jpg"},
-{"id":"DG135543","t":"Smartwatch From Rs.936","c":"Electronics","e":"🔌","s":"Amazon","p":"₹936","dt":"Dec 28","l":"https://bitli.in/Ejxt7W7","img":"img/DG135543.jpg"},
 ];
