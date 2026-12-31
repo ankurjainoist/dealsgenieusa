@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136398","t":"Offer Deal #136398","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/667W8VS","items":[{"t":"81 :","u":"https://bitli.in/667W8VS"},{"t":"84 :","u":"https://bitli.in/35QMRid"}],"img":"img/DG136398.jpg"},
 {"id":"DG136397","t":"Solimo Stainless Steel Bottles Set Of 3, 1L Each @459.","c":"Deals","e":"🔥","s":"Amazon","p":"₹459","dt":"Dec 31","l":"https://bitli.in/PO9H5Kj","img":"img/DG136397.jpg"},
 {"id":"DG136396","t":"Offer Deal #136396","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/aWm8eZ7","img":"img/DG136396.jpg"},
 {"id":"DG136394","t":"500 Ml @₹99 ( Apply Coupon )","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 31","l":"https://bitli.in/uVnoXy2","img":"img/DG136394.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135340","t":"Hindware Smart Appliances Peppi Fan Room Heater","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/cqdmYsE","img":"img/DG135340.jpg"},
 {"id":"DG135339","t":"Sonata Watches from @510","c":"Deals","e":"🔥","s":"Myntra","p":"₹510","dt":"Dec 27","l":"https://myntr.it/mj7ltVr"},
 {"id":"DG135338","t":"Aristocrat Pro 8-Wheel Cabin Trolley Bag","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/nmcFIJt","img":"img/DG135338.jpg"},
-{"id":"DG135337","t":"BEARDO Signature Grooming Kit - 6-in-1 @320","c":"Deals","e":"🔥","s":"Myntra","p":"₹320","dt":"Dec 27","l":"https://myntr.it/4lc1Wgr"},
 ];
