@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136379","t":"4999","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/42KZBxu","img":"img/DG136379.jpg"},
 {"id":"DG136378","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹29","dt":"Dec 31","l":"https://myntr.it/234wICc"},
 {"id":"DG136377","t":"Apply 1000 Coupon","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 1000 Coupon","dt":"Dec 31","l":"https://bitli.in/j37sD8z","img":"img/DG136377.jpg"},
 {"id":"DG136376","t":"Skipping Rope @₹69","c":"Deals","e":"🔥","s":"Amazon","p":"₹69","dt":"Dec 31","l":"https://bitli.in/t0yAnx5","img":"img/DG136376.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135326","t":"59% Off : Head & Shoulders Anti Dandruff Shampoo 1 Ltr @381","c":"Beauty","e":"💄","s":"Amazon","p":"₹381","m":"₹929","d":"Up to 59% OFF","dt":"Dec 27","l":"https://bitli.in/2CIOadg","img":"img/DG135326.jpg"},
 {"id":"DG135324","t":"₹173","c":"Deals","e":"🔥","s":"Amazon","p":"₹173","dt":"Dec 27","l":"https://bitli.in/pUBWS17","img":"img/DG135324.jpg"},
 {"id":"DG135323","t":"Philips 12W Emergency T-Bulb,Pack of 2 at Rs. 740.","c":"Deals","e":"🔥","s":"Amazon","p":"₹740","dt":"Dec 27","l":"https://bitli.in/IUnmces","img":"img/DG135323.jpg"},
-{"id":"DG135322","t":"Amazon Basics Bluetooth-Enabled Extendable Selfie Stick/Tripod with Wireless Rem...","c":"Electronics","e":"🔌","s":"Amazon","p":"₹202","m":"₹1,010","d":"Up to 80% OFF","dt":"Dec 27","l":"https://bitli.in/h5JoMEa","img":"img/DG135322.jpg"},
 ];
