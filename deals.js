@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136482","t":"Noise Buds Vector Truly Wireless Earbuds @ ₹1,299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,299","dt":"Dec 31","l":"https://bitli.in/zL06tUE","img":"img/DG136482.jpg"},
 {"id":"DG136480","t":"Lifelong 4.5HP Motorized Foldable Treadmill - ₹9,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹9,999","dt":"Dec 31","l":"https://fktr.in/o0xrCab","img":"img/DG136480.jpg"},
 {"id":"DG136479","t":"Upto 83% Off - Killer Mules For Men","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 83% OFF","dt":"Dec 31","l":"https://fktr.in/M68vXWX","img":"img/DG136479.jpg"},
 {"id":"DG136478","t":"pTron Earbuds at ₹599","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/D5mkxnp","items":[{"t":"pTron Earbuds at ₹599","p":"₹599","u":"https://bitli.in/D5mkxnp"},{"t":"View Offer","u":"https://bitli.in/HrrlVPv"}],"img":"img/DG136478.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135409","t":"Pack Of 15 @₹55","c":"Deals","e":"🔥","s":"Amazon","p":"₹55","dt":"Dec 27","l":"https://bitli.in/oT6O8qS","img":"img/DG135409.jpg"},
 {"id":"DG135408","t":"Roadster Men Shorts From @327","c":"Deals","e":"🔥","s":"Myntra","p":"₹327","dt":"Dec 27","l":"https://myntr.it/mcEh1BA"},
 {"id":"DG135407","t":"Highlander Trackpants @601","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/A73V0cQ","items":[{"t":"Highlander Trackpants @601","p":"₹601","u":"https://myntr.it/A73V0cQ"},{"t":"580 :","u":"https://myntr.it/3WrEwrd"}]},
-{"id":"DG135405","t":"70% Off On GUESS Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 27","l":"https://myntr.it/94m6Qfz"},
 ];
