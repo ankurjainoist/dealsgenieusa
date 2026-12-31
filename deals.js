@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136540","t":"₹50 ( Apply Coupon )","c":"Deals","e":"🔥","s":"Amazon","p":"₹50","dt":"Dec 31","l":"https://bitli.in/R01lR41","img":"img/DG136540.jpg"},
 {"id":"DG136539","t":"Myntra : 90% Off : PlusS Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 31","l":"https://myntr.it/Ct91T7b"},
 {"id":"DG136538","t":"Offer Deal #136538","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/Zoofs2L","img":"img/DG136538.jpg"},
 {"id":"DG136537","t":"₹193 ( 650 Ml )","c":"Deals","e":"🔥","s":"Amazon","p":"₹193","dt":"Dec 31","l":"https://bitli.in/3u1CT2K","img":"img/DG136537.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135466","t":"Myntra : 90% Off On Pluss Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/GvU2xPx","items":[{"t":"Tops :","u":"https://myntr.it/GvU2xPx"},{"t":"Dresses :","u":"https://myntr.it/DvWbKni"},{"t":"Sweatshirt :","u":"https://myntr.it/xbe5oN0"},{"t":"Shirt :","u":"https://myntr.it/vJ9tPrh"},{"t":"Jackets :","u":"https://myntr.it/dDbEO44"},{"t":"Trousers :","u":"https://myntr.it/UnNwFa8"},{"t":"Co-Ords :","u":"https://myntr.it/RwblsfP"},{"t":"Jeans :","u":"https://myntr.it/qyHpyaE"}]},
 {"id":"DG135464","t":"Aristocrat Set of 3 Trolley Bags","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/SJZkvZQ","img":"img/DG135464.jpg"},
 {"id":"DG135462","t":"Amazon Now Loot for Delhi/Gurugram","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4ZK7Guw","items":[{"t":"₹9. :","u":"https://bitli.in/4ZK7Guw"},{"t":"₹32 :","p":"₹32","u":"https://bitli.in/kWXwTpA"},{"t":"₹42 :","p":"₹42","u":"https://bitli.in/zeUCB4E"},{"t":"₹58 :","p":"₹58","u":"https://bitli.in/d16kBcy"}],"img":"img/DG135462.jpg"},
-{"id":"DG135461","t":"Offer Deal #135461","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/peC30sn","img":"img/DG135461.jpg"},
 ];
