@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136522","t":"MILTON Aspire 1500 Serving Casserole, 1180ml @199.","c":"Deals","e":"🔥","s":"Amazon","p":"₹199","dt":"Dec 31","l":"https://bitli.in/VmDdGfO","img":"img/DG136522.jpg"},
 {"id":"DG136521","t":"Upto 72% Off : Ducati","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 31","l":"https://myntr.it/76yGfce"},
 {"id":"DG136520","t":"WASHING MACHINES PREMIUM PICKS","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/M9hQajp","items":[{"t":"🏻","u":"https://bitli.in/M9hQajp"},{"t":"🏻","u":"https://bitli.in/5ogkizn"},{"t":"🏻","u":"https://bitli.in/i75lxsl"},{"t":"🏻","u":"https://bitli.in/gJOjCv4"},{"t":"🏻","u":"https://bitli.in/op6aUkr"}],"img":"img/DG136520.jpg"},
 {"id":"DG136519","t":"Amazon GRAB : Upto 70% OFF on KOCHE BLDC Kitchen Chimneys + Bank Offers","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 70% OFF","n":"Amazon GRAB : Upto 70% OFF on KOCHE BLDC Kitchen Chimneys + Bank Offers","dt":"Dec 31","l":"https://bitli.in/3CpZkVQ","items":[{"t":"Aero Ductless BLDC Chimney (60cm)","u":"https://bitli.in/3CpZkVQ"},{"t":"Stark BLDC Chimney (60cm)","u":"https://bitli.in/lu9ho40"},{"t":"Koche Enzo BLDC Chimney (90cm)","u":"https://bitli.in/7xI1C70"}],"img":"img/DG136519.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135450","t":"Fiama Shower Gel Body Wash, 750ml @180.","c":"Beauty","e":"💄","s":"Amazon","p":"₹180","dt":"Dec 27","l":"https://bitli.in/EkrsZXL","img":"img/DG135450.jpg"},
 {"id":"DG135449","t":"Offer Deal #135449","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/sOppQ0k","img":"img/DG135449.jpg"},
 {"id":"DG135447","t":"South Area Available","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/gOSG20g","img":"img/DG135447.jpg"},
-{"id":"DG135443","t":"Pack Of 10 : Orient Electric 12W Surface LED Panel Light","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/94iFsJx","items":[{"t":"Pack Of 10 : Orient Electric 12W Surface LED Panel Light","u":"https://fktr.in/94iFsJx"},{"t":"Pack Of 30 : Orient Electric 9W LED Downlighter","u":"https://fktr.in/GB3xIpy"}],"img":"img/DG135443.jpg"},
 ];
