@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136711","t":"Offer Deal #136711","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/e7xrVx9","img":"img/DG136711.jpg"},
 {"id":"DG136710","t":"Grab @₹211","c":"Deals","e":"🔥","s":"Amazon","p":"₹211","dt":"Jan 1","l":"https://bitli.in/YOljLYd","img":"img/DG136710.jpg"},
 {"id":"DG136709","t":"Amazon Super Value Days [ 1 - 7 Jan ]","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/hgpZiKV","items":[{"t":"Collect Coupon :","u":"https://bitli.in/hgpZiKV"},{"t":"Buy Here :","u":"https://bitli.in/46E1dKz"}],"img":"img/DG136709.jpg"},
 {"id":"DG136708","t":"Puma, Reebok & Adidas Shoes Starts @983.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/KI9DKw1","items":[{"t":"Sports :","u":"https://bitli.in/KI9DKw1"},{"t":"Casual :","u":"https://bitli.in/h9HT5wX"}],"img":"img/DG136708.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135591","t":"PHILIPS StellarBright 12W LED Bulb (Pack Of 2) @131.","c":"Home","e":"🏠","s":"Amazon","p":"₹131","dt":"Dec 28","l":"https://bitli.in/8V9a7E4","img":"img/DG135591.jpg"},
 {"id":"DG135590","t":"Upto 90% Off On House Of Pataudi Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/J1JM32G","items":[{"t":"Women :","u":"https://myntr.it/J1JM32G"},{"t":"Men :","u":"https://myntr.it/TrEnqE2"},{"t":"Men :","u":"https://myntr.it/FWspoqG"}]},
 {"id":"DG135589","t":"Timex Men's Watches at minimum 65% off","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 65% OFF","dt":"Dec 28","l":"https://fktr.in/SVibvWz","img":"img/DG135589.jpg"},
-{"id":"DG135588","t":"Upto 75% Off On MANGO Clothing (Premium Brand)","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 28","l":"https://myntr.it/uGz7miI","items":[{"t":"Women's :","u":"https://myntr.it/uGz7miI"},{"t":"Men's :","u":"https://myntr.it/2InkJrt"},{"t":"Boys :","u":"https://myntr.it/Iv9zSMY"},{"t":"Girls :","u":"https://myntr.it/yKhqx9m"}]},
 ];
