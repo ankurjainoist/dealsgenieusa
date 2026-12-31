@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136524","t":"Offer Deal #136524","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/8NrAhXR","img":"img/DG136524.jpg"},
 {"id":"DG136523","t":"Loot @ 92","c":"Deals","e":"🔥","s":"Amazon","p":"₹92","dt":"Dec 31","l":"https://bitli.in/cqRaLrM","img":"img/DG136523.jpg"},
 {"id":"DG136522","t":"MILTON Aspire 1500 Serving Casserole, 1180ml @199.","c":"Deals","e":"🔥","s":"Amazon","p":"₹199","dt":"Dec 31","l":"https://bitli.in/VmDdGfO","img":"img/DG136522.jpg"},
 {"id":"DG136521","t":"Upto 72% Off : Ducati","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 31","l":"https://myntr.it/76yGfce"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135452","t":"Offer Deal #135452","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/dCdjNl6","img":"img/DG135452.jpg"},
 {"id":"DG135451","t":"Loot 190","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/s4BelEp","img":"img/DG135451.jpg"},
 {"id":"DG135450","t":"Fiama Shower Gel Body Wash, 750ml @180.","c":"Beauty","e":"💄","s":"Amazon","p":"₹180","dt":"Dec 27","l":"https://bitli.in/EkrsZXL","img":"img/DG135450.jpg"},
-{"id":"DG135449","t":"Offer Deal #135449","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/sOppQ0k","img":"img/DG135449.jpg"},
 ];
