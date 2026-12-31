@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136563","t":"Casual Pintex Trousers for Men @257","c":"Deals","e":"🔥","s":"Amazon","p":"₹257","dt":"Dec 31","l":"https://bitli.in/yWt2mZH","img":"img/DG136563.jpg"},
 {"id":"DG136560","t":"Whisper Choice Nights, 40 XXL Pads @237.","c":"Deals","e":"🔥","s":"Amazon","p":"₹237","dt":"Dec 31","l":"https://bitli.in/fWppkox","img":"img/DG136560.jpg"},
 {"id":"DG136558","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/4iLpSmk","img":"img/DG136558.jpg"},
 {"id":"DG136557","t":"Namhya Diabetes Care Tea","c":"Kitchen","e":"🍳","s":"Amazon","d":"5% OFF","n":"Apply 5% off Coupon","dt":"Dec 31","l":"https://bitli.in/bavP48J","img":"img/DG136557.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135485","t":"*Loot* : Premium Car Scratch Removal Wax & Carnauba Wax Ceramic Polish, 400ml @499.","c":"Auto","e":"🚗","s":"Amazon","p":"₹499","n":"*Apply 50% Coupon | Regular Price 1500+*","dt":"Dec 27","l":"https://bitli.in/GUmXVIX","img":"img/DG135485.jpg"},
 {"id":"DG135481","t":"Myntra : Upto 75% Off On MANGO Clothing (Premium Brand).","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 27","l":"https://myntr.it/MXwORDt","items":[{"t":"Women's :","u":"https://myntr.it/MXwORDt"},{"t":"Men's :","u":"https://myntr.it/Yhj2YoK"},{"t":"Boys :","u":"https://myntr.it/v0x840V"},{"t":"Girls :","u":"https://myntr.it/zfwAYVl"}]},
 {"id":"DG135480","t":"Loot : Healthy Mix Dry Fruits 1Kg at 369.","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/1t156dX","img":"img/DG135480.jpg"},
-{"id":"DG135478","t":"Solimo Shot Glass Set Of 6, 30ml @193.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹193","dt":"Dec 27","l":"https://bitli.in/GS7Yy60","img":"img/DG135478.jpg"},
 ];
