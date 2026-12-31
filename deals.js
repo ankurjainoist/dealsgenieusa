@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136367","t":"Myntra New","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/Cj6Ni03","items":[{"t":"Formal @782","p":"₹782","u":"https://myntr.it/Cj6Ni03"},{"t":"Casual @779","p":"₹779","u":"https://myntr.it/MmV0tp8"},{"t":"Casual @727","p":"₹727","u":"https://myntr.it/72Om2d5"}]},
 {"id":"DG136366","t":"Upto 80% Off : Bewakoof Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 31","l":"https://myntr.it/Xoyp80z","items":[{"t":"Men :","u":"https://myntr.it/Xoyp80z"},{"t":"Women :","u":"https://myntr.it/H5ea42b"}]},
 {"id":"DG136365","t":"Saffola Millet Muesli 650g @149","c":"Deals","e":"🔥","s":"Amazon","p":"₹149","dt":"Dec 31","l":"https://bitli.in/mSvFemf","img":"img/DG136365.jpg"},
 {"id":"DG136364","t":"Fast 457","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/Ps6CwnD","img":"img/DG136364.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135309","t":"Offer Deal #135309","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4mh275O","img":"img/DG135309.jpg"},
 {"id":"DG135308","t":"Offer Deal #135308","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/mCURb97","img":"img/DG135308.jpg"},
 {"id":"DG135307","t":"Free ka Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/r63KVMu","img":"img/DG135307.jpg"},
-{"id":"DG135305","t":"57% Off : Head & Shoulders , Anti Dandruff Shampoo 340ml @205.","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 57% OFF","dt":"Dec 27","l":"https://bitli.in/bLQ8lBo","img":"img/DG135305.jpg"},
 ];
