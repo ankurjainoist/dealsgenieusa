@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136428","t":"Lakmé Crush Nailart U4 6ml @142","c":"Deals","e":"🔥","s":"Amazon","p":"₹142","dt":"Dec 31","l":"https://bitli.in/kD1vzio","img":"img/DG136428.jpg"},
 {"id":"DG136426","t":"RR Signature Exhaust Fan @549.","c":"Home","e":"🏠","s":"Amazon","p":"₹549","dt":"Dec 31","l":"https://bitli.in/hm2Scer","img":"img/DG136426.jpg"},
 {"id":"DG136425","t":"9999","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/XDHqy16","img":"img/DG136425.jpg"},
 {"id":"DG136421","t":"Myntra : Roadster Sweaters Start @262","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/bGJmyeg","items":[{"t":"Men :","u":"https://myntr.it/bGJmyeg"},{"t":"Women :","u":"https://myntr.it/j1mWNoh"},{"t":"Men :","u":"https://myntr.it/UtE7id8"},{"t":"Women :","u":"https://myntr.it/if8d7BS"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135363","t":"MOTOROLA 220 W Bluetooth Soundbar","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/M2OQ1zi","img":"img/DG135363.jpg"},
 {"id":"DG135362","t":"63% Off : Livon Hyaluron Shampoo 1 Ltr @449","c":"Beauty","e":"💄","s":"Amazon","p":"₹449","m":"₹1,214","d":"Up to 63% OFF","dt":"Dec 27","l":"https://bitli.in/9V5i0VX","img":"img/DG135362.jpg"},
 {"id":"DG135361","t":"Offer Deal #135361","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/Qne6H6B","items":[{"t":"357","u":"https://bitli.in/Qne6H6B"},{"t":"204","u":"https://bitli.in/mEheomE"}],"img":"img/DG135361.jpg"},
-{"id":"DG135360","t":"Upto 82% off : LAVIE Bags","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 82% OFF","dt":"Dec 27","l":"https://fktr.in/G60ZQVn","img":"img/DG135360.jpg"},
 ];
