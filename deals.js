@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136586","t":"Loot 1300","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/csM7GQT","img":"img/DG136586.jpg"},
 {"id":"DG136585","t":"Offer Deal #136585","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/1S1ih5x","items":[{"t":"322","u":"https://bitli.in/1S1ih5x"},{"t":"262","u":"https://bitli.in/PfDK9qM"},{"t":"240","u":"https://bitli.in/r4jaxT6"},{"t":"175","u":"https://bitli.in/8tz7kQ2"}],"img":"img/DG136585.jpg"},
 {"id":"DG136584","t":"Offer Deal #136584","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/jfUyJaV","img":"img/DG136584.jpg"},
 {"id":"DG136583","t":"Offer Deal #136583","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/k9tLk4p","img":"img/DG136583.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135510","t":"Sunprotek Sunscreen Gel SPF 50 PA++++","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/Z30SFvu","img":"img/DG135510.jpg"},
 {"id":"DG135509","t":"Omega 3 Fish Oil Capsules","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/qEE5UDv","img":"img/DG135509.jpg"},
 {"id":"DG135508","t":"Offer Deal #135508","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/NWLUDma","img":"img/DG135508.jpg"},
-{"id":"DG135506","t":"Offer Deal #135506","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/3F5rji3","img":"img/DG135506.jpg"},
 ];
