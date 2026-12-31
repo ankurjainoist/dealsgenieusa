@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136512","t":"Loot Back : Apply ₹500 Off Coupon.","c":"Deals","e":"🔥","s":"Amazon","n":"Loot Back : Apply ₹500 Off Coupon. https://bitli.in/LoUp2Um","dt":"Dec 31","l":"https://bitli.in/LoUp2Um","items":[{"t":"Loot Back : Apply ₹500 Off Coupon.","p":"₹500","u":"https://bitli.in/LoUp2Um"},{"t":"Apply ₹1000 Off Coupon :","p":"₹1,000","u":"https://bitli.in/0FR96a5"}],"img":"img/DG136512.jpg"},
 {"id":"DG136511","t":"Studds THUNDER D6 Motorbike Helmet","c":"Auto","e":"🚗","s":"Flipkart","dt":"Dec 31","l":"https://fktr.in/OrYXPz9","img":"img/DG136511.jpg"},
 {"id":"DG136510","t":"Livon Hyaluron Shampoo 1L @297","c":"Beauty","e":"💄","s":"Amazon","p":"₹297","m":"₹450","d":"34% OFF","n":"Apply 34% off coupon : https://bitli.in/5d0oEiF","dt":"Dec 31","l":"https://bitli.in/5d0oEiF","img":"img/DG136510.jpg"},
 {"id":"DG136509","t":"Apply ₹333 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹333","n":"Apply ₹333 Off Coupon","dt":"Dec 31","l":"https://bitli.in/X9HKVaw","img":"img/DG136509.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135435","t":"8440","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/FLJy1pL","img":"img/DG135435.jpg"},
 {"id":"DG135434","t":"Offer Deal #135434","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/e3203pV","img":"img/DG135434.jpg"},
 {"id":"DG135433","t":"Offer Deal #135433","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/ZNXg0kn","img":"img/DG135433.jpg"},
-{"id":"DG135432","t":"DigiHaat Loot: By Naked Fact Oud Unisex Body Wash @ ₹229","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 27","l":"https://bitli.in/F4o6Che","items":[{"t":"DigiHaat Loot: By Naked Fact Oud Unisex Body Wash @ ₹229","p":"₹229","u":"https://bitli.in/F4o6Che"},{"t":"Bhoj Masale Turmeric, Dhania Jeera & Kashmiri Laal Mirch Combo 600g @ ₹299","p":"₹299","u":"https://bitli.in/jFxQEvW"},{"t":"Portronics Printlink 5 - USB A to USB B Printer Cable 5M @ ₹162","p":"₹162","u":"https://bitli.in/e5M261x"},{"t":"Globus Naturals Saffron & Sandalwood Soap 100g (Pack of 3) @ ₹215","p":"₹215","u":"https://bitli.in/4kuepJZ"}],"img":"img/DG135432.jpg"},
 ];
