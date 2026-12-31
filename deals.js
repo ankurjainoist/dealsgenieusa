@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136520","t":"WASHING MACHINES PREMIUM PICKS","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/M9hQajp","items":[{"t":"🏻","u":"https://bitli.in/M9hQajp"},{"t":"🏻","u":"https://bitli.in/5ogkizn"},{"t":"🏻","u":"https://bitli.in/i75lxsl"},{"t":"🏻","u":"https://bitli.in/gJOjCv4"},{"t":"🏻","u":"https://bitli.in/op6aUkr"}],"img":"img/DG136520.jpg"},
 {"id":"DG136519","t":"Amazon GRAB : Upto 70% OFF on KOCHE BLDC Kitchen Chimneys + Bank Offers","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 70% OFF","n":"Amazon GRAB : Upto 70% OFF on KOCHE BLDC Kitchen Chimneys + Bank Offers","dt":"Dec 31","l":"https://bitli.in/3CpZkVQ","items":[{"t":"Aero Ductless BLDC Chimney (60cm)","u":"https://bitli.in/3CpZkVQ"},{"t":"Stark BLDC Chimney (60cm)","u":"https://bitli.in/lu9ho40"},{"t":"Koche Enzo BLDC Chimney (90cm)","u":"https://bitli.in/7xI1C70"}],"img":"img/DG136519.jpg"},
 {"id":"DG136518","t":"Polycab Elanza Dlx 4-Star, 15 litre, 2KW Electric Storage Geyser at ₹7119","c":"Deals","e":"🔥","s":"Amazon","p":"₹7,119","dt":"Dec 31","l":"https://bitli.in/oMaJe08","img":"img/DG136518.jpg"},
 {"id":"DG136517","t":"Lotto Hoopstar OG Leather Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 31","l":"https://myntr.it/PqcZLR6","items":[{"t":"Lotto Hoopstar OG Leather Sneaker","u":"https://myntr.it/PqcZLR6"},{"t":"View Offer","u":"https://myntr.it/zzbMgfK"},{"t":"View Offer","u":"https://myntr.it/FLKmPQo"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135447","t":"South Area Available","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/gOSG20g","img":"img/DG135447.jpg"},
 {"id":"DG135443","t":"Pack Of 10 : Orient Electric 12W Surface LED Panel Light","c":"Home","e":"🏠","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/94iFsJx","items":[{"t":"Pack Of 10 : Orient Electric 12W Surface LED Panel Light","u":"https://fktr.in/94iFsJx"},{"t":"Pack Of 30 : Orient Electric 9W LED Downlighter","u":"https://fktr.in/GB3xIpy"}],"img":"img/DG135443.jpg"},
 {"id":"DG135442","t":"KAMILIANT by American Tourister Selva|Trolley Bag Set of 2 (56+69 cms)","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/fQ50DrN","img":"img/DG135442.jpg"},
-{"id":"DG135441","t":"99 Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4duNQKy","img":"img/DG135441.jpg"},
 ];
