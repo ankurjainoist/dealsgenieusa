@@ -74,7 +74,7 @@ html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden;backgr
 .reg-badge{font-size:.62rem;font-weight:900;padding:2px 7px;border-radius:99px;text-transform:uppercase}
 .reg-tab.on .reg-badge,.reg-tab.course-tab.on .reg-badge{background:var(--yellow);color:#172337}
 .reg-tab:not(.on) .reg-badge{background:var(--deal-bg);color:var(--deal-ink)}
-
+<button id="tabAI" class="reg-tab" type="button">🤖 AI Hub <span class="reg-badge" id="aiBadge">New</span></button>
 /* USA Coming Soon Panel */
 .usa-box{
   display:none;background:var(--surface);border:1.5px dashed var(--blue);border-radius:14px;
@@ -402,6 +402,8 @@ window.addEventListener('load', () => {
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 <script>document.write('<script src="deals.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
+<script>document.write('<script src="courses.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
+<script>document.write('<script src="ai.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
 <script>
 const RAW = window.DEALS || [];
 const D = (function(){
