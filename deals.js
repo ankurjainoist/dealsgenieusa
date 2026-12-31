@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136496","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/0vcHMYl","img":"img/DG136496.jpg"},
 {"id":"DG136494","t":"Upto 81% Off On Milton Products.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 81% OFF","dt":"Dec 31","l":"https://bitli.in/F6by4gc","items":[{"t":"Upto 81% Off On Milton Products.","u":"https://bitli.in/F6by4gc"},{"t":"View Offer","u":"https://bitli.in/77fsCr4"}],"img":"img/DG136494.jpg"},
 {"id":"DG136492","t":"Milton Water Jug 1900 ml @119.","c":"Deals","e":"🔥","s":"Amazon","p":"₹119","dt":"Dec 31","l":"https://bitli.in/kwkugIi","img":"img/DG136492.jpg"},
 {"id":"DG136491","t":"Bajaj Plastic GX 8 750 DLX 750W Mixer","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/R8ily3v","img":"img/DG136491.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135418","t":"CELLO All in One Glass Lunch Box @634*","c":"Kitchen","e":"🍳","s":"Amazon","d":"25% OFF","cp":"MILTON","n":"Apply Coupon: MILTON","dt":"Dec 27","l":"https://bitli.in/27H0Jqi","items":[{"t":"Apply 25% Off Coupon :","u":"https://bitli.in/27H0Jqi"},{"t":"MILTON Air Tight Modular Plastic Container, Set Of 4 @406.","p":"₹406","u":"https://bitli.in/44pIBFJ"}],"img":"img/DG135418.jpg"},
 {"id":"DG135417","t":"MILTON Insulated Tiffin Bag for Office @174.","c":"Fashion","e":"👗","s":"Amazon","p":"₹174","dt":"Dec 27","l":"https://bitli.in/Xw13vvp","img":"img/DG135417.jpg"},
 {"id":"DG135415","t":"Upto 84% Off On Beardo Perfume","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 84% OFF","dt":"Dec 27","l":"https://bitli.in/RZI1IN3","items":[{"t":"Upto 84% Off On Beardo Perfume","u":"https://bitli.in/RZI1IN3"},{"t":"View Offer","u":"https://myntr.it/k0B8Sb6"}],"img":"img/DG135415.jpg"},
-{"id":"DG135414","t":"Kids Clothing from @188","c":"Fashion","e":"👗","s":"Myntra","p":"₹188","dt":"Dec 27","l":"https://myntr.it/Si47a9P"},
 ];
