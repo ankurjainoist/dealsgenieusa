@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136574","t":"7390","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/UaP9nTW","img":"img/DG136574.jpg"},
 {"id":"DG136571","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/U8zZR6i","img":"img/DG136571.jpg"},
 {"id":"DG136570","t":"Multivitamin supplements","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/Vuucedr","img":"img/DG136570.jpg"},
 {"id":"DG136569","t":"Bigmuscles Nutrition Gold Whey Protein - Rich Chocolate, 1 Kg .","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/Vv8UBKw","img":"img/DG136569.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135496","t":"Olay Regenerist Micosculpting Night Cream Hydrated Plump Bouncy Hyaluronic @849","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/E9PXO5s","items":[{"t":"Olay Regenerist Micosculpting Night Cream Hydrated Plump Bouncy Hyaluronic @849","p":"₹849","u":"https://bitli.in/E9PXO5s"},{"t":"Jack & Jones Men Cotton Regular Fit T-Shirt @560","p":"₹560","u":"https://bitli.in/5F9HwuF"},{"t":"Red Tape Men Collared T-Shirt @464","p":"₹464","u":"https://bitli.in/RDryidb"}],"img":"img/DG135496.jpg"},
 {"id":"DG135495","t":"Maplin Boat Touch 1100 CMH 60 cm Auto Clean Chimney (Wall Mounted, Black)","c":"Deals","e":"🔥","s":"Flipkart","p":"₹5,189","m":"₹30,524","d":"Up to 83% OFF","dt":"Dec 27","l":"https://fktr.in/pahjHDW","img":"img/DG135495.jpg"},
 {"id":"DG135494","t":"SUGAR POP Vitamin C & Aloe Vera Body Wash 250ml @99","c":"Beauty","e":"💄","s":"Amazon","p":"₹99","dt":"Dec 27","l":"https://bitli.in/VbH2T1t","img":"img/DG135494.jpg"},
-{"id":"DG135493","t":"Pexpo Steel Bottle - 1L at ₹238","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹238","dt":"Dec 27","l":"https://bitli.in/Kic6MPx","img":"img/DG135493.jpg"},
 ];
