@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136731","t":"Offer Deal #136731","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/tBEgJww","img":"img/DG136731.jpg"},
 {"id":"DG136730","t":"Dr. Vaidya's Apple Cider Vinegar","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/i5j1Ep1","img":"img/DG136730.jpg"},
 {"id":"DG136729","t":"Loot @ 310","c":"Deals","e":"🔥","s":"Amazon","p":"₹310","dt":"Jan 1","l":"https://bitli.in/CoQ1Y2J","img":"img/DG136729.jpg"},
 {"id":"DG136727","t":"77% Off - Kent Air Fryer, 4L At Rs.2,499","c":"Kitchen","e":"🍳","s":"Flipkart","p":"₹2,499","m":"₹10,865","d":"Up to 77% OFF","dt":"Jan 1","l":"https://fktr.in/RfB2Zq6","img":"img/DG136727.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135611","t":"Offer Deal #135611","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/jTC1z3h","img":"img/DG135611.jpg"},
 {"id":"DG135610","t":"Offer Deal #135610","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gmyK4qX","img":"img/DG135610.jpg"},
 {"id":"DG135609","t":"Apply ₹1283 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,283","n":"Apply ₹1283 Off Coupon","dt":"Dec 28","l":"https://bitli.in/o1G6pa1","img":"img/DG135609.jpg"},
-{"id":"DG135607","t":"Upto 75% Off On Puma Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 75% OFF","dt":"Dec 28","l":"https://ajiio.in/hofWmg9","items":[{"t":"Men's :","u":"https://ajiio.in/hofWmg9"},{"t":"Women's :","u":"https://ajiio.in/HxY8F3X"}],"img":"img/DG135607.jpg"},
 ];
