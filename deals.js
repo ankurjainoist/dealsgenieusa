@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136705","t":"Upto 66% Off On Timex Watches.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 66% OFF","dt":"Jan 1","l":"https://bitli.in/Wkduc1T","items":[{"t":"Women:","u":"https://bitli.in/Wkduc1T"},{"t":"Men's :","u":"https://bitli.in/QAl7344"}],"img":"img/DG136705.jpg"},
 {"id":"DG136703","t":"Min 80% Off Bewakoof Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 80% OFF","dt":"Jan 1","l":"https://bitli.in/3LEPbvr","img":"img/DG136703.jpg"},
 {"id":"DG136702","t":"Foldable Step Ladder - 3 Steps @ 1009","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,009","dt":"Jan 1","l":"https://bitli.in/NfKxeap","img":"img/DG136702.jpg"},
 {"id":"DG136698","t":"Dabur Anmol Gold Pure Coconut Oil, 550ml ₹255.","c":"Grocery","e":"🛒","s":"Amazon","p":"₹255","dt":"Jan 1","l":"https://bitli.in/5wwM126","img":"img/DG136698.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135585","t":"Kwality Choco Flakes 1.2 Kg @255","c":"Deals","e":"🔥","s":"Amazon","p":"₹255","dt":"Dec 28","l":"https://bitli.in/C29sYZ9","img":"img/DG135585.jpg"},
 {"id":"DG135583","t":"Myntra : Upto 90% Off On House Of Pataudi Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/GdWuztx","items":[{"t":"Women :","u":"https://myntr.it/GdWuztx"},{"t":"Men :","u":"https://myntr.it/PmG8b7K"},{"t":"Women :","u":"https://myntr.it/cWvTyP8"},{"t":"Men :","u":"https://myntr.it/NIJbgrD"}]},
 {"id":"DG135582","t":"Head & Shoulders 7 in1 Benefits Anti-dandruff Shampoo - 72ml @37","c":"Beauty","e":"💄","s":"Myntra","p":"₹7","dt":"Dec 28","l":"https://myntr.it/GUd0G4o"},
-{"id":"DG135581","t":"MasterChef 1200 Watts Mixer Grinder, 3 Jars, Blue","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Ft9Wojz","items":[{"t":"MasterChef 1200 Watts Mixer Grinder, 3 Jars, Blue","u":"https://bitli.in/Ft9Wojz"},{"t":"119","u":"https://bitli.in/HIvB8Il"}],"img":"img/DG135581.jpg"},
 ];
