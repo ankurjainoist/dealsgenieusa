@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136402","t":"King Size Bed Without Storage @10,999*","c":"Deals","e":"🔥","s":"Amazon","p":"₹10,999","n":"Apply 4000₹ Off Coupon : https://bitli.in/Ozs9zy6","dt":"Dec 31","l":"https://bitli.in/Ozs9zy6","img":"img/DG136402.jpg"},
 {"id":"DG136401","t":"Fast 299","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/25uu2DB","img":"img/DG136401.jpg"},
 {"id":"DG136400","t":"Myntra : Up to 65% Off On Adidas Shoes.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 65% OFF","dt":"Dec 31","l":"https://myntr.it/hUiv69O","items":[{"t":"Men's :","u":"https://myntr.it/hUiv69O"},{"t":"Women's :","u":"https://myntr.it/cAOoqOc"}]},
 {"id":"DG136399","t":"Upto 80% Off On Bewakoof Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 31","l":"https://myntr.it/rj5hbm1","items":[{"t":"Men :","u":"https://myntr.it/rj5hbm1"},{"t":"Women :","u":"https://myntr.it/yMdc3PH"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135345","t":"120g (Pack of 2","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/uGFv4P5","img":"img/DG135345.jpg"},
 {"id":"DG135343","t":"Offer Deal #135343","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/tIKOmFg","img":"img/DG135343.jpg"},
 {"id":"DG135342","t":"Offer Deal #135342","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/6fN35MR","img":"img/DG135342.jpg"},
-{"id":"DG135341","t":"Upto 63% off : Paragon Footwear","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 63% OFF","dt":"Dec 27","l":"https://myntr.it/TEVcupy"},
 ];
