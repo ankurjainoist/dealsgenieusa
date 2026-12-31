@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136585","t":"Offer Deal #136585","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/1S1ih5x","items":[{"t":"322","u":"https://bitli.in/1S1ih5x"},{"t":"262","u":"https://bitli.in/PfDK9qM"},{"t":"240","u":"https://bitli.in/r4jaxT6"},{"t":"175","u":"https://bitli.in/8tz7kQ2"}],"img":"img/DG136585.jpg"},
 {"id":"DG136584","t":"Offer Deal #136584","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/jfUyJaV","img":"img/DG136584.jpg"},
 {"id":"DG136583","t":"Offer Deal #136583","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/k9tLk4p","img":"img/DG136583.jpg"},
 {"id":"DG136582","t":"Offer Deal #136582","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/89zx48v","img":"img/DG136582.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135509","t":"Omega 3 Fish Oil Capsules","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/qEE5UDv","img":"img/DG135509.jpg"},
 {"id":"DG135508","t":"Offer Deal #135508","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/NWLUDma","img":"img/DG135508.jpg"},
 {"id":"DG135506","t":"Offer Deal #135506","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/3F5rji3","img":"img/DG135506.jpg"},
-{"id":"DG135504","t":"Lenovo V15 Intel Core i5 13th Gen (8GB RAM/512GB — 8GB RAM | 512GB SSD Laptop at ₹71,299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹71,299","dt":"Dec 27","l":"https://bitli.in/8glBHTx","img":"img/DG135504.jpg"},
 ];
