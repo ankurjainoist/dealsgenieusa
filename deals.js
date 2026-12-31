@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136578","t":"Dressberry Women Analogue Watch @497","c":"Electronics","e":"🔌","s":"Myntra","p":"₹497","dt":"Dec 31","l":"https://myntr.it/iSttGqd"},
 {"id":"DG136577","t":"Offer Deal #136577","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/TqdqBmN","img":"img/DG136577.jpg"},
 {"id":"DG136576","t":"Offer Deal #136576","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/0kVpB09","img":"img/DG136576.jpg"},
 {"id":"DG136575","t":"Loot @138","c":"Deals","e":"🔥","s":"Amazon","p":"₹138","dt":"Dec 31","l":"https://bitli.in/aGjs72K","img":"img/DG136575.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135500","t":"UPTO 75% OFF on Being Human Men's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 27","l":"https://myntr.it/JoybBHJ"},
 {"id":"DG135499","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹450","dt":"Dec 27","l":"https://myntr.it/fRqA72W"},
 {"id":"DG135498","t":"78% Off : Samsung Original 25W USB Type-C Travel Adaptor @375","c":"Electronics","e":"🔌","s":"Amazon","p":"₹375","m":"₹1,705","d":"Up to 78% OFF","dt":"Dec 27","l":"https://bitli.in/VKry9qi","img":"img/DG135498.jpg"},
-{"id":"DG135497","t":"Offer Deal #135497","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/w8EdYfk","img":"img/DG135497.jpg"},
 ];
