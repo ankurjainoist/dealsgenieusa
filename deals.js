@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136526","t":"Saregama Carvaan Hindi","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/bwCXkFH","img":"img/DG136526.jpg"},
 {"id":"DG136524","t":"Offer Deal #136524","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/8NrAhXR","img":"img/DG136524.jpg"},
 {"id":"DG136523","t":"Loot @ 92","c":"Deals","e":"🔥","s":"Amazon","p":"₹92","dt":"Dec 31","l":"https://bitli.in/cqRaLrM","img":"img/DG136523.jpg"},
 {"id":"DG136522","t":"MILTON Aspire 1500 Serving Casserole, 1180ml @199.","c":"Deals","e":"🔥","s":"Amazon","p":"₹199","dt":"Dec 31","l":"https://bitli.in/VmDdGfO","img":"img/DG136522.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135453","t":"Sandwich Maker @749","c":"Deals","e":"🔥","s":"Flipkart","p":"₹749","dt":"Dec 27","l":"https://fktr.in/lksn5a3","img":"img/DG135453.jpg"},
 {"id":"DG135452","t":"Offer Deal #135452","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/dCdjNl6","img":"img/DG135452.jpg"},
 {"id":"DG135451","t":"Loot 190","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/s4BelEp","img":"img/DG135451.jpg"},
-{"id":"DG135450","t":"Fiama Shower Gel Body Wash, 750ml @180.","c":"Beauty","e":"💄","s":"Amazon","p":"₹180","dt":"Dec 27","l":"https://bitli.in/EkrsZXL","img":"img/DG135450.jpg"},
 ];
