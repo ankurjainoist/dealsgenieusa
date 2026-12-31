@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136677","t":"Offer Deal #136677","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/RJ02F2P","img":"img/DG136677.jpg"},
 {"id":"DG136676","t":"Loot @ ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Jan 1","l":"https://bitli.in/L7Jw3Lj","img":"img/DG136676.jpg"},
 {"id":"DG136675","t":"Offer Deal #136675","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/Ky85a8n","img":"img/DG136675.jpg"},
 {"id":"DG136667","t":"79% Off - Lee Cooper Analog Watch for Men At Rs.5,219","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹5,219","m":"₹24,852","d":"Up to 79% OFF","dt":"Jan 1","l":"https://fktr.in/yMhF9qe","img":"img/DG136667.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135572","t":"Apply ₹475 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹475","n":"Apply ₹475 Off Coupon","dt":"Dec 28","l":"https://bitli.in/4TBKig7","img":"img/DG135572.jpg"},
 {"id":"DG135571","t":"Offer Deal #135571","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/60v0xv6","img":"img/DG135571.jpg"},
 {"id":"DG135569","t":"Offer Deal #135569","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/l9JBP1N","img":"img/DG135569.jpg"},
-{"id":"DG135566","t":"GRAB ₹104","c":"Deals","e":"🔥","s":"Amazon","p":"₹104","dt":"Dec 28","l":"https://bitli.in/1kVJJoa","img":"img/DG135566.jpg"},
 ];
