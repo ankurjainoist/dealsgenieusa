@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136595","t":"Offer Deal #136595","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/krBRcce","img":"img/DG136595.jpg"},
 {"id":"DG136594","t":"Loot 875","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/oluzHea","img":"img/DG136594.jpg"},
 {"id":"DG136593","t":"Offer Deal #136593","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/0PkzrwG","img":"img/DG136593.jpg"},
 {"id":"DG136592","t":"Offer Deal #136592","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/X0aTUD6","img":"img/DG136592.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135523","t":"Dabur Handwash 1500ml @106.","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Dec 28","l":"https://bitli.in/5s5ubFc","img":"img/DG135523.jpg"},
 {"id":"DG135518","t":"Flat 75% Off On Skechers Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 28","l":"https://myntr.it/fcy0AKX"},
 {"id":"DG135517","t":"Upto 84% Off : Beardo Perfume","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 84% OFF","dt":"Dec 28","l":"https://myntr.it/9C6P9Hu"},
-{"id":"DG135516","t":"Apply ₹2500 Off Coupon","c":"Deals","e":"🔥","s":"Flipkart","p":"₹2,500","n":"Apply ₹2500 Off Coupon","dt":"Dec 27","l":"https://fktr.in/3VkiEOV","img":"img/DG135516.jpg"},
 ];
