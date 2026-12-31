@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136600","t":"Offer Deal #136600","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/gmB7qmN","items":[{"t":"138","u":"https://bitli.in/gmB7qmN"},{"t":"133","u":"https://bitli.in/9XGs0c9"},{"t":"123","u":"https://bitli.in/B81xdeM"}],"img":"img/DG136600.jpg"},
 {"id":"DG136599","t":"Offer Deal #136599","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/kTpOgO1","items":[{"t":"138","u":"https://bitli.in/kTpOgO1"},{"t":"133","u":"https://bitli.in/nZ0Y1lT"},{"t":"123","u":"https://bitli.in/Fux8oq6"}],"img":"img/DG136599.jpg"},
 {"id":"DG136598","t":"Offer Deal #136598","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/sfKt3t8","items":[{"t":"322","u":"https://bitli.in/sfKt3t8"},{"t":"262","u":"https://bitli.in/udRG4e3"},{"t":"240","u":"https://bitli.in/rynqd6q"},{"t":"175","u":"https://bitli.in/l1ycabg"}],"img":"img/DG136598.jpg"},
 {"id":"DG136596","t":"AGARO Knife Set at ₹299","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹299","dt":"Dec 31","l":"https://bitli.in/m5uRHkC","img":"img/DG136596.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135528","t":"Calvin Klein EDT for Men, 100 ml","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/zx8gdVE"},
 {"id":"DG135527","t":"Highlander Black Shirt @314","c":"Fashion","e":"👗","s":"Myntra","p":"₹314","dt":"Dec 28","l":"https://myntr.it/3b5nZv3"},
 {"id":"DG135526","t":"Upto 85% off : Klotthe King Bedsheet","c":"Home","e":"🏠","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/FQI0xs8"},
-{"id":"DG135524","t":"Nasher Miles Large Trolley Bag","c":"Fashion","e":"👗","s":"Myntra","cp":"SAVE2TRAVEL","n":"Apply Coupon: SAVE2TRAVEL","dt":"Dec 28","l":"https://myntr.it/Okq92c1","items":[{"t":"Blue","u":"https://myntr.it/Okq92c1"},{"t":"Red","u":"https://myntr.it/enk1EyN"},{"t":"Yellow","u":"https://myntr.it/0fGdwp4"},{"t":"Pink","u":"https://myntr.it/5L0q49g"}]},
 ];
