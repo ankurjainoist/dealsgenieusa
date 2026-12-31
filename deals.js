@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136388","t":"Upto 81% Off On RARE RABBIT Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 81% OFF","dt":"Dec 31","l":"https://bitli.in/dGrF7Yi","img":"img/DG136388.jpg"},
 {"id":"DG136386","t":"Cello 5L Water Jug @339","c":"Deals","e":"🔥","s":"Flipkart","p":"₹339","dt":"Dec 31","l":"https://fktr.in/ccFqnB3","img":"img/DG136386.jpg"},
 {"id":"DG136385","t":"Cello Nexon Insulated Flask 550ml @409.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹409","dt":"Dec 31","l":"https://bitli.in/ccBiB05","img":"img/DG136385.jpg"},
 {"id":"DG136384","t":"Upto 55% Off On Milton Water Bottle","c":"Kitchen","e":"🍳","s":"Myntra","d":"Up to 55% OFF","dt":"Dec 31","l":"https://myntr.it/vrjIyxI"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135334","t":"Safari Genius Alley Cabin Trolley Bag","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/EGd2Pap","img":"img/DG135334.jpg"},
 {"id":"DG135332","t":"Myntra : Upto 90% Off : Tokyo Talkies Women Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/sVymWBn"},
 {"id":"DG135331","t":"Nivea Luminous Even Glow Oil Free Face Wash - 50 ml @66","c":"Beauty","e":"💄","s":"Myntra","p":"₹66","dt":"Dec 27","l":"https://myntr.it/HKunwex"},
-{"id":"DG135330","t":"Tata Coffee Gold Original, 50g Jar @145","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹145","dt":"Dec 27","l":"https://bitli.in/jHmgmE4","img":"img/DG135330.jpg"},
 ];
