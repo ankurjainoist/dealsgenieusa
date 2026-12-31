@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136571","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/U8zZR6i","img":"img/DG136571.jpg"},
 {"id":"DG136570","t":"Multivitamin supplements","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/Vuucedr","img":"img/DG136570.jpg"},
 {"id":"DG136569","t":"Bigmuscles Nutrition Gold Whey Protein - Rich Chocolate, 1 Kg .","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/Vv8UBKw","img":"img/DG136569.jpg"},
 {"id":"DG136567","t":"Coupon Loot Back : Apply ₹500 Off Coupon.","c":"Deals","e":"🔥","s":"Amazon","n":"Coupon Loot Back : Apply ₹500 Off Coupon. https://bitli.in/2nUb96x","dt":"Dec 31","l":"https://bitli.in/2nUb96x","items":[{"t":"Coupon Loot Back : Apply ₹500 Off Coupon.","p":"₹500","u":"https://bitli.in/2nUb96x"},{"t":"Apply ₹1000 Off Coupon :","p":"₹1,000","u":"https://bitli.in/8raDTzJ"}],"img":"img/DG136567.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135495","t":"Maplin Boat Touch 1100 CMH 60 cm Auto Clean Chimney (Wall Mounted, Black)","c":"Deals","e":"🔥","s":"Flipkart","p":"₹5,189","m":"₹30,524","d":"Up to 83% OFF","dt":"Dec 27","l":"https://fktr.in/pahjHDW","img":"img/DG135495.jpg"},
 {"id":"DG135494","t":"SUGAR POP Vitamin C & Aloe Vera Body Wash 250ml @99","c":"Beauty","e":"💄","s":"Amazon","p":"₹99","dt":"Dec 27","l":"https://bitli.in/VbH2T1t","img":"img/DG135494.jpg"},
 {"id":"DG135493","t":"Pexpo Steel Bottle - 1L at ₹238","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹238","dt":"Dec 27","l":"https://bitli.in/Kic6MPx","img":"img/DG135493.jpg"},
-{"id":"DG135491","t":"Vector Clothing Upto 85% Off","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 85% OFF","dt":"Dec 27","l":"https://bitli.in/9hB0vlC","img":"img/DG135491.jpg"},
 ];
