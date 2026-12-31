@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136667","t":"79% Off - Lee Cooper Analog Watch for Men At Rs.5,219","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹5,219","m":"₹24,852","d":"Up to 79% OFF","dt":"Jan 1","l":"https://fktr.in/yMhF9qe","img":"img/DG136667.jpg"},
 {"id":"DG136665","t":"Loot @₹199","c":"Deals","e":"🔥","s":"Amazon","p":"₹199","dt":"Jan 1","l":"https://bitli.in/91ASF3U","img":"img/DG136665.jpg"},
 {"id":"DG136661","t":"Upto 84% Off On GEAR Backpacks.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 84% OFF","dt":"Jan 1","l":"https://bitli.in/06Fhhnm","img":"img/DG136661.jpg"},
 {"id":"DG136659","t":"Myntra : Flat 70-80% Off On Mufti Men's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Jan 1","l":"https://myntr.it/SNs266l","items":[{"t":"Sweatshirts :","u":"https://myntr.it/SNs266l"},{"t":"Sweaters :","u":"https://myntr.it/C4f5ur4"},{"t":"Jackets :","u":"https://myntr.it/zjXlvmD"},{"t":"Shirts :","u":"https://myntr.it/shCyfbN"},{"t":"Tshirts :","u":"https://myntr.it/4G0ower"},{"t":"Jeans :","u":"https://myntr.it/dX7xPGc"},{"t":"Trousers :","u":"https://myntr.it/gB07zf5"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135566","t":"GRAB ₹104","c":"Deals","e":"🔥","s":"Amazon","p":"₹104","dt":"Dec 28","l":"https://bitli.in/1kVJJoa","img":"img/DG135566.jpg"},
 {"id":"DG135565","t":"3,281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Q5rNtY7","img":"img/DG135565.jpg"},
 {"id":"DG135563","t":"Myntra : Upto 85% Off : Van Heusen Women's Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/L29ft3i"},
-{"id":"DG135561","t":"Myntra Loot : Upto 85% Off On Van Heusen Womens Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/Khmu4d7"},
 ];
