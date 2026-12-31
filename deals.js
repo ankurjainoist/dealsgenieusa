@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136359","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/39lLkGK","img":"img/DG136359.jpg"},
 {"id":"DG136357","t":"Tata 1mg Triple Strength Omega 3 Fish Oil","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/yQSap1P","img":"img/DG136357.jpg"},
 {"id":"DG136355","t":"Offer Deal #136355","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/94yyM67","img":"img/DG136355.jpg"},
 {"id":"DG136354","t":"Wellcore Pure Micronised Creatine @549","c":"Health","e":"💊","s":"Amazon","p":"₹549","dt":"Dec 31","l":"https://bitli.in/6EKyVm8","img":"img/DG136354.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135298","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/x3zS3P5"},
 {"id":"DG135297","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/pprbBbn"},
 {"id":"DG135296","t":"62% Off : Bajaj Almond Drops, 100ml @136.","c":"Deals","e":"🔥","s":"Amazon","p":"₹136","m":"₹358","d":"Up to 62% OFF","dt":"Dec 27","l":"https://bitli.in/WU8wNrz","img":"img/DG135296.jpg"},
-{"id":"DG135295","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 27","l":"https://myntr.it/A75iHgo"},
 ];
