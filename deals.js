@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136364","t":"Fast 457","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/Ps6CwnD","img":"img/DG136364.jpg"},
 {"id":"DG136363","t":"Big Loot 400","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/V71rLA7","img":"img/DG136363.jpg"},
 {"id":"DG136362","t":"Big Loot 400","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/G7mXLjp","img":"img/DG136362.jpg"},
 {"id":"DG136361","t":"1591","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/U1pQ21w","img":"img/DG136361.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135305","t":"57% Off : Head & Shoulders , Anti Dandruff Shampoo 340ml @205.","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 57% OFF","dt":"Dec 27","l":"https://bitli.in/bLQ8lBo","img":"img/DG135305.jpg"},
 {"id":"DG135304","t":"82% Off : Humsafaar Wireless Neckband, 100H Playtime, Bluetooth 5.3, Type-c @442","c":"Electronics","e":"🔌","s":"Amazon","p":"₹442","m":"₹2,456","d":"Up to 82% OFF","dt":"Dec 27","l":"https://bitli.in/Og2iNyp","img":"img/DG135304.jpg"},
 {"id":"DG135303","t":"L'oreal Paris Excellence Creme Hair Color, 4 Natural (72ml) @422","c":"Deals","e":"🔥","s":"Amazon","p":"₹422","dt":"Dec 27","l":"https://bitli.in/GT10ojv","img":"img/DG135303.jpg"},
-{"id":"DG135302","t":"boAt FlexiCharge 401 Cable with 4-in-1 Cable @299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹299","dt":"Dec 27","l":"https://bitli.in/9e8Nt86","img":"img/DG135302.jpg"},
 ];
