@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136478","t":"pTron Earbuds at ₹599","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/D5mkxnp","items":[{"t":"pTron Earbuds at ₹599","p":"₹599","u":"https://bitli.in/D5mkxnp"},{"t":"View Offer","u":"https://bitli.in/HrrlVPv"}],"img":"img/DG136478.jpg"},
 {"id":"DG136477","t":"Loot One More @1","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/IhS3Jjs","img":"img/DG136477.jpg"},
 {"id":"DG136476","t":"One More @₹1","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","dt":"Dec 31","l":"https://bitli.in/ZFqfMge","img":"img/DG136476.jpg"},
 {"id":"DG136475","t":"Curtains @₹99","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/VM5nHil","items":[{"t":"Curtains @₹99","p":"₹99","u":"https://bitli.in/VM5nHil"},{"t":"View Offer","u":"https://bitli.in/1S1YoJE"}],"img":"img/DG136475.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135405","t":"70% Off On GUESS Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 27","l":"https://myntr.it/94m6Qfz"},
 {"id":"DG135404","t":"Garnier Vitamin C + Face Serum (30ml) @340.","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/uE2N8iN","items":[{"t":"Garnier Vitamin C + Face Serum (30ml) @340.","p":"₹340","u":"https://bitli.in/uE2N8iN"},{"t":"₹799 :","p":"₹799","u":"https://bitli.in/mTdu7oo"}],"img":"img/DG135404.jpg"},
 {"id":"DG135403","t":"₹260","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/JXkbmVY","items":[{"t":"₹260 :","p":"₹260","u":"https://bitli.in/JXkbmVY"},{"t":"Karthika Hairfall Shield Shampoo (650ml) @453","p":"₹453","u":"https://bitli.in/dILC3I8"},{"t":"BoroPlus Aloe Neem Body Lotion (400ml) @236","p":"₹236","u":"https://bitli.in/QZk75qP"}],"img":"img/DG135403.jpg"},
-{"id":"DG135402","t":"FLIPKART SANITARY PAD MEGA DEALS!","c":"Kitchen","e":"🍳","s":"Flipkart","d":"Up to 85% OFF","dt":"Dec 27","l":"https://fktr.in/yhtonFq","items":[{"t":"Sanitary Pad - UPTO 85% OFF","u":"https://fktr.in/yhtonFq"},{"t":"Whisper","u":"https://fktr.in/0nHeg7g"},{"t":"STAYFREE","u":"https://fktr.in/ZUsZgzF"},{"t":"Nua","u":"https://fktr.in/6Lg85UT"},{"t":"Paree","u":"https://fktr.in/d8YsCc1"},{"t":"everteen","u":"https://fktr.in/fTc9Gsg"},{"t":"niine","u":"https://fktr.in/N19LDy0"},{"t":"Menstrual Cup - UPTO 80% OFF","u":"https://fktr.in/GDCVlku"}],"img":"img/DG135402.jpg"},
 ];
