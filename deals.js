@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136533","t":"Offer Deal #136533","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/jIb649e","img":"img/DG136533.jpg"},
 {"id":"DG136532","t":"Offer Deal #136532","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/9FmSwTl","img":"img/DG136532.jpg"},
 {"id":"DG136529","t":"4 Shelves Cupboard at ₹982","c":"Deals","e":"🔥","s":"Flipkart","p":"₹982","dt":"Dec 31","l":"https://fktr.in/4X8dSbB","img":"img/DG136529.jpg"},
 {"id":"DG136528","t":"Back Support Belt at ₹407","c":"Fashion","e":"👗","s":"Amazon","p":"₹407","dt":"Dec 31","l":"https://bitli.in/kp8Fjqi","img":"img/DG136528.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135458","t":"Digital Kitchen Weight Scale ₹125","c":"Deals","e":"🔥","s":"Amazon","p":"₹125","dt":"Dec 27","l":"https://bitli.in/YKtTPu8","img":"img/DG135458.jpg"},
 {"id":"DG135457","t":"Nautica Sneakers @859","c":"Deals","e":"🔥","s":"Myntra","p":"₹859","dt":"Dec 27","l":"https://myntr.it/Mq3MSrL"},
 {"id":"DG135456","t":"Milton Kids Lunch Box @88","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹88","dt":"Dec 27","l":"https://bitli.in/f0GXkZr","img":"img/DG135456.jpg"},
-{"id":"DG135455","t":"GRAB : Eucos 62\" Tripod With Selfie Stick & Remote @2,199.","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/bFblDxv","items":[{"t":"Phone :","u":"https://bitli.in/bFblDxv"},{"t":"Sturdy :","u":"https://bitli.in/czioNky"}],"img":"img/DG135455.jpg"},
 ];
