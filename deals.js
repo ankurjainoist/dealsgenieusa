@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136488","t":"Offer Deal #136488","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/i1Rsd5O","img":"img/DG136488.jpg"},
 {"id":"DG136486","t":"Loot @ 310","c":"Deals","e":"🔥","s":"Amazon","p":"₹310","dt":"Dec 31","l":"https://bitli.in/mR3541z","img":"img/DG136486.jpg"},
 {"id":"DG136483","t":"Upto 89% Off On Redtape footwear","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 89% OFF","dt":"Dec 31","l":"https://fktr.in/ZIw93gf","items":[{"t":"Causal shoe :","u":"https://fktr.in/ZIw93gf"},{"t":"Sport shoe :","u":"https://fktr.in/6pnlLo6"},{"t":"Formal shoe :","u":"https://fktr.in/dW86DGf"},{"t":"Sandals & Floaters :","u":"https://fktr.in/5L1oB02"},{"t":"Slippers :","u":"https://fktr.in/LV16ai7"}],"img":"img/DG136483.jpg"},
 {"id":"DG136482","t":"Noise Buds Vector Truly Wireless Earbuds @ ₹1,299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,299","dt":"Dec 31","l":"https://bitli.in/zL06tUE","img":"img/DG136482.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135412","t":"Upto 70% Off On Puma Shoes & Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 27","l":"https://myntr.it/TClVaUw","items":[{"t":"Men’s :","u":"https://myntr.it/TClVaUw"},{"t":"Women :","u":"https://myntr.it/cBZlcrc"},{"t":"Men’s :","u":"https://myntr.it/z6ctuHJ"},{"t":"Women :","u":"https://myntr.it/OxevIOg"}]},
 {"id":"DG135411","t":"Timex Men Bracelet Style Straps Analogue Watch @958","c":"Electronics","e":"🔌","s":"Myntra","p":"₹958","dt":"Dec 27","l":"https://myntr.it/p6MtGiR"},
 {"id":"DG135410","t":"HAVELLS 25 L Storage Water Geyser (Effective)","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/ekaqbvR","img":"img/DG135410.jpg"},
-{"id":"DG135409","t":"Pack Of 15 @₹55","c":"Deals","e":"🔥","s":"Amazon","p":"₹55","dt":"Dec 27","l":"https://bitli.in/oT6O8qS","img":"img/DG135409.jpg"},
 ];
