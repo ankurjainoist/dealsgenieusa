@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136569","t":"Bigmuscles Nutrition Gold Whey Protein - Rich Chocolate, 1 Kg .","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/Vv8UBKw","img":"img/DG136569.jpg"},
 {"id":"DG136567","t":"Coupon Loot Back : Apply ₹500 Off Coupon.","c":"Deals","e":"🔥","s":"Amazon","n":"Coupon Loot Back : Apply ₹500 Off Coupon. https://bitli.in/2nUb96x","dt":"Dec 31","l":"https://bitli.in/2nUb96x","items":[{"t":"Coupon Loot Back : Apply ₹500 Off Coupon.","p":"₹500","u":"https://bitli.in/2nUb96x"},{"t":"Apply ₹1000 Off Coupon :","p":"₹1,000","u":"https://bitli.in/8raDTzJ"}],"img":"img/DG136567.jpg"},
 {"id":"DG136566","t":"Min 70% Off : Wrogn Rucksacks","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 70% OFF","dt":"Dec 31","l":"https://fktr.in/CC3FmXc","img":"img/DG136566.jpg"},
 {"id":"DG136565","t":"Cello 1.5L Electric Kettle @499","c":"Kitchen","e":"🍳","s":"Flipkart","p":"₹499","dt":"Dec 31","l":"https://fktr.in/pxeM2W5","img":"img/DG136565.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135493","t":"Pexpo Steel Bottle - 1L at ₹238","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹238","dt":"Dec 27","l":"https://bitli.in/Kic6MPx","img":"img/DG135493.jpg"},
 {"id":"DG135491","t":"Vector Clothing Upto 85% Off","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 85% OFF","dt":"Dec 27","l":"https://bitli.in/9hB0vlC","img":"img/DG135491.jpg"},
 {"id":"DG135490","t":"Get ₹1,000 Worth of FREE Movie Tickets Every Year with IndusInd Tiger Credit Card","c":"Deals","e":"🔥","s":"Offer","p":"₹500","m":"₹1,000","d":"Up to 50% OFF","dt":"Dec 27","l":"https://bitli.in/Q5o0IJL","img":"img/DG135490.jpg"},
-{"id":"DG135489","t":"Fast 346","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/MDvH403","img":"img/DG135489.jpg"},
 ];
