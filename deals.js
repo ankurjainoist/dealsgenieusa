@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136450","t":"Fast 4390","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/zllWvh6","img":"img/DG136450.jpg"},
 {"id":"DG136447","t":"Apply 50% Off Coupon","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 31","l":"https://bitli.in/11k944f","img":"img/DG136447.jpg"},
 {"id":"DG136446","t":"EDYELL C6 Motorcycle Helmet Bluetooth Headset @₹1299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,299","dt":"Dec 31","l":"https://bitli.in/ztm2tch","img":"img/DG136446.jpg"},
 {"id":"DG136445","t":"Lifelong 4.5HP Motorized Foldable Treadmill @9,999 + Bank Offer.","c":"Deals","e":"🔥","s":"Flipkart","p":"₹9,999","n":"Lifelong 4.5HP Motorized Foldable Treadmill @9,999 + Bank Offer.","dt":"Dec 31","l":"https://fktr.in/cBoyOue","img":"img/DG136445.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135379","t":"mCaffeine Merry Glow Sale : Buy 1 & Get 3 Free","c":"Beauty","e":"💄","s":"Offer","d":"5% OFF","dt":"Dec 27","l":"https://bitli.in/KrDQAu1","items":[{"t":"Add Any 2:","u":"https://bitli.in/KrDQAu1"},{"t":"Body Wash:","u":"https://bitli.in/2rlcagx"},{"t":"Body Lotion:","u":"https://bitli.in/rIbKA92"},{"t":"Body Scrub:","u":"https://bitli.in/aiG415o"},{"t":"Hair Care:","u":"https://bitli.in/NRHzivg"},{"t":"Face Care:","u":"https://bitli.in/Ei9ydrb"},{"t":"Perfumes Range:","u":"https://bitli.in/DLeA8fo"}]},
 {"id":"DG135378","t":"Offer Deal #135378","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/R2JME5K","img":"img/DG135378.jpg"},
 {"id":"DG135375","t":"Loot 99","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/XTxfOlv","img":"img/DG135375.jpg"},
-{"id":"DG135374","t":"60% Off : Secret Temptation Body Spray 120 ml @100.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 60% OFF","dt":"Dec 27","l":"https://bitli.in/0yml1oM","items":[{"t":"60% Off : Secret Temptation Body Spray 120 ml @100.","p":"₹100","u":"https://bitli.in/0yml1oM"},{"t":"157","u":"https://bitli.in/tm4YmM8"}],"img":"img/DG135374.jpg"},
 ];
