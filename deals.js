@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136462","t":"VEGA Cotton Pad, Off White (Pack of 2) @129.","c":"Deals","e":"🔥","s":"Amazon","p":"₹129","dt":"Dec 31","l":"https://bitli.in/0Z6LAoZ","img":"img/DG136462.jpg"},
 {"id":"DG136460","t":"Offer Deal #136460","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/eeta18X","img":"img/DG136460.jpg"},
 {"id":"DG136459","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/RfkVt4d","img":"img/DG136459.jpg"},
 {"id":"DG136458","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/S6n721H","img":"img/DG136458.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135391","t":"Sansui Inferno Electric Kettle (1.5 L, Turquoise) @749","c":"Kitchen","e":"🍳","s":"Flipkart","p":"₹749","dt":"Dec 27","l":"https://fktr.in/623KonD","img":"img/DG135391.jpg"},
 {"id":"DG135390","t":"Offer Deal #135390","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/NDMqR46","img":"img/DG135390.jpg"},
 {"id":"DG135389","t":"Offer Deal #135389","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/dmzpzgo","img":"img/DG135389.jpg"},
-{"id":"DG135387","t":"Offer Deal #135387","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/ategNq1","img":"img/DG135387.jpg"},
 ];
