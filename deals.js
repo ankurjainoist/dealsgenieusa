@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136734","t":"Both loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/pycjD6r","items":[{"t":"159 :","u":"https://bitli.in/pycjD6r"},{"t":"214 :","u":"https://bitli.in/kBKehpq"}],"img":"img/DG136734.jpg"},
 {"id":"DG136733","t":"Offer Deal #136733","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/ZzzmyGI","img":"img/DG136733.jpg"},
 {"id":"DG136731","t":"Offer Deal #136731","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/tBEgJww","img":"img/DG136731.jpg"},
 {"id":"DG136730","t":"Dr. Vaidya's Apple Cider Vinegar","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/i5j1Ep1","img":"img/DG136730.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135613","t":"Myntra : Paragon Footwears Starts @112.","c":"Deals","e":"🔥","s":"Myntra","p":"₹112","dt":"Dec 28","l":"https://myntr.it/ZS5dzsj"},
 {"id":"DG135612","t":"Story@home Carpets Upto 65% Off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 65% OFF","dt":"Dec 28","l":"https://myntr.it/Ju6yKFN"},
 {"id":"DG135611","t":"Offer Deal #135611","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/jTC1z3h","img":"img/DG135611.jpg"},
-{"id":"DG135610","t":"Offer Deal #135610","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gmyK4qX","img":"img/DG135610.jpg"},
 ];
