@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136630","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/rAkjJmj","img":"img/DG136630.jpg"},
 {"id":"DG136628","t":"80% off : Dabur Almond Shampoo 1L @198","c":"Beauty","e":"💄","s":"Flipkart","p":"₹198","m":"₹990","d":"Up to 80% OFF","dt":"Jan 1","l":"https://fktr.in/7fO5T6A","img":"img/DG136628.jpg"},
 {"id":"DG136626","t":"Spotzero By Milton SZ Clean Up Pedal Bin, 12 Litres @195.","c":"Deals","e":"🔥","s":"Amazon","p":"₹195","dt":"Jan 1","l":"https://bitli.in/egJ4QbI","img":"img/DG136626.jpg"},
 {"id":"DG136625","t":"2,999","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/IUbFFi0","img":"img/DG136625.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135552","t":"3281","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/fRhp9jP","img":"img/DG135552.jpg"},
 {"id":"DG135551","t":"1500 ml","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/dHFt4BF","img":"img/DG135551.jpg"},
 {"id":"DG135550","t":"Dabur Fem Handwash 1.5Ltr @106","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Dec 28","l":"https://bitli.in/4JejpTo","img":"img/DG135550.jpg"},
-{"id":"DG135548","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4gaf3dz","img":"img/DG135548.jpg"},
 ];
