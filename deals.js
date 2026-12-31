@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136581","t":"AJIO : Flat 80% Off On Jack & Jones Clothing.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 80% OFF","dt":"Dec 31","l":"https://ajiio.in/sqjJ09C","img":"img/DG136581.jpg"},
 {"id":"DG136579","t":"AJIO Loot : Flat 80% Off On Jack & Jones Clothing.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 80% OFF","dt":"Dec 31","l":"https://ajiio.in/2wsCy7Z","items":[{"t":"AJIO Loot : Flat 80% Off On Jack & Jones Clothing.","u":"https://ajiio.in/2wsCy7Z"},{"t":"View Offer","u":"https://ajiio.in/9ine8Zo"}],"img":"img/DG136579.jpg"},
 {"id":"DG136578","t":"Dressberry Women Analogue Watch @497","c":"Electronics","e":"🔌","s":"Myntra","p":"₹497","dt":"Dec 31","l":"https://myntr.it/iSttGqd"},
 {"id":"DG136577","t":"Offer Deal #136577","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/TqdqBmN","img":"img/DG136577.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135503","t":"Earphone @₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 27","l":"https://bitli.in/lupaicm","img":"img/DG135503.jpg"},
 {"id":"DG135502","t":"Luminous Solar NXG 2350/24V Pure Sine Wave Inverter","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 27","l":"https://fktr.in/lccD7Iu","img":"img/DG135502.jpg"},
 {"id":"DG135500","t":"UPTO 75% OFF on Being Human Men's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 27","l":"https://myntr.it/JoybBHJ"},
-{"id":"DG135499","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹450","dt":"Dec 27","l":"https://myntr.it/fRqA72W"},
 ];
