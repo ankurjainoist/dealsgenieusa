@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136588","t":"Offer Deal #136588","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/O11LpF5","img":"img/DG136588.jpg"},
 {"id":"DG136587","t":"Loot 1300","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/ro8Xs90","img":"img/DG136587.jpg"},
 {"id":"DG136586","t":"Loot 1300","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/csM7GQT","img":"img/DG136586.jpg"},
 {"id":"DG136585","t":"Offer Deal #136585","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/1S1ih5x","items":[{"t":"322","u":"https://bitli.in/1S1ih5x"},{"t":"262","u":"https://bitli.in/PfDK9qM"},{"t":"240","u":"https://bitli.in/r4jaxT6"},{"t":"175","u":"https://bitli.in/8tz7kQ2"}],"img":"img/DG136585.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135513","t":"Upto 75% off : Being Human Men's Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 27","l":"https://myntr.it/wLVloEY"},
 {"id":"DG135511","t":"Upto 90% Off On Men Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/fafSFOW","items":[{"t":"Shirts","u":"https://myntr.it/fafSFOW"},{"t":"Tshirts","u":"https://myntr.it/x4gl6dr"},{"t":"Trousers","u":"https://myntr.it/n3iDWZ1"},{"t":"Jeans","u":"https://myntr.it/w13xkfW"},{"t":"Shorts :","u":"https://myntr.it/AFp28UR"},{"t":"Winterwear :","u":"https://myntr.it/wUlTGFW"},{"t":"Co-Ords :","u":"https://myntr.it/7u54de0"}]},
 {"id":"DG135510","t":"Sunprotek Sunscreen Gel SPF 50 PA++++","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/Z30SFvu","img":"img/DG135510.jpg"},
-{"id":"DG135509","t":"Omega 3 Fish Oil Capsules","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/qEE5UDv","img":"img/DG135509.jpg"},
 ];
