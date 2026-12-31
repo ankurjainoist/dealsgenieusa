@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136709","t":"Amazon Super Value Days [ 1 - 7 Jan ]","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/hgpZiKV","items":[{"t":"Collect Coupon :","u":"https://bitli.in/hgpZiKV"},{"t":"Buy Here :","u":"https://bitli.in/46E1dKz"}],"img":"img/DG136709.jpg"},
 {"id":"DG136708","t":"Puma, Reebok & Adidas Shoes Starts @983.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/KI9DKw1","items":[{"t":"Sports :","u":"https://bitli.in/KI9DKw1"},{"t":"Casual :","u":"https://bitli.in/h9HT5wX"}],"img":"img/DG136708.jpg"},
 {"id":"DG136707","t":"Loot Deal : 70-84% Off On PUMA Men Shoes.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 84% OFF","dt":"Jan 1","l":"https://bitli.in/jQjxdrQ","items":[{"t":"Loot Deal : 70-84% Off On PUMA Men Shoes.","u":"https://bitli.in/jQjxdrQ"},{"t":"Sports :","u":"https://bitli.in/kucr01v"},{"t":"Casual :","u":"https://bitli.in/5DOYWSv"}],"img":"img/DG136707.jpg"},
 {"id":"DG136705","t":"Upto 66% Off On Timex Watches.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 66% OFF","dt":"Jan 1","l":"https://bitli.in/Wkduc1T","items":[{"t":"Women:","u":"https://bitli.in/Wkduc1T"},{"t":"Men's :","u":"https://bitli.in/QAl7344"}],"img":"img/DG136705.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135589","t":"Timex Men's Watches at minimum 65% off","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 65% OFF","dt":"Dec 28","l":"https://fktr.in/SVibvWz","img":"img/DG135589.jpg"},
 {"id":"DG135588","t":"Upto 75% Off On MANGO Clothing (Premium Brand)","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 75% OFF","dt":"Dec 28","l":"https://myntr.it/uGz7miI","items":[{"t":"Women's :","u":"https://myntr.it/uGz7miI"},{"t":"Men's :","u":"https://myntr.it/2InkJrt"},{"t":"Boys :","u":"https://myntr.it/Iv9zSMY"},{"t":"Girls :","u":"https://myntr.it/yKhqx9m"}]},
 {"id":"DG135587","t":"Havells Carlo Instant Water Heater(Geyser) (3 Litre)","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/nlVXM4e","img":"img/DG135587.jpg"},
-{"id":"DG135585","t":"Kwality Choco Flakes 1.2 Kg @255","c":"Deals","e":"🔥","s":"Amazon","p":"₹255","dt":"Dec 28","l":"https://bitli.in/C29sYZ9","img":"img/DG135585.jpg"},
 ];
