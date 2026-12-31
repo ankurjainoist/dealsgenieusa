@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136396","t":"Offer Deal #136396","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/aWm8eZ7","img":"img/DG136396.jpg"},
 {"id":"DG136394","t":"500 Ml @₹99 ( Apply Coupon )","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 31","l":"https://bitli.in/uVnoXy2","img":"img/DG136394.jpg"},
 {"id":"DG136393","t":"Offer Deal #136393","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/hMQ48Cq","img":"img/DG136393.jpg"},
 {"id":"DG136390","t":"Myntra | Upto 80% Off on The Souled Store Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 31","l":"https://myntr.it/wqdU69h","items":[{"t":"Men's","u":"https://myntr.it/wqdU69h"},{"t":"Women's","u":"https://myntr.it/F8sAC36"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135338","t":"Aristocrat Pro 8-Wheel Cabin Trolley Bag","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/nmcFIJt","img":"img/DG135338.jpg"},
 {"id":"DG135337","t":"BEARDO Signature Grooming Kit - 6-in-1 @320","c":"Deals","e":"🔥","s":"Myntra","p":"₹320","dt":"Dec 27","l":"https://myntr.it/4lc1Wgr"},
 {"id":"DG135336","t":"AJIO : Upto 70% Off : John Players Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 70% OFF","dt":"Dec 27","l":"https://ajiio.in/1jbW2dl","items":[{"t":"Jeans :","u":"https://ajiio.in/1jbW2dl"},{"t":"Shirts :","u":"https://ajiio.in/wxWjAC5"},{"t":"T-Shirts :","u":"https://ajiio.in/TPkLOX5"},{"t":"Trousers :","u":"https://ajiio.in/OhfPomz"},{"t":"Sweatshirts :","u":"https://ajiio.in/Zqwt37m"},{"t":"Sweaters :","u":"https://ajiio.in/v3lbKIK"},{"t":"Jackets :","u":"https://ajiio.in/0VUm8fY"},{"t":"Waistcoats & Blazers :","u":"https://ajiio.in/73bWyGY"}],"img":"img/DG135336.jpg"},
-{"id":"DG135335","t":"Men Shirt @₹169","c":"Fashion","e":"👗","s":"Amazon","p":"₹169","dt":"Dec 27","l":"https://bitli.in/Ns1wQ94","img":"img/DG135335.jpg"},
 ];
