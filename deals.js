@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136516","t":"Upto 85% Off On Thermal Set","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 31","l":"https://myntr.it/12YIhTz","items":[{"t":"Men’s :","u":"https://myntr.it/12YIhTz"},{"t":"Women’s :","u":"https://myntr.it/oqJzhfw"},{"t":"Kid’s :","u":"https://myntr.it/U21CAIi"}]},
 {"id":"DG136514","t":"Upto 80% off : Highlander Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 31","l":"https://myntr.it/SuUV8pq","items":[{"t":"Trackpant:","u":"https://myntr.it/SuUV8pq"},{"t":"Trouser:","u":"https://myntr.it/vvDC6P7"},{"t":"Jeans:","u":"https://myntr.it/N7k4V8g"}]},
 {"id":"DG136513","t":"Resin Rhinestones Kit @499 + 3% Off Coupon.","c":"Deals","e":"🔥","s":"Amazon","p":"₹499","m":"₹514","d":"3% OFF","dt":"Dec 31","l":"https://bitli.in/eheB2Uh","img":"img/DG136513.jpg"},
 {"id":"DG136512","t":"Loot Back : Apply ₹500 Off Coupon.","c":"Deals","e":"🔥","s":"Amazon","n":"Loot Back : Apply ₹500 Off Coupon. https://bitli.in/LoUp2Um","dt":"Dec 31","l":"https://bitli.in/LoUp2Um","items":[{"t":"Loot Back : Apply ₹500 Off Coupon.","p":"₹500","u":"https://bitli.in/LoUp2Um"},{"t":"Apply ₹1000 Off Coupon :","p":"₹1,000","u":"https://bitli.in/0FR96a5"}],"img":"img/DG136512.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135438","t":"Upto 83% Off On Wildcraft Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/tCDg9W8","items":[{"t":"Men :","u":"https://myntr.it/tCDg9W8"},{"t":"Women :","u":"https://myntr.it/y5tvAYZ"}]},
 {"id":"DG135437","t":"8440","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/4Neutpy","img":"img/DG135437.jpg"},
 {"id":"DG135436","t":"Loot 9","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/WxxI5jc","img":"img/DG135436.jpg"},
-{"id":"DG135435","t":"8440","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/FLJy1pL","img":"img/DG135435.jpg"},
 ];
