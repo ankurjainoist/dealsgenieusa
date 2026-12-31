@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136384","t":"Upto 55% Off On Milton Water Bottle","c":"Kitchen","e":"🍳","s":"Myntra","d":"Up to 55% OFF","dt":"Dec 31","l":"https://myntr.it/vrjIyxI"},
 {"id":"DG136383","t":"WROGN Men's Lace-up Sneaker @554.","c":"Fashion","e":"👗","s":"Amazon","p":"₹554","dt":"Dec 31","l":"https://bitli.in/lPmDdx1","img":"img/DG136383.jpg"},
 {"id":"DG136382","t":"Solimo Stainless Lunch Box Set Of 4 @341.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹341","dt":"Dec 31","l":"https://bitli.in/rAp33Ga","img":"img/DG136382.jpg"},
 {"id":"DG136380","t":"4999","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/3R9ilCf","img":"img/DG136380.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135330","t":"Tata Coffee Gold Original, 50g Jar @145","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹145","dt":"Dec 27","l":"https://bitli.in/jHmgmE4","img":"img/DG135330.jpg"},
 {"id":"DG135329","t":"SWAAD ROOTS Dry Fruits Mix 1KG, Premium Trail Mix | Healthy Mixed Nuts with Dry...","c":"Deals","e":"🔥","s":"Amazon","p":"₹378","m":"₹900","d":"Up to 58% OFF","dt":"Dec 27","l":"https://bitli.in/ys9gWlb","img":"img/DG135329.jpg"},
 {"id":"DG135328","t":"66% off : Tata Coffee Gold Original, 50g Jar Instant & Pure Coffee at ₹145","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹145","m":"₹426","d":"Up to 66% OFF","dt":"Dec 27","l":"https://bitli.in/JWlK3ZQ","img":"img/DG135328.jpg"},
-{"id":"DG135327","t":"BoroPlus Soft Light Moisturising Cream 300ml @128","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","dt":"Dec 27","l":"https://bitli.in/2Fugpmt","img":"img/DG135327.jpg"},
 ];
