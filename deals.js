@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136411","t":"Ajio : T-Shirts Starts @ ₹105","c":"Fashion","e":"👗","s":"Ajio","dt":"Dec 31","l":"https://ajiio.in/tPw2jX9","items":[{"t":"Women's :","u":"https://ajiio.in/tPw2jX9"},{"t":"Men's :","u":"https://ajiio.in/6MHMJgI"}],"img":"img/DG136411.jpg"},
 {"id":"DG136410","t":"Upto 63% Off On Wild Stone Beauty Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 63% OFF","dt":"Dec 31","l":"https://myntr.it/9H9DHIi","items":[{"t":"Upto 63% Off On Wild Stone Beauty Products.","u":"https://myntr.it/9H9DHIi"},{"t":"Low To High :","u":"https://myntr.it/d1OQ5jI"}]},
 {"id":"DG136409","t":"Myntra New","c":"Beauty","e":"💄","s":"Myntra","p":"₹86","dt":"Dec 31","l":"https://myntr.it/AC17wQ1"},
 {"id":"DG136408","t":"Orthopedic Open Cell Memory Foam Mattress *","c":"Home","e":"🏠","s":"Amazon","n":"Apply 5000₹ Off Coupon : https://bitli.in/29D25tv","dt":"Dec 31","l":"https://bitli.in/29D25tv","img":"img/DG136408.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135353","t":"Puma Men Reeping XT Sneaker","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/JPpjNaY","img":"img/DG135353.jpg"},
 {"id":"DG135352","t":"Myntra : Upto 83% Off On Wildcraft Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 27","l":"https://myntr.it/d8sg7cW","items":[{"t":"Men :","u":"https://myntr.it/d8sg7cW"},{"t":"Women :","u":"https://myntr.it/wy7dlwZ"}]},
 {"id":"DG135351","t":"One More ₹114","c":"Deals","e":"🔥","s":"Amazon","p":"₹114","dt":"Dec 27","l":"https://bitli.in/JYIkj2b","img":"img/DG135351.jpg"},
-{"id":"DG135350","t":"DigiHaat Loot: By Naked Fact 20% Vitamin C Serum 30ml + Free SPF 50 Sunscreen @ ₹449","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 27","l":"https://bitli.in/WH4axp5","items":[{"t":"DigiHaat Loot: By Naked Fact 20% Vitamin C Serum 30ml + Free SPF 50 Sunscreen @ ₹449","p":"₹449","u":"https://bitli.in/WH4axp5"},{"t":"NAFED Amchur Powder - 100 g @ ₹33","p":"₹33","u":"https://bitli.in/VEdT9R9"},{"t":"Pebble Hive Smart Watch 1.39\" BT Calling @ ₹1,599","p":"₹1,599","u":"https://bitli.in/LvGhWb9"},{"t":"Denver Perfume Pack of 5 (Hamilton, Black Code, Imperial, Honour, Goal) 70ml @ ₹839","p":"₹839","u":"https://bitli.in/ZQJMnA4"}],"img":"img/DG135350.jpg"},
 ];
