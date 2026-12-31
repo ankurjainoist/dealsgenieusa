@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136549","t":"Action Shoes From @579","c":"Deals","e":"🔥","s":"Flipkart","p":"₹579","dt":"Dec 31","l":"https://fktr.in/f17CIiU","img":"img/DG136549.jpg"},
 {"id":"DG136547","t":"Glen 4 Burner Ultra Slim Premium Gas Stove @ ₹10999","c":"Deals","e":"🔥","s":"Amazon","p":"₹10,999","dt":"Dec 31","l":"https://bitli.in/hqh55gS","img":"img/DG136547.jpg"},
 {"id":"DG136545","t":"Offer Deal #136545","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 31","l":"https://bitli.in/YNna3Q5","img":"img/DG136545.jpg"},
 {"id":"DG136540","t":"₹50 ( Apply Coupon )","c":"Deals","e":"🔥","s":"Amazon","p":"₹50","dt":"Dec 31","l":"https://bitli.in/R01lR41","img":"img/DG136540.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135470","t":"Orient Electric Geyser (Water Heater)","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 27","l":"https://bitli.in/jh8enWg","items":[{"t":"3099 (5.9 Ltr) :","u":"https://bitli.in/jh8enWg"},{"t":"5699 (15 Ltr) :","u":"https://bitli.in/OOjwh53"},{"t":"6599 (25 Ltr) :","u":"https://bitli.in/Opx7KZ7"},{"t":"12W (Pack Of 6) @489 :","p":"₹489","u":"https://bitli.in/1NVm73I"},{"t":"219 (9W, Pack Of 4) :","u":"https://bitli.in/6x6cy4j"},{"t":"12W Inverter LED Bulb @219/259 :","p":"₹219","u":"https://bitli.in/6h1TVBk"}],"img":"img/DG135470.jpg"},
 {"id":"DG135468","t":"Offer Deal #135468","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 27","l":"https://bitli.in/nVZfitT","img":"img/DG135468.jpg"},
 {"id":"DG135467","t":"Myntra - Upto 90% Off On Vishudh Women's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/J6lTLtm","items":[{"t":"Myntra - Upto 90% Off On Vishudh Women's Clothing.","u":"https://myntr.it/J6lTLtm"},{"t":"Co-Ords","u":"https://myntr.it/7JoJDk8"},{"t":"Kurtas","u":"https://myntr.it/3HhSTDj"},{"t":"Trousers","u":"https://myntr.it/xSH6lqu"},{"t":"Tops","u":"https://myntr.it/ZKlvCb0"}]},
-{"id":"DG135466","t":"Myntra : 90% Off On Pluss Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 27","l":"https://myntr.it/GvU2xPx","items":[{"t":"Tops :","u":"https://myntr.it/GvU2xPx"},{"t":"Dresses :","u":"https://myntr.it/DvWbKni"},{"t":"Sweatshirt :","u":"https://myntr.it/xbe5oN0"},{"t":"Shirt :","u":"https://myntr.it/vJ9tPrh"},{"t":"Jackets :","u":"https://myntr.it/dDbEO44"},{"t":"Trousers :","u":"https://myntr.it/UnNwFa8"},{"t":"Co-Ords :","u":"https://myntr.it/RwblsfP"},{"t":"Jeans :","u":"https://myntr.it/qyHpyaE"}]},
 ];
