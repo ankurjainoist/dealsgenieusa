@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136961","t":"Myntra : Tshirt Starts @109.","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/rkdupDH","items":[{"t":"Men :","u":"https://myntr.it/rkdupDH"},{"t":"Women :","u":"https://myntr.it/55xjFgG"}]},
 {"id":"DG136960","t":"Fast 560","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/dyU75l5","img":"img/DG136960.jpg"},
 {"id":"DG136959","t":"Myntra : Tshirt Starts @94","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/ICi96K7","items":[{"t":"Men :","u":"https://myntr.it/ICi96K7"},{"t":"Women :","u":"https://myntr.it/0yiM665"}]},
 {"id":"DG136958","t":"Fire Boltt Smart Glasses","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/pCS7JOo","img":"img/DG136958.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135861","t":"Lowest: vivo T5 Lite 44W 5G (6GB 128GB) @15,499","c":"Deals","e":"🔥","s":"Flipkart","p":"₹15,499","n":"• Grt Upto ₹2000 Off Using Bank Offers","dt":"Dec 29","l":"https://fktr.in/u43thcS","img":"img/DG135861.jpg"},
 {"id":"DG135859","t":"Livon Hyaluron Shampoo 1L @296.","c":"Beauty","e":"💄","s":"Amazon","p":"₹296","m":"₹448","d":"34% OFF","n":"Apply 34% off coupon : https://bitli.in/YfPj6Pn","dt":"Dec 29","l":"https://bitli.in/YfPj6Pn","img":"img/DG135859.jpg"},
 {"id":"DG135857","t":"Upto 90% Off On Highlander Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 29","l":"https://myntr.it/WOTzz7P","items":[{"t":"Upto 90% Off On Highlander Clothing","u":"https://myntr.it/WOTzz7P"},{"t":"Sweatshirts :","u":"https://myntr.it/NbY1bJz"},{"t":"Sweaters :","u":"https://myntr.it/p1oYwFl"},{"t":"Jackets :","u":"https://myntr.it/4flHR94"},{"t":"Shackets :","u":"https://myntr.it/Vp1qnFh"},{"t":"Shirts :","u":"https://myntr.it/mlu2U3G"},{"t":"Tshirts :","u":"https://myntr.it/zzYA1cG"}]},
-{"id":"DG135856","t":"Myntra : Roadster Sweaters Starts @262.","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/F5nM1dG","items":[{"t":"Women :","u":"https://myntr.it/F5nM1dG"},{"t":"Men :","u":"https://myntr.it/8neJKL4"},{"t":"Sweatshirts | Men :","u":"https://myntr.it/SXhhIcc"},{"t":"Women :","u":"https://myntr.it/4qsM4eA"}]},
 ];
