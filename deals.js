@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136991","t":"Upto 85% Off On French Connection Watches.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 85% OFF","dt":"Jan 1","l":"https://bitli.in/BDoPbb8","items":[{"t":"Upto 85% Off On French Connection Watches.","u":"https://bitli.in/BDoPbb8"},{"t":"Lee Cooper :","u":"https://bitli.in/fBaZ3B9"},{"t":"Giordano :","u":"https://bitli.in/gkplHsO"}],"img":"img/DG136991.jpg"},
 {"id":"DG136990","t":"Beardo Perfume Trial Set - 10pcs at ₹256","c":"Beauty","e":"💄","s":"Amazon","p":"₹256","dt":"Jan 1","l":"https://bitli.in/obz1j0b","img":"img/DG136990.jpg"},
 {"id":"DG136989","t":"Halonix LED (Pack of 10) at ₹429","c":"Home","e":"🏠","s":"Amazon","p":"₹429","dt":"Jan 1","l":"https://bitli.in/IIdg1nn","img":"img/DG136989.jpg"},
 {"id":"DG136988","t":"AGARO Galaxy Digital Air Fryer 4.5L @ ₹4,311","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹4,311","dt":"Jan 1","l":"https://bitli.in/JvyFjoZ","img":"img/DG136988.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135892","t":"Offer Deal #135892","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Qraf4am","img":"img/DG135892.jpg"},
 {"id":"DG135891","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/I2Kdypd","img":"img/DG135891.jpg"},
 {"id":"DG135890","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/rzyt0i5","img":"img/DG135890.jpg"},
-{"id":"DG135889","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/LgQg3Ml","img":"img/DG135889.jpg"},
 ];
