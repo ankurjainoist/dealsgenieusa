@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136805","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/SgJU6AH"},
 {"id":"DG136804","t":"60% off : Milton Water Bottle, 500ml @₹186","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 60% OFF","dt":"Jan 1","l":"https://bitli.in/g5QNTxc","items":[{"t":"60% off : Milton Water Bottle, 500ml @₹186","p":"₹186","u":"https://bitli.in/g5QNTxc"},{"t":"60% off : MILTON Water Bottle, 520ml @₹205","p":"₹205","u":"https://bitli.in/hbLTQzo"}],"img":"img/DG136804.jpg"},
 {"id":"DG136803","t":"Myntra : Men’s Casual Shirt Starts Rs.119.","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/qH9ffRA","items":[{"t":"Here & Now :","u":"https://myntr.it/46AZmbh"},{"t":"Mast & Harbour :","u":"https://myntr.it/YIsOhza"},{"t":"Roadster :","u":"https://myntr.it/WkdpyTr"},{"t":"The Indian Garage :","u":"https://myntr.it/iC1Z0kK"},{"t":"Snitch :","u":"https://myntr.it/ma3Lxvs"},{"t":"Campus Sutra :","u":"https://myntr.it/365gy3k"}]},
 {"id":"DG136802","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/qSZFeAV"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135696","t":"Offer Deal #135696","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/qnYnBDl","img":"img/DG135696.jpg"},
 {"id":"DG135695","t":"BIBA Women's Clothing upto 83% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 83% OFF","dt":"Dec 28","l":"https://myntr.it/SLWmd10"},
 {"id":"DG135694","t":"Back @₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 28","l":"https://bitli.in/zjqT2q5","img":"img/DG135694.jpg"},
-{"id":"DG135693","t":"Offer Deal #135693","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/pPde05u","img":"img/DG135693.jpg"},
 ];
