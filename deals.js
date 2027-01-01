@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136922","t":"Lowest : Yonex Mavis 350 Shuttle","c":"Sports","e":"🏅","s":"Flipkart","d":"Up to 50% OFF","dt":"Jan 1","l":"https://fktr.in/aM629YP","items":[{"t":"Lowest : Yonex Mavis 350 Shuttle","u":"https://fktr.in/aM629YP"},{"t":"Adrenex R 501 Badminton Racquet @849 :","p":"₹849","u":"https://fktr.in/7UkFUVj"},{"t":"Adrenex R 201 Badminton Kit @428 :","p":"₹428","u":"https://fktr.in/zIyXLDt"},{"t":"Yonex Badminton Kit @699:","p":"₹699","u":"https://fktr.in/VhFJrDy"},{"t":"Minimum 50% Off On Badminton Equipments :","u":"https://fktr.in/CXalwDQ"}],"img":"img/DG136922.jpg"},
 {"id":"DG136921","t":"New Year Loot : Upto 90% Off on Lifelong Fitness Products","c":"Sports","e":"🏅","s":"Flipkart","d":"Up to 90% OFF","dt":"Jan 1","l":"https://fktr.in/6U2r0u4","img":"img/DG136921.jpg"},
 {"id":"DG136917","t":"Bombay Shaving Trimmer @500","c":"Electronics","e":"🔌","s":"Myntra","p":"₹500","dt":"Jan 1","l":"https://myntr.it/V7MgnBk"},
 {"id":"DG136915","t":"Lowest : Yonex Mavis 350 Shuttle @ ₹1179","c":"Sports","e":"🏅","s":"Flipkart","d":"Up to 50% OFF","dt":"Jan 1","l":"https://fktr.in/lrNZ6VZ","items":[{"t":"Lowest : Yonex Mavis 350 Shuttle @ ₹1179","p":"₹1,179","u":"https://fktr.in/lrNZ6VZ"},{"t":"★ Adrenex R 501 Badminton Racquet @ ₹849 :","p":"₹849","u":"https://fktr.in/DpGKGp8"},{"t":"★ Adrenex R 201 Badminton Kit @ ₹428 :","p":"₹428","u":"https://fktr.in/c4gy9ia"},{"t":"★ Yonex Badminton Kit @ ₹699:","p":"₹699","u":"https://fktr.in/eBogyFn"},{"t":"Minimum 50% Off On Badminton Equipments :","u":"https://fktr.in/ceRFd8s"}],"img":"img/DG136915.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135823","t":"Upto 72% Off : Ajile By Pantaloons Casual Shoes","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 29","l":"https://myntr.it/92Qo4rM"},
 {"id":"DG135822","t":"Upto 67% Off On Dove & Axe Beauty Products","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 67% OFF","dt":"Dec 29","l":"https://bitli.in/z7JywGb","img":"img/DG135822.jpg"},
 {"id":"DG135818","t":"Upto 80% off : Duke Men's Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/ma01h0I"},
-{"id":"DG135817","t":"Glitchez Trackpants @479","c":"Deals","e":"🔥","s":"Myntra","p":"₹479","dt":"Dec 29","l":"https://myntr.it/bVH3v9B"},
 ];
