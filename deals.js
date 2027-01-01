@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136877","t":"boAt Rockerz Bluetooth neckband at Rs.1799.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,799","dt":"Jan 1","l":"https://bitli.in/Pcf881i","img":"img/DG136877.jpg"},
 {"id":"DG136876","t":"Go Desi Peanut Chikki at ₹249","c":"Deals","e":"🔥","s":"Amazon","p":"₹249","dt":"Jan 1","l":"https://bitli.in/x51BE3B","img":"img/DG136876.jpg"},
 {"id":"DG136874","t":"AJIO : Upto 85% Off On Red Tape Shoes","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 85% OFF","dt":"Jan 1","l":"https://ajiio.in/1rYykhT","items":[{"t":"Men's :","u":"https://ajiio.in/1rYykhT"},{"t":"Women's :","u":"https://ajiio.in/uvAJhOy"}],"img":"img/DG136874.jpg"},
 {"id":"DG136873","t":"Flat 70% Off On Kesh King Shampoo.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 70% OFF","dt":"Jan 1","l":"https://myntr.it/WnEpMek"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135773","t":"Upto 87% Off On Woodland Shoes & Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 29","l":"https://myntr.it/HzglTt0"},
 {"id":"DG135772","t":"Myntra : Upto 77% Off On Branded Shampoo's.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 29","l":"https://myntr.it/xDDwFa6","items":[{"t":"Myntra : Upto 77% Off On Branded Shampoo's.","u":"https://myntr.it/xDDwFa6"},{"t":"View Offer","u":"https://myntr.it/ukXi5vh"}]},
 {"id":"DG135769","t":"Puma Cliff Sneakers Quarry-White @983.","c":"Deals","e":"🔥","s":"Amazon","p":"₹983","dt":"Dec 29","l":"https://bitli.in/vS05F0X","img":"img/DG135769.jpg"},
-{"id":"DG135768","t":"Upto 60% Branded Grooming Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 29","l":"https://myntr.it/oO5dQdK","items":[{"t":"FILA :","u":"https://myntr.it/oO5dQdK"},{"t":"HE :","u":"https://myntr.it/pY60bgn"},{"t":"Denver :","u":"https://myntr.it/20r3J7h"},{"t":"Police :","u":"https://myntr.it/8SsZZ4I"},{"t":"Brut :","u":"https://myntr.it/mCZycw9"}]},
 ];
