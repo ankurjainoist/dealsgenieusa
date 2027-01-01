@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137000","t":"SignoraWare Stainless Steel Lunch Box With Steel Tumbler & Bag @486.","c":"Fashion","e":"👗","s":"Amazon","p":"₹486","dt":"Jan 2","l":"https://bitli.in/wtbbn0e","img":"img/DG137000.jpg"},
 {"id":"DG136999","t":"Myntra : Upto 85% Off : Cahoot Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Jan 2","l":"https://myntr.it/tz18058"},
 {"id":"DG136998","t":"Myntra Loot : Upto 85% Off On Cahoot Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Jan 2","l":"https://myntr.it/Rly15xd"},
 {"id":"DG136996","t":"Takewood Cabin Luggage @782.","c":"Deals","e":"🔥","s":"Myntra","cp":"SAVE2TRAVEL","n":"Apply Coupon: SAVE2TRAVEL","dt":"Jan 2","l":"https://myntr.it/rwVTBIJ","items":[{"t":"Takewood Cabin Luggage @782.","p":"₹782","u":"https://myntr.it/rwVTBIJ"},{"t":"View Offer","u":"https://myntr.it/Sk4XVJ4"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135899","t":"Offer Deal #135899","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/0IPu0eK","img":"img/DG135899.jpg"},
 {"id":"DG135897","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/o0vUKen","img":"img/DG135897.jpg"},
 {"id":"DG135896","t":"Upto 85% off : LAVIE footwear","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 29","l":"https://myntr.it/XaKXpvo"},
-{"id":"DG135895","t":"Upto 70% off : LAVIE footwear","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 29","l":"https://myntr.it/onoOkvb"},
 ];
