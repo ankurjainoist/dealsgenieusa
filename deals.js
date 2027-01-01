@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136938","t":"Upto 86% Off On Gear Backpack","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 86% OFF","dt":"Jan 1","l":"https://fktr.in/o3bMzfk","img":"img/DG136938.jpg"},
 {"id":"DG136937","t":"Offer Deal #136937","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/t47t7wm","img":"img/DG136937.jpg"},
 {"id":"DG136936","t":"Offer Deal #136936","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/TV2Qg0O","img":"img/DG136936.jpg"},
 {"id":"DG136935","t":"Offer Deal #136935","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/rfcg6p6","img":"img/DG136935.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135835","t":"Myntra : Upto 76% Off On Hair Care.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 76% OFF","dt":"Dec 29","l":"https://myntr.it/jLmwelb","items":[{"t":"Loréal Paris :","u":"https://myntr.it/jLmwelb"},{"t":"Dove :","u":"https://myntr.it/UutFaJe"},{"t":"Head & Shoulders :","u":"https://myntr.it/OTdNO7t"},{"t":"Clinic Plus :","u":"https://myntr.it/CSZ294G"},{"t":"Pantene :","u":"https://myntr.it/aXr7gUb"}]},
 {"id":"DG135833","t":"Offer Deal #135833","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/yiIkvYl","img":"img/DG135833.jpg"},
 {"id":"DG135832","t":"Sansui 5.9 L Instant Water Geyser","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/crGvF43","img":"img/DG135832.jpg"},
-{"id":"DG135831","t":"Offer Deal #135831","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Us3iuj4","img":"img/DG135831.jpg"},
 ];
