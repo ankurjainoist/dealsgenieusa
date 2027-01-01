@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136849","t":"Lifelong Treadmill @7,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹7,999","dt":"Jan 1","l":"https://fktr.in/cnNO0sl","img":"img/DG136849.jpg"},
 {"id":"DG136847","t":"Loot 6819","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/tlery95","img":"img/DG136847.jpg"},
 {"id":"DG136846","t":"115L Desert Air Cooler .","c":"Home","e":"🏠","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/uTlTAA9","img":"img/DG136846.jpg"},
 {"id":"DG136844","t":"Symbol Men Jackets Starts @449.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/1O7sLFD","items":[{"t":"Symbol Men Jackets Starts @449.","p":"₹449","u":"https://bitli.in/1O7sLFD"},{"t":"The Indian Garage Co :","u":"https://bitli.in/ck9w3c8"}],"img":"img/DG136844.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135738","t":"Apply ₹259 Off Coupon | USHA 150mm Exhaust Fan @970.","c":"Home","e":"🏠","s":"Amazon","p":"₹259","n":"Apply ₹259 Off Coupon | USHA 150mm Exhaust Fan @970.","dt":"Dec 28","l":"https://bitli.in/PDNf51X","img":"img/DG135738.jpg"},
 {"id":"DG135737","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/rbYpsM4","img":"img/DG135737.jpg"},
 {"id":"DG135736","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/ERqUxou","img":"img/DG135736.jpg"},
-{"id":"DG135734","t":"Offer Deal #135734","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/I0s07Je","img":"img/DG135734.jpg"},
 ];
