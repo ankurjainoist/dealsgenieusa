@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136817","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/pxYs5bo","img":"img/DG136817.jpg"},
 {"id":"DG136815","t":"Magnesium Glycinate Supplement","c":"Health","e":"💊","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/Qk1jpFr","img":"img/DG136815.jpg"},
 {"id":"DG136814","t":"Offer Deal #136814","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/6epNzLh","img":"img/DG136814.jpg"},
 {"id":"DG136813","t":"HRX by Hrithik Roshan Textured Rubber Sliders @239","c":"Deals","e":"🔥","s":"Myntra","p":"₹239","dt":"Jan 1","l":"https://myntr.it/7rtog9C"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135711","t":"Myntra Loot : Extra 60% Off On Adidas Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/c8hJ73z"},
 {"id":"DG135710","t":"Offer Deal #135710","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/njTIl6x","img":"img/DG135710.jpg"},
 {"id":"DG135709","t":"Killer Men Brass Dial & Straps Analogue Watch @496","c":"Electronics","e":"🔌","s":"Myntra","p":"₹496","dt":"Dec 28","l":"https://myntr.it/P20wTlt"},
-{"id":"DG135707","t":"Highlander Puffer Jacket @637","c":"Fashion","e":"👗","s":"Myntra","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 28","l":"https://myntr.it/iHQETg9","items":[{"t":"Highlander Puffer Jacket @637","p":"₹637","u":"https://myntr.it/iHQETg9"},{"t":"More :","u":"https://myntr.it/A1p1kBL"}]},
 ];
