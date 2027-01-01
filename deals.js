@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137003","t":"Upto 80% Off On CANTABIL Men's Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 80% OFF","dt":"Jan 2","l":"https://bitli.in/06Q6Oz8","img":"img/DG137003.jpg"},
 {"id":"DG137002","t":"Offer Deal #137002","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/6novWEf","img":"img/DG137002.jpg"},
 {"id":"DG137001","t":"iFFALCON 189cm 75Inches 4K UHD LED Google TV 144Hz VRR 3GB","c":"Electronics","e":"🔌","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Q9PVqHS","img":"img/DG137001.jpg"},
 {"id":"DG137000","t":"SignoraWare Stainless Steel Lunch Box With Steel Tumbler & Bag @486.","c":"Fashion","e":"👗","s":"Amazon","p":"₹486","dt":"Jan 2","l":"https://bitli.in/wtbbn0e","img":"img/DG137000.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135902","t":"Greenchef 2 Burners Gas Stove","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/VjgySmI","img":"img/DG135902.jpg"},
 {"id":"DG135901","t":"Offer Deal #135901","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/7YOpqj5","img":"img/DG135901.jpg"},
 {"id":"DG135900","t":"Offer Deal #135900","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/dGj2lxy","img":"img/DG135900.jpg"},
-{"id":"DG135899","t":"Offer Deal #135899","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/0IPu0eK","img":"img/DG135899.jpg"},
 ];
