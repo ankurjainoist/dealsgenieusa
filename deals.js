@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136781","t":"Milton Sponge Wipe (5) at ₹121","c":"Deals","e":"🔥","s":"Amazon","p":"₹121","dt":"Jan 1","l":"https://bitli.in/M6c1tSY","img":"img/DG136781.jpg"},
 {"id":"DG136780","t":"Keys & Phone Holder at ₹95 + SC","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹95","dt":"Jan 1","l":"https://fktr.in/dnCK1X9","img":"img/DG136780.jpg"},
 {"id":"DG136779","t":"Apple 2026 MacBook Air 15″ with M5 chip 1 TB @1,44, 990 Using Card","c":"Deals","e":"🔥","s":"Amazon","p":"₹144","dt":"Jan 1","l":"https://bitli.in/cS913z7","img":"img/DG136779.jpg"},
 {"id":"DG136778","t":"Larah By Borosil Opalware Floral Pudding Set - White, 200 ML @332","c":"Deals","e":"🔥","s":"Amazon","p":"₹332","dt":"Jan 1","l":"https://bitli.in/DvpOy2t","img":"img/DG136778.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135672","t":"Myntra | Sweatshirts under 599-","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/Sl1bA3k","items":[{"t":"Myntra | Sweatshirts under 599-","u":"https://myntr.it/Sl1bA3k"},{"t":"Winter wear under 799-","u":"https://myntr.it/SF9l9zo"},{"t":"Kurta sets under 799-","u":"https://myntr.it/Q37z74B"},{"t":"Dresses under 449-","u":"https://myntr.it/x8mwYvu"},{"t":"Shirts under 349-","u":"https://myntr.it/mVbxM3N"}]},
 {"id":"DG135671","t":"AJIO : Topwear Clothing Under @199","c":"Fashion","e":"👗","s":"Ajio","dt":"Dec 28","l":"https://ajiio.in/9P5qgJC","items":[{"t":"Men's :","u":"https://ajiio.in/9P5qgJC"},{"t":"Women's :","u":"https://ajiio.in/zgrbMpb"},{"t":"Boy’s :","u":"https://ajiio.in/V5jVy6O"},{"t":"Girl’s :","u":"https://ajiio.in/ofnITBq"}],"img":"img/DG135671.jpg"},
 {"id":"DG135670","t":"ADIDAS clothing Up to 66% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 66% OFF","dt":"Dec 28","l":"https://myntr.it/Ewqe6bz","items":[{"t":"Men :","u":"https://myntr.it/Ewqe6bz"},{"t":"Women :","u":"https://myntr.it/8pN5wxH"}]},
-{"id":"DG135669","t":"Kook N Keech Polo Collar Pure Cotton T-shirt @152","c":"Fashion","e":"👗","s":"Myntra","p":"₹152","dt":"Dec 28","l":"https://myntr.it/8Z5bmn1"},
 ];
