@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136987","t":"Upto 70% Off On SignoraWare Products.","c":"Grocery","e":"🛒","s":"Amazon","d":"Up to 70% OFF","dt":"Jan 1","l":"https://bitli.in/OIrOjAD","img":"img/DG136987.jpg"},
 {"id":"DG136985","t":"Signoraware Plastic Spice Shaker @72.","c":"Deals","e":"🔥","s":"Amazon","p":"₹72","dt":"Jan 1","l":"https://bitli.in/h99gOSE","img":"img/DG136985.jpg"},
 {"id":"DG136984","t":"Baggy Trackpants From ₹281","c":"Deals","e":"🔥","s":"Myntra","p":"₹281","dt":"Jan 1","l":"https://myntr.it/7yP343b"},
 {"id":"DG136983","t":"PUMA Men's Tracksuit up to 70% Discount","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 70% OFF","dt":"Jan 1","l":"https://fktr.in/kd07UvR","img":"img/DG136983.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135888","t":"Upto 73% Off : Here & Now Mens Track Pants","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 73% OFF","dt":"Dec 29","l":"https://fktr.in/IhW1uT1","img":"img/DG135888.jpg"},
 {"id":"DG135887","t":"Lowest: realme P4 Lite 5G (Mosaic Blue, 64GB, 4GB RAM) @ ₹14,621","c":"Electronics","e":"🔌","s":"Flipkart","d":"10% OFF","n":"• Get Upto 10% Off Using Bank Offers","dt":"Dec 29","l":"https://fktr.in/M2u9I1x","items":[{"t":"Lowest: realme P4 Lite 5G (Mosaic Blue, 64GB, 4GB RAM) @ ₹14,621","p":"₹14,621","u":"https://fktr.in/M2u9I1x"},{"t":"6GB:","u":"https://fktr.in/2sp7rI9"}],"img":"img/DG135887.jpg"},
 {"id":"DG135884","t":"Crompton Arno Neo 5.9 Litre Instant Water Heater","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/V2zwUHQ","img":"img/DG135884.jpg"},
-{"id":"DG135883","t":"Havells Beard & Hair 7 in 1 Trimmer @699.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹699","dt":"Dec 29","l":"https://bitli.in/QG2OW0z","img":"img/DG135883.jpg"},
 ];
