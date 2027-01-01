@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137028","t":"Myntra : Flat 70% Off On Levi's Men's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Jan 2","l":"https://myntr.it/GZl5eBc","items":[{"t":"Jeans from 809 :","u":"https://myntr.it/GZl5eBc"},{"t":"Trousers from 659 :","u":"https://myntr.it/Mb0xrbr"},{"t":"Sweatshirts :","u":"https://myntr.it/Lq47Wd2"},{"t":"Tshirts :","u":"https://myntr.it/7FLkBUo"},{"t":"Shirts :","u":"https://myntr.it/sVIIpPb"},{"t":"Trackpants :","u":"https://myntr.it/oViomQJ"},{"t":"Co-Ords :","u":"https://myntr.it/aHDElmL"}]},
 {"id":"DG137027","t":"Offer Deal #137027","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/05jkSZ4","img":"img/DG137027.jpg"},
 {"id":"DG137024","t":"Offer Deal #137024","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/gXuYkot","img":"img/DG137024.jpg"},
 {"id":"DG137021","t":"Upto 90% Off On Symbol Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 90% OFF","dt":"Jan 2","l":"https://bitli.in/DMjxrdn","items":[{"t":"Women's :","u":"https://bitli.in/DMjxrdn"},{"t":"Men's :","u":"https://bitli.in/2E7dttR"},{"t":"Women's :","u":"https://bitli.in/sIz71G2"},{"t":"Men's :","u":"https://bitli.in/mDX7eGg"}],"img":"img/DG137021.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135915","t":"daWg Newly launched 100W Portable Party Speaker .","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ImsnTfC","items":[{"t":"daWg Newly launched 100W Portable Party Speaker .","u":"https://bitli.in/ImsnTfC"},{"t":"View Offer","u":"https://fktr.in/p6AidvI"}],"img":"img/DG135915.jpg"},
 {"id":"DG135914","t":"Upto 86% Off - Red Tape Mens Slippers & Flip Flops","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 86% OFF","dt":"Dec 29","l":"https://fktr.in/HNix71L","img":"img/DG135914.jpg"},
 {"id":"DG135912","t":"Havells Aquas Lite Water Purifier .","c":"Deals","e":"🔥","s":"Amazon","d":"15% OFF","n":"Apply 15% Off Coupon: https://bitli.in/4yQ3jsQ","dt":"Dec 29","l":"https://bitli.in/4yQ3jsQ","img":"img/DG135912.jpg"},
-{"id":"DG135911","t":"Safari Genius Alley Set of 3 @5,399","c":"Deals","e":"🔥","s":"Amazon","p":"₹5,399","dt":"Dec 29","l":"https://bitli.in/4j0EGjp","img":"img/DG135911.jpg"},
 ];
