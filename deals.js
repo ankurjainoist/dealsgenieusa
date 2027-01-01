@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136835","t":"Himalaya Dark Spot Clearing Turmeric Skin Care Combo @322.","c":"Deals","e":"🔥","s":"Myntra","p":"₹322","dt":"Jan 1","l":"https://myntr.it/64fJB2g"},
 {"id":"DG136834","t":"Plantex Premium Tabletop Ceramic Square Wash Basin at ₹2499","c":"Deals","e":"🔥","s":"Amazon","p":"₹2,499","dt":"Jan 1","l":"https://bitli.in/5ODRu57","img":"img/DG136834.jpg"},
 {"id":"DG136833","t":"Zebronics 14W Boom Box at ₹829","c":"Deals","e":"🔥","s":"Flipkart","p":"₹829","dt":"Jan 1","l":"https://fktr.in/mDor71y","img":"img/DG136833.jpg"},
 {"id":"DG136832","t":"Wipro Northwest Nowa 6A Bell Push (Pack Of 10) @289.","c":"Deals","e":"🔥","s":"Amazon","p":"₹289","dt":"Jan 1","l":"https://bitli.in/m0Wg5sg","img":"img/DG136832.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135729","t":"Loot 249","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/qqN97kN","img":"img/DG135729.jpg"},
 {"id":"DG135728","t":"Eye Washer Cups @ ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 28","l":"https://bitli.in/J2tV4GQ","img":"img/DG135728.jpg"},
 {"id":"DG135727","t":"900g Jaggery Peanut Butter @₹199","c":"Grocery","e":"🛒","s":"Amazon","p":"₹199","dt":"Dec 28","l":"https://bitli.in/DE8yzNs","img":"img/DG135727.jpg"},
-{"id":"DG135726","t":"Myntra New","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/pvkHK34"},
 ];
