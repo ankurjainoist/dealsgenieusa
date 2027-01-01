@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136990","t":"Beardo Perfume Trial Set - 10pcs at ₹256","c":"Beauty","e":"💄","s":"Amazon","p":"₹256","dt":"Jan 1","l":"https://bitli.in/obz1j0b","img":"img/DG136990.jpg"},
 {"id":"DG136989","t":"Halonix LED (Pack of 10) at ₹429","c":"Home","e":"🏠","s":"Amazon","p":"₹429","dt":"Jan 1","l":"https://bitli.in/IIdg1nn","img":"img/DG136989.jpg"},
 {"id":"DG136988","t":"AGARO Galaxy Digital Air Fryer 4.5L @ ₹4,311","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹4,311","dt":"Jan 1","l":"https://bitli.in/JvyFjoZ","img":"img/DG136988.jpg"},
 {"id":"DG136987","t":"Upto 70% Off On SignoraWare Products.","c":"Grocery","e":"🛒","s":"Amazon","d":"Up to 70% OFF","dt":"Jan 1","l":"https://bitli.in/OIrOjAD","img":"img/DG136987.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135891","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/I2Kdypd","img":"img/DG135891.jpg"},
 {"id":"DG135890","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/rzyt0i5","img":"img/DG135890.jpg"},
 {"id":"DG135889","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/LgQg3Ml","img":"img/DG135889.jpg"},
-{"id":"DG135888","t":"Upto 73% Off : Here & Now Mens Track Pants","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 73% OFF","dt":"Dec 29","l":"https://fktr.in/IhW1uT1","img":"img/DG135888.jpg"},
 ];
