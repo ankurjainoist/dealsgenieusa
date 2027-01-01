@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136942","t":"179 loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/HV1jv6r","img":"img/DG136942.jpg"},
 {"id":"DG136940","t":"Min. 70% Off On Bata Footwears.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 70% OFF","dt":"Jan 1","l":"https://bitli.in/xgl3q1T","items":[{"t":"Men's :","u":"https://bitli.in/xgl3q1T"},{"t":"Women's :","u":"https://bitli.in/a4SAZbI"}],"img":"img/DG136940.jpg"},
 {"id":"DG136938","t":"Upto 86% Off On Gear Backpack","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 86% OFF","dt":"Jan 1","l":"https://fktr.in/o3bMzfk","img":"img/DG136938.jpg"},
 {"id":"DG136937","t":"Offer Deal #136937","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/t47t7wm","img":"img/DG136937.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135837","t":"Pureit 15 Litre Storage Water Geyser 5 Star","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,147","n":"Apply ₹1147 Off Coupon","dt":"Dec 29","l":"https://bitli.in/Xgxhua3","img":"img/DG135837.jpg"},
 {"id":"DG135836","t":"59% Off : Dabur Gulabari Shower Gel, 250 ml @89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","m":"₹217","d":"Up to 59% OFF","dt":"Dec 29","l":"https://bitli.in/TcJmTqa","img":"img/DG135836.jpg"},
 {"id":"DG135835","t":"Myntra : Upto 76% Off On Hair Care.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 76% OFF","dt":"Dec 29","l":"https://myntr.it/jLmwelb","items":[{"t":"Loréal Paris :","u":"https://myntr.it/jLmwelb"},{"t":"Dove :","u":"https://myntr.it/UutFaJe"},{"t":"Head & Shoulders :","u":"https://myntr.it/OTdNO7t"},{"t":"Clinic Plus :","u":"https://myntr.it/CSZ294G"},{"t":"Pantene :","u":"https://myntr.it/aXr7gUb"}]},
-{"id":"DG135833","t":"Offer Deal #135833","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/yiIkvYl","img":"img/DG135833.jpg"},
 ];
