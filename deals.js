@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136969","t":"Ambrane Wired Type C In Ear Earphones @ ₹299","c":"Deals","e":"🔥","s":"Amazon","p":"₹299","dt":"Jan 1","l":"https://bitli.in/HsOexRP","img":"img/DG136969.jpg"},
 {"id":"DG136968","t":"TRESemme Shampoo, 580ml @ ₹386.","c":"Beauty","e":"💄","s":"Amazon","p":"₹386","dt":"Jan 1","l":"https://bitli.in/Ds04r5w","img":"img/DG136968.jpg"},
 {"id":"DG136967","t":"LOTUS Body Lotion Moisturiser (800 ml) @ ₹261","c":"Beauty","e":"💄","s":"Flipkart","p":"₹261","dt":"Jan 1","l":"https://fktr.in/plHtnQ1","img":"img/DG136967.jpg"},
 {"id":"DG136965","t":"70% Off - CADLEC HeatPrime 2000W Electric Room Heater at Rs.899","c":"Home","e":"🏠","s":"Amazon","p":"₹899","m":"₹2,997","d":"Up to 70% OFF","dt":"Jan 1","l":"https://bitli.in/vudqBlY","img":"img/DG136965.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135870","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/1nUGasB"},
 {"id":"DG135869","t":"Triple Code Working.","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/juY6twQ"},
 {"id":"DG135868","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/Cu3KtBd"},
-{"id":"DG135867","t":"Upto 78% Off - Jackets For Men & Women","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/wWgjmud","items":[{"t":"Men :","u":"https://myntr.it/wWgjmud"},{"t":"Women :","u":"https://myntr.it/fUyMQmV"}]},
 ];
