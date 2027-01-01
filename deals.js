@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136796","t":"Tata Tea Gold Instant Premix Tea 14g @84.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹84","dt":"Jan 1","l":"https://bitli.in/ysovbES","img":"img/DG136796.jpg"},
 {"id":"DG136795","t":"ZEBRONICS Wattz 65cc3 Type-c to Type-c Cable, PD @219","c":"Electronics","e":"🔌","s":"Amazon","p":"₹219","dt":"Jan 1","l":"https://bitli.in/jDzLxfn","img":"img/DG136795.jpg"},
 {"id":"DG136793","t":"Upto 80% Off On Puma Shoes.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 80% OFF","dt":"Jan 1","l":"https://bitli.in/1jiq0E9","items":[{"t":"Men :","u":"https://bitli.in/1jiq0E9"},{"t":"Women :","u":"https://bitli.in/r04z4cS"},{"t":"Girls :","u":"https://bitli.in/yr81ota"},{"t":"Boys :","u":"https://bitli.in/6GUk2WK"}],"img":"img/DG136793.jpg"},
 {"id":"DG136791","t":"PUMA Men Faster Sneaker @1,350","c":"Fashion","e":"👗","s":"Amazon","p":"₹1,350","dt":"Jan 1","l":"https://bitli.in/k3manx0","img":"img/DG136791.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135687","t":"Offer Deal #135687","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/I0pMs2m","img":"img/DG135687.jpg"},
 {"id":"DG135685","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Oz4gys3","img":"img/DG135685.jpg"},
 {"id":"DG135684","t":"Offer Deal #135684","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4PmgP4J","img":"img/DG135684.jpg"},
-{"id":"DG135683","t":"Myntra : Upto 70% Off On BIBA Women’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 28","l":"https://myntr.it/iMCURsw"},
 ];
