@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136763","t":"Offer Deal #136763","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/b44IJAH","img":"img/DG136763.jpg"},
 {"id":"DG136761","t":"Orient Electric Orbis Rechargeable Personal Fan @732","c":"Home","e":"🏠","s":"Amazon","p":"₹732","dt":"Jan 1","l":"https://bitli.in/Ct3YEXz","img":"img/DG136761.jpg"},
 {"id":"DG136759","t":"Amazon ₹15 Free Recharge Offer","c":"Deals","e":"🔥","s":"Amazon","p":"₹10","m":"₹15","d":"33% OFF","dt":"Jan 1","l":"https://bitli.in/nu7du5a","img":"img/DG136759.jpg"},
 {"id":"DG136758","t":"boAt Stone 350 Plus Bluetooth Speaker @799","c":"Electronics","e":"🔌","s":"Amazon","p":"₹799","dt":"Jan 1","l":"https://bitli.in/6OlZPp8","img":"img/DG136758.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135650","t":"fREE Loot","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 250 Coupon","dt":"Dec 28","l":"https://bitli.in/494nW7Z","img":"img/DG135650.jpg"},
 {"id":"DG135649","t":"100% SuperCoin Back on Sonata Watches","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 28","l":"https://fktr.in/xeZK9YN","items":[{"t":"100% SuperCoin Back on Sonata Watches","u":"https://fktr.in/xeZK9YN"},{"t":"View Offer","u":"https://fktr.in/m9k6syz"},{"t":"View Offer","u":"https://fktr.in/u4dcPxp"}],"img":"img/DG135649.jpg"},
 {"id":"DG135647","t":"Upto 90% Off : HERE&NOW women's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/33IRgkT"},
-{"id":"DG135645","t":"MILTON Marine Stainless Steel Bottle, 880ml @193.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹193","dt":"Dec 28","l":"https://bitli.in/HyMIUd5","img":"img/DG135645.jpg"},
 ];
