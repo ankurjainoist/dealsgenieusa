@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136908","t":"boAt Stone 350 Plus, 12W Signature Sound, Up to 8Hrs of Playtime, Type-C Chargin...","c":"Deals","e":"🔥","s":"Amazon","p":"₹799","m":"₹3,995","d":"Up to 80% OFF","dt":"Jan 1","l":"https://bitli.in/xmjtaqa","img":"img/DG136908.jpg"},
 {"id":"DG136907","t":"Myntra : Upto 90% Off : Picktoes Footwear.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 1","l":"https://myntr.it/4MgcFHg","items":[{"t":"Myntra : Upto 90% Off : Picktoes Footwear.","u":"https://myntr.it/4MgcFHg"},{"t":"More :","u":"https://myntr.it/KU5RrHB"}]},
 {"id":"DG136906","t":"Whirlpool 235 L 2 Star Frost-free inverter Double Door Refrigerator (NEO SP278 P...","c":"Deals","e":"🔥","s":"Amazon","p":"₹25,990","m":"₹30,940","d":"16% OFF","dt":"Jan 1","l":"https://bitli.in/nmVy1Wo","img":"img/DG136906.jpg"},
 {"id":"DG136904","t":"Lifelong PVC Bat @229","c":"Deals","e":"🔥","s":"Amazon","p":"₹229","dt":"Jan 1","l":"https://bitli.in/YQc2vq5","img":"img/DG136904.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135809","t":"Bagrry’s Choco+ Moons & Stars - 1.2 kg @216","c":"Deals","e":"🔥","s":"Amazon","p":"₹216","dt":"Dec 29","l":"https://bitli.in/FlyOvH6","img":"img/DG135809.jpg"},
 {"id":"DG135808","t":"Offer Deal #135808","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ysYQns8","img":"img/DG135808.jpg"},
 {"id":"DG135807","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/8cRaTGO","img":"img/DG135807.jpg"},
-{"id":"DG135806","t":"Offer Deal #135806","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ij2UY1Q","img":"img/DG135806.jpg"},
 ];
