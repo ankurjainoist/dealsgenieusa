@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136972","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/2fO4sFp","items":[{"t":"Stayfree Secure xl | Combo packs 120 Pads","u":"https://bitli.in/2fO4sFp"},{"t":"40 pads :","u":"https://bitli.in/3E6ERzb"}],"img":"img/DG136972.jpg"},
 {"id":"DG136971","t":"L'Oréal Paris Hyaluron Moisture Shampoo Refill, 500ml @275","c":"Beauty","e":"💄","s":"Amazon","p":"₹275","dt":"Jan 1","l":"https://bitli.in/nRGn4D9","img":"img/DG136971.jpg"},
 {"id":"DG136970","t":"Society Masala Chai 1kg","c":"Deals","e":"🔥","s":"Amazon","d":"10% OFF","n":"Apply 10% off Coupon","dt":"Jan 1","l":"https://bitli.in/VE8khkD","img":"img/DG136970.jpg"},
 {"id":"DG136969","t":"Ambrane Wired Type C In Ear Earphones @ ₹299","c":"Deals","e":"🔥","s":"Amazon","p":"₹299","dt":"Jan 1","l":"https://bitli.in/HsOexRP","img":"img/DG136969.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135874","t":"Havells 1000W Dry Iron at ₹798","c":"Home","e":"🏠","s":"Amazon","p":"₹798","n":"Apply ₹88 Off Coupon","dt":"Dec 29","l":"https://bitli.in/prKdD5m","img":"img/DG135874.jpg"},
 {"id":"DG135873","t":"300ml at ₹104 [Apply Cpn]","c":"Deals","e":"🔥","s":"Amazon","p":"₹104","dt":"Dec 29","l":"https://bitli.in/fj7jKSj","img":"img/DG135873.jpg"},
 {"id":"DG135871","t":"Parachute Advansed Protein Conditioner 170ml @99","c":"Beauty","e":"💄","s":"Amazon","p":"₹99","dt":"Dec 29","l":"https://bitli.in/jwhlEgw","img":"img/DG135871.jpg"},
-{"id":"DG135870","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/1nUGasB"},
 ];
