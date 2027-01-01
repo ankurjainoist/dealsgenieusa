@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136933","t":"Gear 35 L Laptop Backpack @389.","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹389","dt":"Jan 1","l":"https://fktr.in/HqRx4nI","img":"img/DG136933.jpg"},
 {"id":"DG136929","t":"Myntra : 70-80% Off On Pepe Jeans Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Jan 1","l":"https://myntr.it/jxxKf0c","items":[{"t":"Men :","u":"https://myntr.it/jxxKf0c"},{"t":"Women :","u":"https://myntr.it/c6S8n7z"},{"t":"Boys :","u":"https://myntr.it/im0kHQ4"},{"t":"Girls :","u":"https://myntr.it/LguqisE"}]},
 {"id":"DG136926","t":"Upto 56% Off On Himalaya Beauty Products.","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 56% OFF","dt":"Jan 1","l":"https://bitli.in/0CRc4a0","items":[{"t":"Upto 56% Off On Himalaya Beauty Products.","u":"https://bitli.in/0CRc4a0"},{"t":"Upto 67% Off On Dove & Axe Body Wash","u":"https://bitli.in/vny5xOk"},{"t":"Upto 67% Off On Lakme Beauty Products.","u":"https://bitli.in/8h7gLMb"}],"img":"img/DG136926.jpg"},
 {"id":"DG136925","t":"Dr. FIXIT Plaster Master 5L at ₹899","c":"Deals","e":"🔥","s":"Amazon","p":"₹899","dt":"Jan 1","l":"https://bitli.in/H0zjDk0","img":"img/DG136925.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135828","t":"ATTRO Lunch Box 2 Compartments @148","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹148","dt":"Dec 29","l":"https://bitli.in/ye0Nmui","img":"img/DG135828.jpg"},
 {"id":"DG135827","t":"Tide 10kg Detergent ₹896","c":"Grocery","e":"🛒","s":"Amazon","p":"₹89","m":"₹896","d":"Up to 90% OFF","dt":"Dec 29","l":"https://bitli.in/8Kph8fL","img":"img/DG135827.jpg"},
 {"id":"DG135826","t":"25 Ltr Vertical Storage Water Geyser *","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 1320₹ Off Coupon : https://bitli.in/bFTbkgU","dt":"Dec 29","l":"https://bitli.in/bFTbkgU","img":"img/DG135826.jpg"},
-{"id":"DG135825","t":"Flipkart Minutes S25FE At ₹40849","c":"Deals","e":"🔥","s":"Flipkart","p":"₹40,849","dt":"Dec 29","l":"https://fktr.in/c1R3cTK","img":"img/DG135825.jpg"},
 ];
