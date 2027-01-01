@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136750","t":"HRX Cabin Size Polypropylene Hard Shell Suitcase","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/zR5YOg0","img":"img/DG136750.jpg"},
 {"id":"DG136749","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/Z9PY2e7"},
 {"id":"DG136748","t":"AJIO Direct","c":"Deals","e":"🔥","s":"Ajio","dt":"Jan 1","l":"https://ajiio.in/9f8GtFm","img":"img/DG136748.jpg"},
 {"id":"DG136747","t":"Milton Inner Stainless Steel Casserole @195","c":"Deals","e":"🔥","s":"Amazon","p":"₹195","dt":"Jan 1","l":"https://bitli.in/ikXcc0D","img":"img/DG136747.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135635","t":"Treo By Milton Opalware Dinner Set Of 6 @343","c":"Travel","e":"🎁","s":"Amazon","p":"₹343","dt":"Dec 28","l":"https://bitli.in/AyYQ1HF","img":"img/DG135635.jpg"},
 {"id":"DG135634","t":"Hamara mall loot @ ₹59 + free delivery","c":"Deals","e":"🔥","s":"Offer","p":"₹59","dt":"Dec 28","l":"https://bitli.in/m6hFqLo","img":"img/DG135634.jpg"},
 {"id":"DG135633","t":"Crompton Arno Neo Instant Water Heater (5.9 Litre) at ₹4032","c":"Home","e":"🏠","s":"Amazon","p":"₹4,032","dt":"Dec 28","l":"https://bitli.in/u651pt7","img":"img/DG135633.jpg"},
-{"id":"DG135632","t":"Thickened Pet Hair Removal Glove @ ₹89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","n":"Apply 5% coupon","dt":"Dec 28","l":"https://bitli.in/zKu5YOx","img":"img/DG135632.jpg"},
 ];
