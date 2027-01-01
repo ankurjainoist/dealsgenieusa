@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136801","t":"60% Off : Vaseline Lip Care 4.8g @119.","c":"Deals","e":"🔥","s":"Amazon","p":"₹119","m":"₹298","d":"Up to 60% OFF","dt":"Jan 1","l":"https://bitli.in/l3JpGHq","img":"img/DG136801.jpg"},
 {"id":"DG136800","t":"Offer Deal #136800","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/k7gli7t","img":"img/DG136800.jpg"},
 {"id":"DG136798","t":"Upto 60% Off On Water Heater.","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 60% OFF","dt":"Jan 1","l":"https://bitli.in/MQVi60h","items":[{"t":"Upto 5L Geyser:","u":"https://bitli.in/MQVi60h"},{"t":"5 - 10L Geyser:","u":"https://bitli.in/aAAP5Xc"},{"t":"10 - 20L Geyser:","u":"https://bitli.in/Jj0I72X"},{"t":"20 - 50L Geyser:","u":"https://bitli.in/q5AZCk7"},{"t":"Air Purifier:","u":"https://bitli.in/4b2fyvB"},{"t":"Room Heater:","u":"https://bitli.in/jFJGhfm"},{"t":"Water Gyser:","u":"https://bitli.in/XaF9ypU"},{"t":"Kettle:","u":"https://bitli.in/ppZbudG"}],"img":"img/DG136798.jpg"},
 {"id":"DG136796","t":"Tata Tea Gold Instant Premix Tea 14g @84.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹84","dt":"Jan 1","l":"https://bitli.in/ysovbES","img":"img/DG136796.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135692","t":"Loot 199","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/kmdY2k7","img":"img/DG135692.jpg"},
 {"id":"DG135691","t":"Solimo Plastic Storage Containers Set Of 12 (250ml Each) @289.","c":"Deals","e":"🔥","s":"Amazon","p":"₹289","dt":"Dec 28","l":"https://bitli.in/pwJKFgj","img":"img/DG135691.jpg"},
 {"id":"DG135690","t":"Offer Deal #135690","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/KxIjxmQ","img":"img/DG135690.jpg"},
-{"id":"DG135687","t":"Offer Deal #135687","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/I0pMs2m","img":"img/DG135687.jpg"},
 ];
