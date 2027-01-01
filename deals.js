@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136967","t":"LOTUS Body Lotion Moisturiser (800 ml) @ ₹261","c":"Beauty","e":"💄","s":"Flipkart","p":"₹261","dt":"Jan 1","l":"https://fktr.in/plHtnQ1","img":"img/DG136967.jpg"},
 {"id":"DG136965","t":"70% Off - CADLEC HeatPrime 2000W Electric Room Heater at Rs.899","c":"Home","e":"🏠","s":"Amazon","p":"₹899","m":"₹2,997","d":"Up to 70% OFF","dt":"Jan 1","l":"https://bitli.in/vudqBlY","img":"img/DG136965.jpg"},
 {"id":"DG136964","t":"66% Off - HP Wired USB Standard Gaming Keyboard & Mouse at Rs.549","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹549","m":"₹1,615","d":"Up to 66% OFF","dt":"Jan 1","l":"https://fktr.in/gvBwi2X","img":"img/DG136964.jpg"},
 {"id":"DG136963","t":"Larah by BOROSIL 140 ml Opalware Coffee & (140ml) at ₹400","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹400","dt":"Jan 1","l":"https://bitli.in/iwFtfW9","img":"img/DG136963.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135868","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/Cu3KtBd"},
 {"id":"DG135867","t":"Upto 78% Off - Jackets For Men & Women","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/wWgjmud","items":[{"t":"Men :","u":"https://myntr.it/wWgjmud"},{"t":"Women :","u":"https://myntr.it/fUyMQmV"}]},
 {"id":"DG135865","t":"Back ₹104","c":"Deals","e":"🔥","s":"Amazon","p":"₹95","m":"₹104","d":"9% OFF","n":"Apply ₹95 Coupon","dt":"Dec 29","l":"https://bitli.in/Pmu8M2a","img":"img/DG135865.jpg"},
-{"id":"DG135864","t":"Longway Creta P1 600mm 24inch Ultra Speed 4 Blade Anti-Dust Decorative @1,149","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,149","dt":"Dec 29","l":"https://bitli.in/fqGEr67","img":"img/DG135864.jpg"},
 ];
