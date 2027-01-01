@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137021","t":"Upto 90% Off On Symbol Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 90% OFF","dt":"Jan 2","l":"https://bitli.in/DMjxrdn","items":[{"t":"Women's :","u":"https://bitli.in/DMjxrdn"},{"t":"Men's :","u":"https://bitli.in/2E7dttR"},{"t":"Women's :","u":"https://bitli.in/sIz71G2"},{"t":"Men's :","u":"https://bitli.in/mDX7eGg"}],"img":"img/DG137021.jpg"},
 {"id":"DG137020","t":"Levis upto 70% off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Jan 2","l":"https://myntr.it/4sk2ANV","items":[{"t":"Shirts","u":"https://myntr.it/4sk2ANV"},{"t":"Tshirts","u":"https://myntr.it/fzQEMlK"},{"t":"Jeans","u":"https://myntr.it/Z5btc43"}]},
 {"id":"DG137019","t":"Lenovo IdeaPad Slim 3 13th Gen Intel Core i5-13420H Laptop [ HDFC CC ]","c":"Electronics","e":"🔌","s":"Amazon","n":"Lenovo IdeaPad Slim 3 13th Gen Intel Core i5-13420H Laptop https://t.me/58990 [ ","dt":"Jan 2","l":"https://bitli.in/HJjyviT","img":"img/DG137019.jpg"},
 {"id":"DG137018","t":"Dabur Handwash, 1.5 Ltr @106","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Jan 2","l":"https://bitli.in/052eyCi","img":"img/DG137018.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135911","t":"Safari Genius Alley Set of 3 @5,399","c":"Deals","e":"🔥","s":"Amazon","p":"₹5,399","dt":"Dec 29","l":"https://bitli.in/4j0EGjp","img":"img/DG135911.jpg"},
 {"id":"DG135910","t":"Hamara Mall Loot: NAFED Haldi Powder 100g @37","c":"Deals","e":"🔥","s":"Offer","dt":"Dec 29","l":"https://bitli.in/Vp7Ed5v","items":[{"t":"Hamara Mall Loot: NAFED Haldi Powder 100g @37","p":"₹37","u":"https://bitli.in/Vp7Ed5v"},{"t":"NAFED Dhania Powder @₹34 :","p":"₹34","u":"https://bitli.in/ojj6Qdq"}],"img":"img/DG135910.jpg"},
 {"id":"DG135909","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 350 Off Coupon","dt":"Dec 29","l":"https://bitli.in/1ROaG9m","items":[{"t":"41","u":"https://bitli.in/1ROaG9m"},{"t":"33","u":"https://bitli.in/V4BlWgR"}],"img":"img/DG135909.jpg"},
-{"id":"DG135908","t":"Offer Deal #135908","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/FzB7Kho","img":"img/DG135908.jpg"},
 ];
