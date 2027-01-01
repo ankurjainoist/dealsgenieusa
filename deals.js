@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136775","t":"Prestige Cast Iron Fry Pan @955","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹955","dt":"Jan 1","l":"https://bitli.in/D5PS8j2","img":"img/DG136775.jpg"},
 {"id":"DG136774","t":"Loot 5280","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/n11dpDG","img":"img/DG136774.jpg"},
 {"id":"DG136773","t":"Loot 5280","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/jJX4WRA","img":"img/DG136773.jpg"},
 {"id":"DG136772","t":"Loot 5280","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/G4ha7a1","img":"img/DG136772.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135666","t":"Global Desi Women’s Clothing Upto 72% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 28","l":"https://myntr.it/5T4Qx3l"},
 {"id":"DG135665","t":"Nayasa Lunchbox @73.","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/uxYbZSY","items":[{"t":"Nayasa Lunchbox @73.","p":"₹73","u":"https://bitli.in/uxYbZSY"},{"t":"View Offer","u":"https://bitli.in/lm6iO1M"}],"img":"img/DG135665.jpg"},
 {"id":"DG135664","t":"Highlander Shirts From @304","c":"Deals","e":"🔥","s":"Myntra","p":"₹304","dt":"Dec 28","l":"https://myntr.it/827lhRI"},
-{"id":"DG135663","t":"Offer Deal #135663","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/zimq6RE","img":"img/DG135663.jpg"},
 ];
