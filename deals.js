@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136863","t":"boAt Type C to C 65W Fast Charging @ ₹179","c":"Deals","e":"🔥","s":"Amazon","p":"₹179","dt":"Jan 1","l":"https://bitli.in/8csQ8i4","img":"img/DG136863.jpg"},
 {"id":"DG136862","t":"Havells Monza Pro 15L Storage Water Heater @ ₹6,572","c":"Home","e":"🏠","s":"Amazon","p":"₹6,572","m":"₹7,302","d":"10% OFF","n":"Apply 10% Off Coupon","dt":"Jan 1","l":"https://bitli.in/SdcXZqb","img":"img/DG136862.jpg"},
 {"id":"DG136861","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/QyNs8X0","img":"img/DG136861.jpg"},
 {"id":"DG136860","t":"Big Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/vr1r8To","img":"img/DG136860.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135756","t":"Myntra : Upto 76% Off : Branded Shampoo's.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 76% OFF","dt":"Dec 28","l":"https://myntr.it/RbxN1Yh"},
 {"id":"DG135753","t":"Myntra Loot : Upto 76% Off On Branded Shampoo's.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 76% OFF","dt":"Dec 28","l":"https://myntr.it/paFQr2k"},
 {"id":"DG135752","t":"1167","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gA82DZp","img":"img/DG135752.jpg"},
-{"id":"DG135748","t":"Myntra : Cargo Pants From @287","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/1TBNF39","items":[{"t":"Men :","u":"https://myntr.it/1TBNF39"},{"t":"Women :","u":"https://myntr.it/xmTL0Mx"}]},
 ];
