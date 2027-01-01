@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136878","t":"Godrej No.1 Lime & Aloe Vera Soap 150g x 9 @ ₹255","c":"Beauty","e":"💄","s":"Amazon","p":"₹255","dt":"Jan 1","l":"https://bitli.in/2D6fAu5","img":"img/DG136878.jpg"},
 {"id":"DG136877","t":"boAt Rockerz Bluetooth neckband at Rs.1799.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,799","dt":"Jan 1","l":"https://bitli.in/Pcf881i","img":"img/DG136877.jpg"},
 {"id":"DG136876","t":"Go Desi Peanut Chikki at ₹249","c":"Deals","e":"🔥","s":"Amazon","p":"₹249","dt":"Jan 1","l":"https://bitli.in/x51BE3B","img":"img/DG136876.jpg"},
 {"id":"DG136874","t":"AJIO : Upto 85% Off On Red Tape Shoes","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 85% OFF","dt":"Jan 1","l":"https://ajiio.in/1rYykhT","items":[{"t":"Men's :","u":"https://ajiio.in/1rYykhT"},{"t":"Women's :","u":"https://ajiio.in/uvAJhOy"}],"img":"img/DG136874.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135776","t":"Upto 56% Off On Himalaya Beauty Products.","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 56% OFF","dt":"Dec 29","l":"https://bitli.in/u0kOeZ8","items":[{"t":"Upto 56% Off On Himalaya Beauty Products.","u":"https://bitli.in/u0kOeZ8"},{"t":"Upto 67% Off On Dove & Axe Body Wash","u":"https://bitli.in/M77Xbdn"},{"t":"Upto 67% Off On Lakme Beauty Products.","u":"https://bitli.in/W1973G1"}],"img":"img/DG135776.jpg"},
 {"id":"DG135773","t":"Upto 87% Off On Woodland Shoes & Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 29","l":"https://myntr.it/HzglTt0"},
 {"id":"DG135772","t":"Myntra : Upto 77% Off On Branded Shampoo's.","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 29","l":"https://myntr.it/xDDwFa6","items":[{"t":"Myntra : Upto 77% Off On Branded Shampoo's.","u":"https://myntr.it/xDDwFa6"},{"t":"View Offer","u":"https://myntr.it/ukXi5vh"}]},
-{"id":"DG135769","t":"Puma Cliff Sneakers Quarry-White @983.","c":"Deals","e":"🔥","s":"Amazon","p":"₹983","dt":"Dec 29","l":"https://bitli.in/vS05F0X","img":"img/DG135769.jpg"},
 ];
