@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136747","t":"Milton Inner Stainless Steel Casserole @195","c":"Deals","e":"🔥","s":"Amazon","p":"₹195","dt":"Jan 1","l":"https://bitli.in/ikXcc0D","img":"img/DG136747.jpg"},
 {"id":"DG136746","t":"Upto 90% Off On Highlander Shirts","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 1","l":"https://myntr.it/iWhlIEJ"},
 {"id":"DG136745","t":"USA Glowish Micro Mini Natural Eyeshadow Palette Pack of 3 @232","c":"Deals","e":"🔥","s":"Amazon","p":"₹232","dt":"Jan 1","l":"https://bitli.in/Le2JLgH","img":"img/DG136745.jpg"},
 {"id":"DG136744","t":"AJIO Direct","c":"Deals","e":"🔥","s":"Ajio","dt":"Jan 1","l":"https://ajiio.in/SojblKt","img":"img/DG136744.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135632","t":"Thickened Pet Hair Removal Glove @ ₹89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","n":"Apply 5% coupon","dt":"Dec 28","l":"https://bitli.in/zKu5YOx","img":"img/DG135632.jpg"},
 {"id":"DG135630","t":"Himalaya Sun Protect+ Ultra Light Sunscreen (30g) @122","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/C4BRuJM","items":[{"t":"Himalaya Sun Protect+ Ultra Light Sunscreen (30g) @122","p":"₹122","u":"https://bitli.in/C4BRuJM"},{"t":"Amazon Brand - Solimo Plastic Storage Jar & Container Set","u":"https://bitli.in/w7sYy2d"},{"t":"Philips 15W Motion Sensor LED Bulb (Pack of 10)","u":"https://bitli.in/A6yLdqQ"}],"img":"img/DG135630.jpg"},
 {"id":"DG135629","t":"Rope Hanging Shelves at ₹169","c":"Deals","e":"🔥","s":"Amazon","p":"₹169","dt":"Dec 28","l":"https://bitli.in/ezKRsAF","img":"img/DG135629.jpg"},
-{"id":"DG135624","t":"GRAB @₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 28","l":"https://bitli.in/5Yl1TlG","img":"img/DG135624.jpg"},
 ];
