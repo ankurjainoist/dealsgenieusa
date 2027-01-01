@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136996","t":"Takewood Cabin Luggage @782.","c":"Deals","e":"🔥","s":"Myntra","cp":"SAVE2TRAVEL","n":"Apply Coupon: SAVE2TRAVEL","dt":"Jan 2","l":"https://myntr.it/rwVTBIJ","items":[{"t":"Takewood Cabin Luggage @782.","p":"₹782","u":"https://myntr.it/rwVTBIJ"},{"t":"View Offer","u":"https://myntr.it/Sk4XVJ4"}]},
 {"id":"DG136995","t":"Cabin Luggage @782.","c":"Deals","e":"🔥","s":"Myntra","cp":"SAVE2TRAVEL","n":"Apply Coupon: SAVE2TRAVEL","dt":"Jan 2","l":"https://myntr.it/5qFKh8r","items":[{"t":"Cabin Luggage @782.","p":"₹782","u":"https://myntr.it/5qFKh8r"},{"t":"View Offer","u":"https://myntr.it/E3xoTk3"}]},
 {"id":"DG136994","t":"Tiaraa New Arrival Offer","c":"Deals","e":"🔥","s":"Offer","p":"₹299","cp":"LOOT4","n":"Apply Coupon: LOOT4","dt":"Jan 2","l":"https://bitli.in/1KzdhN3","img":"img/DG136994.jpg"},
 {"id":"DG136991","t":"Upto 85% Off On French Connection Watches.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 85% OFF","dt":"Jan 1","l":"https://bitli.in/BDoPbb8","items":[{"t":"Upto 85% Off On French Connection Watches.","u":"https://bitli.in/BDoPbb8"},{"t":"Lee Cooper :","u":"https://bitli.in/fBaZ3B9"},{"t":"Giordano :","u":"https://bitli.in/gkplHsO"}],"img":"img/DG136991.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135895","t":"Upto 70% off : LAVIE footwear","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 29","l":"https://myntr.it/onoOkvb"},
 {"id":"DG135894","t":"Myntra : Oversized TShirts Starts @162","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/K38160j","items":[{"t":"Men's :","u":"https://myntr.it/K38160j"},{"t":"Women's :","u":"https://myntr.it/4d1eday"}]},
 {"id":"DG135893","t":"Offer Deal #135893","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/MgzV3Ej","img":"img/DG135893.jpg"},
-{"id":"DG135892","t":"Offer Deal #135892","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Qraf4am","img":"img/DG135892.jpg"},
 ];
