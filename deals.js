@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137038","t":"Offer Deal #137038","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/y3J3Paj","img":"img/DG137038.jpg"},
 {"id":"DG137037","t":"Offer Deal #137037","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/cCFGgM1","img":"img/DG137037.jpg"},
 {"id":"DG137036","t":"Period Care Herbal Mint Tea","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/wTppPlX","img":"img/DG137036.jpg"},
 {"id":"DG137035","t":"Snitch Jacket at 2400","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/EINUFe9"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135921","t":"Offer Deal #135921","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/w3nidSy","items":[{"t":"58","u":"https://bitli.in/w3nidSy"},{"t":"61","u":"https://bitli.in/84f7Q0x"}],"img":"img/DG135921.jpg"},
 {"id":"DG135920","t":"Offer Deal #135920","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/LorzQWm","img":"img/DG135920.jpg"},
 {"id":"DG135919","t":"Offer Deal #135919","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/zsYGCS0","img":"img/DG135919.jpg"},
-{"id":"DG135918","t":"Secret Temptation Body Spray Women 120ml @100","c":"Deals","e":"🔥","s":"Amazon","p":"₹100","dt":"Dec 29","l":"https://bitli.in/Lh0pmW2","img":"img/DG135918.jpg"},
 ];
