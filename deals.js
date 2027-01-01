@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136926","t":"Upto 56% Off On Himalaya Beauty Products.","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 56% OFF","dt":"Jan 1","l":"https://bitli.in/0CRc4a0","items":[{"t":"Upto 56% Off On Himalaya Beauty Products.","u":"https://bitli.in/0CRc4a0"},{"t":"Upto 67% Off On Dove & Axe Body Wash","u":"https://bitli.in/vny5xOk"},{"t":"Upto 67% Off On Lakme Beauty Products.","u":"https://bitli.in/8h7gLMb"}],"img":"img/DG136926.jpg"},
 {"id":"DG136925","t":"Dr. FIXIT Plaster Master 5L at ₹899","c":"Deals","e":"🔥","s":"Amazon","p":"₹899","dt":"Jan 1","l":"https://bitli.in/H0zjDk0","img":"img/DG136925.jpg"},
 {"id":"DG136923","t":"GRAB 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","dt":"Jan 1","l":"https://bitli.in/pc4UNBr","img":"img/DG136923.jpg"},
 {"id":"DG136922","t":"Lowest : Yonex Mavis 350 Shuttle","c":"Sports","e":"🏅","s":"Flipkart","d":"Up to 50% OFF","dt":"Jan 1","l":"https://fktr.in/aM629YP","items":[{"t":"Lowest : Yonex Mavis 350 Shuttle","u":"https://fktr.in/aM629YP"},{"t":"Adrenex R 501 Badminton Racquet @849 :","p":"₹849","u":"https://fktr.in/7UkFUVj"},{"t":"Adrenex R 201 Badminton Kit @428 :","p":"₹428","u":"https://fktr.in/zIyXLDt"},{"t":"Yonex Badminton Kit @699:","p":"₹699","u":"https://fktr.in/VhFJrDy"},{"t":"Minimum 50% Off On Badminton Equipments :","u":"https://fktr.in/CXalwDQ"}],"img":"img/DG136922.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135826","t":"25 Ltr Vertical Storage Water Geyser *","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 1320₹ Off Coupon : https://bitli.in/bFTbkgU","dt":"Dec 29","l":"https://bitli.in/bFTbkgU","img":"img/DG135826.jpg"},
 {"id":"DG135825","t":"Flipkart Minutes S25FE At ₹40849","c":"Deals","e":"🔥","s":"Flipkart","p":"₹40,849","dt":"Dec 29","l":"https://fktr.in/c1R3cTK","img":"img/DG135825.jpg"},
 {"id":"DG135824","t":"RR Signature Room Heater 800 Watt @990","c":"Home","e":"🏠","s":"Amazon","p":"₹990","dt":"Dec 29","l":"https://bitli.in/sni8mEx","img":"img/DG135824.jpg"},
-{"id":"DG135823","t":"Upto 72% Off : Ajile By Pantaloons Casual Shoes","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 29","l":"https://myntr.it/92Qo4rM"},
 ];
