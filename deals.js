@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136867","t":"Greenchef 3 in 1 Cookware Combo","c":"Deals","e":"🔥","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/5dpReLS","img":"img/DG136867.jpg"},
 {"id":"DG136866","t":"Upto 80% Off On Safari Backpacks","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 80% OFF","dt":"Jan 1","l":"https://bitli.in/k1cZDq6","items":[{"t":"Upto 80% Off On Safari Backpacks","u":"https://bitli.in/k1cZDq6"},{"t":"View Offer","u":"https://bitli.in/M6LAKJf"}],"img":"img/DG136866.jpg"},
 {"id":"DG136865","t":"55% Off : Streax Shampoo Hair Colour Dark Brown, 160 ml @225.","c":"Beauty","e":"💄","s":"Amazon","p":"₹225","m":"₹500","d":"Up to 55% OFF","dt":"Jan 1","l":"https://bitli.in/7EEjB5O","img":"img/DG136865.jpg"},
 {"id":"DG136864","t":"Halonix 800W Quartz Room Heater @999","c":"Home","e":"🏠","s":"Amazon","p":"₹999","dt":"Jan 1","l":"https://bitli.in/tkOPNvs","img":"img/DG136864.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135762","t":"Samsung Q80BAKL 138 cm (55 inch) QLED Ultra HD (4K) Smart Tizen TV","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 28","l":"https://fktr.in/pIxNe5n","img":"img/DG135762.jpg"},
 {"id":"DG135761","t":"TCL T6D 138.71 cm (55 inch) QLED Ultra HD (4K) Smart Google TV 2026 Edition @29,549","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹29,549","dt":"Dec 28","l":"https://fktr.in/H0Gb3gM","img":"img/DG135761.jpg"},
 {"id":"DG135759","t":"Myntra : Upto 60% Branded Grooming Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/kEer44C","items":[{"t":"FILA :","u":"https://myntr.it/kEer44C"},{"t":"HE :","u":"https://myntr.it/38ku7Jw"},{"t":"Denver :","u":"https://myntr.it/jZHuNT8"},{"t":"Police :","u":"https://myntr.it/alh8xVI"},{"t":"Brut :","u":"https://myntr.it/rs5wHip"}]},
-{"id":"DG135757","t":"Upto 67% Off + Extra 20% Off On PUMA Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 67% OFF","dt":"Dec 28","l":"https://myntr.it/gzc0Ix9","items":[{"t":"Men :","u":"https://myntr.it/gzc0Ix9"},{"t":"Women :","u":"https://myntr.it/8gJskb7"}]},
 ];
