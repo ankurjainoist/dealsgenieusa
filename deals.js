@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136882","t":"Amazon Now : MRP Error Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/ubLWyci","items":[{"t":"120","u":"https://bitli.in/ubLWyci"},{"t":"145","u":"https://bitli.in/2n4jZ4S"}],"img":"img/DG136882.jpg"},
 {"id":"DG136881","t":"Flying Machine Women’s Jeans from @361.","c":"Fashion","e":"👗","s":"Myntra","p":"₹361","dt":"Jan 1","l":"https://myntr.it/67mbBTS"},
 {"id":"DG136879","t":"Offer Deal #136879","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/eKaB0Ds","img":"img/DG136879.jpg"},
 {"id":"DG136878","t":"Godrej No.1 Lime & Aloe Vera Soap 150g x 9 @ ₹255","c":"Beauty","e":"💄","s":"Amazon","p":"₹255","dt":"Jan 1","l":"https://bitli.in/2D6fAu5","img":"img/DG136878.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135781","t":"Flat 70-72% Off On GAP Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 72% OFF","dt":"Dec 29","l":"https://bitli.in/KFffopf","items":[{"t":"Men :","u":"https://bitli.in/KFffopf"},{"t":"Women :","u":"https://bitli.in/h63EOS6"},{"t":"Boys :","u":"https://bitli.in/0i0blFZ"},{"t":"Girls :","u":"https://bitli.in/CfMqJQ1"},{"t":"Babies :","u":"https://bitli.in/wqcrblY"}],"img":"img/DG135781.jpg"},
 {"id":"DG135780","t":"Mast & Harbour Sweaters Starts @407","c":"Deals","e":"🔥","s":"Myntra","n":"Women : https://myntr.it/VSbiHNx","dt":"Dec 29","l":"https://myntr.it/0yp83lE","items":[{"t":"Men :","u":"https://myntr.it/0yp83lE"},{"t":"Women :","u":"https://myntr.it/VSbiHNx"}]},
 {"id":"DG135778","t":"Mast & Harbour Sweaters Starts @413","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/zTETnqb","items":[{"t":"Men :","u":"https://myntr.it/zTETnqb"},{"t":"Women :","u":"https://myntr.it/Nwh0kdV"}]},
-{"id":"DG135776","t":"Upto 56% Off On Himalaya Beauty Products.","c":"Beauty","e":"💄","s":"Amazon","d":"Up to 56% OFF","dt":"Dec 29","l":"https://bitli.in/u0kOeZ8","items":[{"t":"Upto 56% Off On Himalaya Beauty Products.","u":"https://bitli.in/u0kOeZ8"},{"t":"Upto 67% Off On Dove & Axe Body Wash","u":"https://bitli.in/M77Xbdn"},{"t":"Upto 67% Off On Lakme Beauty Products.","u":"https://bitli.in/W1973G1"}],"img":"img/DG135776.jpg"},
 ];
