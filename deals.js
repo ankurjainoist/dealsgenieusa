@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136984","t":"Baggy Trackpants From ₹281","c":"Deals","e":"🔥","s":"Myntra","p":"₹281","dt":"Jan 1","l":"https://myntr.it/7yP343b"},
 {"id":"DG136983","t":"PUMA Men's Tracksuit up to 70% Discount","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 70% OFF","dt":"Jan 1","l":"https://fktr.in/kd07UvR","img":"img/DG136983.jpg"},
 {"id":"DG136980","t":"Upto 88% Off On Women's Innerwear.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 88% OFF","dt":"Jan 1","l":"https://bitli.in/zj4aa2U","items":[{"t":"Zivame :","u":"https://bitli.in/zj4aa2U"},{"t":"Clovia :","u":"https://bitli.in/bk8XM9g"}],"img":"img/DG136980.jpg"},
 {"id":"DG136979","t":"Park Avenue Grooming Kit at ₹356","c":"Deals","e":"🔥","s":"Amazon","p":"₹356","dt":"Jan 1","l":"https://bitli.in/GvjEa26","img":"img/DG136979.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135884","t":"Crompton Arno Neo 5.9 Litre Instant Water Heater","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/V2zwUHQ","img":"img/DG135884.jpg"},
 {"id":"DG135883","t":"Havells Beard & Hair 7 in 1 Trimmer @699.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹699","dt":"Dec 29","l":"https://bitli.in/QG2OW0z","img":"img/DG135883.jpg"},
 {"id":"DG135881","t":"WOW Life Science Omega-3 Fish Oil 1300 mg High Strength","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/uk2SprP","img":"img/DG135881.jpg"},
-{"id":"DG135880","t":"Fastrack Watches at 50% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 50% OFF","dt":"Dec 29","l":"https://myntr.it/vq9i95u"},
 ];
