@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136911","t":"Rare Rabbit Colourblocked Leather Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/UzH8l2b"},
 {"id":"DG136910","t":"Loot 199","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/js41H6h","img":"img/DG136910.jpg"},
 {"id":"DG136908","t":"boAt Stone 350 Plus, 12W Signature Sound, Up to 8Hrs of Playtime, Type-C Chargin...","c":"Deals","e":"🔥","s":"Amazon","p":"₹799","m":"₹3,995","d":"Up to 80% OFF","dt":"Jan 1","l":"https://bitli.in/xmjtaqa","img":"img/DG136908.jpg"},
 {"id":"DG136907","t":"Myntra : Upto 90% Off : Picktoes Footwear.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 1","l":"https://myntr.it/4MgcFHg","items":[{"t":"Myntra : Upto 90% Off : Picktoes Footwear.","u":"https://myntr.it/4MgcFHg"},{"t":"More :","u":"https://myntr.it/KU5RrHB"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135811","t":"Puma Men Sneaker","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/U6NcfzO","img":"img/DG135811.jpg"},
 {"id":"DG135810","t":"Kwality Choco Flakes 1.2 Kg @242","c":"Deals","e":"🔥","s":"Amazon","p":"₹242","dt":"Dec 29","l":"https://bitli.in/yRcwPqG","img":"img/DG135810.jpg"},
 {"id":"DG135809","t":"Bagrry’s Choco+ Moons & Stars - 1.2 kg @216","c":"Deals","e":"🔥","s":"Amazon","p":"₹216","dt":"Dec 29","l":"https://bitli.in/FlyOvH6","img":"img/DG135809.jpg"},
-{"id":"DG135808","t":"Offer Deal #135808","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ysYQns8","img":"img/DG135808.jpg"},
 ];
