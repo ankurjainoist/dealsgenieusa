@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136894","t":"Samsung 24 Inch G3 Gaming Monitor","c":"Electronics","e":"🔌","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/igo5lOO","img":"img/DG136894.jpg"},
 {"id":"DG136892","t":"Upto 72% Off On Arrow Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 72% OFF","dt":"Jan 1","l":"https://bitli.in/O4Jhutf","img":"img/DG136892.jpg"},
 {"id":"DG136891","t":"Vector X Football Shin Guards @151.","c":"Sports","e":"🏅","s":"Amazon","p":"₹151","dt":"Jan 1","l":"https://bitli.in/Bnjg1yh","img":"img/DG136891.jpg"},
 {"id":"DG136890","t":"7997","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/Mc2mis3","img":"img/DG136890.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135794","t":"Myntra : 90% Off On Women Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 29","l":"https://myntr.it/XQR6JI7"},
 {"id":"DG135793","t":"Highlander Shirts min 80% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/EPlp2U6","items":[{"t":"Highlander Shirts min 80% off","u":"https://myntr.it/EPlp2U6"},{"t":"Zouk Handbags upto 80% off","u":"https://myntr.it/Q9xqde7"}]},
 {"id":"DG135792","t":"Kitchen Towels - 12 Pcs at ₹145","c":"Deals","e":"🔥","s":"Flipkart","p":"₹145","dt":"Dec 29","l":"https://fktr.in/jPobUFX","img":"img/DG135792.jpg"},
-{"id":"DG135791","t":"Upto 77% off : Paragon Footwear","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 29","l":"https://myntr.it/2T4StkS"},
 ];
