@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136813","t":"HRX by Hrithik Roshan Textured Rubber Sliders @239","c":"Deals","e":"🔥","s":"Myntra","p":"₹239","dt":"Jan 1","l":"https://myntr.it/7rtog9C"},
 {"id":"DG136812","t":"Offer Deal #136812","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/Kg4vnzk","img":"img/DG136812.jpg"},
 {"id":"DG136811","t":"Amazon Now","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/ft0gy5s","img":"img/DG136811.jpg"},
 {"id":"DG136810","t":"Loot 60","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/1Py2JMY","img":"img/DG136810.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135707","t":"Highlander Puffer Jacket @637","c":"Fashion","e":"👗","s":"Myntra","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 28","l":"https://myntr.it/iHQETg9","items":[{"t":"Highlander Puffer Jacket @637","p":"₹637","u":"https://myntr.it/iHQETg9"},{"t":"More :","u":"https://myntr.it/A1p1kBL"}]},
 {"id":"DG135705","t":"Stainless Steel Bottle","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/mdln2ql","items":[{"t":"₹146 :","p":"₹146","u":"https://bitli.in/mdln2ql"},{"t":"₹186 :","p":"₹186","u":"https://bitli.in/3u38vbw"}],"img":"img/DG135705.jpg"},
 {"id":"DG135704","t":"Myntra : Upto 85% on Moda Rapido Women's Kurtas","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/tkczo05"},
-{"id":"DG135703","t":"Upto 66% Off : ADIDAS clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 66% OFF","dt":"Dec 28","l":"https://myntr.it/z0iCzru","items":[{"t":"Men :","u":"https://myntr.it/z0iCzru"},{"t":"Women :","u":"https://myntr.it/rEIPgsp"}]},
 ];
