@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137017","t":"Myntra : Roadster Sweaters Starts @ ₹302","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/Q3c1UTZ","items":[{"t":"Women :","u":"https://myntr.it/Q3c1UTZ"},{"t":"Men :","u":"https://myntr.it/XVSh037"},{"t":"Sweatshirts | Men :","u":"https://myntr.it/a5l04mA"},{"t":"Women :","u":"https://myntr.it/Yqkcsva"}]},
 {"id":"DG137015","t":"Levis Sweatshirt at 70% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 70% OFF","dt":"Jan 2","l":"https://myntr.it/h7Xfz3Q","items":[{"t":"Levis Sweatshirt at 70% off","u":"https://myntr.it/h7Xfz3Q"},{"t":"Levis Trousers at 70% off","u":"https://myntr.it/Q7xb75d"}]},
 {"id":"DG137014","t":"Upto 75% Off On Red Chief Shoes.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 75% OFF","dt":"Jan 2","l":"https://bitli.in/srg2JTG","img":"img/DG137014.jpg"},
 {"id":"DG137005","t":"Min. 80% Off On Sedell Paris Luxury Beauty.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 80% OFF","dt":"Jan 2","l":"https://bitli.in/FMd3RQD","img":"img/DG137005.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135907","t":"Offer Deal #135907","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Y2Tz9Q0","img":"img/DG135907.jpg"},
 {"id":"DG135906","t":"Revlon Beauty Products Upto 74% off","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/ncBZe6i","img":"img/DG135906.jpg"},
 {"id":"DG135905","t":"Offer Deal #135905","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/w2mNy4V","img":"img/DG135905.jpg"},
-{"id":"DG135904","t":"HP OmniBook 5, Intel Core 5 Series 3 Processor 320, 8GB LPDDR5, 512GB SSD, 2K OLED at ₹1,01,990","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,01,990","dt":"Dec 29","l":"https://bitli.in/6f9GEUN","img":"img/DG135904.jpg"},
 ];
