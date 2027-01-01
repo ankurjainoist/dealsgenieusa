@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136870","t":"Himalaya Turmeric Skin Care Combo @272.","c":"Deals","e":"🔥","s":"Myntra","p":"₹272","dt":"Jan 1","l":"https://myntr.it/kq4846I"},
 {"id":"DG136869","t":"73% Off : Himalaya Turmeric Skin Care Combo @272.","c":"Deals","e":"🔥","s":"Myntra","p":"₹272","m":"₹1,007","d":"Up to 73% OFF","dt":"Jan 1","l":"https://myntr.it/F0la2xe"},
 {"id":"DG136868","t":"CASIO Wrist Watches upto 60% Discount","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 60% OFF","dt":"Jan 1","l":"https://fktr.in/zdkdVe2","img":"img/DG136868.jpg"},
 {"id":"DG136867","t":"Greenchef 3 in 1 Cookware Combo","c":"Deals","e":"🔥","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/5dpReLS","img":"img/DG136867.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135766","t":"SignoraWare Dinner Set, 23Pcs @712","c":"Travel","e":"🎁","s":"Amazon","p":"₹712","dt":"Dec 28","l":"https://bitli.in/VDEn9GQ","img":"img/DG135766.jpg"},
 {"id":"DG135765","t":"SignoraWare Plastic Square Dinner Set of 23 Pcs @712.","c":"Travel","e":"🎁","s":"Amazon","p":"₹712","dt":"Dec 28","l":"https://bitli.in/0HyyZe7","img":"img/DG135765.jpg"},
 {"id":"DG135763","t":"Bombay Dyeing King Size Bedsheet Set (pack of 5) at 4199","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/e8ceEnf","img":"img/DG135763.jpg"},
-{"id":"DG135762","t":"Samsung Q80BAKL 138 cm (55 inch) QLED Ultra HD (4K) Smart Tizen TV","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Dec 28","l":"https://fktr.in/pIxNe5n","img":"img/DG135762.jpg"},
 ];
