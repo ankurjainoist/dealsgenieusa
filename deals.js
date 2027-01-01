@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136826","t":"62% off : DiSano Fusilli Pasta 400g (Pack of 2) @₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","m":"₹261","d":"Up to 62% OFF","dt":"Jan 1","l":"https://bitli.in/uz41r1z","img":"img/DG136826.jpg"},
 {"id":"DG136825","t":"Bigbanana Plus Size Men's Round Neck Tshirt, 2XL — ₹209.","c":"Fashion","e":"👗","s":"Amazon","p":"₹209","dt":"Jan 1","l":"https://bitli.in/bt64hw3","img":"img/DG136825.jpg"},
 {"id":"DG136824","t":"Upto 82% Off On Milton Products.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 82% OFF","dt":"Jan 1","l":"https://bitli.in/07Q15Z9","items":[{"t":"Upto 82% Off On Milton Products.","u":"https://bitli.in/07Q15Z9"},{"t":"View Offer","u":"https://bitli.in/9pdxNq7"}],"img":"img/DG136824.jpg"},
 {"id":"DG136822","t":"Big Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/29dIZ7k","img":"img/DG136822.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135720","t":"Myntra New","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/3myGI6B"},
 {"id":"DG135719","t":"Larah by BOROSIL 200 ml Opalware Kulhad Cup Set of 6 @315.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹315","dt":"Dec 28","l":"https://bitli.in/aJA8i1N","img":"img/DG135719.jpg"},
 {"id":"DG135718","t":"Offer Deal #135718","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/i6Re3u5","img":"img/DG135718.jpg"},
-{"id":"DG135717","t":"Myntra : Upto 90% off : Winter Jacket","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 28","l":"https://myntr.it/Xnggx8k","items":[{"t":"MEN'S :","u":"https://myntr.it/Xnggx8k"},{"t":"WOMEN'S :","u":"https://myntr.it/E6Wy0P1"}]},
 ];
