@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136853","t":"Offer Deal #136853","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/g5uBBSZ","img":"img/DG136853.jpg"},
 {"id":"DG136851","t":"Treo by Milton Set of 6 Tumbler @237.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/oq3J1Kv","items":[{"t":"Treo by Milton Set of 6 Tumbler @237.","p":"₹237","u":"https://bitli.in/oq3J1Kv"},{"t":"View Offer","u":"https://bitli.in/UsA6IcV"}],"img":"img/DG136851.jpg"},
 {"id":"DG136850","t":"Casio G Shock Watch @11,995","c":"Electronics","e":"🔌","s":"Amazon","p":"₹11,995","dt":"Jan 1","l":"https://bitli.in/znbTMSy","img":"img/DG136850.jpg"},
 {"id":"DG136849","t":"Lifelong Treadmill @7,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹7,999","dt":"Jan 1","l":"https://fktr.in/cnNO0sl","img":"img/DG136849.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135743","t":"Casio Baby G Watch","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/6r28yy7"},
 {"id":"DG135742","t":"Offer Deal #135742","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gGT7Fbw","img":"img/DG135742.jpg"},
 {"id":"DG135740","t":"Alarm Clock @₹235/-","c":"Home","e":"🏠","s":"Amazon","p":"₹235","dt":"Dec 28","l":"https://bitli.in/7ExzzgM","img":"img/DG135740.jpg"},
-{"id":"DG135738","t":"Apply ₹259 Off Coupon | USHA 150mm Exhaust Fan @970.","c":"Home","e":"🏠","s":"Amazon","p":"₹259","n":"Apply ₹259 Off Coupon | USHA 150mm Exhaust Fan @970.","dt":"Dec 28","l":"https://bitli.in/PDNf51X","img":"img/DG135738.jpg"},
 ];
