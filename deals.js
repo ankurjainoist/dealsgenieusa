@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136822","t":"Big Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/29dIZ7k","img":"img/DG136822.jpg"},
 {"id":"DG136820","t":"Upto 84% Off On WROGN Sliders.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 84% OFF","dt":"Jan 1","l":"https://bitli.in/q5SlrdI","img":"img/DG136820.jpg"},
 {"id":"DG136819","t":"Grab Fast","c":"Grocery","e":"🛒","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/6Dwgut4","img":"img/DG136819.jpg"},
 {"id":"DG136818","t":"Sunprotek Sunscreen Gel SPF 50 PA++++","c":"Beauty","e":"💄","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/oqCwIFu","img":"img/DG136818.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135717","t":"Myntra : Upto 90% off : Winter Jacket","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","cp":"NORETURNSP10","n":"Apply Coupon: NORETURNSP10","dt":"Dec 28","l":"https://myntr.it/Xnggx8k","items":[{"t":"MEN'S :","u":"https://myntr.it/Xnggx8k"},{"t":"WOMEN'S :","u":"https://myntr.it/E6Wy0P1"}]},
 {"id":"DG135716","t":"Himalaya Dark Spot Clearing Turmeric Skin Care Combo @352.","c":"Deals","e":"🔥","s":"Myntra","p":"₹352","dt":"Dec 28","l":"https://myntr.it/Pan8lzd"},
 {"id":"DG135715","t":"Myntra : Extra 60% Off On Adidas Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/CTJirWi"},
-{"id":"DG135713","t":"Myntra Adidas Loot – Extra 60% OFF!","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","cp":"CODES","n":"Apply Coupon: CODES","dt":"Dec 28","l":"https://myntr.it/a1fM8He"},
 ];
