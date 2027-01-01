@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136947","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/j9tteEd"},
 {"id":"DG136945","t":"Myntra : Roadster Sweaters Starts @250","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/wS1r2UI","items":[{"t":"Women :","u":"https://myntr.it/wS1r2UI"},{"t":"Men :","u":"https://myntr.it/glY3DA2"},{"t":"Sweatshirts | Men :","u":"https://myntr.it/bwF5jJW"},{"t":"Women :","u":"https://myntr.it/AiWvy4g"}]},
 {"id":"DG136944","t":"Flipkart | Shoe Racks Starting From Rs.383","c":"Fashion","e":"👗","s":"Flipkart","p":"₹383","dt":"Jan 1","l":"https://fktr.in/h7b0jbj","img":"img/DG136944.jpg"},
 {"id":"DG136943","t":"Min. 70% Off : Bata Footwears.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 70% OFF","dt":"Jan 1","l":"https://bitli.in/qgR9mQ7","items":[{"t":"Women :","u":"https://bitli.in/qgR9mQ7"},{"t":"Men :","u":"https://bitli.in/3d9kXc1"}],"img":"img/DG136943.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135841","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/8UU5Tit","img":"img/DG135841.jpg"},
 {"id":"DG135840","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/jEK4oBs","img":"img/DG135840.jpg"},
 {"id":"DG135839","t":"Set Wet Luxury Perfume Gift Set @198.","c":"Beauty","e":"💄","s":"Amazon","p":"₹198","n":"Apply ₹137 Off Coupon : https://bitli.in/Lw1k9Fl","dt":"Dec 29","l":"https://bitli.in/Lw1k9Fl","img":"img/DG135839.jpg"},
-{"id":"DG135838","t":"Pureit 15 Litre Water Geyser .","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,147","n":"Apply ₹1147 Off Coupon","dt":"Dec 29","l":"https://bitli.in/MvX4Er1","img":"img/DG135838.jpg"},
 ];
