@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137039","t":"Offer Deal #137039","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/8oQKuLq","img":"img/DG137039.jpg"},
 {"id":"DG137038","t":"Offer Deal #137038","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/y3J3Paj","img":"img/DG137038.jpg"},
 {"id":"DG137037","t":"Offer Deal #137037","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/cCFGgM1","img":"img/DG137037.jpg"},
 {"id":"DG137036","t":"Period Care Herbal Mint Tea","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/wTppPlX","img":"img/DG137036.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135922","t":"Hamara mall today’s loot deals","c":"Deals","e":"🔥","s":"Offer","p":"₹34","m":"₹37","d":"8% OFF","dt":"Dec 29","l":"https://bitli.in/ttuv5ow","img":"img/DG135922.jpg"},
 {"id":"DG135921","t":"Offer Deal #135921","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/w3nidSy","items":[{"t":"58","u":"https://bitli.in/w3nidSy"},{"t":"61","u":"https://bitli.in/84f7Q0x"}],"img":"img/DG135921.jpg"},
 {"id":"DG135920","t":"Offer Deal #135920","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/LorzQWm","img":"img/DG135920.jpg"},
-{"id":"DG135919","t":"Offer Deal #135919","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/zsYGCS0","img":"img/DG135919.jpg"},
 ];
