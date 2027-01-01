@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136970","t":"Society Masala Chai 1kg","c":"Deals","e":"🔥","s":"Amazon","d":"10% OFF","n":"Apply 10% off Coupon","dt":"Jan 1","l":"https://bitli.in/VE8khkD","img":"img/DG136970.jpg"},
 {"id":"DG136969","t":"Ambrane Wired Type C In Ear Earphones @ ₹299","c":"Deals","e":"🔥","s":"Amazon","p":"₹299","dt":"Jan 1","l":"https://bitli.in/HsOexRP","img":"img/DG136969.jpg"},
 {"id":"DG136968","t":"TRESemme Shampoo, 580ml @ ₹386.","c":"Beauty","e":"💄","s":"Amazon","p":"₹386","dt":"Jan 1","l":"https://bitli.in/Ds04r5w","img":"img/DG136968.jpg"},
 {"id":"DG136967","t":"LOTUS Body Lotion Moisturiser (800 ml) @ ₹261","c":"Beauty","e":"💄","s":"Flipkart","p":"₹261","dt":"Jan 1","l":"https://fktr.in/plHtnQ1","img":"img/DG136967.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135871","t":"Parachute Advansed Protein Conditioner 170ml @99","c":"Beauty","e":"💄","s":"Amazon","p":"₹99","dt":"Dec 29","l":"https://bitli.in/jwhlEgw","img":"img/DG135871.jpg"},
 {"id":"DG135870","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/1nUGasB"},
 {"id":"DG135869","t":"Triple Code Working.","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/juY6twQ"},
-{"id":"DG135868","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","d":"30% OFF","cp":"WORKING","n":"Apply Coupon: WORKING","dt":"Dec 29","l":"https://myntr.it/Cu3KtBd"},
 ];
