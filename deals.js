@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136769","t":"MRP ERROR 166","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/6ewJuZL","img":"img/DG136769.jpg"},
 {"id":"DG136768","t":"Loot 166","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/sHiaPxm","img":"img/DG136768.jpg"},
 {"id":"DG136767","t":"Loot Mrp error 166","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/9gd90z8","img":"img/DG136767.jpg"},
 {"id":"DG136766","t":"Macbook Air M5","c":"Deals","e":"🔥","s":"Amazon","n":"Pay with ICICI/SBI/AXIS Credit Card","dt":"Jan 1","l":"https://bitli.in/c3kac2z","items":[{"t":"Macbook Air M5","u":"https://bitli.in/c3kac2z"},{"t":"Macbook Neo","u":"https://bitli.in/WV8vIYZ"}],"img":"img/DG136766.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135656","t":"Loot : Apply Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/VM4n7Ut","img":"img/DG135656.jpg"},
 {"id":"DG135655","t":"More Apply Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/QjoG3NP","img":"img/DG135655.jpg"},
 {"id":"DG135654","t":"Free Loot","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 250 Coupon","dt":"Dec 28","l":"https://bitli.in/D33lnUD","img":"img/DG135654.jpg"},
-{"id":"DG135652","t":"Upto 62% Off On Titan Watches","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 62% OFF","dt":"Dec 28","l":"https://myntr.it/OLQg4z5"},
 ];
