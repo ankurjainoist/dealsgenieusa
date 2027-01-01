@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136798","t":"Upto 60% Off On Water Heater.","c":"Kitchen","e":"🍳","s":"Amazon","d":"Up to 60% OFF","dt":"Jan 1","l":"https://bitli.in/MQVi60h","items":[{"t":"Upto 5L Geyser:","u":"https://bitli.in/MQVi60h"},{"t":"5 - 10L Geyser:","u":"https://bitli.in/aAAP5Xc"},{"t":"10 - 20L Geyser:","u":"https://bitli.in/Jj0I72X"},{"t":"20 - 50L Geyser:","u":"https://bitli.in/q5AZCk7"},{"t":"Air Purifier:","u":"https://bitli.in/4b2fyvB"},{"t":"Room Heater:","u":"https://bitli.in/jFJGhfm"},{"t":"Water Gyser:","u":"https://bitli.in/XaF9ypU"},{"t":"Kettle:","u":"https://bitli.in/ppZbudG"}],"img":"img/DG136798.jpg"},
 {"id":"DG136796","t":"Tata Tea Gold Instant Premix Tea 14g @84.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹84","dt":"Jan 1","l":"https://bitli.in/ysovbES","img":"img/DG136796.jpg"},
 {"id":"DG136795","t":"ZEBRONICS Wattz 65cc3 Type-c to Type-c Cable, PD @219","c":"Electronics","e":"🔌","s":"Amazon","p":"₹219","dt":"Jan 1","l":"https://bitli.in/jDzLxfn","img":"img/DG136795.jpg"},
 {"id":"DG136793","t":"Upto 80% Off On Puma Shoes.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 80% OFF","dt":"Jan 1","l":"https://bitli.in/1jiq0E9","items":[{"t":"Men :","u":"https://bitli.in/1jiq0E9"},{"t":"Women :","u":"https://bitli.in/r04z4cS"},{"t":"Girls :","u":"https://bitli.in/yr81ota"},{"t":"Boys :","u":"https://bitli.in/6GUk2WK"}],"img":"img/DG136793.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135690","t":"Offer Deal #135690","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/KxIjxmQ","img":"img/DG135690.jpg"},
 {"id":"DG135687","t":"Offer Deal #135687","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/I0pMs2m","img":"img/DG135687.jpg"},
 {"id":"DG135685","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/Oz4gys3","img":"img/DG135685.jpg"},
-{"id":"DG135684","t":"Offer Deal #135684","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4PmgP4J","img":"img/DG135684.jpg"},
 ];
