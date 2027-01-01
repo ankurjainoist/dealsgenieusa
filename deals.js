@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136838","t":"Lenovo V15 G4 15.6\" 13th Gen Intel Octa-Core i5-13420H at ₹68,700","c":"Deals","e":"🔥","s":"Amazon","p":"₹68,700","dt":"Jan 1","l":"https://bitli.in/Xrez26x","img":"img/DG136838.jpg"},
 {"id":"DG136835","t":"Himalaya Dark Spot Clearing Turmeric Skin Care Combo @322.","c":"Deals","e":"🔥","s":"Myntra","p":"₹322","dt":"Jan 1","l":"https://myntr.it/64fJB2g"},
 {"id":"DG136834","t":"Plantex Premium Tabletop Ceramic Square Wash Basin at ₹2499","c":"Deals","e":"🔥","s":"Amazon","p":"₹2,499","dt":"Jan 1","l":"https://bitli.in/5ODRu57","img":"img/DG136834.jpg"},
 {"id":"DG136833","t":"Zebronics 14W Boom Box at ₹829","c":"Deals","e":"🔥","s":"Flipkart","p":"₹829","dt":"Jan 1","l":"https://fktr.in/mDor71y","img":"img/DG136833.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135730","t":"Streax Hair Colour Highlight Kit (Pack of 1) @209","c":"Beauty","e":"💄","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/mbHIbhy","items":[{"t":"Streax Hair Colour Highlight Kit (Pack of 1) @209","p":"₹209","u":"https://bitli.in/mbHIbhy"},{"t":"Streax Gel Hair Colour for Women & Men, Dark Brown 3, (150ml) @151","p":"₹151","u":"https://bitli.in/O8VS9Fl"},{"t":"Parachute Advansed Protein Conditioner (170ml) @169","p":"₹169","u":"https://bitli.in/Re1kENt"}],"img":"img/DG135730.jpg"},
 {"id":"DG135729","t":"Loot 249","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/qqN97kN","img":"img/DG135729.jpg"},
 {"id":"DG135728","t":"Eye Washer Cups @ ₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 28","l":"https://bitli.in/J2tV4GQ","img":"img/DG135728.jpg"},
-{"id":"DG135727","t":"900g Jaggery Peanut Butter @₹199","c":"Grocery","e":"🛒","s":"Amazon","p":"₹199","dt":"Dec 28","l":"https://bitli.in/DE8yzNs","img":"img/DG135727.jpg"},
 ];
