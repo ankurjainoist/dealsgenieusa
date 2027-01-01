@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136935","t":"Offer Deal #136935","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/rfcg6p6","img":"img/DG136935.jpg"},
 {"id":"DG136934","t":"Offer Deal #136934","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/qq4w9Fw","img":"img/DG136934.jpg"},
 {"id":"DG136933","t":"Gear 35 L Laptop Backpack @389.","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹389","dt":"Jan 1","l":"https://fktr.in/HqRx4nI","img":"img/DG136933.jpg"},
 {"id":"DG136929","t":"Myntra : 70-80% Off On Pepe Jeans Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Jan 1","l":"https://myntr.it/jxxKf0c","items":[{"t":"Men :","u":"https://myntr.it/jxxKf0c"},{"t":"Women :","u":"https://myntr.it/c6S8n7z"},{"t":"Boys :","u":"https://myntr.it/im0kHQ4"},{"t":"Girls :","u":"https://myntr.it/LguqisE"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135831","t":"Offer Deal #135831","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Us3iuj4","img":"img/DG135831.jpg"},
 {"id":"DG135830","t":"Fast 103","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/cCVf3pL","img":"img/DG135830.jpg"},
 {"id":"DG135828","t":"ATTRO Lunch Box 2 Compartments @148","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹148","dt":"Dec 29","l":"https://bitli.in/ye0Nmui","img":"img/DG135828.jpg"},
-{"id":"DG135827","t":"Tide 10kg Detergent ₹896","c":"Grocery","e":"🛒","s":"Amazon","p":"₹89","m":"₹896","d":"Up to 90% OFF","dt":"Dec 29","l":"https://bitli.in/8Kph8fL","img":"img/DG135827.jpg"},
 ];
