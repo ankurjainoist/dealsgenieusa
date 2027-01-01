@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136847","t":"Loot 6819","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/tlery95","img":"img/DG136847.jpg"},
 {"id":"DG136846","t":"115L Desert Air Cooler .","c":"Home","e":"🏠","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/uTlTAA9","img":"img/DG136846.jpg"},
 {"id":"DG136844","t":"Symbol Men Jackets Starts @449.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/1O7sLFD","items":[{"t":"Symbol Men Jackets Starts @449.","p":"₹449","u":"https://bitli.in/1O7sLFD"},{"t":"The Indian Garage Co :","u":"https://bitli.in/ck9w3c8"}],"img":"img/DG136844.jpg"},
 {"id":"DG136840","t":"Myntra : Upto 87% Off On HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Jan 1","l":"https://myntr.it/27fwiOy","items":[{"t":"Men’s :","u":"https://myntr.it/27fwiOy"},{"t":"Low To High :","u":"https://myntr.it/6SD5WwW"},{"t":"Trackpants","u":"https://myntr.it/EQNggNa"},{"t":"Tracksuits :","u":"https://myntr.it/aV7b3Pk"},{"t":"Women’s :","u":"https://myntr.it/MVlBts5"},{"t":"Low To High :","u":"https://myntr.it/N4xoLx3"},{"t":"Trackpants","u":"https://myntr.it/1Qh7ugI"},{"t":"Tracksuits :","u":"https://myntr.it/6Ot4fv4"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135737","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/rbYpsM4","img":"img/DG135737.jpg"},
 {"id":"DG135736","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/ERqUxou","img":"img/DG135736.jpg"},
 {"id":"DG135734","t":"Offer Deal #135734","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/I0s07Je","img":"img/DG135734.jpg"},
-{"id":"DG135733","t":"Offer Deal #135733","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/J7AiszP","img":"img/DG135733.jpg"},
 ];
