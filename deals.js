@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136979","t":"Park Avenue Grooming Kit at ₹356","c":"Deals","e":"🔥","s":"Amazon","p":"₹356","dt":"Jan 1","l":"https://bitli.in/GvjEa26","img":"img/DG136979.jpg"},
 {"id":"DG136978","t":"Myntra : Tshirt Starts @ ₹119.","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/p1c5nmg","items":[{"t":"Men :","u":"https://myntr.it/p1c5nmg"},{"t":"Women :","u":"https://myntr.it/sI5Wo4L"}]},
 {"id":"DG136977","t":"Women's Kurta-Pant with Dupatta Set at ₹190 + 10 SC","c":"Fashion","e":"👗","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/gSYPqpb","items":[{"t":"Women's Kurta-Pant with Dupatta Set at ₹190 + 10 SC","p":"₹190","u":"https://fktr.in/gSYPqpb"},{"t":"View Offer","u":"https://fktr.in/t3Ltfw2"},{"t":"View Offer","u":"https://fktr.in/m2Fx1co"}],"img":"img/DG136977.jpg"},
 {"id":"DG136976","t":"Lifelong 250W Electric Hand Mixer @ ₹849","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹849","dt":"Jan 1","l":"https://bitli.in/Ooen7yD","img":"img/DG136976.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135880","t":"Fastrack Watches at 50% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 50% OFF","dt":"Dec 29","l":"https://myntr.it/vq9i95u"},
 {"id":"DG135879","t":"Plant Protein","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/PKroxsb","img":"img/DG135879.jpg"},
 {"id":"DG135878","t":"Offer Deal #135878","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fvt1rtH","img":"img/DG135878.jpg"},
-{"id":"DG135877","t":"INALSA steam iron handheld for clothes, 1600 W, Cosicosy V2","c":"Home","e":"🏠","s":"Amazon","p":"₹1,982","dt":"Dec 29","l":"https://bitli.in/fptsaFZ","img":"img/DG135877.jpg"},
 ];
