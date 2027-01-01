@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136917","t":"Bombay Shaving Trimmer @500","c":"Electronics","e":"🔌","s":"Myntra","p":"₹500","dt":"Jan 1","l":"https://myntr.it/V7MgnBk"},
 {"id":"DG136915","t":"Lowest : Yonex Mavis 350 Shuttle @ ₹1179","c":"Sports","e":"🏅","s":"Flipkart","d":"Up to 50% OFF","dt":"Jan 1","l":"https://fktr.in/lrNZ6VZ","items":[{"t":"Lowest : Yonex Mavis 350 Shuttle @ ₹1179","p":"₹1,179","u":"https://fktr.in/lrNZ6VZ"},{"t":"★ Adrenex R 501 Badminton Racquet @ ₹849 :","p":"₹849","u":"https://fktr.in/DpGKGp8"},{"t":"★ Adrenex R 201 Badminton Kit @ ₹428 :","p":"₹428","u":"https://fktr.in/c4gy9ia"},{"t":"★ Yonex Badminton Kit @ ₹699:","p":"₹699","u":"https://fktr.in/eBogyFn"},{"t":"Minimum 50% Off On Badminton Equipments :","u":"https://fktr.in/ceRFd8s"}],"img":"img/DG136915.jpg"},
 {"id":"DG136914","t":"1449","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/eRCk86w","img":"img/DG136914.jpg"},
 {"id":"DG136913","t":"Fast 429","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/Pl8zA66","img":"img/DG136913.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135818","t":"Upto 80% off : Duke Men's Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/ma01h0I"},
 {"id":"DG135817","t":"Glitchez Trackpants @479","c":"Deals","e":"🔥","s":"Myntra","p":"₹479","dt":"Dec 29","l":"https://myntr.it/bVH3v9B"},
 {"id":"DG135816","t":"Upto 80% off : Mast & Harbour Men's Pullovers","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/enl8IVr"},
-{"id":"DG135814","t":"66% Off : POND'S Youthful Miracle Hexyl Retinol Cream 50g @330","c":"Beauty","e":"💄","s":"Amazon","p":"₹330","m":"₹971","d":"Up to 66% OFF","dt":"Dec 29","l":"https://bitli.in/9r01mz6","img":"img/DG135814.jpg"},
 ];
