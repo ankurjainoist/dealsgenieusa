@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136989","t":"Halonix LED (Pack of 10) at ₹429","c":"Home","e":"🏠","s":"Amazon","p":"₹429","dt":"Jan 1","l":"https://bitli.in/IIdg1nn","img":"img/DG136989.jpg"},
 {"id":"DG136988","t":"AGARO Galaxy Digital Air Fryer 4.5L @ ₹4,311","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹4,311","dt":"Jan 1","l":"https://bitli.in/JvyFjoZ","img":"img/DG136988.jpg"},
 {"id":"DG136987","t":"Upto 70% Off On SignoraWare Products.","c":"Grocery","e":"🛒","s":"Amazon","d":"Up to 70% OFF","dt":"Jan 1","l":"https://bitli.in/OIrOjAD","img":"img/DG136987.jpg"},
 {"id":"DG136985","t":"Signoraware Plastic Spice Shaker @72.","c":"Deals","e":"🔥","s":"Amazon","p":"₹72","dt":"Jan 1","l":"https://bitli.in/h99gOSE","img":"img/DG136985.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135890","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/rzyt0i5","img":"img/DG135890.jpg"},
 {"id":"DG135889","t":"Loot 50","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/LgQg3Ml","img":"img/DG135889.jpg"},
 {"id":"DG135888","t":"Upto 73% Off : Here & Now Mens Track Pants","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 73% OFF","dt":"Dec 29","l":"https://fktr.in/IhW1uT1","img":"img/DG135888.jpg"},
-{"id":"DG135887","t":"Lowest: realme P4 Lite 5G (Mosaic Blue, 64GB, 4GB RAM) @ ₹14,621","c":"Electronics","e":"🔌","s":"Flipkart","d":"10% OFF","n":"• Get Upto 10% Off Using Bank Offers","dt":"Dec 29","l":"https://fktr.in/M2u9I1x","items":[{"t":"Lowest: realme P4 Lite 5G (Mosaic Blue, 64GB, 4GB RAM) @ ₹14,621","p":"₹14,621","u":"https://fktr.in/M2u9I1x"},{"t":"6GB:","u":"https://fktr.in/2sp7rI9"}],"img":"img/DG135887.jpg"},
 ];
