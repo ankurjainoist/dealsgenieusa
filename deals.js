@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136980","t":"Upto 88% Off On Women's Innerwear.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 88% OFF","dt":"Jan 1","l":"https://bitli.in/zj4aa2U","items":[{"t":"Zivame :","u":"https://bitli.in/zj4aa2U"},{"t":"Clovia :","u":"https://bitli.in/bk8XM9g"}],"img":"img/DG136980.jpg"},
 {"id":"DG136979","t":"Park Avenue Grooming Kit at ₹356","c":"Deals","e":"🔥","s":"Amazon","p":"₹356","dt":"Jan 1","l":"https://bitli.in/GvjEa26","img":"img/DG136979.jpg"},
 {"id":"DG136978","t":"Myntra : Tshirt Starts @ ₹119.","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/p1c5nmg","items":[{"t":"Men :","u":"https://myntr.it/p1c5nmg"},{"t":"Women :","u":"https://myntr.it/sI5Wo4L"}]},
 {"id":"DG136977","t":"Women's Kurta-Pant with Dupatta Set at ₹190 + 10 SC","c":"Fashion","e":"👗","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/gSYPqpb","items":[{"t":"Women's Kurta-Pant with Dupatta Set at ₹190 + 10 SC","p":"₹190","u":"https://fktr.in/gSYPqpb"},{"t":"View Offer","u":"https://fktr.in/t3Ltfw2"},{"t":"View Offer","u":"https://fktr.in/m2Fx1co"}],"img":"img/DG136977.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135881","t":"WOW Life Science Omega-3 Fish Oil 1300 mg High Strength","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/uk2SprP","img":"img/DG135881.jpg"},
 {"id":"DG135880","t":"Fastrack Watches at 50% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 50% OFF","dt":"Dec 29","l":"https://myntr.it/vq9i95u"},
 {"id":"DG135879","t":"Plant Protein","c":"Grocery","e":"🛒","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/PKroxsb","img":"img/DG135879.jpg"},
-{"id":"DG135878","t":"Offer Deal #135878","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fvt1rtH","img":"img/DG135878.jpg"},
 ];
