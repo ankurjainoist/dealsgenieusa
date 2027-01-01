@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136850","t":"Casio G Shock Watch @11,995","c":"Electronics","e":"🔌","s":"Amazon","p":"₹11,995","dt":"Jan 1","l":"https://bitli.in/znbTMSy","img":"img/DG136850.jpg"},
 {"id":"DG136849","t":"Lifelong Treadmill @7,999","c":"Deals","e":"🔥","s":"Flipkart","p":"₹7,999","dt":"Jan 1","l":"https://fktr.in/cnNO0sl","img":"img/DG136849.jpg"},
 {"id":"DG136847","t":"Loot 6819","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/tlery95","img":"img/DG136847.jpg"},
 {"id":"DG136846","t":"115L Desert Air Cooler .","c":"Home","e":"🏠","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/uTlTAA9","img":"img/DG136846.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135740","t":"Alarm Clock @₹235/-","c":"Home","e":"🏠","s":"Amazon","p":"₹235","dt":"Dec 28","l":"https://bitli.in/7ExzzgM","img":"img/DG135740.jpg"},
 {"id":"DG135738","t":"Apply ₹259 Off Coupon | USHA 150mm Exhaust Fan @970.","c":"Home","e":"🏠","s":"Amazon","p":"₹259","n":"Apply ₹259 Off Coupon | USHA 150mm Exhaust Fan @970.","dt":"Dec 28","l":"https://bitli.in/PDNf51X","img":"img/DG135738.jpg"},
 {"id":"DG135737","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/rbYpsM4","img":"img/DG135737.jpg"},
-{"id":"DG135736","t":"Loot 1679","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/ERqUxou","img":"img/DG135736.jpg"},
 ];
