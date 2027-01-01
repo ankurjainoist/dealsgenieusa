@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136756","t":"Larah by Borosil Dinner Set 27 Pcs @1,652","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,652","dt":"Jan 1","l":"https://bitli.in/6qAdBBK","img":"img/DG136756.jpg"},
 {"id":"DG136755","t":"Upto 71% Off On Parachute Beauty Products.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 71% OFF","dt":"Jan 1","l":"https://bitli.in/MWDCfpx","img":"img/DG136755.jpg"},
 {"id":"DG136754","t":"Offer Deal #136754","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/NhXMAHe","img":"img/DG136754.jpg"},
 {"id":"DG136753","t":"63% Off : Revlon ColorStay Full Cover Concealer @328","c":"Deals","e":"🔥","s":"Amazon","p":"₹328","m":"₹886","d":"Up to 63% OFF","dt":"Jan 1","l":"https://bitli.in/2lekLE5","img":"img/DG136753.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135643","t":"Myntra : Upto 90% Off On Tokyo Talkies Women Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/fq04sZt","items":[{"t":"Dresses :","u":"https://myntr.it/fq04sZt"},{"t":"Jeans :","u":"https://myntr.it/79SZJ93"},{"t":"Tops :","u":"https://myntr.it/9ewzT85"},{"t":"Sweatshirts ;","u":"https://myntr.it/83ywW2O"},{"t":"Sweaters :","u":"https://myntr.it/G9crjI4"},{"t":"Shirt :","u":"https://myntr.it/opdabMp"},{"t":"Co-Ords & Jumpsuit :","u":"https://myntr.it/ezl1m4Z"},{"t":"Trousers :","u":"https://myntr.it/DVbZ2ml"}]},
 {"id":"DG135642","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/A0cg49r"},
 {"id":"DG135641","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/uQmX4Ec"},
-{"id":"DG135640","t":"Upto 89% Off On Clovia Women’s Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 89% OFF","dt":"Dec 28","l":"https://bitli.in/7LUBxiw","items":[{"t":"Innerwear :","u":"https://bitli.in/7LUBxiw"},{"t":"Pyjama Set :","u":"https://bitli.in/YcfTucp"},{"t":"Nightwear :","u":"https://bitli.in/TiQepIs"}],"img":"img/DG135640.jpg"},
 ];
