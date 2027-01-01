@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136889","t":"Bata Men's Sandal at ₹199","c":"Fashion","e":"👗","s":"Flipkart","p":"₹199","dt":"Jan 1","l":"https://fktr.in/0w333pZ","img":"img/DG136889.jpg"},
 {"id":"DG136888","t":"Offer Deal #136888","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/E2TtQt5","img":"img/DG136888.jpg"},
 {"id":"DG136887","t":"51% Off : Dabur Honey 750g Refill Pouch @178","c":"Deals","e":"🔥","s":"Amazon","p":"₹178","m":"₹363","d":"Up to 51% OFF","dt":"Jan 1","l":"https://bitli.in/3Qebmsy","img":"img/DG136887.jpg"},
 {"id":"DG136886","t":"Dabur Honey - 750g Refill Pouch @178","c":"Deals","e":"🔥","s":"Amazon","p":"₹178","dt":"Jan 1","l":"https://bitli.in/uaCGy83","img":"img/DG136886.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135790","t":"orosil 1.8 L Stainless Steel Flat Kadhai with Lid @ ₹574.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹574","dt":"Dec 29","l":"https://bitli.in/YGHtBI9","img":"img/DG135790.jpg"},
 {"id":"DG135789","t":"Pack of 12 Ceramic Cup at ₹212","c":"Kitchen","e":"🍳","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/ukOYgPF","items":[{"t":"Pack of 12 Ceramic Cup at ₹212","p":"₹212","u":"https://fktr.in/ukOYgPF"},{"t":"View Offer","u":"https://fktr.in/UpNw2cn"}],"img":"img/DG135789.jpg"},
 {"id":"DG135787","t":"Min.80% Off - Teakwood Leathers Suitcase Bags","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/rOk4J1c"},
-{"id":"DG135786","t":"Philips 18 Watt Round Slim Surface Ceiling Light Combo","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/eom6bQd","items":[{"t":"Philips 18 Watt Round Slim Surface Ceiling Light Combo","u":"https://bitli.in/eom6bQd"},{"t":"Gym Sports Duffel Bag @226","p":"₹226","u":"https://bitli.in/tEOegO3"},{"t":"Amazon Brand - Solimo Nonstick Fry Pan 28 cm @556","p":"₹556","u":"https://bitli.in/Wv7ZHkV"}],"img":"img/DG135786.jpg"},
 ];
