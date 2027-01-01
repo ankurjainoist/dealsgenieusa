@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136977","t":"Women's Kurta-Pant with Dupatta Set at ₹190 + 10 SC","c":"Fashion","e":"👗","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/gSYPqpb","items":[{"t":"Women's Kurta-Pant with Dupatta Set at ₹190 + 10 SC","p":"₹190","u":"https://fktr.in/gSYPqpb"},{"t":"View Offer","u":"https://fktr.in/t3Ltfw2"},{"t":"View Offer","u":"https://fktr.in/m2Fx1co"}],"img":"img/DG136977.jpg"},
 {"id":"DG136976","t":"Lifelong 250W Electric Hand Mixer @ ₹849","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹849","dt":"Jan 1","l":"https://bitli.in/Ooen7yD","img":"img/DG136976.jpg"},
 {"id":"DG136974","t":"Puma Men Cricket Shoe .","c":"Fashion","e":"👗","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/bezptqN","img":"img/DG136974.jpg"},
 {"id":"DG136973","t":"Streax Hair Colour Highlight Kit (Pack of 1) @220","c":"Deals","e":"🔥","s":"Amazon","p":"₹220","dt":"Jan 1","l":"https://bitli.in/CpfZ9nv","img":"img/DG136973.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135878","t":"Offer Deal #135878","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fvt1rtH","img":"img/DG135878.jpg"},
 {"id":"DG135877","t":"INALSA steam iron handheld for clothes, 1600 W, Cosicosy V2","c":"Home","e":"🏠","s":"Amazon","p":"₹1,982","dt":"Dec 29","l":"https://bitli.in/fptsaFZ","img":"img/DG135877.jpg"},
 {"id":"DG135876","t":"SSKR Pack Of 1 Natural Alum Whole Phitkari Piece @ ₹41","c":"Deals","e":"🔥","s":"Amazon","p":"₹41","dt":"Dec 29","l":"https://bitli.in/R1EiJ7g","img":"img/DG135876.jpg"},
-{"id":"DG135875","t":"Milton Opalware Dinner Set of 27 at ₹1574","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,574","dt":"Dec 29","l":"https://bitli.in/RK81iDd","img":"img/DG135875.jpg"},
 ];
