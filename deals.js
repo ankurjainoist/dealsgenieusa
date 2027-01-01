@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137019","t":"Lenovo IdeaPad Slim 3 13th Gen Intel Core i5-13420H Laptop [ HDFC CC ]","c":"Electronics","e":"🔌","s":"Amazon","n":"Lenovo IdeaPad Slim 3 13th Gen Intel Core i5-13420H Laptop https://t.me/58990 [ ","dt":"Jan 2","l":"https://bitli.in/HJjyviT","img":"img/DG137019.jpg"},
 {"id":"DG137018","t":"Dabur Handwash, 1.5 Ltr @106","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Jan 2","l":"https://bitli.in/052eyCi","img":"img/DG137018.jpg"},
 {"id":"DG137017","t":"Myntra : Roadster Sweaters Starts @ ₹302","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/Q3c1UTZ","items":[{"t":"Women :","u":"https://myntr.it/Q3c1UTZ"},{"t":"Men :","u":"https://myntr.it/XVSh037"},{"t":"Sweatshirts | Men :","u":"https://myntr.it/a5l04mA"},{"t":"Women :","u":"https://myntr.it/Yqkcsva"}]},
 {"id":"DG137015","t":"Levis Sweatshirt at 70% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 70% OFF","dt":"Jan 2","l":"https://myntr.it/h7Xfz3Q","items":[{"t":"Levis Sweatshirt at 70% off","u":"https://myntr.it/h7Xfz3Q"},{"t":"Levis Trousers at 70% off","u":"https://myntr.it/Q7xb75d"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135909","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 350 Off Coupon","dt":"Dec 29","l":"https://bitli.in/1ROaG9m","items":[{"t":"41","u":"https://bitli.in/1ROaG9m"},{"t":"33","u":"https://bitli.in/V4BlWgR"}],"img":"img/DG135909.jpg"},
 {"id":"DG135908","t":"Offer Deal #135908","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/FzB7Kho","img":"img/DG135908.jpg"},
 {"id":"DG135907","t":"Offer Deal #135907","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/Y2Tz9Q0","img":"img/DG135907.jpg"},
-{"id":"DG135906","t":"Revlon Beauty Products Upto 74% off","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/ncBZe6i","img":"img/DG135906.jpg"},
 ];
