@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136871","t":"Reebok Mens Running Shoes @1,677","c":"Fashion","e":"👗","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/4sAM75o","items":[{"t":"Reebok Mens Running Shoes @1,677","p":"₹1,677","u":"https://bitli.in/4sAM75o"},{"t":"Atomberg Launch Zephyr 4J Nutri Blender Mixer-Grinder @3,999","p":"₹3,999","u":"https://bitli.in/NZBjOvd"},{"t":"TP-Link USB WiFi Adapter PC @499","p":"₹499","u":"https://bitli.in/pI5LnbI"}],"img":"img/DG136871.jpg"},
 {"id":"DG136870","t":"Himalaya Turmeric Skin Care Combo @272.","c":"Deals","e":"🔥","s":"Myntra","p":"₹272","dt":"Jan 1","l":"https://myntr.it/kq4846I"},
 {"id":"DG136869","t":"73% Off : Himalaya Turmeric Skin Care Combo @272.","c":"Deals","e":"🔥","s":"Myntra","p":"₹272","m":"₹1,007","d":"Up to 73% OFF","dt":"Jan 1","l":"https://myntr.it/F0la2xe"},
 {"id":"DG136868","t":"CASIO Wrist Watches upto 60% Discount","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 60% OFF","dt":"Jan 1","l":"https://fktr.in/zdkdVe2","img":"img/DG136868.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135767","t":"Adidas Originals Sneaker","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/vn1zcFu"},
 {"id":"DG135766","t":"SignoraWare Dinner Set, 23Pcs @712","c":"Travel","e":"🎁","s":"Amazon","p":"₹712","dt":"Dec 28","l":"https://bitli.in/VDEn9GQ","img":"img/DG135766.jpg"},
 {"id":"DG135765","t":"SignoraWare Plastic Square Dinner Set of 23 Pcs @712.","c":"Travel","e":"🎁","s":"Amazon","p":"₹712","dt":"Dec 28","l":"https://bitli.in/0HyyZe7","img":"img/DG135765.jpg"},
-{"id":"DG135763","t":"Bombay Dyeing King Size Bedsheet Set (pack of 5) at 4199","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/e8ceEnf","img":"img/DG135763.jpg"},
 ];
