@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136766","t":"Macbook Air M5","c":"Deals","e":"🔥","s":"Amazon","n":"Pay with ICICI/SBI/AXIS Credit Card","dt":"Jan 1","l":"https://bitli.in/c3kac2z","items":[{"t":"Macbook Air M5","u":"https://bitli.in/c3kac2z"},{"t":"Macbook Neo","u":"https://bitli.in/WV8vIYZ"}],"img":"img/DG136766.jpg"},
 {"id":"DG136764","t":"GRAB @₹124","c":"Deals","e":"🔥","s":"Amazon","p":"₹124","dt":"Jan 1","l":"https://bitli.in/K1Z1khd","img":"img/DG136764.jpg"},
 {"id":"DG136763","t":"Offer Deal #136763","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/b44IJAH","img":"img/DG136763.jpg"},
 {"id":"DG136761","t":"Orient Electric Orbis Rechargeable Personal Fan @732","c":"Home","e":"🏠","s":"Amazon","p":"₹732","dt":"Jan 1","l":"https://bitli.in/Ct3YEXz","img":"img/DG136761.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135652","t":"Upto 62% Off On Titan Watches","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 62% OFF","dt":"Dec 28","l":"https://myntr.it/OLQg4z5"},
 {"id":"DG135651","t":"Free Apply coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/7b9smpl","img":"img/DG135651.jpg"},
 {"id":"DG135650","t":"fREE Loot","c":"Deals","e":"🔥","s":"Amazon","n":"Apply 250 Coupon","dt":"Dec 28","l":"https://bitli.in/494nW7Z","img":"img/DG135650.jpg"},
-{"id":"DG135649","t":"100% SuperCoin Back on Sonata Watches","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 28","l":"https://fktr.in/xeZK9YN","items":[{"t":"100% SuperCoin Back on Sonata Watches","u":"https://fktr.in/xeZK9YN"},{"t":"View Offer","u":"https://fktr.in/m9k6syz"},{"t":"View Offer","u":"https://fktr.in/u4dcPxp"}],"img":"img/DG135649.jpg"},
 ];
