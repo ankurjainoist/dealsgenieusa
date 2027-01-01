@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136891","t":"Vector X Football Shin Guards @151.","c":"Sports","e":"🏅","s":"Amazon","p":"₹151","dt":"Jan 1","l":"https://bitli.in/Bnjg1yh","img":"img/DG136891.jpg"},
 {"id":"DG136890","t":"7997","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/Mc2mis3","img":"img/DG136890.jpg"},
 {"id":"DG136889","t":"Bata Men's Sandal at ₹199","c":"Fashion","e":"👗","s":"Flipkart","p":"₹199","dt":"Jan 1","l":"https://fktr.in/0w333pZ","img":"img/DG136889.jpg"},
 {"id":"DG136888","t":"Offer Deal #136888","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/E2TtQt5","img":"img/DG136888.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135792","t":"Kitchen Towels - 12 Pcs at ₹145","c":"Deals","e":"🔥","s":"Flipkart","p":"₹145","dt":"Dec 29","l":"https://fktr.in/jPobUFX","img":"img/DG135792.jpg"},
 {"id":"DG135791","t":"Upto 77% off : Paragon Footwear","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 29","l":"https://myntr.it/2T4StkS"},
 {"id":"DG135790","t":"orosil 1.8 L Stainless Steel Flat Kadhai with Lid @ ₹574.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹574","dt":"Dec 29","l":"https://bitli.in/YGHtBI9","img":"img/DG135790.jpg"},
-{"id":"DG135789","t":"Pack of 12 Ceramic Cup at ₹212","c":"Kitchen","e":"🍳","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/ukOYgPF","items":[{"t":"Pack of 12 Ceramic Cup at ₹212","p":"₹212","u":"https://fktr.in/ukOYgPF"},{"t":"View Offer","u":"https://fktr.in/UpNw2cn"}],"img":"img/DG135789.jpg"},
 ];
