@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136753","t":"63% Off : Revlon ColorStay Full Cover Concealer @328","c":"Deals","e":"🔥","s":"Amazon","p":"₹328","m":"₹886","d":"Up to 63% OFF","dt":"Jan 1","l":"https://bitli.in/2lekLE5","img":"img/DG136753.jpg"},
 {"id":"DG136752","t":"Upto 90% Off On Myx Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 90% OFF","dt":"Jan 1","l":"https://bitli.in/j62mM8x","img":"img/DG136752.jpg"},
 {"id":"DG136750","t":"HRX Cabin Size Polypropylene Hard Shell Suitcase","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/zR5YOg0","img":"img/DG136750.jpg"},
 {"id":"DG136749","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/Z9PY2e7"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135640","t":"Upto 89% Off On Clovia Women’s Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 89% OFF","dt":"Dec 28","l":"https://bitli.in/7LUBxiw","items":[{"t":"Innerwear :","u":"https://bitli.in/7LUBxiw"},{"t":"Pyjama Set :","u":"https://bitli.in/YcfTucp"},{"t":"Nightwear :","u":"https://bitli.in/TiQepIs"}],"img":"img/DG135640.jpg"},
 {"id":"DG135639","t":"Banana Club Black Shirt @599","c":"Fashion","e":"👗","s":"Myntra","p":"₹599","dt":"Dec 28","l":"https://myntr.it/68MBryr"},
 {"id":"DG135635","t":"Treo By Milton Opalware Dinner Set Of 6 @343","c":"Travel","e":"🎁","s":"Amazon","p":"₹343","dt":"Dec 28","l":"https://bitli.in/AyYQ1HF","img":"img/DG135635.jpg"},
-{"id":"DG135634","t":"Hamara mall loot @ ₹59 + free delivery","c":"Deals","e":"🔥","s":"Offer","p":"₹59","dt":"Dec 28","l":"https://bitli.in/m6hFqLo","img":"img/DG135634.jpg"},
 ];
