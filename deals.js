@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137037","t":"Offer Deal #137037","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/cCFGgM1","img":"img/DG137037.jpg"},
 {"id":"DG137036","t":"Period Care Herbal Mint Tea","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/wTppPlX","img":"img/DG137036.jpg"},
 {"id":"DG137035","t":"Snitch Jacket at 2400","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/EINUFe9"},
 {"id":"DG137033","t":"L’Oréal Paris Hyaluronic Acid Oil Control Serum 15ml @187.","c":"Beauty","e":"💄","s":"Amazon","p":"₹187","dt":"Jan 2","l":"https://bitli.in/VM4QSV3","img":"img/DG137033.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135920","t":"Offer Deal #135920","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/LorzQWm","img":"img/DG135920.jpg"},
 {"id":"DG135919","t":"Offer Deal #135919","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/zsYGCS0","img":"img/DG135919.jpg"},
 {"id":"DG135918","t":"Secret Temptation Body Spray Women 120ml @100","c":"Deals","e":"🔥","s":"Amazon","p":"₹100","dt":"Dec 29","l":"https://bitli.in/Lh0pmW2","img":"img/DG135918.jpg"},
-{"id":"DG135917","t":"Samsung Vision AI 138 cm (55 inch) OLED Ultra HD (4K) Smart Tizen TV","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹14,250","n":"Flat ₹14,250 off with ICICI Cc","dt":"Dec 29","l":"https://fktr.in/eaYrmVD","img":"img/DG135917.jpg"},
 ];
