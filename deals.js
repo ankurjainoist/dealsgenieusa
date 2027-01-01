@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137035","t":"Snitch Jacket at 2400","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/EINUFe9"},
 {"id":"DG137033","t":"L’Oréal Paris Hyaluronic Acid Oil Control Serum 15ml @187.","c":"Beauty","e":"💄","s":"Amazon","p":"₹187","dt":"Jan 2","l":"https://bitli.in/VM4QSV3","img":"img/DG137033.jpg"},
 {"id":"DG137032","t":"Flat 70% Off On Levi's Men's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Jan 2","l":"https://myntr.it/i55l8x0","items":[{"t":"Jeans from 809 :","u":"https://myntr.it/i55l8x0"},{"t":"Trousers from 659 :","u":"https://myntr.it/UcfuACn"},{"t":"Sweatshirts :","u":"https://myntr.it/Rd9z0xk"},{"t":"Tshirts :","u":"https://myntr.it/5o4XWZB"},{"t":"Shirts :","u":"https://myntr.it/9wss2jf"},{"t":"Trackpants :","u":"https://myntr.it/OnZ7cWY"}]},
 {"id":"DG137028","t":"Myntra : Flat 70% Off On Levi's Men's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Jan 2","l":"https://myntr.it/GZl5eBc","items":[{"t":"Jeans from 809 :","u":"https://myntr.it/GZl5eBc"},{"t":"Trousers from 659 :","u":"https://myntr.it/Mb0xrbr"},{"t":"Sweatshirts :","u":"https://myntr.it/Lq47Wd2"},{"t":"Tshirts :","u":"https://myntr.it/7FLkBUo"},{"t":"Shirts :","u":"https://myntr.it/sVIIpPb"},{"t":"Trackpants :","u":"https://myntr.it/oViomQJ"},{"t":"Co-Ords :","u":"https://myntr.it/aHDElmL"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135918","t":"Secret Temptation Body Spray Women 120ml @100","c":"Deals","e":"🔥","s":"Amazon","p":"₹100","dt":"Dec 29","l":"https://bitli.in/Lh0pmW2","img":"img/DG135918.jpg"},
 {"id":"DG135917","t":"Samsung Vision AI 138 cm (55 inch) OLED Ultra HD (4K) Smart Tizen TV","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹14,250","n":"Flat ₹14,250 off with ICICI Cc","dt":"Dec 29","l":"https://fktr.in/eaYrmVD","img":"img/DG135917.jpg"},
 {"id":"DG135916","t":"Zandu Care","c":"Deals","e":"🔥","s":"Offer","dt":"Dec 29","l":"https://bitli.in/uNUj0EY","items":[{"t":"Chandraprash 900gm","u":"https://bitli.in/uNUj0EY"},{"t":"Chandraprash 400gm","u":"https://bitli.in/8davxyO"}],"img":"img/DG135916.jpg"},
-{"id":"DG135915","t":"daWg Newly launched 100W Portable Party Speaker .","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ImsnTfC","items":[{"t":"daWg Newly launched 100W Portable Party Speaker .","u":"https://bitli.in/ImsnTfC"},{"t":"View Offer","u":"https://fktr.in/p6AidvI"}],"img":"img/DG135915.jpg"},
 ];
