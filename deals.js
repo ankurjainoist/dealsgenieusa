@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136956","t":"Lifelong 11 Fin OFR Room Heater","c":"Home","e":"🏠","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/I6JqAr8","img":"img/DG136956.jpg"},
 {"id":"DG136955","t":"Brown Zinc Sunscreen for Cricketers | SPF 50","c":"Beauty","e":"💄","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/61QlE31","img":"img/DG136955.jpg"},
 {"id":"DG136953","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/1aYYFhg","img":"img/DG136953.jpg"},
 {"id":"DG136952","t":"Women kurta Pant Dupatta Set @₹200","c":"Fashion","e":"👗","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/ioxBsgH","items":[{"t":"Women kurta Pant Dupatta Set @₹200","p":"₹200","u":"https://fktr.in/ioxBsgH"},{"t":"View Offer","u":"https://fktr.in/2TcXxHw"},{"t":"View Offer","u":"https://fktr.in/iPxfP7g"}],"img":"img/DG136952.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135853","t":"2958","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/l2NymEb","img":"img/DG135853.jpg"},
 {"id":"DG135852","t":"2958","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/0pQ0jCh","img":"img/DG135852.jpg"},
 {"id":"DG135850","t":"AJIO: Upto 75% Off On Branded Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 75% OFF","dt":"Dec 29","l":"https://ajiio.in/E9i7b4f","items":[{"t":"Men's :","u":"https://ajiio.in/hLiFS7F"},{"t":"Women's :","u":"https://ajiio.in/JllcZUw"},{"t":"Kids :","u":"https://ajiio.in/DqzwGah"}],"img":"img/DG135850.jpg"},
-{"id":"DG135849","t":"Myntra : Upto 78% Off On Snitch Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/LWMuxp2"},
 ];
