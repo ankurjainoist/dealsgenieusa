@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136803","t":"Myntra : Men’s Casual Shirt Starts Rs.119.","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/qH9ffRA","items":[{"t":"Here & Now :","u":"https://myntr.it/46AZmbh"},{"t":"Mast & Harbour :","u":"https://myntr.it/YIsOhza"},{"t":"Roadster :","u":"https://myntr.it/WkdpyTr"},{"t":"The Indian Garage :","u":"https://myntr.it/iC1Z0kK"},{"t":"Snitch :","u":"https://myntr.it/ma3Lxvs"},{"t":"Campus Sutra :","u":"https://myntr.it/365gy3k"}]},
 {"id":"DG136802","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/qSZFeAV"},
 {"id":"DG136801","t":"60% Off : Vaseline Lip Care 4.8g @119.","c":"Deals","e":"🔥","s":"Amazon","p":"₹119","m":"₹298","d":"Up to 60% OFF","dt":"Jan 1","l":"https://bitli.in/l3JpGHq","img":"img/DG136801.jpg"},
 {"id":"DG136800","t":"Offer Deal #136800","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/k7gli7t","img":"img/DG136800.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135694","t":"Back @₹99","c":"Deals","e":"🔥","s":"Amazon","p":"₹99","dt":"Dec 28","l":"https://bitli.in/zjqT2q5","img":"img/DG135694.jpg"},
 {"id":"DG135693","t":"Offer Deal #135693","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/pPde05u","img":"img/DG135693.jpg"},
 {"id":"DG135692","t":"Loot 199","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/kmdY2k7","img":"img/DG135692.jpg"},
-{"id":"DG135691","t":"Solimo Plastic Storage Containers Set Of 12 (250ml Each) @289.","c":"Deals","e":"🔥","s":"Amazon","p":"₹289","dt":"Dec 28","l":"https://bitli.in/pwJKFgj","img":"img/DG135691.jpg"},
 ];
