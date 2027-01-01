@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136901","t":"Offer Deal #136901","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/CmbjOsC","img":"img/DG136901.jpg"},
 {"id":"DG136900","t":"Offer Deal #136900","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/ysYtA7n","img":"img/DG136900.jpg"},
 {"id":"DG136899","t":"KENT Air Fryer 4L 1300W","c":"Kitchen","e":"🍳","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/mUoJ4A6","img":"img/DG136899.jpg"},
 {"id":"DG136898","t":"Myntra : Roadster Jeans Starts @347","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/Ot9VtwF","items":[{"t":"Men’s :","u":"https://myntr.it/Ot9VtwF"},{"t":"Women’s :","u":"https://myntr.it/fJEWWS0"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135802","t":"Offer Deal #135802","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/efY6ld8","img":"img/DG135802.jpg"},
 {"id":"DG135799","t":"Loot @61","c":"Deals","e":"🔥","s":"Amazon","p":"₹61","dt":"Dec 29","l":"https://bitli.in/Jg9x4cg","img":"img/DG135799.jpg"},
 {"id":"DG135798","t":"Offer Deal #135798","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/SY2S7NZ","items":[{"t":"225 :","u":"https://bitli.in/SY2S7NZ"},{"t":"275 :","u":"https://bitli.in/9LnfjXl"}],"img":"img/DG135798.jpg"},
-{"id":"DG135797","t":"Min.70% Off - Liberty Men's Footwear","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 70% OFF","dt":"Dec 29","l":"https://fktr.in/NPr8G3J","img":"img/DG135797.jpg"},
 ];
