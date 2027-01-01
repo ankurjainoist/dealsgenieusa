@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137014","t":"Upto 75% Off On Red Chief Shoes.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 75% OFF","dt":"Jan 2","l":"https://bitli.in/srg2JTG","img":"img/DG137014.jpg"},
 {"id":"DG137005","t":"Min. 80% Off On Sedell Paris Luxury Beauty.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 80% OFF","dt":"Jan 2","l":"https://bitli.in/FMd3RQD","img":"img/DG137005.jpg"},
 {"id":"DG137004","t":"Offer Deal #137004","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/P92feln","img":"img/DG137004.jpg"},
 {"id":"DG137003","t":"Upto 80% Off On CANTABIL Men's Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 80% OFF","dt":"Jan 2","l":"https://bitli.in/06Q6Oz8","img":"img/DG137003.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135905","t":"Offer Deal #135905","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/w2mNy4V","img":"img/DG135905.jpg"},
 {"id":"DG135904","t":"HP OmniBook 5, Intel Core 5 Series 3 Processor 320, 8GB LPDDR5, 512GB SSD, 2K OLED at ₹1,01,990","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,01,990","dt":"Dec 29","l":"https://bitli.in/6f9GEUN","img":"img/DG135904.jpg"},
 {"id":"DG135903","t":"Women kurti @₹99","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ygDRveh","items":[{"t":"Women kurti @₹99","p":"₹99","u":"https://bitli.in/ygDRveh"},{"t":"View Offer","u":"https://bitli.in/pTdG7J9"}],"img":"img/DG135903.jpg"},
-{"id":"DG135902","t":"Greenchef 2 Burners Gas Stove","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/VjgySmI","img":"img/DG135902.jpg"},
 ];
