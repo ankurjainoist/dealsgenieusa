@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136774","t":"Loot 5280","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/n11dpDG","img":"img/DG136774.jpg"},
 {"id":"DG136773","t":"Loot 5280","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/jJX4WRA","img":"img/DG136773.jpg"},
 {"id":"DG136772","t":"Loot 5280","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/G4ha7a1","img":"img/DG136772.jpg"},
 {"id":"DG136771","t":"Offer Deal #136771","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/ukyoikE","img":"img/DG136771.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135665","t":"Nayasa Lunchbox @73.","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/uxYbZSY","items":[{"t":"Nayasa Lunchbox @73.","p":"₹73","u":"https://bitli.in/uxYbZSY"},{"t":"View Offer","u":"https://bitli.in/lm6iO1M"}],"img":"img/DG135665.jpg"},
 {"id":"DG135664","t":"Highlander Shirts From @304","c":"Deals","e":"🔥","s":"Myntra","p":"₹304","dt":"Dec 28","l":"https://myntr.it/827lhRI"},
 {"id":"DG135663","t":"Offer Deal #135663","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/zimq6RE","img":"img/DG135663.jpg"},
-{"id":"DG135659","t":"Apply ₹250 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹250","n":"Apply ₹250 Off Coupon","dt":"Dec 28","l":"https://bitli.in/ODBFsmU","img":"img/DG135659.jpg"},
 ];
