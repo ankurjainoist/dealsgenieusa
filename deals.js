@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136819","t":"Grab Fast","c":"Grocery","e":"🛒","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/6Dwgut4","img":"img/DG136819.jpg"},
 {"id":"DG136818","t":"Sunprotek Sunscreen Gel SPF 50 PA++++","c":"Beauty","e":"💄","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/oqCwIFu","img":"img/DG136818.jpg"},
 {"id":"DG136817","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/pxYs5bo","img":"img/DG136817.jpg"},
 {"id":"DG136815","t":"Magnesium Glycinate Supplement","c":"Health","e":"💊","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/Qk1jpFr","img":"img/DG136815.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135715","t":"Myntra : Extra 60% Off On Adidas Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/CTJirWi"},
 {"id":"DG135713","t":"Myntra Adidas Loot – Extra 60% OFF!","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","cp":"CODES","n":"Apply Coupon: CODES","dt":"Dec 28","l":"https://myntr.it/a1fM8He"},
 {"id":"DG135711","t":"Myntra Loot : Extra 60% Off On Adidas Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 28","l":"https://myntr.it/c8hJ73z"},
-{"id":"DG135710","t":"Offer Deal #135710","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/njTIl6x","img":"img/DG135710.jpg"},
 ];
