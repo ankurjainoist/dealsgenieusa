@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136923","t":"GRAB 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","dt":"Jan 1","l":"https://bitli.in/pc4UNBr","img":"img/DG136923.jpg"},
 {"id":"DG136922","t":"Lowest : Yonex Mavis 350 Shuttle","c":"Sports","e":"🏅","s":"Flipkart","d":"Up to 50% OFF","dt":"Jan 1","l":"https://fktr.in/aM629YP","items":[{"t":"Lowest : Yonex Mavis 350 Shuttle","u":"https://fktr.in/aM629YP"},{"t":"Adrenex R 501 Badminton Racquet @849 :","p":"₹849","u":"https://fktr.in/7UkFUVj"},{"t":"Adrenex R 201 Badminton Kit @428 :","p":"₹428","u":"https://fktr.in/zIyXLDt"},{"t":"Yonex Badminton Kit @699:","p":"₹699","u":"https://fktr.in/VhFJrDy"},{"t":"Minimum 50% Off On Badminton Equipments :","u":"https://fktr.in/CXalwDQ"}],"img":"img/DG136922.jpg"},
 {"id":"DG136921","t":"New Year Loot : Upto 90% Off on Lifelong Fitness Products","c":"Sports","e":"🏅","s":"Flipkart","d":"Up to 90% OFF","dt":"Jan 1","l":"https://fktr.in/6U2r0u4","img":"img/DG136921.jpg"},
 {"id":"DG136917","t":"Bombay Shaving Trimmer @500","c":"Electronics","e":"🔌","s":"Myntra","p":"₹500","dt":"Jan 1","l":"https://myntr.it/V7MgnBk"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135824","t":"RR Signature Room Heater 800 Watt @990","c":"Home","e":"🏠","s":"Amazon","p":"₹990","dt":"Dec 29","l":"https://bitli.in/sni8mEx","img":"img/DG135824.jpg"},
 {"id":"DG135823","t":"Upto 72% Off : Ajile By Pantaloons Casual Shoes","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 29","l":"https://myntr.it/92Qo4rM"},
 {"id":"DG135822","t":"Upto 67% Off On Dove & Axe Beauty Products","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 67% OFF","dt":"Dec 29","l":"https://bitli.in/z7JywGb","img":"img/DG135822.jpg"},
-{"id":"DG135818","t":"Upto 80% off : Duke Men's Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 29","l":"https://myntr.it/ma01h0I"},
 ];
