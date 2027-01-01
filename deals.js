@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136761","t":"Orient Electric Orbis Rechargeable Personal Fan @732","c":"Home","e":"🏠","s":"Amazon","p":"₹732","dt":"Jan 1","l":"https://bitli.in/Ct3YEXz","img":"img/DG136761.jpg"},
 {"id":"DG136759","t":"Amazon ₹15 Free Recharge Offer","c":"Deals","e":"🔥","s":"Amazon","p":"₹10","m":"₹15","d":"33% OFF","dt":"Jan 1","l":"https://bitli.in/nu7du5a","img":"img/DG136759.jpg"},
 {"id":"DG136758","t":"boAt Stone 350 Plus Bluetooth Speaker @799","c":"Electronics","e":"🔌","s":"Amazon","p":"₹799","dt":"Jan 1","l":"https://bitli.in/6OlZPp8","img":"img/DG136758.jpg"},
 {"id":"DG136757","t":"Offer Deal #136757","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/0JX89Ij","img":"img/DG136757.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135649","t":"100% SuperCoin Back on Sonata Watches","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 28","l":"https://fktr.in/xeZK9YN","items":[{"t":"100% SuperCoin Back on Sonata Watches","u":"https://fktr.in/xeZK9YN"},{"t":"View Offer","u":"https://fktr.in/m9k6syz"},{"t":"View Offer","u":"https://fktr.in/u4dcPxp"}],"img":"img/DG135649.jpg"},
 {"id":"DG135647","t":"Upto 90% Off : HERE&NOW women's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 28","l":"https://myntr.it/33IRgkT"},
 {"id":"DG135645","t":"MILTON Marine Stainless Steel Bottle, 880ml @193.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹193","dt":"Dec 28","l":"https://bitli.in/HyMIUd5","img":"img/DG135645.jpg"},
-{"id":"DG135644","t":"DigiHaat Loot: Lal Sweets Dharwad Peda - 400g @ ₹349","c":"Beauty","e":"💄","s":"Offer","dt":"Dec 28","l":"https://bitli.in/4v86kwN","items":[{"t":"DigiHaat Loot: Lal Sweets Dharwad Peda - 400g @ ₹349","p":"₹349","u":"https://bitli.in/4v86kwN"},{"t":"Sanfe Instalite Wipe Off Detan Body Cream - 100g @ ₹219","p":"₹219","u":"https://bitli.in/gxxzN8S"},{"t":"Rajamudi Organics Java Godhi Rava - 2 kg @ ₹298","p":"₹298","u":"https://bitli.in/44qsH1t"},{"t":"Globus Naturals Cucumber Toner, 100 ml @ ₹109","p":"₹109","u":"https://bitli.in/sECBGJy"},{"t":"Organic Tattva Extra Virgin Coconut Oil 250ml @ ₹279","p":"₹279","u":"https://bitli.in/f4gfLHR"}],"img":"img/DG135644.jpg"},
 ];
