@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136959","t":"Myntra : Tshirt Starts @94","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/ICi96K7","items":[{"t":"Men :","u":"https://myntr.it/ICi96K7"},{"t":"Women :","u":"https://myntr.it/0yiM665"}]},
 {"id":"DG136958","t":"Fire Boltt Smart Glasses","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/pCS7JOo","img":"img/DG136958.jpg"},
 {"id":"DG136957","t":"Both loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/88Se1fr","items":[{"t":"249 :","u":"https://bitli.in/88Se1fr"},{"t":"445 :","u":"https://bitli.in/fywR7Ye"}],"img":"img/DG136957.jpg"},
 {"id":"DG136956","t":"Lifelong 11 Fin OFR Room Heater","c":"Home","e":"🏠","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/I6JqAr8","img":"img/DG136956.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135857","t":"Upto 90% Off On Highlander Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 29","l":"https://myntr.it/WOTzz7P","items":[{"t":"Upto 90% Off On Highlander Clothing","u":"https://myntr.it/WOTzz7P"},{"t":"Sweatshirts :","u":"https://myntr.it/NbY1bJz"},{"t":"Sweaters :","u":"https://myntr.it/p1oYwFl"},{"t":"Jackets :","u":"https://myntr.it/4flHR94"},{"t":"Shackets :","u":"https://myntr.it/Vp1qnFh"},{"t":"Shirts :","u":"https://myntr.it/mlu2U3G"},{"t":"Tshirts :","u":"https://myntr.it/zzYA1cG"}]},
 {"id":"DG135856","t":"Myntra : Roadster Sweaters Starts @262.","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/F5nM1dG","items":[{"t":"Women :","u":"https://myntr.it/F5nM1dG"},{"t":"Men :","u":"https://myntr.it/8neJKL4"},{"t":"Sweatshirts | Men :","u":"https://myntr.it/SXhhIcc"},{"t":"Women :","u":"https://myntr.it/4qsM4eA"}]},
 {"id":"DG135855","t":"DigiHaat Loot: Zebronics ZEB-UCC101 Type C Cable @ ₹179","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 29","l":"https://bitli.in/VmB1Kxc","items":[{"t":"DigiHaat Loot: Zebronics ZEB-UCC101 Type C Cable @ ₹179","p":"₹179","u":"https://bitli.in/VmB1Kxc"},{"t":"Dabur Pudina Hara, 30ml @ ₹55","p":"₹55","u":"https://bitli.in/fIOkjdn"},{"t":"Chemist at Play Skin Lovin' Combo @ ₹799","p":"₹799","u":"https://bitli.in/rj9Ws5r"}],"img":"img/DG135855.jpg"},
-{"id":"DG135853","t":"2958","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/l2NymEb","img":"img/DG135853.jpg"},
 ];
