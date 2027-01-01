@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136771","t":"Offer Deal #136771","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/ukyoikE","img":"img/DG136771.jpg"},
 {"id":"DG136770","t":"Offer Deal #136770","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/omqYDIR","img":"img/DG136770.jpg"},
 {"id":"DG136769","t":"MRP ERROR 166","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/6ewJuZL","img":"img/DG136769.jpg"},
 {"id":"DG136768","t":"Loot 166","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/sHiaPxm","img":"img/DG136768.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135659","t":"Apply ₹250 Off Coupon","c":"Deals","e":"🔥","s":"Amazon","p":"₹250","n":"Apply ₹250 Off Coupon","dt":"Dec 28","l":"https://bitli.in/ODBFsmU","img":"img/DG135659.jpg"},
 {"id":"DG135658","t":"41 Apply Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/41ab0TE","img":"img/DG135658.jpg"},
 {"id":"DG135656","t":"Loot : Apply Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/VM4n7Ut","img":"img/DG135656.jpg"},
-{"id":"DG135655","t":"More Apply Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/QjoG3NP","img":"img/DG135655.jpg"},
 ];
