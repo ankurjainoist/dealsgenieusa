@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136833","t":"Zebronics 14W Boom Box at ₹829","c":"Deals","e":"🔥","s":"Flipkart","p":"₹829","dt":"Jan 1","l":"https://fktr.in/mDor71y","img":"img/DG136833.jpg"},
 {"id":"DG136832","t":"Wipro Northwest Nowa 6A Bell Push (Pack Of 10) @289.","c":"Deals","e":"🔥","s":"Amazon","p":"₹289","dt":"Jan 1","l":"https://bitli.in/m0Wg5sg","img":"img/DG136832.jpg"},
 {"id":"DG136830","t":"Upto 82% Off On SUGAR POP Beauty Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 82% OFF","dt":"Jan 1","l":"https://myntr.it/qwUBE1j"},
 {"id":"DG136829","t":"Flipkart Minutes Sweet Loot","c":"Deals","e":"🔥","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/klsvhj2","img":"img/DG136829.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135727","t":"900g Jaggery Peanut Butter @₹199","c":"Grocery","e":"🛒","s":"Amazon","p":"₹199","dt":"Dec 28","l":"https://bitli.in/DE8yzNs","img":"img/DG135727.jpg"},
 {"id":"DG135726","t":"Myntra New","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/pvkHK34"},
 {"id":"DG135725","t":"Safari Genius Alley Set of 3","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/c2M8DIB","img":"img/DG135725.jpg"},
-{"id":"DG135724","t":"Offer Deal #135724","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/1Ve5fX4","img":"img/DG135724.jpg"},
 ];
