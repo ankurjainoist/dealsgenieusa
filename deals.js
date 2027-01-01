@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136784","t":"Amazon Send Money Offers","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/3JBNMbn","img":"img/DG136784.jpg"},
 {"id":"DG136783","t":"AJIO Direct","c":"Deals","e":"🔥","s":"Ajio","dt":"Jan 1","l":"https://ajiio.in/HETVYz9","img":"img/DG136783.jpg"},
 {"id":"DG136781","t":"Milton Sponge Wipe (5) at ₹121","c":"Deals","e":"🔥","s":"Amazon","p":"₹121","dt":"Jan 1","l":"https://bitli.in/M6c1tSY","img":"img/DG136781.jpg"},
 {"id":"DG136780","t":"Keys & Phone Holder at ₹95 + SC","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹95","dt":"Jan 1","l":"https://fktr.in/dnCK1X9","img":"img/DG136780.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135674","t":"Upto 77% Off On Smart & Handsome Beauty Products.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 28","l":"https://myntr.it/eNi563f"},
 {"id":"DG135673","t":"Loot 1926","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/JqbOsyd","img":"img/DG135673.jpg"},
 {"id":"DG135672","t":"Myntra | Sweatshirts under 599-","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/Sl1bA3k","items":[{"t":"Myntra | Sweatshirts under 599-","u":"https://myntr.it/Sl1bA3k"},{"t":"Winter wear under 799-","u":"https://myntr.it/SF9l9zo"},{"t":"Kurta sets under 799-","u":"https://myntr.it/Q37z74B"},{"t":"Dresses under 449-","u":"https://myntr.it/x8mwYvu"},{"t":"Shirts under 349-","u":"https://myntr.it/mVbxM3N"}]},
-{"id":"DG135671","t":"AJIO : Topwear Clothing Under @199","c":"Fashion","e":"👗","s":"Ajio","dt":"Dec 28","l":"https://ajiio.in/9P5qgJC","items":[{"t":"Men's :","u":"https://ajiio.in/9P5qgJC"},{"t":"Women's :","u":"https://ajiio.in/zgrbMpb"},{"t":"Boy’s :","u":"https://ajiio.in/V5jVy6O"},{"t":"Girl’s :","u":"https://ajiio.in/ofnITBq"}],"img":"img/DG135671.jpg"},
 ];
