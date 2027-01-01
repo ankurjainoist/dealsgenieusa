@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136884","t":"Upto 90% Off On LAttitude Luggage.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 90% OFF","dt":"Jan 1","l":"https://bitli.in/343J8W0","img":"img/DG136884.jpg"},
 {"id":"DG136882","t":"Amazon Now : MRP Error Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/ubLWyci","items":[{"t":"120","u":"https://bitli.in/ubLWyci"},{"t":"145","u":"https://bitli.in/2n4jZ4S"}],"img":"img/DG136882.jpg"},
 {"id":"DG136881","t":"Flying Machine Women’s Jeans from @361.","c":"Fashion","e":"👗","s":"Myntra","p":"₹361","dt":"Jan 1","l":"https://myntr.it/67mbBTS"},
 {"id":"DG136879","t":"Offer Deal #136879","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/eKaB0Ds","img":"img/DG136879.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135785","t":"Upto 82% Off On Libas Women Clothing","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 82% OFF","dt":"Dec 29","l":"https://bitli.in/gb0uSkX","items":[{"t":"Upto 82% Off On Libas Women Clothing","u":"https://bitli.in/gb0uSkX"},{"t":"View Offer","u":"https://bitli.in/t3gFRC9"},{"t":"Kurta Sets :","u":"https://bitli.in/5qgES4X"},{"t":"Kurta :","u":"https://bitli.in/hD78DR2"}],"img":"img/DG135785.jpg"},
 {"id":"DG135781","t":"Flat 70-72% Off On GAP Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 72% OFF","dt":"Dec 29","l":"https://bitli.in/KFffopf","items":[{"t":"Men :","u":"https://bitli.in/KFffopf"},{"t":"Women :","u":"https://bitli.in/h63EOS6"},{"t":"Boys :","u":"https://bitli.in/0i0blFZ"},{"t":"Girls :","u":"https://bitli.in/CfMqJQ1"},{"t":"Babies :","u":"https://bitli.in/wqcrblY"}],"img":"img/DG135781.jpg"},
 {"id":"DG135780","t":"Mast & Harbour Sweaters Starts @407","c":"Deals","e":"🔥","s":"Myntra","n":"Women : https://myntr.it/VSbiHNx","dt":"Dec 29","l":"https://myntr.it/0yp83lE","items":[{"t":"Men :","u":"https://myntr.it/0yp83lE"},{"t":"Women :","u":"https://myntr.it/VSbiHNx"}]},
-{"id":"DG135778","t":"Mast & Harbour Sweaters Starts @413","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/zTETnqb","items":[{"t":"Men :","u":"https://myntr.it/zTETnqb"},{"t":"Women :","u":"https://myntr.it/Nwh0kdV"}]},
 ];
