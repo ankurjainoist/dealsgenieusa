@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136955","t":"Brown Zinc Sunscreen for Cricketers | SPF 50","c":"Beauty","e":"💄","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/61QlE31","img":"img/DG136955.jpg"},
 {"id":"DG136953","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/1aYYFhg","img":"img/DG136953.jpg"},
 {"id":"DG136952","t":"Women kurta Pant Dupatta Set @₹200","c":"Fashion","e":"👗","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/ioxBsgH","items":[{"t":"Women kurta Pant Dupatta Set @₹200","p":"₹200","u":"https://fktr.in/ioxBsgH"},{"t":"View Offer","u":"https://fktr.in/2TcXxHw"},{"t":"View Offer","u":"https://fktr.in/iPxfP7g"}],"img":"img/DG136952.jpg"},
 {"id":"DG136951","t":"Apply 10% Off Coupon","c":"Deals","e":"🔥","s":"Amazon","d":"10% OFF","cp":"RAMA","n":"Apply Coupon: RAMA","dt":"Jan 1","l":"https://bitli.in/57g2r7v","img":"img/DG136951.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135852","t":"2958","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/0pQ0jCh","img":"img/DG135852.jpg"},
 {"id":"DG135850","t":"AJIO: Upto 75% Off On Branded Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 75% OFF","dt":"Dec 29","l":"https://ajiio.in/E9i7b4f","items":[{"t":"Men's :","u":"https://ajiio.in/hLiFS7F"},{"t":"Women's :","u":"https://ajiio.in/JllcZUw"},{"t":"Kids :","u":"https://ajiio.in/DqzwGah"}],"img":"img/DG135850.jpg"},
 {"id":"DG135849","t":"Myntra : Upto 78% Off On Snitch Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/LWMuxp2"},
-{"id":"DG135848","t":"Upto 74% Off On Dabur Toothpaste.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/tUEgojo","img":"img/DG135848.jpg"},
 ];
