@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136899","t":"KENT Air Fryer 4L 1300W","c":"Kitchen","e":"🍳","s":"Flipkart","dt":"Jan 1","l":"https://fktr.in/mUoJ4A6","img":"img/DG136899.jpg"},
 {"id":"DG136898","t":"Myntra : Roadster Jeans Starts @347","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/Ot9VtwF","items":[{"t":"Men’s :","u":"https://myntr.it/Ot9VtwF"},{"t":"Women’s :","u":"https://myntr.it/fJEWWS0"}]},
 {"id":"DG136897","t":"Lenovo IdeaPad Slim Ultra 7 355 Next-Gen AI PC (16GB RAM/512GB SSD/14 @1,41,890","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,41,890","dt":"Jan 1","l":"https://bitli.in/JtavRL1","img":"img/DG136897.jpg"},
 {"id":"DG136896","t":"adidas Men Racard M Running Shoe @2,000","c":"Fashion","e":"👗","s":"Amazon","p":"₹2,000","dt":"Jan 1","l":"https://bitli.in/oZ9amh0","img":"img/DG136896.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135798","t":"Offer Deal #135798","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/SY2S7NZ","items":[{"t":"225 :","u":"https://bitli.in/SY2S7NZ"},{"t":"275 :","u":"https://bitli.in/9LnfjXl"}],"img":"img/DG135798.jpg"},
 {"id":"DG135797","t":"Min.70% Off - Liberty Men's Footwear","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 70% OFF","dt":"Dec 29","l":"https://fktr.in/NPr8G3J","img":"img/DG135797.jpg"},
 {"id":"DG135796","t":"Myntra Loot : Upto 90% Off On Highlander Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 29","l":"https://myntr.it/r2tEYox","items":[{"t":"Myntra Loot : Upto 90% Off On Highlander Clothing.","u":"https://myntr.it/r2tEYox"},{"t":"Sweatshirts :","u":"https://myntr.it/zha7gd1"},{"t":"Sweaters :","u":"https://myntr.it/8UXgolC"},{"t":"Jackets :","u":"https://myntr.it/vn2QjdS"},{"t":"Shackets :","u":"https://myntr.it/N6PAi3A"},{"t":"Shirts","u":"https://myntr.it/YhfcxzR"},{"t":"Tshirts","u":"https://myntr.it/9I3FOjB"}]},
-{"id":"DG135795","t":"Casio Solar Watch at 3401","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/lEMnhki"},
 ];
