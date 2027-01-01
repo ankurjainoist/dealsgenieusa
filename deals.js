@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136857","t":"Tata Tea Gold All-in-1 Instant Premix Cardamom Tea (14g) @ ₹84","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹84","dt":"Jan 1","l":"https://bitli.in/CrUvVfm","img":"img/DG136857.jpg"},
 {"id":"DG136854","t":"Dr. Fixit Plaster Master Advanced Liquid Waterproofing @899.","c":"Deals","e":"🔥","s":"Amazon","p":"₹899","dt":"Jan 1","l":"https://bitli.in/lp1td0U","img":"img/DG136854.jpg"},
 {"id":"DG136853","t":"Offer Deal #136853","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/g5uBBSZ","img":"img/DG136853.jpg"},
 {"id":"DG136851","t":"Treo by Milton Set of 6 Tumbler @237.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/oq3J1Kv","items":[{"t":"Treo by Milton Set of 6 Tumbler @237.","p":"₹237","u":"https://bitli.in/oq3J1Kv"},{"t":"View Offer","u":"https://bitli.in/UsA6IcV"}],"img":"img/DG136851.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135745","t":"Loot @61","c":"Deals","e":"🔥","s":"Amazon","p":"₹61","dt":"Dec 28","l":"https://bitli.in/9r9LAr7","img":"img/DG135745.jpg"},
 {"id":"DG135744","t":"Offer Deal #135744","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/nzcWnDA","items":[{"t":"225 :","u":"https://bitli.in/nzcWnDA"},{"t":"275 :","u":"https://bitli.in/Yd5aqpY"}],"img":"img/DG135744.jpg"},
 {"id":"DG135743","t":"Casio Baby G Watch","c":"Electronics","e":"🔌","s":"Myntra","dt":"Dec 28","l":"https://myntr.it/6r28yy7"},
-{"id":"DG135742","t":"Offer Deal #135742","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/gGT7Fbw","img":"img/DG135742.jpg"},
 ];
