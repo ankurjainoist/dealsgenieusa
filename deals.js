@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136810","t":"Loot 60","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/1Py2JMY","img":"img/DG136810.jpg"},
 {"id":"DG136809","t":"ANT Weighing Scale at ₹309","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/kNYsp8L","items":[{"t":"ANT Weighing Scale at ₹309","p":"₹309","u":"https://bitli.in/kNYsp8L"},{"t":"Boldfit Weighing Scale at ₹348","p":"₹348","u":"https://bitli.in/1Urzebo"}],"img":"img/DG136809.jpg"},
 {"id":"DG136808","t":"Vaseline Lip Care 4.8g @119.","c":"Deals","e":"🔥","s":"Amazon","p":"₹119","dt":"Jan 1","l":"https://bitli.in/q0DtiMY","img":"img/DG136808.jpg"},
 {"id":"DG136807","t":"MILTON Water Bottle, 520ml @205","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹205","dt":"Jan 1","l":"https://bitli.in/ApHl0We","img":"img/DG136807.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135703","t":"Upto 66% Off : ADIDAS clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 66% OFF","dt":"Dec 28","l":"https://myntr.it/z0iCzru","items":[{"t":"Men :","u":"https://myntr.it/z0iCzru"},{"t":"Women :","u":"https://myntr.it/rEIPgsp"}]},
 {"id":"DG135702","t":"Offer Deal #135702","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 28","l":"https://bitli.in/4s5bsqN","img":"img/DG135702.jpg"},
 {"id":"DG135700","t":"Lavie Women's Footwear Upto 85% Off","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 28","l":"https://myntr.it/QqwyT2I"},
-{"id":"DG135698","t":"RR Signature FLAREX Halogen Room Heater 1200 Watt @1,949","c":"Home","e":"🏠","s":"Amazon","p":"₹1,949","dt":"Dec 28","l":"https://bitli.in/Lbagszm","img":"img/DG135698.jpg"},
 ];
