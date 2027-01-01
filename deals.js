@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136974","t":"Puma Men Cricket Shoe .","c":"Fashion","e":"👗","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/bezptqN","img":"img/DG136974.jpg"},
 {"id":"DG136973","t":"Streax Hair Colour Highlight Kit (Pack of 1) @220","c":"Deals","e":"🔥","s":"Amazon","p":"₹220","dt":"Jan 1","l":"https://bitli.in/CpfZ9nv","img":"img/DG136973.jpg"},
 {"id":"DG136972","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/2fO4sFp","items":[{"t":"Stayfree Secure xl | Combo packs 120 Pads","u":"https://bitli.in/2fO4sFp"},{"t":"40 pads :","u":"https://bitli.in/3E6ERzb"}],"img":"img/DG136972.jpg"},
 {"id":"DG136971","t":"L'Oréal Paris Hyaluron Moisture Shampoo Refill, 500ml @275","c":"Beauty","e":"💄","s":"Amazon","p":"₹275","dt":"Jan 1","l":"https://bitli.in/nRGn4D9","img":"img/DG136971.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135876","t":"SSKR Pack Of 1 Natural Alum Whole Phitkari Piece @ ₹41","c":"Deals","e":"🔥","s":"Amazon","p":"₹41","dt":"Dec 29","l":"https://bitli.in/R1EiJ7g","img":"img/DG135876.jpg"},
 {"id":"DG135875","t":"Milton Opalware Dinner Set of 27 at ₹1574","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,574","dt":"Dec 29","l":"https://bitli.in/RK81iDd","img":"img/DG135875.jpg"},
 {"id":"DG135874","t":"Havells 1000W Dry Iron at ₹798","c":"Home","e":"🏠","s":"Amazon","p":"₹798","n":"Apply ₹88 Off Coupon","dt":"Dec 29","l":"https://bitli.in/prKdD5m","img":"img/DG135874.jpg"},
-{"id":"DG135873","t":"300ml at ₹104 [Apply Cpn]","c":"Deals","e":"🔥","s":"Amazon","p":"₹104","dt":"Dec 29","l":"https://bitli.in/fj7jKSj","img":"img/DG135873.jpg"},
 ];
