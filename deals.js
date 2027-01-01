@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG136963","t":"Larah by BOROSIL 140 ml Opalware Coffee & (140ml) at ₹400","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹400","dt":"Jan 1","l":"https://bitli.in/iwFtfW9","img":"img/DG136963.jpg"},
 {"id":"DG136962","t":"GRAB @₹146","c":"Deals","e":"🔥","s":"Amazon","p":"₹146","dt":"Jan 1","l":"https://bitli.in/Ms72ujr","img":"img/DG136962.jpg"},
 {"id":"DG136961","t":"Myntra : Tshirt Starts @109.","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 1","l":"https://myntr.it/rkdupDH","items":[{"t":"Men :","u":"https://myntr.it/rkdupDH"},{"t":"Women :","u":"https://myntr.it/55xjFgG"}]},
 {"id":"DG136960","t":"Fast 560","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 1","l":"https://bitli.in/dyU75l5","img":"img/DG136960.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135864","t":"Longway Creta P1 600mm 24inch Ultra Speed 4 Blade Anti-Dust Decorative @1,149","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,149","dt":"Dec 29","l":"https://bitli.in/fqGEr67","img":"img/DG135864.jpg"},
 {"id":"DG135862","t":"WROGN Men’s Cotton T-Shirt @558","c":"Fashion","e":"👗","s":"Amazon","p":"₹558","dt":"Dec 29","l":"https://bitli.in/8EpCc2m","img":"img/DG135862.jpg"},
 {"id":"DG135861","t":"Lowest: vivo T5 Lite 44W 5G (6GB 128GB) @15,499","c":"Deals","e":"🔥","s":"Flipkart","p":"₹15,499","n":"• Grt Upto ₹2000 Off Using Bank Offers","dt":"Dec 29","l":"https://fktr.in/u43thcS","img":"img/DG135861.jpg"},
-{"id":"DG135859","t":"Livon Hyaluron Shampoo 1L @296.","c":"Beauty","e":"💄","s":"Amazon","p":"₹296","m":"₹448","d":"34% OFF","n":"Apply 34% off coupon : https://bitli.in/YfPj6Pn","dt":"Dec 29","l":"https://bitli.in/YfPj6Pn","img":"img/DG135859.jpg"},
 ];
