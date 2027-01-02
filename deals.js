@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137173","t":"Kamiliant By American Tourister Small Cabin Suitcase @ ₹1,169","c":"Deals","e":"🔥","s":"Flipkart","p":"₹1,169","dt":"Jan 2","l":"https://fktr.in/HgIyAdR","img":"img/DG137173.jpg"},
 {"id":"DG137172","t":"Offer Deal #137172","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/l2eRSTQ","img":"img/DG137172.jpg"},
 {"id":"DG137171","t":"Upto 74% Off : Fort Collins Jackets.","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 74% OFF","dt":"Jan 2","l":"https://fktr.in/ZQHuR5c"},
 {"id":"DG137168","t":"IFB 206L 5 Star Advanced Inverter Refrigerator","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,500","m":"₹3,250","d":"Up to 54% OFF","n":"Apply ₹1500 off Coupon","dt":"Jan 2","l":"https://bitli.in/8xGd01I","img":"img/DG137168.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136057","t":"Set Of 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/JbEBwwu","img":"img/DG136057.jpg"},
 {"id":"DG136056","t":"Set of 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/6q46f6l","img":"img/DG136056.jpg"},
 {"id":"DG136055","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/F1g8TXw","img":"img/DG136055.jpg"},
-{"id":"DG136054","t":"Premium Baby Diaper Pants | 162 Baby Diapers","c":"Baby","e":"👶","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/f7Y8uEk","img":"img/DG136054.jpg"},
 ];
