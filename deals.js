@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137056","t":"Upto 90% Off On Caprese Handbags + Apply Coupons","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 2","l":"https://myntr.it/KyOmFTi"},
 {"id":"DG137055","t":"Sparx Men Flip Flops @269","c":"Deals","e":"🔥","s":"Flipkart","p":"₹269","dt":"Jan 2","l":"https://fktr.in/E29TIzn","img":"img/DG137055.jpg"},
 {"id":"DG137054","t":"MILTON Duplex Plastic Bucket, 16 litres @230","c":"Home","e":"🏠","s":"Amazon","p":"₹230","dt":"Jan 2","l":"https://bitli.in/neQDbiX","img":"img/DG137054.jpg"},
 {"id":"DG137052","t":"Upto 61% Off On Titan Watches.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 61% OFF","dt":"Jan 2","l":"https://myntr.it/QwwlCh2"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135944","t":"Ant Wireless Mouse @199","c":"Electronics","e":"🔌","s":"Amazon","p":"₹199","dt":"Dec 29","l":"https://bitli.in/8tbr2rk","img":"img/DG135944.jpg"},
 {"id":"DG135941","t":"Upto 88% Off : Matin Life Wallets","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 88% OFF","dt":"Dec 29","l":"https://myntr.it/9yFRNal"},
 {"id":"DG135940","t":"Amazon Now Get Rs.100 Cashback On Orders Above ₹299","c":"Deals","e":"🔥","s":"Amazon","p":"₹100","m":"₹299","d":"Up to 67% OFF","dt":"Dec 29","l":"https://bitli.in/jDvPa0h","img":"img/DG135940.jpg"},
-{"id":"DG135939","t":"Offer Deal #135939","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/xkdi2xk","img":"img/DG135939.jpg"},
 ];
