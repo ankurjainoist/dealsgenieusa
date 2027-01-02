@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137207","t":"Offer Deal #137207","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/jdzBfPh","img":"img/DG137207.jpg"},
 {"id":"DG137206","t":"Offer Deal #137206","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/6b6SHwt","img":"img/DG137206.jpg"},
 {"id":"DG137205","t":"Loot @219","c":"Deals","e":"🔥","s":"Amazon","p":"₹219","dt":"Jan 2","l":"https://bitli.in/3xhQH5G","img":"img/DG137205.jpg"},
 {"id":"DG137204","t":"Milton Halo 600 Steel Thermoware 500 ml, Light Blue @174","c":"Home","e":"🏠","s":"Amazon","p":"₹174","dt":"Jan 2","l":"https://bitli.in/cd3a67k","img":"img/DG137204.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136099","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/qix5QTI"},
 {"id":"DG136098","t":"69% Off : Bagrry's Choco+ Moons & Stars 1.2 kg @216.","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","m":"₹3","d":"Up to 69% OFF","dt":"Dec 30","l":"https://bitli.in/A2uSoYx","img":"img/DG136098.jpg"},
 {"id":"DG136097","t":"Offer Deal #136097","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/KaBWe5a","items":[{"t":"191","u":"https://bitli.in/KaBWe5a"},{"t":"137","u":"https://bitli.in/iT2PYSv"}],"img":"img/DG136097.jpg"},
-{"id":"DG136096","t":"Offer Deal #136096","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/msvnexo","items":[{"t":"191","u":"https://bitli.in/msvnexo"},{"t":"137","u":"https://bitli.in/o2u5s0s"}],"img":"img/DG136096.jpg"},
 ];
