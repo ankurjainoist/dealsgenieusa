@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137060","t":"Upto 90% Off : Caprese Handbags","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 2","l":"https://myntr.it/x9Pi7bW"},
 {"id":"DG137059","t":"BoroPlus Aloe Neem Body Lotion 400ml @230.","c":"Beauty","e":"💄","s":"Amazon","p":"₹230","dt":"Jan 2","l":"https://bitli.in/a1t07Co","img":"img/DG137059.jpg"},
 {"id":"DG137058","t":"74% Off : BoroPlus Moisturising Cream 300ml @128","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","m":"₹492","d":"Up to 74% OFF","dt":"Jan 2","l":"https://bitli.in/ZGaz7w5","img":"img/DG137058.jpg"},
 {"id":"DG137057","t":"Flat 77% Off On Wiki by Wildcraft Luggage.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 77% OFF","dt":"Jan 2","l":"https://bitli.in/Fa5J4fU","img":"img/DG137057.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135951","t":"Woscher 1800 Watts Pressure Washer","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/irtGdng","img":"img/DG135951.jpg"},
 {"id":"DG135950","t":"AJIO : Upto 90% Off On Buda Jeans Co Clothing.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 90% OFF","dt":"Dec 29","l":"https://ajiio.in/G4J5n4I","items":[{"t":"Men :","u":"https://ajiio.in/G4J5n4I"},{"t":"Women :","u":"https://ajiio.in/8T4yRI4"}],"img":"img/DG135950.jpg"},
 {"id":"DG135949","t":"Saree @₹99","c":"Fashion","e":"👗","s":"Amazon","p":"₹99","dt":"Dec 29","l":"https://bitli.in/K49Tveb","img":"img/DG135949.jpg"},
-{"id":"DG135945","t":"Myntra : Flat 70-74% Off On Mufti Men's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 74% OFF","dt":"Dec 29","l":"https://myntr.it/vNRU6Zl","items":[{"t":"Sweatshirts :","u":"https://myntr.it/vNRU6Zl"},{"t":"Sweaters :","u":"https://myntr.it/VP5wUHm"},{"t":"Jackets :","u":"https://myntr.it/cuTVWBo"},{"t":"Shirts :","u":"https://myntr.it/sRnsKNS"},{"t":"Tshirts :","u":"https://myntr.it/3ZfJe9B"},{"t":"Jeans :","u":"https://myntr.it/UnpTqVl"},{"t":"Trousers :","u":"https://myntr.it/twqF1py"}]},
 ];
