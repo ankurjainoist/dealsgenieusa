@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137261","t":"FAST : Cotton Net Vegetable and Fruits Storage Bags (Pack of 6) at 279.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/jLd4Yo7","img":"img/DG137261.jpg"},
 {"id":"DG137260","t":"Offer Deal #137260","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/yn7Bg90","img":"img/DG137260.jpg"},
 {"id":"DG137259","t":"ASUS Vivobook 16 (2026) — Intel Core Ultra 5 325 | 16GB RAM | 512GB SSD @94,990","c":"Electronics","e":"🔌","s":"Amazon","p":"₹94,990","dt":"Jan 2","l":"https://bitli.in/giOvgnT","img":"img/DG137259.jpg"},
 {"id":"DG137258","t":"Gear Essential 18\"/30L Large Water Resistant Faux Leather Duffle Bag @589","c":"Fashion","e":"👗","s":"Amazon","p":"₹589","dt":"Jan 2","l":"https://bitli.in/S7wbF8L","img":"img/DG137258.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136154","t":"Lotus Botanicals Cocoa Butter Body Cream, 200g @200.","c":"Beauty","e":"💄","s":"Amazon","p":"₹200","dt":"Dec 30","l":"https://bitli.in/R4w69Nr","img":"img/DG136154.jpg"},
 {"id":"DG136153","t":"Suvi Official Punjab Kings Varsity Mens Jacket .","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/MJGy6b8","img":"img/DG136153.jpg"},
 {"id":"DG136152","t":"Air Pump @₹290","c":"Deals","e":"🔥","s":"Amazon","p":"₹290","dt":"Dec 30","l":"https://bitli.in/NniNVSc","img":"img/DG136152.jpg"},
-{"id":"DG136151","t":"Ajio : Sweatshirts &Hoodies Starting From @125","c":"Deals","e":"🔥","s":"Ajio","p":"₹125","dt":"Dec 30","l":"https://ajiio.in/znnNqO0","img":"img/DG136151.jpg"},
 ];
