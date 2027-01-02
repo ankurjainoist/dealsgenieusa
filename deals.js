@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137215","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/jc2mxoo","img":"img/DG137215.jpg"},
 {"id":"DG137214","t":"Offer Deal #137214","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/4CTFl1T","items":[{"t":"287 :","u":"https://bitli.in/4CTFl1T"},{"t":"172 :","u":"https://bitli.in/leBbRkK"}],"img":"img/DG137214.jpg"},
 {"id":"DG137213","t":"1200","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Mnw8Vma","img":"img/DG137213.jpg"},
 {"id":"DG137212","t":"Loot 1200","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/1zh86c3","img":"img/DG137212.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136109","t":"3593","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/V8f6XHu","img":"img/DG136109.jpg"},
 {"id":"DG136108","t":"Offer Deal #136108","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/FOV3Mdp","img":"img/DG136108.jpg"},
 {"id":"DG136107","t":"3593","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/jJgv1lZ","img":"img/DG136107.jpg"},
-{"id":"DG136106","t":"Offer Deal #136106","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/S613cmM","img":"img/DG136106.jpg"},
 ];
