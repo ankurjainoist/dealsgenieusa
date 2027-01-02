@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137217","t":"HP Omnibook 3, Snapdragon X Processor Using CC","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/p2wdZ3v","img":"img/DG137217.jpg"},
 {"id":"DG137216","t":"99 Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Zzkvgkd","img":"img/DG137216.jpg"},
 {"id":"DG137215","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/jc2mxoo","img":"img/DG137215.jpg"},
 {"id":"DG137214","t":"Offer Deal #137214","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/4CTFl1T","items":[{"t":"287 :","u":"https://bitli.in/4CTFl1T"},{"t":"172 :","u":"https://bitli.in/leBbRkK"}],"img":"img/DG137214.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136111","t":"Fem Handwash 1500ml @106","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Dec 30","l":"https://bitli.in/ypppGmn","img":"img/DG136111.jpg"},
 {"id":"DG136110","t":"Borosil Drinking Glass Set Of 2 x 300 ml @188.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹188","dt":"Dec 30","l":"https://bitli.in/fAqcr4s","img":"img/DG136110.jpg"},
 {"id":"DG136109","t":"3593","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/V8f6XHu","img":"img/DG136109.jpg"},
-{"id":"DG136108","t":"Offer Deal #136108","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/FOV3Mdp","img":"img/DG136108.jpg"},
 ];
