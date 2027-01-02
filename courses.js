@@ -1,5 +1,6 @@
 // DealsGenie Free Udemy courses list
 window.COURSES=[
+{"id":"CRS7444","t":"AWS Certified AI Practitioner (AIF-C01) Practice Tests 2026","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-tests-2026-n/?couponCode=JANFREE","expired":false},
 {"id":"CRS7442","t":"SAFe for Architects (ARCH 6.0) Practice Exams 2026","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/safe-for-architects-practice-exams/?couponCode=JANFREE","expired":false},
 {"id":"CRS7440","t":"SAFe Agile Product Manager (APM 6.0) Practice Tests 2026","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/safe-agile-product-manager-apm-60-practice-tests-2026-x/?couponCode=JANFREE","expired":false},
 {"id":"CRS7438","t":"AI-Empowered Leading SAFe for Government Practice Tests 2026","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/ai-empowered-leading-safe-for-government-practice-tests-2026-l/?couponCode=JANFREE","expired":false},
