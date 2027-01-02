@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137082","t":"L’Oréal, Maybelline and Garnier 40% - 65% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 65% OFF","dt":"Jan 2","l":"https://myntr.it/ve2wFt3"},
 {"id":"DG137081","t":"Biotique Facewash - 2Pcs at ₹165","c":"Beauty","e":"💄","s":"Amazon","p":"₹165","dt":"Jan 2","l":"https://bitli.in/eogAtsn","img":"img/DG137081.jpg"},
 {"id":"DG137080","t":"Dove Original Deodorant Roll On For Women|| 50 ml+ For DROB100","c":"Beauty","e":"💄","s":"Amazon","p":"₹217","dt":"Jan 2","l":"https://bitli.in/hf3Zf5g","img":"img/DG137080.jpg"},
 {"id":"DG137079","t":"Milton Insulated Inner Steel Casserole (800ml) at ₹195","c":"Deals","e":"🔥","s":"Amazon","p":"₹195","dt":"Jan 2","l":"https://bitli.in/1twb7xt","img":"img/DG137079.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135970","t":"Trackpant from @349","c":"Deals","e":"🔥","s":"Flipkart","p":"₹349","dt":"Dec 29","l":"https://fktr.in/aBWx0P6","img":"img/DG135970.jpg"},
 {"id":"DG135969","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/n7fQOkf"},
 {"id":"DG135968","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/x5btdNM"},
-{"id":"DG135966","t":"Apply 10% Off Coupon + Bank Offer","c":"Deals","e":"🔥","s":"Amazon","d":"10% OFF","n":"Apply 10% Off Coupon + Bank Offer","dt":"Dec 29","l":"https://bitli.in/jF49hN8","img":"img/DG135966.jpg"},
 ];
