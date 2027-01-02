@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137171","t":"Upto 74% Off : Fort Collins Jackets.","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 74% OFF","dt":"Jan 2","l":"https://fktr.in/ZQHuR5c"},
 {"id":"DG137168","t":"IFB 206L 5 Star Advanced Inverter Refrigerator","c":"Deals","e":"🔥","s":"Amazon","p":"₹1,500","m":"₹3,250","d":"Up to 54% OFF","n":"Apply ₹1500 off Coupon","dt":"Jan 2","l":"https://bitli.in/8xGd01I","img":"img/DG137168.jpg"},
 {"id":"DG137166","t":"Upto 85% Off On HRX Tracksuits","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Jan 2","l":"https://myntr.it/Iw7tkgl","items":[{"t":"Men :","u":"https://myntr.it/Iw7tkgl"},{"t":"Women :","u":"https://myntr.it/jlaOlxS"}]},
 {"id":"DG137163","t":"Crompton Heater 800 Watt @849.","c":"Home","e":"🏠","s":"Amazon","p":"₹849","dt":"Jan 2","l":"https://bitli.in/MmlyTuh","img":"img/DG137163.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136055","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/F1g8TXw","img":"img/DG136055.jpg"},
 {"id":"DG136054","t":"Premium Baby Diaper Pants | 162 Baby Diapers","c":"Baby","e":"👶","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/f7Y8uEk","img":"img/DG136054.jpg"},
 {"id":"DG136053","t":"Offer Deal #136053","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/oVVobKq","img":"img/DG136053.jpg"},
-{"id":"DG136052","t":"Offer Deal #136052","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/cI7inl3","img":"img/DG136052.jpg"},
 ];
