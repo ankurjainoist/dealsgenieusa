@@ -1,5 +1,6 @@
 // DealsGenie Free Udemy courses list
 window.COURSES=[
+{"id":"CRS7438","t":"AI-Empowered Leading SAFe for Government Practice Tests 2026","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/ai-empowered-leading-safe-for-government-practice-tests-2026-l/?couponCode=JANFREE","expired":false},
 {"id":"CRS7436","t":"AI for Product Managers","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/ai-for-product-managers-z/?couponCode=JANFREE","expired":false},
 {"id":"CRS7434","t":"SAFe (Scaled Agile Framework) Overview","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/safe-scaled-agile-framework-overview/?couponCode=JANFREE","expired":false},
 {"id":"CRS7432","t":"AI for Scrum Masters","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/ai-for-scrum-masters/?couponCode=JANFREE","expired":false},
