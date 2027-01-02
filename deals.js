@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137253","t":"Flat 75% Off On Slazenger Watches.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 75% OFF","dt":"Jan 2","l":"https://bitli.in/oU3ddff","img":"img/DG137253.jpg"},
 {"id":"DG137252","t":"Tokyo Talkies Women Tops @199","c":"Fashion","e":"👗","s":"Myntra","p":"₹199","dt":"Jan 2","l":"https://bitli.in/m47GOxD","img":"img/DG137252.jpg"},
 {"id":"DG137251","t":"Loot : Premium Foxnuts (Makhana) 1Kg at 699.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/BsAiGkK","img":"img/DG137251.jpg"},
 {"id":"DG137250","t":"Loot Fast : Premium Carpet Rug","c":"Deals","e":"🔥","s":"Amazon","n":"Apply ₹173 Coupon : https://bitli.in/oyiA6zQ","dt":"Jan 2","l":"https://bitli.in/oyiA6zQ","items":[{"t":"Apply ₹173 Coupon :","p":"₹173","u":"https://bitli.in/oyiA6zQ"},{"t":"Apply ₹155 Coupon :","p":"₹155","u":"https://bitli.in/hswpAh5"}],"img":"img/DG137250.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136146","t":"Axe Africa 3 in 1 Body, Face & (250ml) @107","c":"Deals","e":"🔥","s":"Amazon","p":"₹107","dt":"Dec 30","l":"https://bitli.in/jNW5vj3","img":"img/DG136146.jpg"},
 {"id":"DG136143","t":"Ajio Loot : Sweatshirts &Hoodies Starting From @125","c":"Deals","e":"🔥","s":"Ajio","p":"₹125","dt":"Dec 30","l":"https://ajiio.in/hDzgeyq","img":"img/DG136143.jpg"},
 {"id":"DG136142","t":"75% Off : Maybelline New York Lifter Gel Lip Oil @199.","c":"Grocery","e":"🛒","s":"Amazon","p":"₹199","m":"₹796","d":"Up to 75% OFF","dt":"Dec 30","l":"https://bitli.in/rIzn3cb","img":"img/DG136142.jpg"},
-{"id":"DG136141","t":"Ajio | Being human Min 65%","c":"Deals","e":"🔥","s":"Ajio","dt":"Dec 30","l":"https://ajiio.in/1uhZ263","img":"img/DG136141.jpg"},
 ];
