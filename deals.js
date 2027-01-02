@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137249","t":"Mrp error","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/6dur9Km","img":"img/DG137249.jpg"},
 {"id":"DG137248","t":"Offer Deal #137248","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Us1Xv9D","img":"img/DG137248.jpg"},
 {"id":"DG137247","t":"GRAB : Desi Buffalo Ghee, 500ml at 400.","c":"Grocery","e":"🛒","s":"Amazon","n":"*Apply 20% Coupon.","dt":"Jan 2","l":"https://bitli.in/s1yipGO","img":"img/DG137247.jpg"},
 {"id":"DG137245","t":"58% Off : Safewash Liquid 1.8L Refill Pouch @182","c":"Deals","e":"🔥","s":"Amazon","p":"₹182","d":"Up to 58% OFF","dt":"Jan 2","l":"https://bitli.in/DGLaNPR","img":"img/DG137245.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136140","t":"Offer Deal #136140","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/vA2rQUf","img":"img/DG136140.jpg"},
 {"id":"DG136139","t":"Offer Deal #136139","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3O5wgGC","img":"img/DG136139.jpg"},
 {"id":"DG136138","t":"loot 4999","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/fcY6uK6","img":"img/DG136138.jpg"},
-{"id":"DG136136","t":"Offer Deal #136136","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/t1fBtyc","items":[{"t":"220","u":"https://bitli.in/t1fBtyc"},{"t":"118","u":"https://bitli.in/90V7ajc"}],"img":"img/DG136136.jpg"},
 ];
