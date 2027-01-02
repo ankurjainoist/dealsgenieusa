@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137183","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/Fn0TOS4"},
 {"id":"DG137182","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹29","dt":"Jan 2","l":"https://myntr.it/pIfR49h"},
 {"id":"DG137180","t":"Boroplus Doodh Kesar Body Lotion | l600ML Moisturizing, Nourishing @195","c":"Beauty","e":"💄","s":"Amazon","p":"₹195","dt":"Jan 2","l":"https://bitli.in/KFdDCkp","img":"img/DG137180.jpg"},
 {"id":"DG137178","t":"Safari Omega Pro Laptop Backpack 35L @1,054","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,054","dt":"Jan 2","l":"https://bitli.in/6q4z5XE","img":"img/DG137178.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136067","t":"Cello Opalware Dinner Set, 57Pc","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/IxN2PLb","img":"img/DG136067.jpg"},
 {"id":"DG136066","t":"59% Off : Head & Shoulders 2-In-1 Shampoo + Conditioner @517","c":"Beauty","e":"💄","s":"Amazon","p":"₹2","m":"₹5","d":"Up to 59% OFF","dt":"Dec 30","l":"https://bitli.in/rM2pTep","img":"img/DG136066.jpg"},
 {"id":"DG136065","t":"Bajaj Ninja 1000W Juicer Mixer Grinder (3 Jars)","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹1,416","n":"Apply ₹1416 Coupon","dt":"Dec 30","l":"https://bitli.in/rkiJ3O3","img":"img/DG136065.jpg"},
-{"id":"DG136064","t":"1116","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/nqKry9N","items":[{"t":"1116 :","u":"https://bitli.in/nqKry9N"},{"t":"986 :","u":"https://bitli.in/sUG85oc"}],"img":"img/DG136064.jpg"},
 ];
