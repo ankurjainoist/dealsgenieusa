@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137209","t":"Wellcore Pure Micronised Creatine Powder @549","c":"Health","e":"💊","s":"Amazon","p":"₹549","dt":"Jan 2","l":"https://bitli.in/Oo3fm12","img":"img/DG137209.jpg"},
 {"id":"DG137208","t":"Lavie Sport Duke 23L Laptop Backpack @1,755","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,755","dt":"Jan 2","l":"https://bitli.in/euixXdZ","img":"img/DG137208.jpg"},
 {"id":"DG137207","t":"Offer Deal #137207","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/jdzBfPh","img":"img/DG137207.jpg"},
 {"id":"DG137206","t":"Offer Deal #137206","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/6b6SHwt","img":"img/DG137206.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136101","t":"Upto 80% Off On Van Heusen","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Dec 30","l":"https://myntr.it/ooobdya"},
 {"id":"DG136100","t":"ONESIS Women Colourblocked Sneakers @448","c":"Deals","e":"🔥","s":"Myntra","p":"₹448","dt":"Dec 30","l":"https://myntr.it/o2typLf"},
 {"id":"DG136099","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/qix5QTI"},
-{"id":"DG136098","t":"69% Off : Bagrry's Choco+ Moons & Stars 1.2 kg @216.","c":"Deals","e":"🔥","s":"Amazon","p":"₹1","m":"₹3","d":"Up to 69% OFF","dt":"Dec 30","l":"https://bitli.in/A2uSoYx","img":"img/DG136098.jpg"},
 ];
