@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137043","t":"One more","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/l5rBmNd","img":"img/DG137043.jpg"},
 {"id":"DG137042","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/rKRlfkj","img":"img/DG137042.jpg"},
 {"id":"DG137041","t":"Offer Deal #137041","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/8uBMRJ4","items":[{"t":"342 :","u":"https://bitli.in/8uBMRJ4"},{"t":"325 :","u":"https://bitli.in/hG2m24Y"}],"img":"img/DG137041.jpg"},
 {"id":"DG137040","t":"HIT Anti Mosquito Racquet Rechargeable","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/9ZudlaE","img":"img/DG137040.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135929","t":"74% Off : BoroPlus Moisturising Cream, 300ml @128.","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","m":"₹492","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/pa01x3x","img":"img/DG135929.jpg"},
 {"id":"DG135928","t":"Kelloggs crunchy granola chocolate cookie crumble 400gm @213","c":"Grocery","e":"🛒","s":"Amazon","p":"₹213","dt":"Dec 29","l":"https://bitli.in/FtJfeRA","img":"img/DG135928.jpg"},
 {"id":"DG135927","t":"DigiHaat Loot: Logitech G203 Wired Gaming Mouse, 8,000 DPI @ ₹1,794","c":"Electronics","e":"🔌","s":"Offer","dt":"Dec 29","l":"https://bitli.in/45ocrrg","items":[{"t":"DigiHaat Loot: Logitech G203 Wired Gaming Mouse, 8,000 DPI @ ₹1,794","p":"₹1,794","u":"https://bitli.in/45ocrrg"},{"t":"VGR V-055 Professional Hair Trimmer for Men, 120 Min Runtime @ ₹779","p":"₹779","u":"https://bitli.in/YNjLV2e"},{"t":"Valleys Premium Dried Cranberries American - 400g @ ₹450","p":"₹450","u":"https://bitli.in/uWCCA3u"},{"t":"HP Laptop Charger/Adapter 120W 18.5V/6.5A (Compatible) @ ₹1,099","p":"₹1,099","u":"https://bitli.in/zWspPkq"},{"t":"Denver Just Relax Tea Tree Body Wash 200ml (Pack of 2) @ ₹228","p":"₹228","u":"https://bitli.in/VxPKJcD"}],"img":"img/DG135927.jpg"},
-{"id":"DG135925","t":"Offer Deal #135925","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fNon1BL","img":"img/DG135925.jpg"},
 ];
