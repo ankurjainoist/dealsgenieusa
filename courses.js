@@ -1,5 +1,6 @@
 // DealsGenie Free Udemy courses list
 window.COURSES=[
+{"id":"CRS7452","t":"Ultimate Full-Stack Web Development & System Design: 200 Q&A","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/ultimate-full-stack-web-development-system-design-200-qa/?couponCode=E1DC78583ECE55B8B231","expired":false},
 {"id":"CRS7450","t":"Ultimate DevOps & Cloud Engineering Practice Tests: 200 Q&A","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/ultimate-devops-cloud-engineering-practice-tests-200-qa/?couponCode=6C4C00B4450C06D7A67E","expired":false},
 {"id":"CRS7448","t":"Ultimate Data Science & Analytics Practice Tests: 200 Q&A","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/ultimate-data-science-analytics-practice-tests-200-qa/?couponCode=AF311D7C661F356E8BDE","expired":false},
 {"id":"CRS7446","t":"Agile Overview","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/overview-agile-framework/?couponCode=JANFREE","expired":false},
