@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137178","t":"Safari Omega Pro Laptop Backpack 35L @1,054","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,054","dt":"Jan 2","l":"https://bitli.in/6q4z5XE","img":"img/DG137178.jpg"},
 {"id":"DG137176","t":"Havells Comforter 2000 Watt Room Heater @3,199","c":"Home","e":"🏠","s":"Amazon","p":"₹3,199","dt":"Jan 2","l":"https://bitli.in/i6LiF9h","img":"img/DG137176.jpg"},
 {"id":"DG137174","t":"Upto 90% off : Women Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 2","l":"https://myntr.it/Uo7b6e8"},
 {"id":"DG137173","t":"Kamiliant By American Tourister Small Cabin Suitcase @ ₹1,169","c":"Deals","e":"🔥","s":"Flipkart","p":"₹1,169","dt":"Jan 2","l":"https://fktr.in/HgIyAdR","img":"img/DG137173.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136064","t":"1116","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/nqKry9N","items":[{"t":"1116 :","u":"https://bitli.in/nqKry9N"},{"t":"986 :","u":"https://bitli.in/sUG85oc"}],"img":"img/DG136064.jpg"},
 {"id":"DG136060","t":"1099","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/v8iqt4o","img":"img/DG136060.jpg"},
 {"id":"DG136058","t":"Set Of 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/wmLd3qx","img":"img/DG136058.jpg"},
-{"id":"DG136057","t":"Set Of 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/JbEBwwu","img":"img/DG136057.jpg"},
 ];
