@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137222","t":"Offer Deal #137222","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/nLekCIg","img":"img/DG137222.jpg"},
 {"id":"DG137221","t":"Offer Deal #137221","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/FekaAOa","img":"img/DG137221.jpg"},
 {"id":"DG137220","t":"Offer Deal #137220","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Xangm35","img":"img/DG137220.jpg"},
 {"id":"DG137219","t":"Upto 90% Off : Kotty Women's Trousers","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 90% OFF","dt":"Jan 2","l":"https://fktr.in/G8tUxee","img":"img/DG137219.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136118","t":"60% Off : L'Oreal Paris You're Worth it Gift Box @519.","c":"Travel","e":"🎁","s":"Amazon","p":"₹519","m":"₹1,298","d":"Up to 60% OFF","dt":"Dec 30","l":"https://bitli.in/6gthoFy","img":"img/DG136118.jpg"},
 {"id":"DG136117","t":"Offer Deal #136117","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/AGU24Y2","img":"img/DG136117.jpg"},
 {"id":"DG136114","t":"LOOT 89","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/c7lmpPF","img":"img/DG136114.jpg"},
-{"id":"DG136113","t":"Havells Instanio Prime 15L Storage Water Heater(Geyser) (15 Litre)","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/SyP32Hh","img":"img/DG136113.jpg"},
 ];
