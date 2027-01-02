@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137080","t":"Dove Original Deodorant Roll On For Women|| 50 ml+ For DROB100","c":"Beauty","e":"💄","s":"Amazon","p":"₹217","dt":"Jan 2","l":"https://bitli.in/hf3Zf5g","img":"img/DG137080.jpg"},
 {"id":"DG137079","t":"Milton Insulated Inner Steel Casserole (800ml) at ₹195","c":"Deals","e":"🔥","s":"Amazon","p":"₹195","dt":"Jan 2","l":"https://bitli.in/1twb7xt","img":"img/DG137079.jpg"},
 {"id":"DG137076","t":"70-74% Off On Treo by Milton Products.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 74% OFF","dt":"Jan 2","l":"https://bitli.in/wNl3yuy","items":[{"t":"70-74% Off On Treo by Milton Products.","u":"https://bitli.in/wNl3yuy"},{"t":"Upto 82% Off On Milton Products.","u":"https://bitli.in/gN35tS5"},{"t":"View Offer","u":"https://bitli.in/UT3ZH1y"}],"img":"img/DG137076.jpg"},
 {"id":"DG137075","t":"Samsung 65inch 163cm Mini LED 4K Vision AI 2026 TV @66k Using Card","c":"Electronics","e":"🔌","s":"Amazon","p":"₹66","dt":"Jan 2","l":"https://bitli.in/4H6kcl8","img":"img/DG137075.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135968","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/x5btdNM"},
 {"id":"DG135966","t":"Apply 10% Off Coupon + Bank Offer","c":"Deals","e":"🔥","s":"Amazon","d":"10% OFF","n":"Apply 10% Off Coupon + Bank Offer","dt":"Dec 29","l":"https://bitli.in/jF49hN8","img":"img/DG135966.jpg"},
 {"id":"DG135965","t":"Fire-Boltt Ninja X Ring Smart Watch @1,599","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,599","dt":"Dec 29","l":"https://bitli.in/bOmku4r","img":"img/DG135965.jpg"},
-{"id":"DG135964","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹29","dt":"Dec 29","l":"https://myntr.it/POfU816"},
 ];
