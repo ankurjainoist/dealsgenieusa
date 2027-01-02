@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137254","t":"Loot : A2 Gir Cow Ghee, 1000ml at 1099.","c":"Grocery","e":"🛒","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/giOr8lK","img":"img/DG137254.jpg"},
 {"id":"DG137253","t":"Flat 75% Off On Slazenger Watches.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 75% OFF","dt":"Jan 2","l":"https://bitli.in/oU3ddff","img":"img/DG137253.jpg"},
 {"id":"DG137252","t":"Tokyo Talkies Women Tops @199","c":"Fashion","e":"👗","s":"Myntra","p":"₹199","dt":"Jan 2","l":"https://bitli.in/m47GOxD","img":"img/DG137252.jpg"},
 {"id":"DG137251","t":"Loot : Premium Foxnuts (Makhana) 1Kg at 699.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/BsAiGkK","img":"img/DG137251.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136147","t":"Fk Minutes Loot ~ 45% OFF- Chill Fill Frozen Foods","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 45% OFF","dt":"Dec 30","l":"https://fktr.in/oX1XT2V","img":"img/DG136147.jpg"},
 {"id":"DG136146","t":"Axe Africa 3 in 1 Body, Face & (250ml) @107","c":"Deals","e":"🔥","s":"Amazon","p":"₹107","dt":"Dec 30","l":"https://bitli.in/jNW5vj3","img":"img/DG136146.jpg"},
 {"id":"DG136143","t":"Ajio Loot : Sweatshirts &Hoodies Starting From @125","c":"Deals","e":"🔥","s":"Ajio","p":"₹125","dt":"Dec 30","l":"https://ajiio.in/hDzgeyq","img":"img/DG136143.jpg"},
-{"id":"DG136142","t":"75% Off : Maybelline New York Lifter Gel Lip Oil @199.","c":"Grocery","e":"🛒","s":"Amazon","p":"₹199","m":"₹796","d":"Up to 75% OFF","dt":"Dec 30","l":"https://bitli.in/rIzn3cb","img":"img/DG136142.jpg"},
 ];
