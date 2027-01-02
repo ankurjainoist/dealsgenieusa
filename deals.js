@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137054","t":"MILTON Duplex Plastic Bucket, 16 litres @230","c":"Home","e":"🏠","s":"Amazon","p":"₹230","dt":"Jan 2","l":"https://bitli.in/neQDbiX","img":"img/DG137054.jpg"},
 {"id":"DG137052","t":"Upto 61% Off On Titan Watches.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 61% OFF","dt":"Jan 2","l":"https://myntr.it/QwwlCh2"},
 {"id":"DG137051","t":"Dhara Lite n Fine Refined Soyabean Oil (5L)","c":"Grocery","e":"🛒","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/3PxU8Ra","img":"img/DG137051.jpg"},
 {"id":"DG137050","t":"Upto 60% Off On Titan Watches.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","dt":"Jan 2","l":"https://myntr.it/PjYMWwj"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135940","t":"Amazon Now Get Rs.100 Cashback On Orders Above ₹299","c":"Deals","e":"🔥","s":"Amazon","p":"₹100","m":"₹299","d":"Up to 67% OFF","dt":"Dec 29","l":"https://bitli.in/jDvPa0h","img":"img/DG135940.jpg"},
 {"id":"DG135939","t":"Offer Deal #135939","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/xkdi2xk","img":"img/DG135939.jpg"},
 {"id":"DG135937","t":"Upto 89% Off On Red Tape Backpacks.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 89% OFF","dt":"Dec 29","l":"https://myntr.it/dWy9Atg"},
-{"id":"DG135936","t":"Parachute ( Pack Of 3 Oil ) 500 Each ₹272","c":"Grocery","e":"🛒","s":"Amazon","p":"₹127","m":"₹272","d":"Up to 53% OFF","n":"Apply ₹127/- Coupon","dt":"Dec 29","l":"https://bitli.in/fagZjQ2","img":"img/DG135936.jpg"},
 ];
