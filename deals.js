@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137076","t":"70-74% Off On Treo by Milton Products.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 74% OFF","dt":"Jan 2","l":"https://bitli.in/wNl3yuy","items":[{"t":"70-74% Off On Treo by Milton Products.","u":"https://bitli.in/wNl3yuy"},{"t":"Upto 82% Off On Milton Products.","u":"https://bitli.in/gN35tS5"},{"t":"View Offer","u":"https://bitli.in/UT3ZH1y"}],"img":"img/DG137076.jpg"},
 {"id":"DG137075","t":"Samsung 65inch 163cm Mini LED 4K Vision AI 2026 TV @66k Using Card","c":"Electronics","e":"🔌","s":"Amazon","p":"₹66","dt":"Jan 2","l":"https://bitli.in/4H6kcl8","img":"img/DG137075.jpg"},
 {"id":"DG137074","t":"Lifelong 6mm Dual Color TPE Material Anti-slip Yoga @549","c":"Sports","e":"🏅","s":"Amazon","p":"₹549","dt":"Jan 2","l":"https://bitli.in/Go1pSsR","img":"img/DG137074.jpg"},
 {"id":"DG137072","t":"59% Off : Dabur Gulabari Shower Gel, 250ml @89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","m":"₹217","d":"Up to 59% OFF","dt":"Jan 2","l":"https://bitli.in/92fz3Lm","img":"img/DG137072.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135965","t":"Fire-Boltt Ninja X Ring Smart Watch @1,599","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,599","dt":"Dec 29","l":"https://bitli.in/bOmku4r","img":"img/DG135965.jpg"},
 {"id":"DG135964","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹29","dt":"Dec 29","l":"https://myntr.it/POfU816"},
 {"id":"DG135963","t":"Stripped Trackpants @₹176 + 9 SC","c":"Deals","e":"🔥","s":"Flipkart","p":"₹176","dt":"Dec 29","l":"https://fktr.in/dr1nyi4","img":"img/DG135963.jpg"},
-{"id":"DG135962","t":"Loot : Bathroom Shelves (Pack of 2) at 248.","c":"Deals","e":"🔥","s":"Amazon","n":"*Apply 50% Coupon at Checkout.","dt":"Dec 29","l":"https://bitli.in/uy9YZt6","items":[{"t":"248 :","u":"https://bitli.in/uy9YZt6"},{"t":"248 :","u":"https://bitli.in/Ye3j7dc"}],"img":"img/DG135962.jpg"},
 ];
