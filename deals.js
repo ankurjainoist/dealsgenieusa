@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137101","t":"Myntra loot : Upto 95% Off On Lotus Herbals Products","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 95% OFF","dt":"Jan 2","l":"https://myntr.it/zO0tyHU"},
 {"id":"DG137100","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/HA6510c"},
 {"id":"DG137099","t":"Myntra : Upto 95% Off On Lotus Herbals Products","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 95% OFF","dt":"Jan 2","l":"https://myntr.it/3leRP6l"},
 {"id":"DG137098","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/7eA5Q5T"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135988","t":"Myntra : Upto 72% Off : BIBA Women's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 29","l":"https://myntr.it/45ozaka"},
 {"id":"DG135987","t":"Tp-link USB WiFi Dongle 300Mbps High Gain Wireless @739","c":"Deals","e":"🔥","s":"Amazon","p":"₹739","dt":"Dec 29","l":"https://bitli.in/f36LeDj","img":"img/DG135987.jpg"},
 {"id":"DG135986","t":"Tonino Lamborghini Women Ginevra Black Eau De Parfum 100ml","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/MbVVvR0"},
-{"id":"DG135984","t":"Loot 399","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/dv15olt","img":"img/DG135984.jpg"},
 ];
