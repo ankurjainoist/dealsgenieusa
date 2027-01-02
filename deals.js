@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137205","t":"Loot @219","c":"Deals","e":"🔥","s":"Amazon","p":"₹219","dt":"Jan 2","l":"https://bitli.in/3xhQH5G","img":"img/DG137205.jpg"},
 {"id":"DG137204","t":"Milton Halo 600 Steel Thermoware 500 ml, Light Blue @174","c":"Home","e":"🏠","s":"Amazon","p":"₹174","dt":"Jan 2","l":"https://bitli.in/cd3a67k","img":"img/DG137204.jpg"},
 {"id":"DG137203","t":"Sansui 5.9 L Instant Water Geyser","c":"Deals","e":"🔥","s":"Flipkart","dt":"Jan 2","l":"https://fktr.in/Oj8hr7d","img":"img/DG137203.jpg"},
 {"id":"DG137202","t":"Loot 1682","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Bemmnj6","img":"img/DG137202.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136097","t":"Offer Deal #136097","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/KaBWe5a","items":[{"t":"191","u":"https://bitli.in/KaBWe5a"},{"t":"137","u":"https://bitli.in/iT2PYSv"}],"img":"img/DG136097.jpg"},
 {"id":"DG136096","t":"Offer Deal #136096","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/msvnexo","items":[{"t":"191","u":"https://bitli.in/msvnexo"},{"t":"137","u":"https://bitli.in/o2u5s0s"}],"img":"img/DG136096.jpg"},
 {"id":"DG136095","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/z0LdTFy"},
-{"id":"DG136093","t":"60% Office : L'Oreal Paris Liquid Lipstick & Hair Serum 30ml @519","c":"Beauty","e":"💄","s":"Amazon","p":"₹519","m":"₹1,298","d":"Up to 60% OFF","dt":"Dec 30","l":"https://bitli.in/FXZ1yNi","img":"img/DG136093.jpg"},
 ];
