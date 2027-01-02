@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137065","t":"Ghee Loot @999.","c":"Grocery","e":"🛒","s":"Amazon","p":"₹999","m":"₹1,999","d":"Up to 50% OFF","dt":"Jan 2","l":"https://bitli.in/RDdqfEx","img":"img/DG137065.jpg"},
 {"id":"DG137064","t":"Myntra : Upto 88% Off On Teakwood Leathers Boots.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 88% OFF","dt":"Jan 2","l":"https://myntr.it/Tr4Z0Qx"},
 {"id":"DG137063","t":"Pureit 25 Litre Water Geyser","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/nXHbMxQ","img":"img/DG137063.jpg"},
 {"id":"DG137060","t":"Upto 90% Off : Caprese Handbags","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 2","l":"https://myntr.it/x9Pi7bW"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135955","t":"Loot 499","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 29","l":"https://bitli.in/EcjtmWF","img":"img/DG135955.jpg"},
 {"id":"DG135954","t":"Loot 499","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 29","l":"https://bitli.in/1zP0aDu","img":"img/DG135954.jpg"},
 {"id":"DG135953","t":"Flipkart Minutes Loot : Upto 98% Off.","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 98% OFF","dt":"Dec 29","l":"https://fktr.in/ffWypWu","img":"img/DG135953.jpg"},
-{"id":"DG135951","t":"Woscher 1800 Watts Pressure Washer","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/irtGdng","img":"img/DG135951.jpg"},
 ];
