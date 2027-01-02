@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137113","t":"Offer Deal #137113","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/xUfIeb5","img":"img/DG137113.jpg"},
 {"id":"DG137112","t":"IFB 187L 5 Star Advanced Inverter Direct-Cool Single Door Refrigerator with 30 Hrs Cooling Retention","c":"Deals","e":"🔥","s":"Amazon","p":"₹15,140","n":"Bank Offer : ₹2,750 Off On HDFC Credit Card/EMI Txn","dt":"Jan 2","l":"https://bitli.in/1zsUBw7","img":"img/DG137112.jpg"},
 {"id":"DG137111","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹15","dt":"Jan 2","l":"https://myntr.it/qgx42sT"},
 {"id":"DG137110","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹15","dt":"Jan 2","l":"https://myntr.it/X4lmz9l"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136002","t":"Myntra : Upto 85% Off On Pantaloons Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 29","l":"https://myntr.it/5OLOUWB","items":[{"t":"Women's :","u":"https://myntr.it/5OLOUWB"},{"t":"Men's :","u":"https://myntr.it/S48u54n"},{"t":"Girls :","u":"https://myntr.it/4WH7llA"},{"t":"Boys :","u":"https://myntr.it/6J3Be2U"}]},
 {"id":"DG136001","t":"Woostro Hoodies at ₹442","c":"Fashion","e":"👗","s":"Myntra","p":"₹442","dt":"Dec 29","l":"https://myntr.it/BX24Iom"},
 {"id":"DG135997","t":"1706","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/gPTvzIp","img":"img/DG135997.jpg"},
-{"id":"DG7410","t":"PMP Certification Interview Questions: 6 Practice Tests","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 29","l":"https://www.udemy.com/course/pmp-certification-600-practice-questions/?couponCode=PMP100"},
 ];
