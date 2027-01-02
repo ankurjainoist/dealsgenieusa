@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137058","t":"74% Off : BoroPlus Moisturising Cream 300ml @128","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","m":"₹492","d":"Up to 74% OFF","dt":"Jan 2","l":"https://bitli.in/ZGaz7w5","img":"img/DG137058.jpg"},
 {"id":"DG137057","t":"Flat 77% Off On Wiki by Wildcraft Luggage.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 77% OFF","dt":"Jan 2","l":"https://bitli.in/Fa5J4fU","img":"img/DG137057.jpg"},
 {"id":"DG137056","t":"Upto 90% Off On Caprese Handbags + Apply Coupons","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 2","l":"https://myntr.it/KyOmFTi"},
 {"id":"DG137055","t":"Sparx Men Flip Flops @269","c":"Deals","e":"🔥","s":"Flipkart","p":"₹269","dt":"Jan 2","l":"https://fktr.in/E29TIzn","img":"img/DG137055.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135949","t":"Saree @₹99","c":"Fashion","e":"👗","s":"Amazon","p":"₹99","dt":"Dec 29","l":"https://bitli.in/K49Tveb","img":"img/DG135949.jpg"},
 {"id":"DG135945","t":"Myntra : Flat 70-74% Off On Mufti Men's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 74% OFF","dt":"Dec 29","l":"https://myntr.it/vNRU6Zl","items":[{"t":"Sweatshirts :","u":"https://myntr.it/vNRU6Zl"},{"t":"Sweaters :","u":"https://myntr.it/VP5wUHm"},{"t":"Jackets :","u":"https://myntr.it/cuTVWBo"},{"t":"Shirts :","u":"https://myntr.it/sRnsKNS"},{"t":"Tshirts :","u":"https://myntr.it/3ZfJe9B"},{"t":"Jeans :","u":"https://myntr.it/UnpTqVl"},{"t":"Trousers :","u":"https://myntr.it/twqF1py"}]},
 {"id":"DG135944","t":"Ant Wireless Mouse @199","c":"Electronics","e":"🔌","s":"Amazon","p":"₹199","dt":"Dec 29","l":"https://bitli.in/8tbr2rk","img":"img/DG135944.jpg"},
-{"id":"DG135941","t":"Upto 88% Off : Matin Life Wallets","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 88% OFF","dt":"Dec 29","l":"https://myntr.it/9yFRNal"},
 ];
