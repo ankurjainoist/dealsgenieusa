@@ -1,5 +1,6 @@
 // DealsGenie Free Udemy courses list
 window.COURSES=[
+{"id":"CRS7432","t":"AI for Scrum Masters","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/ai-for-scrum-masters/?couponCode=JANFREE","expired":false},
 {"id":"CRS7430","t":"ChatGPT for Product Management","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/chatgpt-for-product-owners/?couponCode=JANFREE","expired":false},
 {"id":"CRS7428","t":"Business Analyst Certification","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/agile-trainer-certification-aec/?couponCode=JANFREE","expired":false},
 {"id":"CRS7426","t":"Agile Coach Certification","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/agile-coach-certification-aec/?couponCode=JANFREE","expired":false},
