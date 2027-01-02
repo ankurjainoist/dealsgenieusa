@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137174","t":"Upto 90% off : Women Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 2","l":"https://myntr.it/Uo7b6e8"},
 {"id":"DG137173","t":"Kamiliant By American Tourister Small Cabin Suitcase @ ₹1,169","c":"Deals","e":"🔥","s":"Flipkart","p":"₹1,169","dt":"Jan 2","l":"https://fktr.in/HgIyAdR","img":"img/DG137173.jpg"},
 {"id":"DG137172","t":"Offer Deal #137172","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/l2eRSTQ","img":"img/DG137172.jpg"},
 {"id":"DG137171","t":"Upto 74% Off : Fort Collins Jackets.","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 74% OFF","dt":"Jan 2","l":"https://fktr.in/ZQHuR5c"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136058","t":"Set Of 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/wmLd3qx","img":"img/DG136058.jpg"},
 {"id":"DG136057","t":"Set Of 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/JbEBwwu","img":"img/DG136057.jpg"},
 {"id":"DG136056","t":"Set of 5","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/6q46f6l","img":"img/DG136056.jpg"},
-{"id":"DG136055","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/F1g8TXw","img":"img/DG136055.jpg"},
 ];
