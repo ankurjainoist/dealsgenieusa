@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137102","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/hV8pdpI"},
 {"id":"DG137101","t":"Myntra loot : Upto 95% Off On Lotus Herbals Products","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 95% OFF","dt":"Jan 2","l":"https://myntr.it/zO0tyHU"},
 {"id":"DG137100","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/HA6510c"},
 {"id":"DG137099","t":"Myntra : Upto 95% Off On Lotus Herbals Products","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 95% OFF","dt":"Jan 2","l":"https://myntr.it/3leRP6l"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135989","t":"Wondergifts: Year-End Special – Hotels & Restaurants at Upto 50% Off","c":"Travel","e":"🎁","s":"Wondergifts","d":"Up to 50% OFF","cp":"XMAS26","n":"Apply Coupon: XMAS26","dt":"Dec 29","l":"https://bitli.in/cz9tttt","items":[{"t":"One-Night Stay with Breakfast & Romantic Date Night Dinner for Two @9,199","p":"₹9,199","u":"https://bitli.in/f5l3tcq"},{"t":"Charming Stays: One-Night Castle & Palace Stay for Two","u":"https://bitli.in/4rNzAia"},{"t":"Roof Top Dinner Gift Box for Two @4,899","p":"₹4,899","u":"https://bitli.in/DCswY5H"},{"t":"Honeymoon Staycation Gift Box @7,499","p":"₹7,499","u":"https://bitli.in/Waw2kz2"},{"t":"One-Night Stay with Breakfast for Two @7,849","p":"₹7,849","u":"https://bitli.in/lvlnorm"}],"img":"img/DG135989.jpg"},
 {"id":"DG135988","t":"Myntra : Upto 72% Off : BIBA Women's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 29","l":"https://myntr.it/45ozaka"},
 {"id":"DG135987","t":"Tp-link USB WiFi Dongle 300Mbps High Gain Wireless @739","c":"Deals","e":"🔥","s":"Amazon","p":"₹739","dt":"Dec 29","l":"https://bitli.in/f36LeDj","img":"img/DG135987.jpg"},
-{"id":"DG135986","t":"Tonino Lamborghini Women Ginevra Black Eau De Parfum 100ml","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/MbVVvR0"},
 ];
