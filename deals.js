@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137269","t":"Offer Deal #137269","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/8W0Oh8n","img":"img/DG137269.jpg"},
 {"id":"DG137267","t":"Loot : Prayer Mat @85","c":"Sports","e":"🏅","s":"Amazon","p":"₹85","dt":"Jan 2","l":"https://bitli.in/G9pRPeA","img":"img/DG137267.jpg"},
 {"id":"DG137266","t":"GRAB : Upto 87% Off On Lotto Sneakers.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 87% OFF","dt":"Jan 2","l":"https://bitli.in/GPB5eX6","items":[{"t":"Men :","u":"https://bitli.in/GPB5eX6"},{"t":"Women :","u":"https://bitli.in/qsaZLId"}],"img":"img/DG137266.jpg"},
 {"id":"DG137265","t":"Offer Deal #137265","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/ZC9Uqwp","img":"img/DG137265.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136160","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/EVrKqaj","img":"img/DG136160.jpg"},
 {"id":"DG136159","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Tr1U7Cr","img":"img/DG136159.jpg"},
 {"id":"DG136158","t":"Lakme Buy 1 Get 1 Free Offer","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/TR2cwCZ","img":"img/DG136158.jpg"},
-{"id":"DG136157","t":"Lenovo ThinkBook 14, Intel Core 3 100U, 8GB RAM, 512GB SSD, at ₹60,990","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/q0Gs9JG","items":[{"t":"Lenovo ThinkBook 14, Intel Core 3 100U, 8GB RAM, 512GB SSD, at ₹60,990","p":"₹60,990","u":"https://bitli.in/q0Gs9JG"},{"t":"iBELL 20YO Induction Cooktop 2000W at ₹2190","p":"₹2,190","u":"https://bitli.in/ygb7nPi"}],"img":"img/DG136157.jpg"},
 ];
