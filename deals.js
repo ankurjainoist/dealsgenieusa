@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137106","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/Mw2REJZ"},
 {"id":"DG137104","t":"Big Loot Upto 92% off Starts @10","c":"Deals","e":"🔥","s":"Myntra","p":"₹10","m":"₹125","d":"Up to 92% OFF","dt":"Jan 2","l":"https://myntr.it/aGJukdx"},
 {"id":"DG137102","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/hV8pdpI"},
 {"id":"DG137101","t":"Myntra loot : Upto 95% Off On Lotus Herbals Products","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 95% OFF","dt":"Jan 2","l":"https://myntr.it/zO0tyHU"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135994","t":"1144","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/WBf8IIy","img":"img/DG135994.jpg"},
 {"id":"DG135990","t":"Myntra : Upto 78% Off : Snitch Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/tU2z7ml"},
 {"id":"DG135989","t":"Wondergifts: Year-End Special – Hotels & Restaurants at Upto 50% Off","c":"Travel","e":"🎁","s":"Wondergifts","d":"Up to 50% OFF","cp":"XMAS26","n":"Apply Coupon: XMAS26","dt":"Dec 29","l":"https://bitli.in/cz9tttt","items":[{"t":"One-Night Stay with Breakfast & Romantic Date Night Dinner for Two @9,199","p":"₹9,199","u":"https://bitli.in/f5l3tcq"},{"t":"Charming Stays: One-Night Castle & Palace Stay for Two","u":"https://bitli.in/4rNzAia"},{"t":"Roof Top Dinner Gift Box for Two @4,899","p":"₹4,899","u":"https://bitli.in/DCswY5H"},{"t":"Honeymoon Staycation Gift Box @7,499","p":"₹7,499","u":"https://bitli.in/Waw2kz2"},{"t":"One-Night Stay with Breakfast for Two @7,849","p":"₹7,849","u":"https://bitli.in/lvlnorm"}],"img":"img/DG135989.jpg"},
-{"id":"DG135988","t":"Myntra : Upto 72% Off : BIBA Women's Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 29","l":"https://myntr.it/45ozaka"},
 ];
