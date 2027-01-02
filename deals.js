@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137137","t":"Offer Deal #137137","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Q9N1vkA","img":"img/DG137137.jpg"},
 {"id":"DG137136","t":"Tide 10kg Detergent ₹897/-","c":"Grocery","e":"🛒","s":"Amazon","p":"₹89","m":"₹897","d":"Up to 90% OFF","dt":"Jan 2","l":"https://bitli.in/58b1Pjr","img":"img/DG137136.jpg"},
 {"id":"DG137135","t":"3082","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/lOSzL43","img":"img/DG137135.jpg"},
 {"id":"DG137133","t":"3082","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/B0SSD9M","img":"img/DG137133.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136024","t":"Glitchez Hooded Sweatshirt @490","c":"Deals","e":"🔥","s":"Myntra","p":"₹490","dt":"Dec 30","l":"https://myntr.it/nO4g9HO"},
 {"id":"DG136023","t":"LG 43 inch 4K TV","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/dSjHrx3","img":"img/DG136023.jpg"},
 {"id":"DG136022","t":"Myntra New","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/nwIMOY6","items":[{"t":"Women Kurta @109","p":"₹109","u":"https://myntr.it/nwIMOY6"},{"t":"View Offer","u":"https://myntr.it/Y0I44Bn"}]},
-{"id":"DG136020","t":"2125","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Ium436Q","img":"img/DG136020.jpg"},
 ];
