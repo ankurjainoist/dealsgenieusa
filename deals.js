@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137244","t":"BOSCH TrueMixx Pro 1000 W Mixer Grinder 4 Jar Black","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹5,849","n":"Bank Offer : ₹649 Off On SBI, AXIS Credit Cards/EMI Txn","dt":"Jan 2","l":"https://bitli.in/soQ732R","img":"img/DG137244.jpg"},
 {"id":"DG137243","t":"Loot 1KG Anjeer at 289","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/cEYVIZ3","img":"img/DG137243.jpg"},
 {"id":"DG137241","t":"Tata Classic Instant Coffee, 200g @260.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹260","dt":"Jan 2","l":"https://bitli.in/y5ua6Z0","img":"img/DG137241.jpg"},
 {"id":"DG137238","t":"Loot : Chia Seeds 500gm at 219.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/JypSZKX","items":[{"t":"Loot : Chia Seeds 500gm at 219.","u":"https://bitli.in/JypSZKX"},{"t":"Pumpkin Seeds + Sunflower Seeds Combo 500gm at 295 :","u":"https://bitli.in/Rna4yWu"}],"img":"img/DG137238.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136135","t":"Ching's Secret Soup at ₹9","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 30","l":"https://fktr.in/HrZ79ab","items":[{"t":"Ching's Secret Soup at ₹9","u":"https://fktr.in/HrZ79ab"},{"t":"Manchow Soup 45g @9","u":"https://fktr.in/1jwmCk1"}],"img":"img/DG136135.jpg"},
 {"id":"DG136134","t":"DigiHaat Loot: Bhoj Dhaniya Jeera Powder 400gm (Pack of 2) @ ₹149","c":"Kitchen","e":"🍳","s":"Offer","dt":"Dec 30","l":"https://bitli.in/gUenXR8","items":[{"t":"DigiHaat Loot: Bhoj Dhaniya Jeera Powder 400gm (Pack of 2) @ ₹149","p":"₹149","u":"https://bitli.in/gUenXR8"},{"t":"NAFED Moong Washed - 1 kg @ ₹146","p":"₹146","u":"https://bitli.in/gj4ODEi"},{"t":"Tea Better Peach Fruit Tea @ ₹85","p":"₹85","u":"https://bitli.in/P1emhuu"},{"t":"NAFED Gram Dal Washed Pulses - 500 g @ ₹58","p":"₹58","u":"https://bitli.in/6xgwnUK"}],"img":"img/DG136134.jpg"},
 {"id":"DG136133","t":"Offer Deal #136133","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/rO0oF8i","items":[{"t":"220","u":"https://bitli.in/rO0oF8i"},{"t":"118","u":"https://bitli.in/glZkGSt"}],"img":"img/DG136133.jpg"},
-{"id":"DG136132","t":"Offer Deal #136132","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/anabWbS","img":"img/DG136132.jpg"},
 ];
