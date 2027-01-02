@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137094","t":"Havells Greta Pro 25L 5 Star Storage Water Heater Geyser Faster Using CC","c":"Home","e":"🏠","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/brqDE55","img":"img/DG137094.jpg"},
 {"id":"DG137093","t":"Kamiliant By American Tourister Small Cabin Suitcase (55 cm) 4 Wheels","c":"Deals","e":"🔥","s":"Flipkart","dt":"Jan 2","l":"https://fktr.in/814cEjM","img":"img/DG137093.jpg"},
 {"id":"DG137092","t":"Honeywell Air Purifier Office 3 in-1 Pre H13 HEPA Activated Carbon @4,998","c":"Deals","e":"🔥","s":"Amazon","p":"₹4,998","dt":"Jan 2","l":"https://bitli.in/Kxo8ca3","img":"img/DG137092.jpg"},
 {"id":"DG137090","t":"Lenovo Chromebook Intel Celeron Dual Core N4500 - (4 GB/64 GB) @12,549","c":"Electronics","e":"🔌","s":"Flipkart","n":"₹678 off with Flipkart Axis Credit Card","dt":"Jan 2","l":"https://fktr.in/of1rHPY","items":[{"t":"Lenovo Chromebook Intel Celeron Dual Core N4500 - (4 GB/64 GB) @12,549","p":"₹12,549","u":"https://fktr.in/of1rHPY"},{"t":"Lenovo IdeaCentre Ryzen 5 (8 GB DDR5/512 GB SSD) @68,826","p":"₹68,826","u":"https://fktr.in/9T7D30e"}],"img":"img/DG137090.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135981","t":"Loot 258","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fMgfouv","img":"img/DG135981.jpg"},
 {"id":"DG135980","t":"Ajio : Upto 70% Off On Puma Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 70% OFF","dt":"Dec 29","l":"https://ajiio.in/XfmlWne","items":[{"t":"Men's :","u":"https://ajiio.in/XfmlWne"},{"t":"Women's :","u":"https://ajiio.in/uuKvaw5"}],"img":"img/DG135980.jpg"},
 {"id":"DG135979","t":"Myntra : Upto 85% Off On Van Heusen Women’s Night Dress","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 29","l":"https://myntr.it/ayNpCTr"},
-{"id":"DG135978","t":"Offer Deal #135978","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/bmAk0Fj","img":"img/DG135978.jpg"},
 ];
