@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137189","t":"Bajaj Military Series Glamore 1000W Mixer Grinder 4 Jars 3 Stainless @5,779","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹3","dt":"Jan 2","l":"https://bitli.in/TlAECKh","img":"img/DG137189.jpg"},
 {"id":"DG137187","t":"90% Off - Ximand Invisible Holder Charger Cable, 240W At Rs.99","c":"Electronics","e":"🔌","s":"Amazon","p":"₹99","m":"₹990","d":"Up to 90% OFF","dt":"Jan 2","l":"https://bitli.in/8Sq1q28","img":"img/DG137187.jpg"},
 {"id":"DG137186","t":"Amazon | DiSano Peanut Butter, 924g @ 200","c":"Grocery","e":"🛒","s":"Amazon","p":"₹200","dt":"Jan 2","l":"https://bitli.in/bfTfqxx","img":"img/DG137186.jpg"},
 {"id":"DG137184","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/52DS4L9"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136071","t":"66% Off : Lakme Matte Lip 3.5ml Liquid @411","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","m":"₹1,209","d":"Up to 66% OFF","dt":"Dec 30","l":"https://bitli.in/F53Nxs7","img":"img/DG136071.jpg"},
 {"id":"DG136070","t":"realme Buds Wireless 3 Bluetooth Neckband @₹999","c":"Electronics","e":"🔌","s":"Amazon","p":"₹999","dt":"Dec 30","l":"https://bitli.in/4plZxW0","img":"img/DG136070.jpg"},
 {"id":"DG136069","t":"Havells Glydo 1000 watt Dry Iron @625","c":"Home","e":"🏠","s":"Amazon","p":"₹625","dt":"Dec 30","l":"https://bitli.in/hGsJhGb","img":"img/DG136069.jpg"},
-{"id":"DG136068","t":"Offer Deal #136068","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/C8B2Tw6","img":"img/DG136068.jpg"},
 ];
