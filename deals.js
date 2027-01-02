@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137128","t":"Safewash Top Load Matic Premium Liquid Detergent 1.8L @182","c":"Fashion","e":"👗","s":"Amazon","p":"₹182","dt":"Jan 2","l":"https://bitli.in/c6otgy9","img":"img/DG137128.jpg"},
 {"id":"DG137127","t":"HP 32L Laptop Backpack @ ₹373","c":"Electronics","e":"🔌","s":"Flipkart","dt":"Jan 2","l":"https://fktr.in/GtWORB3","items":[{"t":"HP 32L Laptop Backpack @ ₹373","p":"₹373","u":"https://fktr.in/GtWORB3"},{"t":"₹245 :","p":"₹245","u":"https://fktr.in/3EhdDD0"}],"img":"img/DG137127.jpg"},
 {"id":"DG137126","t":"Premier 2 Ply Kitchen Tissue Paper Roll @ ₹109","c":"Deals","e":"🔥","s":"Amazon","p":"₹109","dt":"Jan 2","l":"https://bitli.in/uwqoemS","img":"img/DG137126.jpg"},
 {"id":"DG137123","t":"69% Off : BoroPlus Soft Ultra Light Gel 100ml @105.","c":"Home","e":"🏠","s":"Amazon","d":"Up to 69% OFF","dt":"Jan 2","l":"https://bitli.in/stq9Ns6","items":[{"t":"69% Off : BoroPlus Soft Ultra Light Gel 100ml @105.","p":"₹105","u":"https://bitli.in/stq9Ns6"},{"t":"50% Off : Biotique Bio Pearl White Facial Kit, 65g @162.","p":"₹162","u":"https://bitli.in/6mffxcY"}],"img":"img/DG137123.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136015","t":"Apply Coupon : Sample at ₹199","c":"Deals","e":"🔥","s":"Amazon","cp":"SAMPLE","n":"Apply Coupon: SAMPLE","dt":"Dec 30","l":"https://bitli.in/nlto7G6","items":[{"t":"View Offer","u":"https://bitli.in/nlto7G6"},{"t":"View Offer","u":"https://bitli.in/8S2kX1z"},{"t":"View Offer","u":"https://bitli.in/YWlAk0n"}],"img":"img/DG136015.jpg"},
 {"id":"DG136014","t":"7523","c":"Deals","e":"🔥","s":"Amazon","p":"₹4,000","n":"Apply ₹4000 off coupon","dt":"Dec 30","l":"https://bitli.in/NgLh9R9","img":"img/DG136014.jpg"},
 {"id":"DG136012","t":"Apply ₹4000 coupon + Bank","c":"Deals","e":"🔥","s":"Amazon","p":"₹4,000","n":"Apply ₹4000 coupon + Bank","dt":"Dec 30","l":"https://bitli.in/0pcD2pY","img":"img/DG136012.jpg"},
-{"id":"DG136011","t":"Myntra : Upto 87% Off : HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 30","l":"https://myntr.it/zGj7oKJ","items":[{"t":"Men's :","u":"https://myntr.it/zGj7oKJ"},{"t":"Low To High :","u":"https://myntr.it/yjTEPbb"},{"t":"Trackpants","u":"https://myntr.it/tIrj4HG"},{"t":"Tracksuits :","u":"https://myntr.it/3503E54"},{"t":"Women's :","u":"https://myntr.it/XMDdOLy"},{"t":"Low To High :","u":"https://myntr.it/4CeWCTx"},{"t":"Trackpants","u":"https://myntr.it/zEeqDSm"},{"t":"Tracksuits :","u":"https://myntr.it/qsJeZ8Y"}]},
 ];
