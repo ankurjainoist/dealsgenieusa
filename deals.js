@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137271","t":"Loot @29","c":"Deals","e":"🔥","s":"Amazon","p":"₹29","dt":"Jan 2","l":"https://bitli.in/zNTXcw7","img":"img/DG137271.jpg"},
 {"id":"DG137269","t":"Offer Deal #137269","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/8W0Oh8n","img":"img/DG137269.jpg"},
 {"id":"DG137267","t":"Loot : Prayer Mat @85","c":"Sports","e":"🏅","s":"Amazon","p":"₹85","dt":"Jan 2","l":"https://bitli.in/G9pRPeA","img":"img/DG137267.jpg"},
 {"id":"DG137266","t":"GRAB : Upto 87% Off On Lotto Sneakers.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 87% OFF","dt":"Jan 2","l":"https://bitli.in/GPB5eX6","items":[{"t":"Men :","u":"https://bitli.in/GPB5eX6"},{"t":"Women :","u":"https://bitli.in/qsaZLId"}],"img":"img/DG137266.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136161","t":"Axe Africa 3 in 1 Body, Face & (250ml) at 107","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/MnZ347u","img":"img/DG136161.jpg"},
 {"id":"DG136160","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/EVrKqaj","img":"img/DG136160.jpg"},
 {"id":"DG136159","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Tr1U7Cr","img":"img/DG136159.jpg"},
-{"id":"DG136158","t":"Lakme Buy 1 Get 1 Free Offer","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/TR2cwCZ","img":"img/DG136158.jpg"},
 ];
