@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137047","t":"Dr. Vaidya's Apple Cider Vinegar (ACV) Effervescent Tablets (pack of 2)","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/S1V2dfl","img":"img/DG137047.jpg"},
 {"id":"DG137046","t":"Offer Deal #137046","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/3nx0gMc","img":"img/DG137046.jpg"},
 {"id":"DG137045","t":"Upto 92% Off On Men’s Kurta & Sets","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 92% OFF","dt":"Jan 2","l":"https://bitli.in/3hNlEM0","items":[{"t":"Upto 92% Off On Men’s Kurta & Sets","u":"https://bitli.in/3hNlEM0"},{"t":"Kurta Sets :","u":"https://bitli.in/PBjGbhI"},{"t":"Kurta :","u":"https://bitli.in/Z9vwHfW"}],"img":"img/DG137045.jpg"},
 {"id":"DG137043","t":"One more","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/l5rBmNd","img":"img/DG137043.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135932","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹67","dt":"Dec 29","l":"https://myntr.it/bKBP0Qb"},
 {"id":"DG135931","t":"Sonata Watch @₹331","c":"Electronics","e":"🔌","s":"Flipkart","p":"₹331","dt":"Dec 29","l":"https://fktr.in/f1yCnrw","img":"img/DG135931.jpg"},
 {"id":"DG135930","t":"₹147 ( Apply Coupon )","c":"Deals","e":"🔥","s":"Amazon","p":"₹147","dt":"Dec 29","l":"https://bitli.in/dKkL10t","img":"img/DG135930.jpg"},
-{"id":"DG135929","t":"74% Off : BoroPlus Moisturising Cream, 300ml @128.","c":"Beauty","e":"💄","s":"Amazon","p":"₹128","m":"₹492","d":"Up to 74% OFF","dt":"Dec 29","l":"https://bitli.in/pa01x3x","img":"img/DG135929.jpg"},
 ];
