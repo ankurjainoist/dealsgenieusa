@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137159","t":"Decathlon MT100 jacket -5° C","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/2CpudaQ","items":[{"t":"Decathlon MT100 jacket -5° C","u":"https://myntr.it/2CpudaQ"},{"t":"Decathlon -10°C jacket","u":"https://myntr.it/xSh4JOi"}]},
 {"id":"DG137158","t":"Offer Deal #137158","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/xeg8nj3","img":"img/DG137158.jpg"},
 {"id":"DG137157","t":"Offer Deal #137157","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/rWvuGo5","items":[{"t":"257 :","u":"https://bitli.in/rWvuGo5"},{"t":"201 :","u":"https://bitli.in/EB8kl13"},{"t":"150 :","u":"https://bitli.in/8ujfs9y"},{"t":"113 :","u":"https://bitli.in/z8O7aut"}],"img":"img/DG137157.jpg"},
 {"id":"DG137156","t":"Offer Deal #137156","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/0wduYbh","items":[{"t":"257","u":"https://bitli.in/0wduYbh"},{"t":"201","u":"https://bitli.in/dhmASE5"},{"t":"150","u":"https://bitli.in/zC20EBw"},{"t":"113","u":"https://bitli.in/82j35kZ"}],"img":"img/DG137156.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136048","t":"Offer Deal #136048","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/njp1xy2","img":"img/DG136048.jpg"},
 {"id":"DG136046","t":"Upto 91% Off On Men’s Kurta & Sets","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 91% OFF","dt":"Dec 30","l":"https://bitli.in/7BYrfN0","items":[{"t":"Upto 91% Off On Men’s Kurta & Sets","u":"https://bitli.in/7BYrfN0"},{"t":"Kurta Sets :","u":"https://bitli.in/74ZEDUP"},{"t":"Kurta :","u":"https://bitli.in/2o1bz2V"}],"img":"img/DG136046.jpg"},
 {"id":"DG136045","t":"Offer Deal #136045","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3owYkL0","img":"img/DG136045.jpg"},
-{"id":"DG136044","t":"Set Wet Luxury Perfume Gift Set (4x18ml) @199.","c":"Beauty","e":"💄","s":"Amazon","p":"₹199","m":"₹337","d":"Up to 41% OFF","n":"Apply 41% Off Coupon : https://bitli.in/rFRmMkX","dt":"Dec 30","l":"https://bitli.in/rFRmMkX","img":"img/DG136044.jpg"},
 ];
