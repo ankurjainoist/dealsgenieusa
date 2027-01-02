@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137156","t":"Offer Deal #137156","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/0wduYbh","items":[{"t":"257","u":"https://bitli.in/0wduYbh"},{"t":"201","u":"https://bitli.in/dhmASE5"},{"t":"150","u":"https://bitli.in/zC20EBw"},{"t":"113","u":"https://bitli.in/82j35kZ"}],"img":"img/DG137156.jpg"},
 {"id":"DG137155","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/qWga6cW","items":[{"t":"Stayfree Secure xl | Combo packs 120 Pads","u":"https://bitli.in/qWga6cW"},{"t":"40 pads","u":"https://bitli.in/jmzXHu6"}],"img":"img/DG137155.jpg"},
 {"id":"DG137154","t":"Supples Premium Baby Diaper Pants | 108 Baby Diapers","c":"Baby","e":"👶","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Nj2w1iT","img":"img/DG137154.jpg"},
 {"id":"DG137153","t":"Bajaj MX 45 Steam Aluminium Soleplate Iron 2000 Watts @1,799","c":"Home","e":"🏠","s":"Amazon","p":"₹1,799","dt":"Jan 2","l":"https://bitli.in/5TeUk6W","img":"img/DG137153.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136044","t":"Set Wet Luxury Perfume Gift Set (4x18ml) @199.","c":"Beauty","e":"💄","s":"Amazon","p":"₹199","m":"₹337","d":"Up to 41% OFF","n":"Apply 41% Off Coupon : https://bitli.in/rFRmMkX","dt":"Dec 30","l":"https://bitli.in/rFRmMkX","img":"img/DG136044.jpg"},
 {"id":"DG136043","t":"Cello Plastic Protein Shake Bottle, 700ml @101.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹101","m":"₹144","d":"30% OFF","n":"Apply 30% Off Coupon : https://bitli.in/gLnTnQf","dt":"Dec 30","l":"https://bitli.in/gLnTnQf","img":"img/DG136043.jpg"},
 {"id":"DG136042","t":"Offer Deal #136042","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/EqZcH17","img":"img/DG136042.jpg"},
-{"id":"DG136041","t":"Offer Deal #136041","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/on71568","img":"img/DG136041.jpg"},
 ];
