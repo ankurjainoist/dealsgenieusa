@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137117","t":"Both loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/dh602Iy","items":[{"t":"342 :","u":"https://bitli.in/dh602Iy"},{"t":"325 :","u":"https://bitli.in/WupU9w1"}],"img":"img/DG137117.jpg"},
 {"id":"DG137116","t":"Gear 26 L Gym Duffel Bag @189.","c":"Fashion","e":"👗","s":"Flipkart","p":"₹189","dt":"Jan 2","l":"https://fktr.in/o392gCa","img":"img/DG137116.jpg"},
 {"id":"DG137115","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/WY8BkFm","img":"img/DG137115.jpg"},
 {"id":"DG137114","t":"HP 115 Wired Keyboard - (B88K2AA)","c":"Electronics","e":"🔌","s":"Amazon","p":"₹465","m":"₹1,299","d":"Up to 64% OFF","dt":"Jan 2","l":"https://bitli.in/gt1CCCb","img":"img/DG137114.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136006","t":"Upto 85% off : Bewakoof","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 30","l":"https://myntr.it/6kjxR8j"},
 {"id":"DG136005","t":"Greenchef Cooker 5L, 3L, 2L Special Combo","c":"Kitchen","e":"🍳","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/r6K8yl0","img":"img/DG136005.jpg"},
 {"id":"DG136004","t":"Offer Deal #136004","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/HT229zn","img":"img/DG136004.jpg"},
-{"id":"DG136003","t":"Offer Deal #136003","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/qb6BmA0","img":"img/DG136003.jpg"},
 ];
