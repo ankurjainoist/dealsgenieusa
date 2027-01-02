@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137074","t":"Lifelong 6mm Dual Color TPE Material Anti-slip Yoga @549","c":"Sports","e":"🏅","s":"Amazon","p":"₹549","dt":"Jan 2","l":"https://bitli.in/Go1pSsR","img":"img/DG137074.jpg"},
 {"id":"DG137072","t":"59% Off : Dabur Gulabari Shower Gel, 250ml @89","c":"Deals","e":"🔥","s":"Amazon","p":"₹89","m":"₹217","d":"Up to 59% OFF","dt":"Jan 2","l":"https://bitli.in/92fz3Lm","img":"img/DG137072.jpg"},
 {"id":"DG137071","t":"Kook N Keech Men Drop-Shoulder Sleeves T-shirt @168","c":"Fashion","e":"👗","s":"Myntra","p":"₹168","dt":"Jan 2","l":"https://myntr.it/6tTIPPw"},
 {"id":"DG137070","t":"Upto 90% Off On Kook N Keech Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 2","l":"https://myntr.it/iCpNpRR","items":[{"t":"Mens :","u":"https://myntr.it/iCpNpRR"},{"t":"Womens :","u":"https://myntr.it/leSrxjK"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135963","t":"Stripped Trackpants @₹176 + 9 SC","c":"Deals","e":"🔥","s":"Flipkart","p":"₹176","dt":"Dec 29","l":"https://fktr.in/dr1nyi4","img":"img/DG135963.jpg"},
 {"id":"DG135962","t":"Loot : Bathroom Shelves (Pack of 2) at 248.","c":"Deals","e":"🔥","s":"Amazon","n":"*Apply 50% Coupon at Checkout.","dt":"Dec 29","l":"https://bitli.in/uy9YZt6","items":[{"t":"248 :","u":"https://bitli.in/uy9YZt6"},{"t":"248 :","u":"https://bitli.in/Ye3j7dc"}],"img":"img/DG135962.jpg"},
 {"id":"DG135961","t":"Redtape Sneakers @909","c":"Deals","e":"🔥","s":"Flipkart","p":"₹909","dt":"Dec 29","l":"https://fktr.in/U90v4c2","img":"img/DG135961.jpg"},
-{"id":"DG135960","t":"Offer Deal #135960","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ifmTj2Z","img":"img/DG135960.jpg"},
 ];
