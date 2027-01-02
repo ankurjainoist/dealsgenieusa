@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137201","t":"Loot 1682","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/4lvri9k","img":"img/DG137201.jpg"},
 {"id":"DG137200","t":"Havells Glaze 1250 Watts Steam Iron @1,149","c":"Home","e":"🏠","s":"Amazon","p":"₹1,149","dt":"Jan 2","l":"https://bitli.in/umwbXc2","img":"img/DG137200.jpg"},
 {"id":"DG137199","t":"Roadster Sweatshirts at 80% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Jan 2","l":"https://myntr.it/Ppc3Ibd"},
 {"id":"DG137198","t":"Pack Of 6","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/WWZgEyr","img":"img/DG137198.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136091","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/ugR1Ead"},
 {"id":"DG136090","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/E5QnbaY"},
 {"id":"DG136089","t":"Upto 70% Off On Blackberrys Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 30","l":"https://myntr.it/MKcJdcu"},
-{"id":"DG136088","t":"Offer Deal #136088","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/oSxvlaw","img":"img/DG136088.jpg"},
 ];
