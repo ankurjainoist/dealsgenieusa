@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137225","t":"Fashion Ground Women Shoe-Style Sandals @70","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/Q152Kso","items":[{"t":"Fashion Ground Women Shoe-Style Sandals @70","p":"₹70","u":"https://myntr.it/Q152Kso"},{"t":"63","u":"https://myntr.it/68P6F2u"}]},
 {"id":"DG137224","t":"Fast 749 + Coupon","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/00KxxVn","img":"img/DG137224.jpg"},
 {"id":"DG137223","t":"Orient Electric Room Heater 2000W @999","c":"Home","e":"🏠","s":"Amazon","p":"₹999","dt":"Jan 2","l":"https://bitli.in/1Lm2KIf","img":"img/DG137223.jpg"},
 {"id":"DG137222","t":"Offer Deal #137222","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/nLekCIg","img":"img/DG137222.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136125","t":"Upto 77% Off On Reebok Shoes For Men.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 30","l":"https://myntr.it/teXL5qw"},
 {"id":"DG136123","t":"Offer Deal #136123","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/5ZBC0ZY","img":"img/DG136123.jpg"},
 {"id":"DG136120","t":"Myntra | Michael Kors Watches up to 60%","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","dt":"Dec 30","l":"https://myntr.it/Qqn2Ah3"},
-{"id":"DG136118","t":"60% Off : L'Oreal Paris You're Worth it Gift Box @519.","c":"Travel","e":"🎁","s":"Amazon","p":"₹519","m":"₹1,298","d":"Up to 60% OFF","dt":"Dec 30","l":"https://bitli.in/6gthoFy","img":"img/DG136118.jpg"},
 ];
