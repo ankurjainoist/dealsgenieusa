@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137064","t":"Myntra : Upto 88% Off On Teakwood Leathers Boots.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 88% OFF","dt":"Jan 2","l":"https://myntr.it/Tr4Z0Qx"},
 {"id":"DG137063","t":"Pureit 25 Litre Water Geyser","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/nXHbMxQ","img":"img/DG137063.jpg"},
 {"id":"DG137060","t":"Upto 90% Off : Caprese Handbags","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 2","l":"https://myntr.it/x9Pi7bW"},
 {"id":"DG137059","t":"BoroPlus Aloe Neem Body Lotion 400ml @230.","c":"Beauty","e":"💄","s":"Amazon","p":"₹230","dt":"Jan 2","l":"https://bitli.in/a1t07Co","img":"img/DG137059.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135954","t":"Loot 499","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 29","l":"https://bitli.in/1zP0aDu","img":"img/DG135954.jpg"},
 {"id":"DG135953","t":"Flipkart Minutes Loot : Upto 98% Off.","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 98% OFF","dt":"Dec 29","l":"https://fktr.in/ffWypWu","img":"img/DG135953.jpg"},
 {"id":"DG135951","t":"Woscher 1800 Watts Pressure Washer","c":"Deals","e":"🔥","s":"Flipkart","dt":"Dec 29","l":"https://fktr.in/irtGdng","img":"img/DG135951.jpg"},
-{"id":"DG135950","t":"AJIO : Upto 90% Off On Buda Jeans Co Clothing.","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 90% OFF","dt":"Dec 29","l":"https://ajiio.in/G4J5n4I","items":[{"t":"Men :","u":"https://ajiio.in/G4J5n4I"},{"t":"Women :","u":"https://ajiio.in/8T4yRI4"}],"img":"img/DG135950.jpg"},
 ];
