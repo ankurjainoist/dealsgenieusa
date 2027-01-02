@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137196","t":"*Loot* : Formal Shirts Starts @375.","c":"Deals","e":"🔥","s":"Flipkart","p":"₹375","dt":"Jan 2","l":"https://fktr.in/nNa45XH","img":"img/DG137196.jpg"},
 {"id":"DG137195","t":"Milton Water Bottle Pack Of 6 @139.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹139","dt":"Jan 2","l":"https://bitli.in/h4Oqhvr","img":"img/DG137195.jpg"},
 {"id":"DG137194","t":"Milton Pack Of 6 Bottle @₹139","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹139","dt":"Jan 2","l":"https://bitli.in/zYGbyfl","img":"img/DG137194.jpg"},
 {"id":"DG137193","t":"Loot 900","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/2uvE225","img":"img/DG137193.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136085","t":"54% off : Vivel Skin Soap, 600g (150g - Pack of 4) @138.","c":"Beauty","e":"💄","s":"Amazon","p":"₹138","m":"₹300","d":"Up to 54% OFF","dt":"Dec 30","l":"https://bitli.in/VUb84mj","img":"img/DG136085.jpg"},
 {"id":"DG136084","t":"1341","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/HJBRfab","img":"img/DG136084.jpg"},
 {"id":"DG136080","t":"Upto 70% Off : Blackberrys men's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 30","l":"https://myntr.it/hTjffsb"},
-{"id":"DG136079","t":"Puma Unisex Running Shoe","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/LSe4WIQ","img":"img/DG136079.jpg"},
 ];
