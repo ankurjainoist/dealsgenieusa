@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137131","t":"Offer Deal #137131","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/W2P36y5","img":"img/DG137131.jpg"},
 {"id":"DG137130","t":"Offer Deal #137130","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/TqqJJ8s","img":"img/DG137130.jpg"},
 {"id":"DG137129","t":"58% Off : Safewash Top Load Liquid Detergent 1.8L @182.","c":"Fashion","e":"👗","s":"Amazon","p":"₹182","d":"Up to 58% OFF","dt":"Jan 2","l":"https://bitli.in/zFfAYHi","img":"img/DG137129.jpg"},
 {"id":"DG137128","t":"Safewash Top Load Matic Premium Liquid Detergent 1.8L @182","c":"Fashion","e":"👗","s":"Amazon","p":"₹182","dt":"Jan 2","l":"https://bitli.in/c6otgy9","img":"img/DG137128.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136018","t":"1099","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/1fu2y4S","img":"img/DG136018.jpg"},
 {"id":"DG136017","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/YOvucqt"},
 {"id":"DG136016","t":"Myntra : Branded T-shirt Starts @120","c":"Fashion","e":"👗","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/BkBTMfm","items":[{"t":"Women's :","u":"https://myntr.it/BkBTMfm"},{"t":"Men's :","u":"https://myntr.it/H8r1fLr"}]},
-{"id":"DG136015","t":"Apply Coupon : Sample at ₹199","c":"Deals","e":"🔥","s":"Amazon","cp":"SAMPLE","n":"Apply Coupon: SAMPLE","dt":"Dec 30","l":"https://bitli.in/nlto7G6","items":[{"t":"View Offer","u":"https://bitli.in/nlto7G6"},{"t":"View Offer","u":"https://bitli.in/8S2kX1z"},{"t":"View Offer","u":"https://bitli.in/YWlAk0n"}],"img":"img/DG136015.jpg"},
 ];
