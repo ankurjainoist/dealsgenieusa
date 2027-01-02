@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137122","t":"Offer Deal #137122","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/I4ZR7ul","img":"img/DG137122.jpg"},
 {"id":"DG137119","t":"Puma Unisex Adult Flair Running Shoe @1,709","c":"Fashion","e":"👗","s":"Amazon","p":"₹1,709","dt":"Jan 2","l":"https://bitli.in/H2i2ysl","img":"img/DG137119.jpg"},
 {"id":"DG137118","t":"Loot 90% Off 499","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 90% OFF","dt":"Jan 2","l":"https://bitli.in/8Fvi4sg","img":"img/DG137118.jpg"},
 {"id":"DG137117","t":"Both loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/dh602Iy","items":[{"t":"342 :","u":"https://bitli.in/dh602Iy"},{"t":"325 :","u":"https://bitli.in/WupU9w1"}],"img":"img/DG137117.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136009","t":"GUESS Monte Round 42mm Black Dial Analog Men Watch @4,157.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹4,157","dt":"Dec 30","l":"https://bitli.in/w386nyh","img":"img/DG136009.jpg"},
 {"id":"DG136008","t":"Myntra Loot : Upto 87% Off On HRX Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 87% OFF","dt":"Dec 30","l":"https://myntr.it/lfpCscR","items":[{"t":"Men's :","u":"https://myntr.it/lfpCscR"},{"t":"Low To High :","u":"https://myntr.it/2O8qSij"},{"t":"Trackpants","u":"https://myntr.it/jj1shi9"},{"t":"Tracksuits :","u":"https://myntr.it/7Pp66yI"},{"t":"Women's :","u":"https://myntr.it/q8fk1IW"},{"t":"Low To High :","u":"https://myntr.it/3fiPjsx"},{"t":"Trackpants","u":"https://myntr.it/yj1aD8y"},{"t":"Tracksuits :","u":"https://myntr.it/XS3jYB2"}]},
 {"id":"DG136007","t":"Peter England Polo Tshirt from @449","c":"Fashion","e":"👗","s":"Myntra","p":"₹449","dt":"Dec 30","l":"https://myntr.it/rA6iO1E"},
-{"id":"DG136006","t":"Upto 85% off : Bewakoof","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Dec 30","l":"https://myntr.it/6kjxR8j"},
 ];
