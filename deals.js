@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137112","t":"IFB 187L 5 Star Advanced Inverter Direct-Cool Single Door Refrigerator with 30 Hrs Cooling Retention","c":"Deals","e":"🔥","s":"Amazon","p":"₹15,140","n":"Bank Offer : ₹2,750 Off On HDFC Credit Card/EMI Txn","dt":"Jan 2","l":"https://bitli.in/1zsUBw7","img":"img/DG137112.jpg"},
 {"id":"DG137111","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹15","dt":"Jan 2","l":"https://myntr.it/qgx42sT"},
 {"id":"DG137110","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹15","dt":"Jan 2","l":"https://myntr.it/X4lmz9l"},
 {"id":"DG137109","t":"Branded Earbuds & Neckbands Starts @799","c":"Electronics","e":"🔌","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/0MWKskd","items":[{"t":"boAt :","u":"https://bitli.in/0MWKskd"},{"t":"Oneplus :","u":"https://bitli.in/PqQKFXM"},{"t":"Noise :","u":"https://bitli.in/gaeh7yG"},{"t":"Realme :","u":"https://bitli.in/s8N2ZzW"}],"img":"img/DG137109.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136001","t":"Woostro Hoodies at ₹442","c":"Fashion","e":"👗","s":"Myntra","p":"₹442","dt":"Dec 29","l":"https://myntr.it/BX24Iom"},
 {"id":"DG135997","t":"1706","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/gPTvzIp","img":"img/DG135997.jpg"},
 {"id":"DG7410","t":"PMP Certification Interview Questions: 6 Practice Tests","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 29","l":"https://www.udemy.com/course/pmp-certification-600-practice-questions/?couponCode=PMP100"},
-{"id":"DG7409","t":"Splunk Interview Questions: 6 Practice Tests","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 29","l":"https://www.udemy.com/course/splunk-600-interview-questions/?couponCode=SPLUNK100"},
 ];
