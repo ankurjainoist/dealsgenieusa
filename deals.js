@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137084","t":"Upto 74% Off On Fort Collins Jackets.","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 74% OFF","dt":"Jan 2","l":"https://fktr.in/Neyqg3t"},
 {"id":"DG137082","t":"L’Oréal, Maybelline and Garnier 40% - 65% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 65% OFF","dt":"Jan 2","l":"https://myntr.it/ve2wFt3"},
 {"id":"DG137081","t":"Biotique Facewash - 2Pcs at ₹165","c":"Beauty","e":"💄","s":"Amazon","p":"₹165","dt":"Jan 2","l":"https://bitli.in/eogAtsn","img":"img/DG137081.jpg"},
 {"id":"DG137080","t":"Dove Original Deodorant Roll On For Women|| 50 ml+ For DROB100","c":"Beauty","e":"💄","s":"Amazon","p":"₹217","dt":"Jan 2","l":"https://bitli.in/hf3Zf5g","img":"img/DG137080.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135971","t":"Digihaat Loot | Grab","c":"Grocery","e":"🛒","s":"Offer","d":"Up to 70% OFF","dt":"Dec 29","l":"https://bitli.in/RyCn2Pc","items":[{"t":"Ranjit Rice (Pack of 2) Two packs of 450g each - Rs40 + free delivery","p":"₹40","u":"https://bitli.in/RyCn2Pc"},{"t":"Fryums (Combo Pack of 2 450gm*2) - Rs77 + free delivery","p":"₹77","u":"https://bitli.in/2z4T6E2"},{"t":"Sugar (Pack of 2) 450gm*2 - Rs51 + free delivery","p":"₹51","u":"https://bitli.in/XJnagvl"},{"t":"Bedsheet Adda Pure Cotton Jaipuri Printed Double Bedsheet With 2 Pillow Covers upto 70% OF","p":"₹275","u":"https://bitli.in/GEa6roL"}],"img":"img/DG135971.jpg"},
 {"id":"DG135970","t":"Trackpant from @349","c":"Deals","e":"🔥","s":"Flipkart","p":"₹349","dt":"Dec 29","l":"https://fktr.in/aBWx0P6","img":"img/DG135970.jpg"},
 {"id":"DG135969","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/n7fQOkf"},
-{"id":"DG135968","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/x5btdNM"},
 ];
