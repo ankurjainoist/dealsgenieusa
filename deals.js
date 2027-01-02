@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137241","t":"Tata Classic Instant Coffee, 200g @260.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹260","dt":"Jan 2","l":"https://bitli.in/y5ua6Z0","img":"img/DG137241.jpg"},
 {"id":"DG137238","t":"Loot : Chia Seeds 500gm at 219.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/JypSZKX","items":[{"t":"Loot : Chia Seeds 500gm at 219.","u":"https://bitli.in/JypSZKX"},{"t":"Pumpkin Seeds + Sunflower Seeds Combo 500gm at 295 :","u":"https://bitli.in/Rna4yWu"}],"img":"img/DG137238.jpg"},
 {"id":"DG137236","t":"Quinoa 2 kg","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/gKtv8Qw","img":"img/DG137236.jpg"},
 {"id":"DG137230","t":"Cult Walkpad (Effectively)","c":"Auto","e":"🚗","s":"Flipkart","d":"Up to 50% OFF","n":"₹700 Off Using SBI/ICICI/Axis Cards","dt":"Jan 2","l":"https://fktr.in/gPOJ42R","items":[{"t":"₹700 Off Using SBI/ICICI/Axis Cards","p":"₹700","u":"https://fktr.in/gPOJ42R"},{"t":"Lifelong Exercise Bike","u":"https://fktr.in/Wf9JBXp"},{"t":"Slovic 200Kg Pull Up Bar","u":"https://fktr.in/NQK5RdY"},{"t":"Lifelong 100Kg Pull Up Bar @389","p":"₹389","u":"https://fktr.in/W0fu3fQ"},{"t":"Minimum 50% Off on Fitness Equipement and Accesorries","u":"https://fktr.in/XZbP0Un"}],"img":"img/DG137230.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136133","t":"Offer Deal #136133","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/rO0oF8i","items":[{"t":"220","u":"https://bitli.in/rO0oF8i"},{"t":"118","u":"https://bitli.in/glZkGSt"}],"img":"img/DG136133.jpg"},
 {"id":"DG136132","t":"Offer Deal #136132","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/anabWbS","img":"img/DG136132.jpg"},
 {"id":"DG136131","t":"Offer Deal #136131","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/rRnpjx4","img":"img/DG136131.jpg"},
-{"id":"DG136130","t":"Treo by Milton Glass Tea Mug Set of 6, 220 ml @298.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹298","dt":"Dec 30","l":"https://bitli.in/Qs6KrWk","img":"img/DG136130.jpg"},
 ];
