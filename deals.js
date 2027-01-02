@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137229","t":"Dabur Gulabari Rose Toner 100ml @149","c":"Deals","e":"🔥","s":"Amazon","p":"₹149","dt":"Jan 2","l":"https://bitli.in/0snXRyf","img":"img/DG137229.jpg"},
 {"id":"DG137227","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/5fvGnyW"},
 {"id":"DG137226","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/z8eJFzN"},
 {"id":"DG137225","t":"Fashion Ground Women Shoe-Style Sandals @70","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/Q152Kso","items":[{"t":"Fashion Ground Women Shoe-Style Sandals @70","p":"₹70","u":"https://myntr.it/Q152Kso"},{"t":"63","u":"https://myntr.it/68P6F2u"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136128","t":"Offer Deal #136128","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/hNpa1uG","img":"img/DG136128.jpg"},
 {"id":"DG136127","t":"Myntra : Upto 90% Off On Kook N Keech Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 30","l":"https://myntr.it/7eE7Usm","items":[{"t":"Men's :","u":"https://myntr.it/7eE7Usm"},{"t":"Women's :","u":"https://myntr.it/a7D7GVF"},{"t":"Here & Now Men's Clothing Starts @183","p":"₹183","u":"https://myntr.it/l1Epgfv"}]},
 {"id":"DG136126","t":"Double Bed Mosquito Net @₹215 + 11 SC","c":"Deals","e":"🔥","s":"Flipkart","p":"₹215","dt":"Dec 30","l":"https://fktr.in/AxSHztG","img":"img/DG136126.jpg"},
-{"id":"DG136125","t":"Upto 77% Off On Reebok Shoes For Men.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Dec 30","l":"https://myntr.it/teXL5qw"},
 ];
