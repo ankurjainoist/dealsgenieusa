@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137096","t":"Upto 86% Off On The Indian Garage Co. Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 86% OFF","dt":"Jan 2","l":"https://bitli.in/VyNBoG4","items":[{"t":"Shirt :","u":"https://bitli.in/VyNBoG4"},{"t":"Trouser :","u":"https://bitli.in/D1y0D1x"},{"t":"Tshirts :","u":"https://bitli.in/gfxErFr"},{"t":"Jeans :","u":"https://bitli.in/tV7H4n5"},{"t":"Jackets :","u":"https://bitli.in/M5rCpJL"},{"t":"Winterwear :","u":"https://bitli.in/wPPSoJB"}],"img":"img/DG137096.jpg"},
 {"id":"DG137095","t":"HP Omnibook 3 — Snapdragon X Processor | 8GB LPDDR5 | 512GB SSD","c":"Electronics","e":"🔌","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/bM32uqG","img":"img/DG137095.jpg"},
 {"id":"DG137094","t":"Havells Greta Pro 25L 5 Star Storage Water Heater Geyser Faster Using CC","c":"Home","e":"🏠","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/brqDE55","img":"img/DG137094.jpg"},
 {"id":"DG137093","t":"Kamiliant By American Tourister Small Cabin Suitcase (55 cm) 4 Wheels","c":"Deals","e":"🔥","s":"Flipkart","dt":"Jan 2","l":"https://fktr.in/814cEjM","img":"img/DG137093.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135983","t":"Upto 88% Off On Highlander Sweatshirt's","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 88% OFF","dt":"Dec 29","l":"https://myntr.it/VMefo68"},
 {"id":"DG135982","t":"1199","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/5qNwsW1","img":"img/DG135982.jpg"},
 {"id":"DG135981","t":"Loot 258","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fMgfouv","img":"img/DG135981.jpg"},
-{"id":"DG135980","t":"Ajio : Upto 70% Off On Puma Clothing","c":"Fashion","e":"👗","s":"Ajio","d":"Up to 70% OFF","dt":"Dec 29","l":"https://ajiio.in/XfmlWne","items":[{"t":"Men's :","u":"https://ajiio.in/XfmlWne"},{"t":"Women's :","u":"https://ajiio.in/uuKvaw5"}],"img":"img/DG135980.jpg"},
 ];
