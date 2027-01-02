@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137274","t":"Grab","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/DcwrVq4","img":"img/DG137274.jpg"},
 {"id":"DG137273","t":"Offer Deal #137273","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/UsqhUlN","img":"img/DG137273.jpg"},
 {"id":"DG137272","t":"Loot @29","c":"Deals","e":"🔥","s":"Amazon","p":"₹29","dt":"Jan 2","l":"https://bitli.in/jNLllM1","img":"img/DG137272.jpg"},
 {"id":"DG137271","t":"Loot @29","c":"Deals","e":"🔥","s":"Amazon","p":"₹29","dt":"Jan 2","l":"https://bitli.in/zNTXcw7","img":"img/DG137271.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136164","t":"MRP error loot 1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/4Ux16j6","img":"img/DG136164.jpg"},
 {"id":"DG136163","t":"Upto 72% Off : Pepe Jeans men’s jeans","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 30","l":"https://myntr.it/9hELolB"},
 {"id":"DG136162","t":"8200","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3Xir8Un","img":"img/DG136162.jpg"},
-{"id":"DG136161","t":"Axe Africa 3 in 1 Body, Face & (250ml) at 107","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/MnZ347u","img":"img/DG136161.jpg"},
 ];
