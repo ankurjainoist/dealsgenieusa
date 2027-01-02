@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137166","t":"Upto 85% Off On HRX Tracksuits","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 85% OFF","dt":"Jan 2","l":"https://myntr.it/Iw7tkgl","items":[{"t":"Men :","u":"https://myntr.it/Iw7tkgl"},{"t":"Women :","u":"https://myntr.it/jlaOlxS"}]},
 {"id":"DG137163","t":"Crompton Heater 800 Watt @849.","c":"Home","e":"🏠","s":"Amazon","p":"₹849","dt":"Jan 2","l":"https://bitli.in/MmlyTuh","img":"img/DG137163.jpg"},
 {"id":"DG137161","t":"Milton Stacko 360° Air Tight Plastic Container (2 x 2300 ml) @330.","c":"Kitchen","e":"🍳","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/y4omzJb","items":[{"t":"Milton Stacko 360° Air Tight Plastic Container (2 x 2300 ml) @330.","p":"₹330","u":"https://bitli.in/y4omzJb"},{"t":"257","u":"https://bitli.in/J70pc2y"},{"t":"201","u":"https://bitli.in/kax3ZKM"},{"t":"150","u":"https://bitli.in/17gGVIP"},{"t":"113","u":"https://bitli.in/k4WCIZO"}],"img":"img/DG137161.jpg"},
 {"id":"DG137159","t":"Decathlon MT100 jacket -5° C","c":"Fashion","e":"👗","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/2CpudaQ","items":[{"t":"Decathlon MT100 jacket -5° C","u":"https://myntr.it/2CpudaQ"},{"t":"Decathlon -10°C jacket","u":"https://myntr.it/xSh4JOi"}]},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136053","t":"Offer Deal #136053","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/oVVobKq","img":"img/DG136053.jpg"},
 {"id":"DG136052","t":"Offer Deal #136052","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/cI7inl3","img":"img/DG136052.jpg"},
 {"id":"DG136051","t":"Offer Deal #136051","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/8WS2xft","img":"img/DG136051.jpg"},
-{"id":"DG136048","t":"Offer Deal #136048","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/njp1xy2","img":"img/DG136048.jpg"},
 ];
