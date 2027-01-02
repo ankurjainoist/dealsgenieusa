@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137099","t":"Myntra : Upto 95% Off On Lotus Herbals Products","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 95% OFF","dt":"Jan 2","l":"https://myntr.it/3leRP6l"},
 {"id":"DG137098","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/7eA5Q5T"},
 {"id":"DG137096","t":"Upto 86% Off On The Indian Garage Co. Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 86% OFF","dt":"Jan 2","l":"https://bitli.in/VyNBoG4","items":[{"t":"Shirt :","u":"https://bitli.in/VyNBoG4"},{"t":"Trouser :","u":"https://bitli.in/D1y0D1x"},{"t":"Tshirts :","u":"https://bitli.in/gfxErFr"},{"t":"Jeans :","u":"https://bitli.in/tV7H4n5"},{"t":"Jackets :","u":"https://bitli.in/M5rCpJL"},{"t":"Winterwear :","u":"https://bitli.in/wPPSoJB"}],"img":"img/DG137096.jpg"},
 {"id":"DG137095","t":"HP Omnibook 3 — Snapdragon X Processor | 8GB LPDDR5 | 512GB SSD","c":"Electronics","e":"🔌","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/bM32uqG","img":"img/DG137095.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135986","t":"Tonino Lamborghini Women Ginevra Black Eau De Parfum 100ml","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 29","l":"https://myntr.it/MbVVvR0"},
 {"id":"DG135984","t":"Loot 399","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/dv15olt","img":"img/DG135984.jpg"},
 {"id":"DG135983","t":"Upto 88% Off On Highlander Sweatshirt's","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 88% OFF","dt":"Dec 29","l":"https://myntr.it/VMefo68"},
-{"id":"DG135982","t":"1199","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/5qNwsW1","img":"img/DG135982.jpg"},
 ];
