@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137067","t":"65% Off : Livon Keratin Shampoo @277","c":"Beauty","e":"💄","s":"Amazon","p":"₹277","m":"₹791","d":"Up to 65% OFF","dt":"Jan 2","l":"https://bitli.in/wTubFSk","img":"img/DG137067.jpg"},
 {"id":"DG137066","t":"Back @₹99","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/fh9f5l3","items":[{"t":"Back @₹99","p":"₹99","u":"https://bitli.in/fh9f5l3"},{"t":"View Offer","u":"https://bitli.in/9yOKtQj"}],"img":"img/DG137066.jpg"},
 {"id":"DG137065","t":"Ghee Loot @999.","c":"Grocery","e":"🛒","s":"Amazon","p":"₹999","m":"₹1,999","d":"Up to 50% OFF","dt":"Jan 2","l":"https://bitli.in/RDdqfEx","img":"img/DG137065.jpg"},
 {"id":"DG137064","t":"Myntra : Upto 88% Off On Teakwood Leathers Boots.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 88% OFF","dt":"Jan 2","l":"https://myntr.it/Tr4Z0Qx"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135958","t":"FAST : Salt. Oral Care Blanco Whitening Toothpaste at ₹179.","c":"Deals","e":"🔥","s":"Amazon","p":"₹179","dt":"Dec 29","l":"https://bitli.in/SC0ZPNB","img":"img/DG135958.jpg"},
 {"id":"DG135957","t":"Casio Youth Digital Black Watch .","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/6VuVA2Z","img":"img/DG135957.jpg"},
 {"id":"DG135955","t":"Loot 499","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 29","l":"https://bitli.in/EcjtmWF","img":"img/DG135955.jpg"},
-{"id":"DG135954","t":"Loot 499","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon","dt":"Dec 29","l":"https://bitli.in/1zP0aDu","img":"img/DG135954.jpg"},
 ];
