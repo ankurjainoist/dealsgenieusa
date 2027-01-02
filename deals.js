@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137230","t":"Cult Walkpad (Effectively)","c":"Auto","e":"🚗","s":"Flipkart","d":"Up to 50% OFF","n":"₹700 Off Using SBI/ICICI/Axis Cards","dt":"Jan 2","l":"https://fktr.in/gPOJ42R","items":[{"t":"₹700 Off Using SBI/ICICI/Axis Cards","p":"₹700","u":"https://fktr.in/gPOJ42R"},{"t":"Lifelong Exercise Bike","u":"https://fktr.in/Wf9JBXp"},{"t":"Slovic 200Kg Pull Up Bar","u":"https://fktr.in/NQK5RdY"},{"t":"Lifelong 100Kg Pull Up Bar @389","p":"₹389","u":"https://fktr.in/W0fu3fQ"},{"t":"Minimum 50% Off on Fitness Equipement and Accesorries","u":"https://fktr.in/XZbP0Un"}],"img":"img/DG137230.jpg"},
 {"id":"DG137229","t":"Dabur Gulabari Rose Toner 100ml @149","c":"Deals","e":"🔥","s":"Amazon","p":"₹149","dt":"Jan 2","l":"https://bitli.in/0snXRyf","img":"img/DG137229.jpg"},
 {"id":"DG137227","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/5fvGnyW"},
 {"id":"DG137226","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/z8eJFzN"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136130","t":"Treo by Milton Glass Tea Mug Set of 6, 220 ml @298.","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹298","dt":"Dec 30","l":"https://bitli.in/Qs6KrWk","img":"img/DG136130.jpg"},
 {"id":"DG136128","t":"Offer Deal #136128","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/hNpa1uG","img":"img/DG136128.jpg"},
 {"id":"DG136127","t":"Myntra : Upto 90% Off On Kook N Keech Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Dec 30","l":"https://myntr.it/7eE7Usm","items":[{"t":"Men's :","u":"https://myntr.it/7eE7Usm"},{"t":"Women's :","u":"https://myntr.it/a7D7GVF"},{"t":"Here & Now Men's Clothing Starts @183","p":"₹183","u":"https://myntr.it/l1Epgfv"}]},
-{"id":"DG136126","t":"Double Bed Mosquito Net @₹215 + 11 SC","c":"Deals","e":"🔥","s":"Flipkart","p":"₹215","dt":"Dec 30","l":"https://fktr.in/AxSHztG","img":"img/DG136126.jpg"},
 ];
