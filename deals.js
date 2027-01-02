@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137276","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/JGfSezc","img":"img/DG137276.jpg"},
 {"id":"DG137275","t":"Aristocrat Backpack ₹296/-","c":"Fashion","e":"👗","s":"Flipkart","dt":"Jan 2","l":"https://fktr.in/zOfSKGL","items":[{"t":"Aristocrat Backpack ₹296/","p":"₹296","u":"https://fktr.in/zOfSKGL"},{"t":"View Offer","u":"https://fktr.in/xeM4inM"}],"img":"img/DG137275.jpg"},
 {"id":"DG137274","t":"Grab","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/DcwrVq4","img":"img/DG137274.jpg"},
 {"id":"DG137273","t":"Offer Deal #137273","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/UsqhUlN","img":"img/DG137273.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136166","t":"OFFERS DIGEST 30TH DECEMBER","c":"Home","e":"🏠","s":"Amazon","d":"Up to 65% OFF","dt":"Dec 30","l":"https://bitli.in/U184SiV","items":[{"t":"🏻","u":"https://bitli.in/U184SiV"},{"t":"🏻","u":"https://bitli.in/1VStF0h"},{"t":"🏻","u":"https://bitli.in/3B3Ar0v"},{"t":"🏻","u":"https://bitli.in/L20D30r"}],"img":"img/DG136166.jpg"},
 {"id":"DG136165","t":"Beetel Volte Series PB20 20000mAh Power Bank at ₹989","c":"Electronics","e":"🔌","s":"Amazon","p":"₹989","dt":"Dec 30","l":"https://bitli.in/3gOt34I","img":"img/DG136165.jpg"},
 {"id":"DG136164","t":"MRP error loot 1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/4Ux16j6","img":"img/DG136164.jpg"},
-{"id":"DG136163","t":"Upto 72% Off : Pepe Jeans men’s jeans","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 72% OFF","dt":"Dec 30","l":"https://myntr.it/9hELolB"},
 ];
