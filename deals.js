@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137265","t":"Offer Deal #137265","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/ZC9Uqwp","img":"img/DG137265.jpg"},
 {"id":"DG137264","t":"Casio Youth MQ-24B-1BDF Analog Black Dial Unisex @997","c":"Deals","e":"🔥","s":"Amazon","p":"₹997","dt":"Jan 2","l":"https://bitli.in/piq9id7","img":"img/DG137264.jpg"},
 {"id":"DG137263","t":"Formal Shirts from ₹367","c":"Deals","e":"🔥","s":"Flipkart","p":"₹367","dt":"Jan 2","l":"https://fktr.in/3gLJ4Ym","img":"img/DG137263.jpg"},
 {"id":"DG137261","t":"FAST : Cotton Net Vegetable and Fruits Storage Bags (Pack of 6) at 279.","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/jLd4Yo7","img":"img/DG137261.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136157","t":"Lenovo ThinkBook 14, Intel Core 3 100U, 8GB RAM, 512GB SSD, at ₹60,990","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/q0Gs9JG","items":[{"t":"Lenovo ThinkBook 14, Intel Core 3 100U, 8GB RAM, 512GB SSD, at ₹60,990","p":"₹60,990","u":"https://bitli.in/q0Gs9JG"},{"t":"iBELL 20YO Induction Cooktop 2000W at ₹2190","p":"₹2,190","u":"https://bitli.in/ygb7nPi"}],"img":"img/DG136157.jpg"},
 {"id":"DG136156","t":"Badminton racquet pair with Shuttle cock from ₹195","c":"Sports","e":"🏅","s":"Flipkart","p":"₹195","dt":"Dec 30","l":"https://fktr.in/4UQgQ63","img":"img/DG136156.jpg"},
 {"id":"DG136155","t":"Vivel Skin Soap, 600g (150g - Pack of 4) @ ₹138.","c":"Beauty","e":"💄","s":"Amazon","p":"₹138","dt":"Dec 30","l":"https://bitli.in/yfZlpFR","img":"img/DG136155.jpg"},
-{"id":"DG136154","t":"Lotus Botanicals Cocoa Butter Body Cream, 200g @200.","c":"Beauty","e":"💄","s":"Amazon","p":"₹200","dt":"Dec 30","l":"https://bitli.in/R4w69Nr","img":"img/DG136154.jpg"},
 ];
