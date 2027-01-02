@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137283","t":"Upto 87% Off On Lotto Sneakers.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 87% OFF","dt":"Jan 2","l":"https://bitli.in/ioKJvxM","img":"img/DG137283.jpg"},
 {"id":"DG137282","t":"XYXX Men Boxers & Briefs Starts @199.","c":"Fashion","e":"👗","s":"Amazon","p":"₹199","dt":"Jan 2","l":"https://bitli.in/69uSuKh","img":"img/DG137282.jpg"},
 {"id":"DG137281","t":"Upto 87% off : Lotto Footwears","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 87% OFF","dt":"Jan 2","l":"https://bitli.in/32yB66E","img":"img/DG137281.jpg"},
 {"id":"DG137280","t":"Upto 75% on Jack Clothing","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 75% OFF","dt":"Jan 2","l":"https://bitli.in/h7xpW8E","img":"img/DG137280.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136173","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/XWyUyI8","img":"img/DG136173.jpg"},
 {"id":"DG136172","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/PnxT1y3","img":"img/DG136172.jpg"},
 {"id":"DG136171","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3qlPnSz","img":"img/DG136171.jpg"},
-{"id":"DG136170","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/7Xepvd9","img":"img/DG136170.jpg"},
 ];
