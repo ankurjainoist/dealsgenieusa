@@ -1,5 +1,6 @@
 // DealsGenie Free Udemy courses list
 window.COURSES=[
+{"id":"CRS7448","t":"Ultimate Data Science & Analytics Practice Tests: 200 Q&A","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/ultimate-data-science-analytics-practice-tests-200-qa/?couponCode=AF311D7C661F356E8BDE","expired":false},
 {"id":"CRS7446","t":"Agile Overview","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/overview-agile-framework/?couponCode=JANFREE","expired":false},
 {"id":"CRS7444","t":"AWS Certified AI Practitioner (AIF-C01) Practice Tests 2026","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-tests-2026-n/?couponCode=JANFREE","expired":false},
 {"id":"CRS7442","t":"SAFe for Architects (ARCH 6.0) Practice Exams 2026","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/safe-for-architects-practice-exams/?couponCode=JANFREE","expired":false},
