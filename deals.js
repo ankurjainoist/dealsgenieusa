@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137149","t":"Flat 70-80% Off On RARE RABBIT Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 80% OFF","dt":"Jan 2","l":"https://bitli.in/dXjlTlq","items":[{"t":"Flat 70-80% Off On RARE RABBIT Clothing.","u":"https://bitli.in/dXjlTlq"},{"t":"Min. 60% Off :","u":"https://bitli.in/XgG8pCb"}],"img":"img/DG137149.jpg"},
 {"id":"DG137148","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/bI7x9tY","img":"img/DG137148.jpg"},
 {"id":"DG137147","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/lq8eUHG","img":"img/DG137147.jpg"},
 {"id":"DG137146","t":"Longway 1500W Immersion Rod @ ₹449","c":"Deals","e":"🔥","s":"Amazon","p":"₹449","dt":"Jan 2","l":"https://bitli.in/alsb8t0","img":"img/DG137146.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136039","t":"Loot @440","c":"Deals","e":"🔥","s":"Amazon","p":"₹440","dt":"Dec 30","l":"https://bitli.in/VajjjNd","img":"img/DG136039.jpg"},
 {"id":"DG136037","t":"Solimo 12-Inch Wall Clock @224.","c":"Home","e":"🏠","s":"Amazon","p":"₹224","dt":"Dec 30","l":"https://bitli.in/7iVokL0","img":"img/DG136037.jpg"},
 {"id":"DG136034","t":"2125","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/U8gmt5S","img":"img/DG136034.jpg"},
-{"id":"DG136032","t":"Upto 86% Off - Ptron Earbuds","c":"Electronics","e":"🔌","s":"Flipkart","d":"Up to 86% OFF","dt":"Dec 30","l":"https://fktr.in/4026Swo","img":"img/DG136032.jpg"},
 ];
