@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137133","t":"3082","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/B0SSD9M","img":"img/DG137133.jpg"},
 {"id":"DG137132","t":"Fire-boltt Phoenix Classic Round Smart Watch 1.39\" HD","c":"Electronics","e":"🔌","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/J3a6hsi","img":"img/DG137132.jpg"},
 {"id":"DG137131","t":"Offer Deal #137131","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/W2P36y5","img":"img/DG137131.jpg"},
 {"id":"DG137130","t":"Offer Deal #137130","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/TqqJJ8s","img":"img/DG137130.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136020","t":"2125","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/Ium436Q","img":"img/DG136020.jpg"},
 {"id":"DG136019","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/plSjnwB"},
 {"id":"DG136018","t":"1099","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/1fu2y4S","img":"img/DG136018.jpg"},
-{"id":"DG136017","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Dec 30","l":"https://myntr.it/YOvucqt"},
 ];
