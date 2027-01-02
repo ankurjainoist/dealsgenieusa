@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137192","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 50% OFF","n":"Apply 50% Off Coupon Fast","dt":"Jan 2","l":"https://fktr.in/zmSkx6R","img":"img/DG137192.jpg"},
 {"id":"DG137191","t":"Loot Amazon Now : Flat 150 Cashback On Orders Above 299","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/EkqmnY6","img":"img/DG137191.jpg"},
 {"id":"DG137190","t":"Pigeon Aluminium Non Stick Tawa-Fry Pan Gift Set (Red) - Duo Pack Aluminium @491","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹491","dt":"Jan 2","l":"https://bitli.in/7PmAC3u","img":"img/DG137190.jpg"},
 {"id":"DG137189","t":"Bajaj Military Series Glamore 1000W Mixer Grinder 4 Jars 3 Stainless @5,779","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹3","dt":"Jan 2","l":"https://bitli.in/TlAECKh","img":"img/DG137189.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136077","t":"Myntra : Upto 91% off : Onesis Women's Casual Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 91% OFF","dt":"Dec 30","l":"https://myntr.it/xdY2U0v"},
 {"id":"DG136075","t":"1 Kg Himalaya Honey @₹190","c":"Deals","e":"🔥","s":"Amazon","p":"₹190","dt":"Dec 30","l":"https://bitli.in/239SxWu","img":"img/DG136075.jpg"},
 {"id":"DG136073","t":"Back @₹106","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Dec 30","l":"https://bitli.in/sTGQSl8","img":"img/DG136073.jpg"},
-{"id":"DG136071","t":"66% Off : Lakme Matte Lip 3.5ml Liquid @411","c":"Deals","e":"🔥","s":"Amazon","p":"₹411","m":"₹1,209","d":"Up to 66% OFF","dt":"Dec 30","l":"https://bitli.in/F53Nxs7","img":"img/DG136071.jpg"},
 ];
