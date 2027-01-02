@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137050","t":"Upto 60% Off On Titan Watches.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","dt":"Jan 2","l":"https://myntr.it/PjYMWwj"},
 {"id":"DG137049","t":"71% Off : Himalaya Turmeric Skin Care Combo @289","c":"Deals","e":"🔥","s":"Myntra","p":"₹289","m":"₹997","d":"Up to 71% OFF","dt":"Jan 2","l":"https://myntr.it/2GTtAO2"},
 {"id":"DG137048","t":"Amazon Fresh : Upto Rs.300 Cashback","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/ArirxmP","items":[{"t":"Collect Offer :","u":"https://bitli.in/ArirxmP"},{"t":"Buy Here :","u":"https://bitli.in/dwNokNJ"},{"t":"Fresh Deals Starts @1 :","u":"https://bitli.in/j9MviYC"}],"img":"img/DG137048.jpg"},
 {"id":"DG137047","t":"Dr. Vaidya's Apple Cider Vinegar (ACV) Effervescent Tablets (pack of 2)","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/S1V2dfl","img":"img/DG137047.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135936","t":"Parachute ( Pack Of 3 Oil ) 500 Each ₹272","c":"Grocery","e":"🛒","s":"Amazon","p":"₹127","m":"₹272","d":"Up to 53% OFF","n":"Apply ₹127/- Coupon","dt":"Dec 29","l":"https://bitli.in/fagZjQ2","img":"img/DG135936.jpg"},
 {"id":"DG135934","t":"Inalsa Wet Dry Vacuum Cleaner 15LTR Capacity 1400W 17 kPa Suction @4,799","c":"Auto","e":"🚗","s":"Amazon","p":"₹4,799","dt":"Dec 29","l":"https://bitli.in/n35QGGg","img":"img/DG135934.jpg"},
 {"id":"DG135933","t":"Upto 89% Off Red Tape Backpacks","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 89% OFF","dt":"Dec 29","l":"https://myntr.it/r2siy2i"},
-{"id":"DG135932","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹67","dt":"Dec 29","l":"https://myntr.it/bKBP0Qb"},
 ];
