@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137140","t":"Lowest: AXOR Branded Helmets Start @2,421","c":"Deals","e":"🔥","s":"Flipkart","p":"₹2,421","dt":"Jan 2","l":"https://fktr.in/1e4lTFy","img":"img/DG137140.jpg"},
 {"id":"DG137139","t":"Orient Electric Areva Portable Room Heater","c":"Home","e":"🏠","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/3uOUAvz","img":"img/DG137139.jpg"},
 {"id":"DG137138","t":"Offer Deal #137138","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/ddDi6Zq","img":"img/DG137138.jpg"},
 {"id":"DG137137","t":"Offer Deal #137137","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Q9N1vkA","img":"img/DG137137.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136027","t":"Grab @₹229","c":"Deals","e":"🔥","s":"Amazon","p":"₹229","dt":"Dec 30","l":"https://bitli.in/xfCDpgK","img":"img/DG136027.jpg"},
 {"id":"DG136026","t":"Myntra : Boots Starts @405.","c":"Deals","e":"🔥","s":"Myntra","p":"₹405","dt":"Dec 30","l":"https://myntr.it/Kf7XeAT"},
 {"id":"DG136025","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 50% OFF","n":"Apply 50% Off Coupon Fast","dt":"Dec 30","l":"https://bitli.in/I4HImTB","img":"img/DG136025.jpg"},
-{"id":"DG136024","t":"Glitchez Hooded Sweatshirt @490","c":"Deals","e":"🔥","s":"Myntra","p":"₹490","dt":"Dec 30","l":"https://myntr.it/nO4g9HO"},
 ];
