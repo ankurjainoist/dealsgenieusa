@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137194","t":"Milton Pack Of 6 Bottle @₹139","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹139","dt":"Jan 2","l":"https://bitli.in/zYGbyfl","img":"img/DG137194.jpg"},
 {"id":"DG137193","t":"Loot 900","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/2uvE225","img":"img/DG137193.jpg"},
 {"id":"DG137192","t":"Apply 50% Off Coupon Fast","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 50% OFF","n":"Apply 50% Off Coupon Fast","dt":"Jan 2","l":"https://fktr.in/zmSkx6R","img":"img/DG137192.jpg"},
 {"id":"DG137191","t":"Loot Amazon Now : Flat 150 Cashback On Orders Above 299","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/EkqmnY6","img":"img/DG137191.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136080","t":"Upto 70% Off : Blackberrys men's clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 30","l":"https://myntr.it/hTjffsb"},
 {"id":"DG136079","t":"Puma Unisex Running Shoe","c":"Fashion","e":"👗","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/LSe4WIQ","img":"img/DG136079.jpg"},
 {"id":"DG136077","t":"Myntra : Upto 91% off : Onesis Women's Casual Shoes","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 91% OFF","dt":"Dec 30","l":"https://myntr.it/xdY2U0v"},
-{"id":"DG136075","t":"1 Kg Himalaya Honey @₹190","c":"Deals","e":"🔥","s":"Amazon","p":"₹190","dt":"Dec 30","l":"https://bitli.in/239SxWu","img":"img/DG136075.jpg"},
 ];
