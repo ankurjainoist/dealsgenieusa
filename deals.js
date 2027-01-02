@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137186","t":"Amazon | DiSano Peanut Butter, 924g @ 200","c":"Grocery","e":"🛒","s":"Amazon","p":"₹200","dt":"Jan 2","l":"https://bitli.in/bfTfqxx","img":"img/DG137186.jpg"},
 {"id":"DG137184","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/52DS4L9"},
 {"id":"DG137183","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/Fn0TOS4"},
 {"id":"DG137182","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","p":"₹29","dt":"Jan 2","l":"https://myntr.it/pIfR49h"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136069","t":"Havells Glydo 1000 watt Dry Iron @625","c":"Home","e":"🏠","s":"Amazon","p":"₹625","dt":"Dec 30","l":"https://bitli.in/hGsJhGb","img":"img/DG136069.jpg"},
 {"id":"DG136068","t":"Offer Deal #136068","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/C8B2Tw6","img":"img/DG136068.jpg"},
 {"id":"DG136067","t":"Cello Opalware Dinner Set, 57Pc","c":"Travel","e":"🎁","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/IxN2PLb","img":"img/DG136067.jpg"},
-{"id":"DG136066","t":"59% Off : Head & Shoulders 2-In-1 Shampoo + Conditioner @517","c":"Beauty","e":"💄","s":"Amazon","p":"₹2","m":"₹5","d":"Up to 59% OFF","dt":"Dec 30","l":"https://bitli.in/rM2pTep","img":"img/DG136066.jpg"},
 ];
