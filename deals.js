@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137089","t":"Upto 85% Off on Marks & Spencer Clothing.","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 85% OFF","dt":"Jan 2","l":"https://bitli.in/yN100q8","items":[{"t":"Women :","u":"https://bitli.in/yN100q8"},{"t":"Men :","u":"https://bitli.in/bNEcR6y"}],"img":"img/DG137089.jpg"},
 {"id":"DG137087","t":"AJIO : Tshirts Starts @82","c":"Deals","e":"🔥","s":"Ajio","dt":"Jan 2","l":"https://ajiio.in/cRa3sXj","items":[{"t":"Men’s :","u":"https://ajiio.in/cRa3sXj"},{"t":"Women’s :","u":"https://ajiio.in/D685oi1"}],"img":"img/DG137087.jpg"},
 {"id":"DG137086","t":"Fast 1199","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/mLupva8","img":"img/DG137086.jpg"},
 {"id":"DG137084","t":"Upto 74% Off On Fort Collins Jackets.","c":"Deals","e":"🔥","s":"Flipkart","d":"Up to 74% OFF","dt":"Jan 2","l":"https://fktr.in/Neyqg3t"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135975","t":"Havells ESO 750 Watt Mixer Grinder at ₹3,290","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹3,290","dt":"Dec 29","l":"https://bitli.in/JpOsTFX","img":"img/DG135975.jpg"},
 {"id":"DG135974","t":"Larah by Borosil 27 Pcs Opalware Dinner Set at ₹1,679","c":"Travel","e":"🎁","s":"Amazon","p":"₹1,679","dt":"Dec 29","l":"https://bitli.in/EElhy2c","img":"img/DG135974.jpg"},
 {"id":"DG135973","t":"2in1 Straightener & Curler at ₹284","c":"Deals","e":"🔥","s":"Amazon","p":"₹284","dt":"Dec 29","l":"https://bitli.in/BP6ky0p","img":"img/DG135973.jpg"},
-{"id":"DG135971","t":"Digihaat Loot | Grab","c":"Grocery","e":"🛒","s":"Offer","d":"Up to 70% OFF","dt":"Dec 29","l":"https://bitli.in/RyCn2Pc","items":[{"t":"Ranjit Rice (Pack of 2) Two packs of 450g each - Rs40 + free delivery","p":"₹40","u":"https://bitli.in/RyCn2Pc"},{"t":"Fryums (Combo Pack of 2 450gm*2) - Rs77 + free delivery","p":"₹77","u":"https://bitli.in/2z4T6E2"},{"t":"Sugar (Pack of 2) 450gm*2 - Rs51 + free delivery","p":"₹51","u":"https://bitli.in/XJnagvl"},{"t":"Bedsheet Adda Pure Cotton Jaipuri Printed Double Bedsheet With 2 Pillow Covers upto 70% OF","p":"₹275","u":"https://bitli.in/GEa6roL"}],"img":"img/DG135971.jpg"},
 ];
