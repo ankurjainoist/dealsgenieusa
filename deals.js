@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137108","t":"Pigeon by Stovekraft 12708 Aluminium Pressure Cooker Combo, (2 Litre) @948","c":"Kitchen","e":"🍳","s":"Amazon","p":"₹948","dt":"Jan 2","l":"https://bitli.in/uoy8maf","img":"img/DG137108.jpg"},
 {"id":"DG137107","t":"3000","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/dR45VCu","img":"img/DG137107.jpg"},
 {"id":"DG137106","t":"Myntra New","c":"Deals","e":"🔥","s":"Myntra","dt":"Jan 2","l":"https://myntr.it/Mw2REJZ"},
 {"id":"DG137104","t":"Big Loot Upto 92% off Starts @10","c":"Deals","e":"🔥","s":"Myntra","p":"₹10","m":"₹125","d":"Up to 92% OFF","dt":"Jan 2","l":"https://myntr.it/aGJukdx"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG7408","t":"Jenkins - The Perfect match for CI CD Pipeline","c":"Deals","e":"🔥","s":"Deal","dt":"Dec 29","l":"https://www.udemy.com/course/jenkins-the-perfect-match-for-ci-cd-pipeline/?couponCode=B7799343B346E0417F75"},
 {"id":"DG135996","t":"1144","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/fzOnsMq","img":"img/DG135996.jpg"},
 {"id":"DG135994","t":"1144","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/WBf8IIy","img":"img/DG135994.jpg"},
-{"id":"DG135990","t":"Myntra : Upto 78% Off : Snitch Clothing","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 78% OFF","dt":"Dec 29","l":"https://myntr.it/tU2z7ml"},
 ];
