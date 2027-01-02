@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137147","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/lq8eUHG","img":"img/DG137147.jpg"},
 {"id":"DG137146","t":"Longway 1500W Immersion Rod @ ₹449","c":"Deals","e":"🔥","s":"Amazon","p":"₹449","dt":"Jan 2","l":"https://bitli.in/alsb8t0","img":"img/DG137146.jpg"},
 {"id":"DG137144","t":"Flipkart store 2","c":"Deals","e":"🔥","s":"Flipkart","p":"₹1,000","dt":"Jan 2","l":"https://fktr.in/cZU7rtB","img":"img/DG137144.jpg"},
 {"id":"DG137142","t":"Upto 75% Off : HE Men’s Deo","c":"Beauty","e":"💄","s":"Myntra","d":"Up to 75% OFF","dt":"Jan 2","l":"https://myntr.it/ZC4HKmA"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136034","t":"2125","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/U8gmt5S","img":"img/DG136034.jpg"},
 {"id":"DG136032","t":"Upto 86% Off - Ptron Earbuds","c":"Electronics","e":"🔌","s":"Flipkart","d":"Up to 86% OFF","dt":"Dec 30","l":"https://fktr.in/4026Swo","img":"img/DG136032.jpg"},
 {"id":"DG136030","t":"Puma Leadcat Slides 2.0","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/0ev6ENq","items":[{"t":"White 799","u":"https://bitli.in/0ev6ENq"},{"t":"Blue 799","u":"https://bitli.in/rgYKruE"}],"img":"img/DG136030.jpg"},
-{"id":"DG136029","t":"boAt USB Cable Starts @129.","c":"Electronics","e":"🔌","s":"Amazon","p":"₹129","dt":"Dec 30","l":"https://bitli.in/0I6DleZ","img":"img/DG136029.jpg"},
 ];
