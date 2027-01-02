@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137220","t":"Offer Deal #137220","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Xangm35","img":"img/DG137220.jpg"},
 {"id":"DG137219","t":"Upto 90% Off : Kotty Women's Trousers","c":"Fashion","e":"👗","s":"Flipkart","d":"Up to 90% OFF","dt":"Jan 2","l":"https://fktr.in/G8tUxee","img":"img/DG137219.jpg"},
 {"id":"DG137218","t":"Upto 88% Off On The Indian Garage Co. Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 88% OFF","dt":"Jan 2","l":"https://myntr.it/2nojR0k"},
 {"id":"DG137217","t":"HP Omnibook 3, Snapdragon X Processor Using CC","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/p2wdZ3v","img":"img/DG137217.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136114","t":"LOOT 89","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/c7lmpPF","img":"img/DG136114.jpg"},
 {"id":"DG136113","t":"Havells Instanio Prime 15L Storage Water Heater(Geyser) (15 Litre)","c":"Home","e":"🏠","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/SyP32Hh","img":"img/DG136113.jpg"},
 {"id":"DG136112","t":"Fast EDYELL Motorcycle Bluetooth Headsets @1,299","c":"Electronics","e":"🔌","s":"Amazon","p":"₹1,299","cp":"10OV7TIM","n":"Apply Coupon: 10OV7TIM","dt":"Dec 30","l":"https://bitli.in/07GyKoq","img":"img/DG136112.jpg"},
-{"id":"DG136111","t":"Fem Handwash 1500ml @106","c":"Deals","e":"🔥","s":"Amazon","p":"₹106","dt":"Dec 30","l":"https://bitli.in/ypppGmn","img":"img/DG136111.jpg"},
 ];
