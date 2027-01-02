@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137250","t":"Loot Fast : Premium Carpet Rug","c":"Deals","e":"🔥","s":"Amazon","n":"Apply ₹173 Coupon : https://bitli.in/oyiA6zQ","dt":"Jan 2","l":"https://bitli.in/oyiA6zQ","items":[{"t":"Apply ₹173 Coupon :","p":"₹173","u":"https://bitli.in/oyiA6zQ"},{"t":"Apply ₹155 Coupon :","p":"₹155","u":"https://bitli.in/hswpAh5"}],"img":"img/DG137250.jpg"},
 {"id":"DG137249","t":"Mrp error","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/6dur9Km","img":"img/DG137249.jpg"},
 {"id":"DG137248","t":"Offer Deal #137248","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/Us1Xv9D","img":"img/DG137248.jpg"},
 {"id":"DG137247","t":"GRAB : Desi Buffalo Ghee, 500ml at 400.","c":"Grocery","e":"🛒","s":"Amazon","n":"*Apply 20% Coupon.","dt":"Jan 2","l":"https://bitli.in/s1yipGO","img":"img/DG137247.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136141","t":"Ajio | Being human Min 65%","c":"Deals","e":"🔥","s":"Ajio","dt":"Dec 30","l":"https://ajiio.in/1uhZ263","img":"img/DG136141.jpg"},
 {"id":"DG136140","t":"Offer Deal #136140","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/vA2rQUf","img":"img/DG136140.jpg"},
 {"id":"DG136139","t":"Offer Deal #136139","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3O5wgGC","img":"img/DG136139.jpg"},
-{"id":"DG136138","t":"loot 4999","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/fcY6uK6","img":"img/DG136138.jpg"},
 ];
