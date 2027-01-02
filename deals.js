@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137052","t":"Upto 61% Off On Titan Watches.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 61% OFF","dt":"Jan 2","l":"https://myntr.it/QwwlCh2"},
 {"id":"DG137051","t":"Dhara Lite n Fine Refined Soyabean Oil (5L)","c":"Grocery","e":"🛒","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/3PxU8Ra","img":"img/DG137051.jpg"},
 {"id":"DG137050","t":"Upto 60% Off On Titan Watches.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 60% OFF","dt":"Jan 2","l":"https://myntr.it/PjYMWwj"},
 {"id":"DG137049","t":"71% Off : Himalaya Turmeric Skin Care Combo @289","c":"Deals","e":"🔥","s":"Myntra","p":"₹289","m":"₹997","d":"Up to 71% OFF","dt":"Jan 2","l":"https://myntr.it/2GTtAO2"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135939","t":"Offer Deal #135939","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/xkdi2xk","img":"img/DG135939.jpg"},
 {"id":"DG135937","t":"Upto 89% Off On Red Tape Backpacks.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 89% OFF","dt":"Dec 29","l":"https://myntr.it/dWy9Atg"},
 {"id":"DG135936","t":"Parachute ( Pack Of 3 Oil ) 500 Each ₹272","c":"Grocery","e":"🛒","s":"Amazon","p":"₹127","m":"₹272","d":"Up to 53% OFF","n":"Apply ₹127/- Coupon","dt":"Dec 29","l":"https://bitli.in/fagZjQ2","img":"img/DG135936.jpg"},
-{"id":"DG135934","t":"Inalsa Wet Dry Vacuum Cleaner 15LTR Capacity 1400W 17 kPa Suction @4,799","c":"Auto","e":"🚗","s":"Amazon","p":"₹4,799","dt":"Dec 29","l":"https://bitli.in/n35QGGg","img":"img/DG135934.jpg"},
 ];
