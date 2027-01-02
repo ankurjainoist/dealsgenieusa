@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137258","t":"Gear Essential 18\"/30L Large Water Resistant Faux Leather Duffle Bag @589","c":"Fashion","e":"👗","s":"Amazon","p":"₹589","dt":"Jan 2","l":"https://bitli.in/S7wbF8L","img":"img/DG137258.jpg"},
 {"id":"DG137257","t":"Flat 75% Off : Slazenger Watches.","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 75% OFF","dt":"Jan 2","l":"https://bitli.in/AvRn7cC","img":"img/DG137257.jpg"},
 {"id":"DG137256","t":"Havells 1250W Steam Iron at ₹1149","c":"Home","e":"🏠","s":"Amazon","p":"₹1,149","dt":"Jan 2","l":"https://bitli.in/FuGOLBG","img":"img/DG137256.jpg"},
 {"id":"DG137255","t":"Loot 128","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/l7hv0dn","img":"img/DG137255.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136151","t":"Ajio : Sweatshirts &Hoodies Starting From @125","c":"Deals","e":"🔥","s":"Ajio","p":"₹125","dt":"Dec 30","l":"https://ajiio.in/znnNqO0","img":"img/DG136151.jpg"},
 {"id":"DG136150","t":"1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/CUAv4of","img":"img/DG136150.jpg"},
 {"id":"DG136149","t":"1113","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/ze5Z1N3","img":"img/DG136149.jpg"},
-{"id":"DG136148","t":"61% Off : Biotique Vitamin C Dark Spot Solution Serum 30ml @252.","c":"Beauty","e":"💄","s":"Amazon","p":"₹252","m":"₹646","d":"Up to 61% OFF","dt":"Dec 30","l":"https://bitli.in/BBNDUPf","img":"img/DG136148.jpg"},
 ];
