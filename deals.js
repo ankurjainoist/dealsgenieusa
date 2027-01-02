@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137070","t":"Upto 90% Off On Kook N Keech Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 90% OFF","dt":"Jan 2","l":"https://myntr.it/iCpNpRR","items":[{"t":"Mens :","u":"https://myntr.it/iCpNpRR"},{"t":"Womens :","u":"https://myntr.it/leSrxjK"}]},
 {"id":"DG137069","t":"Longway 10Liters 5 Star Rated Automatic Storage Water Heater Geyser @3,301","c":"Home","e":"🏠","s":"Amazon","p":"₹5","dt":"Jan 2","l":"https://bitli.in/CQs7nBI","img":"img/DG137069.jpg"},
 {"id":"DG137067","t":"65% Off : Livon Keratin Shampoo @277","c":"Beauty","e":"💄","s":"Amazon","p":"₹277","m":"₹791","d":"Up to 65% OFF","dt":"Jan 2","l":"https://bitli.in/wTubFSk","img":"img/DG137067.jpg"},
 {"id":"DG137066","t":"Back @₹99","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/fh9f5l3","items":[{"t":"Back @₹99","p":"₹99","u":"https://bitli.in/fh9f5l3"},{"t":"View Offer","u":"https://bitli.in/9yOKtQj"}],"img":"img/DG137066.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG135960","t":"Offer Deal #135960","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/ifmTj2Z","img":"img/DG135960.jpg"},
 {"id":"DG135959","t":"Offer Deal #135959","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/91yH4wy","img":"img/DG135959.jpg"},
 {"id":"DG135958","t":"FAST : Salt. Oral Care Blanco Whitening Toothpaste at ₹179.","c":"Deals","e":"🔥","s":"Amazon","p":"₹179","dt":"Dec 29","l":"https://bitli.in/SC0ZPNB","img":"img/DG135958.jpg"},
-{"id":"DG135957","t":"Casio Youth Digital Black Watch .","c":"Electronics","e":"🔌","s":"Amazon","dt":"Dec 29","l":"https://bitli.in/6VuVA2Z","img":"img/DG135957.jpg"},
 ];
