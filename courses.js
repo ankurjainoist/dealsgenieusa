@@ -1,4 +1,5 @@
 // DealsGenie Free Udemy courses list
 window.COURSES=[
+{"id":"CRS7416","t":"Presentations with AI","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/presentations-with-chatgpt-aece/?couponCode=JANFREE","expired":false},
 {"id":"CRS7414","t":"SAA-C03 Practice Tests: 299 Questions Explained","c":"Courses","e":"🎓","s":"Udemy","dt":"Dec 31","l":"https://www.udemy.com/course/saa-c03-practice-tests/?afsrc=1&couponCode=9AC979BFBF0229B71578","expired":false,"items":[{"t":"SAA-C03 practice tests: secure, resilient, high-performing and cost-optimized AWS architec","u":"https://www.udemy.com/course/saa-c03-practice-tests/?afsrc=1&couponCode=9AC979BFBF0229B71578"},{"t":"Occupational Health and Safety","u":"https://www.udemy.com/course/asp-csp-exam-preparation-fire-prevention-and-protection/?couponCode=2C5E957F46CD7AE4BEED"},{"t":"490 Practice Questions | Course + Practice Test Combo | Azure az900 | Microsoft azure fund","u":"https://www.udemy.com/course/fundamentals-of-cloud-computing-a/?couponCode=04C2C04BF08857D56725"}]},
 ];
