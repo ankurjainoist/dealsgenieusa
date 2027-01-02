@@ -1,5 +1,6 @@
 // DealsGenie Free Udemy courses list
 window.COURSES=[
+{"id":"CRS7422","t":"Scrum Master Certification","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/advanced-certified-scrum-master/?couponCode=JANFREE","expired":false},
 {"id":"CRS7420","t":"Interview & CV Mastery: From CV to Job Offer","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/interview-cv-mastery-from-cv-to-job-offer/?couponCode=JANFREE","expired":false},
 {"id":"CRS7418","t":"Interview Mastery: Land the Offer","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/interview-mastery-land-the-offer/?couponCode=JANFREE","expired":false},
 {"id":"CRS7416","t":"Presentations with AI","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/presentations-with-chatgpt-aece/?couponCode=JANFREE","expired":false},
