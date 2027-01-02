@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137281","t":"Upto 87% off : Lotto Footwears","c":"Deals","e":"🔥","s":"Amazon","d":"Up to 87% OFF","dt":"Jan 2","l":"https://bitli.in/32yB66E","img":"img/DG137281.jpg"},
 {"id":"DG137280","t":"Upto 75% on Jack Clothing","c":"Fashion","e":"👗","s":"Amazon","d":"Up to 75% OFF","dt":"Jan 2","l":"https://bitli.in/h7xpW8E","img":"img/DG137280.jpg"},
 {"id":"DG137279","t":"Lenovo IdeaPad Slim 3 i3 13th Gen (8 GB/512 GB Laptop","c":"Electronics","e":"🔌","s":"Flipkart","n":"₹3,000 off with ICICI Credit Card","dt":"Jan 2","l":"https://fktr.in/xDMur2d","items":[{"t":"Lenovo IdeaPad Slim 3 i3 13th Gen (8 GB/512 GB Laptop","u":"https://fktr.in/xDMur2d"},{"t":"Lenovo IdeaPad Slim 3 AMD Ryzen 5 (16 GB/512 GB SSD) Laptop @61,740","p":"₹61,740","u":"https://fktr.in/txbq7dn"}],"img":"img/DG137279.jpg"},
 {"id":"DG137278","t":"Loot","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/DuGfjRp","img":"img/DG137278.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136171","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/3qlPnSz","img":"img/DG136171.jpg"},
 {"id":"DG136170","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/7Xepvd9","img":"img/DG136170.jpg"},
 {"id":"DG136169","t":"Loot 30","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/KB6z65o","img":"img/DG136169.jpg"},
-{"id":"DG136167","t":"HAMMER Airflow Go Earbuds @649","c":"Electronics","e":"🔌","s":"Amazon","p":"₹649","dt":"Dec 30","l":"https://bitli.in/h23zr2b","img":"img/DG136167.jpg"},
 ];
