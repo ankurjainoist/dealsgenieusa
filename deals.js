@@ -1,5 +1,6 @@
 // DealsGenie India deals list. Auto-updated from https://t.me/DealsGenieChannel
 window.DEALS=[
+{"id":"DG137199","t":"Roadster Sweatshirts at 80% off","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 80% OFF","dt":"Jan 2","l":"https://myntr.it/Ppc3Ibd"},
 {"id":"DG137198","t":"Pack Of 6","c":"Deals","e":"🔥","s":"Amazon","dt":"Jan 2","l":"https://bitli.in/WWZgEyr","img":"img/DG137198.jpg"},
 {"id":"DG137197","t":"Myntra Loot : 70-77% Off On HE Deodorants.","c":"Deals","e":"🔥","s":"Myntra","d":"Up to 77% OFF","dt":"Jan 2","l":"https://myntr.it/mY7ii5D"},
 {"id":"DG137196","t":"*Loot* : Formal Shirts Starts @375.","c":"Deals","e":"🔥","s":"Flipkart","p":"₹375","dt":"Jan 2","l":"https://fktr.in/nNa45XH","img":"img/DG137196.jpg"},
@@ -799,5 +800,4 @@ window.DEALS=[
 {"id":"DG136089","t":"Upto 70% Off On Blackberrys Men’s Clothing.","c":"Fashion","e":"👗","s":"Myntra","d":"Up to 70% OFF","dt":"Dec 30","l":"https://myntr.it/MKcJdcu"},
 {"id":"DG136088","t":"Offer Deal #136088","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/oSxvlaw","img":"img/DG136088.jpg"},
 {"id":"DG136086","t":"1341","c":"Deals","e":"🔥","s":"Amazon","dt":"Dec 30","l":"https://bitli.in/2rc2JED","img":"img/DG136086.jpg"},
-{"id":"DG136085","t":"54% off : Vivel Skin Soap, 600g (150g - Pack of 4) @138.","c":"Beauty","e":"💄","s":"Amazon","p":"₹138","m":"₹300","d":"Up to 54% OFF","dt":"Dec 30","l":"https://bitli.in/VUb84mj","img":"img/DG136085.jpg"},
 ];
