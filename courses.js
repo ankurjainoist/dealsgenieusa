@@ -1,5 +1,6 @@
 // DealsGenie Free Udemy courses list
 window.COURSES=[
+{"id":"CRS7428","t":"Business Analyst Certification","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/agile-trainer-certification-aec/?couponCode=JANFREE","expired":false},
 {"id":"CRS7426","t":"Agile Coach Certification","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/agile-coach-certification-aec/?couponCode=JANFREE","expired":false},
 {"id":"CRS7424","t":"SAFe: Scrum Master","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/safe-general-overview-course/?couponCode=JANFREE","expired":false},
 {"id":"CRS7422","t":"Scrum Master Certification","c":"Courses","e":"🎓","s":"Udemy","dt":"Jan 2","l":"https://www.udemy.com/course/advanced-certified-scrum-master/?couponCode=JANFREE","expired":false},
